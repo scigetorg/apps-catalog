@@ -1667,6 +1667,28 @@
                         "url": "https://github.com/hyperspy/rosettasciio/blob/v0.15.0/COPYING.txt"
                     }
                 ]
+            },
+            "hyperspy 2.6.0": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "hyperspy_2.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24639298",
+                "license": [
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "HyperSpy license",
+                        "url": "https://github.com/hyperspy/hyperspy/blob/v2.6.0/COPYING.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "RosettaSciIO license",
+                        "url": "https://github.com/hyperspy/rosettasciio/blob/v0.16.0/COPYING.txt"
+                    }
+                ]
             }
         },
         "categories": [
@@ -1674,7 +1696,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.15.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
+        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
     },
     "hyperspy_arm64": {
         "apps": {
@@ -1699,6 +1721,28 @@
                         "url": "https://github.com/hyperspy/rosettasciio/blob/v0.15.0/COPYING.txt"
                     }
                 ]
+            },
+            "hyperspy_arm64 2.6.0": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "hyperspy_arm64_2.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24639445",
+                "license": [
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "HyperSpy license",
+                        "url": "https://github.com/hyperspy/hyperspy/blob/v2.6.0/COPYING.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "RosettaSciIO license",
+                        "url": "https://github.com/hyperspy/rosettasciio/blob/v0.16.0/COPYING.txt"
+                    }
+                ]
             }
         },
         "categories": [
@@ -1706,7 +1750,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.15.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
+        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
     },
     "icy": {
         "apps": {
@@ -2178,6 +2222,40 @@
                         "url": "https://github.com/wkentaro/labelme/blob/v7.11.0/LICENSE"
                     }
                 ]
+            },
+            "labelme 7.11.1": {
+                "version": "20261126",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "labelme_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639499",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
+                    }
+                ]
+            },
+            "LabelMe-labelme 7.11.1": {
+                "version": "20261126",
+                "exec": "labelme",
+                "apptainer_args": [],
+                "image": "labelme_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639499",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
+                    }
+                ]
             }
         },
         "categories": [
@@ -2220,6 +2298,40 @@
                         "license": "GPL-3.0-only",
                         "name": "Labelme license",
                         "url": "https://github.com/wkentaro/labelme/blob/v7.11.0/LICENSE"
+                    }
+                ]
+            },
+            "labelme_arm64 7.11.1": {
+                "version": "20261126",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "labelme_arm64_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639320",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
+                    }
+                ]
+            },
+            "LabelMe-labelme_arm64 7.11.1": {
+                "version": "20261126",
+                "exec": "labelme",
+                "apptainer_args": [],
+                "image": "labelme_arm64_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639320",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
                     }
                 ]
             }

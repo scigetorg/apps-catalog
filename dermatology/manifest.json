@@ -1,7 +1,7 @@
 {
-    "entries": 170,
+    "entries": 174,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "1154aae789ece9ec2fc94dec6e41be74e3019e4c"
+        "NeuroDesk/neurocontainers": "a9421d1017398f6038de6a857ab8e65eb8547771"
     },
     "app_sources": {
         "ants": {
@@ -165,10 +165,12 @@
             "histoqc_arm64 2.0.0": "NeuroDesk/neurocontainers"
         },
         "hyperspy": {
-            "hyperspy 2.5.0": "NeuroDesk/neurocontainers"
+            "hyperspy 2.5.0": "NeuroDesk/neurocontainers",
+            "hyperspy 2.6.0": "NeuroDesk/neurocontainers"
         },
         "hyperspy_arm64": {
-            "hyperspy_arm64 2.5.0": "NeuroDesk/neurocontainers"
+            "hyperspy_arm64 2.5.0": "NeuroDesk/neurocontainers",
+            "hyperspy_arm64 2.6.0": "NeuroDesk/neurocontainers"
         },
         "icy": {
             "icy 2.5.4.0": "NeuroDesk/neurocontainers",
@@ -216,11 +218,15 @@
         },
         "labelme": {
             "labelme 7.11.0": "NeuroDesk/neurocontainers",
-            "LabelMe-labelme 7.11.0": "NeuroDesk/neurocontainers"
+            "LabelMe-labelme 7.11.0": "NeuroDesk/neurocontainers",
+            "labelme 7.11.1": "NeuroDesk/neurocontainers",
+            "LabelMe-labelme 7.11.1": "NeuroDesk/neurocontainers"
         },
         "labelme_arm64": {
             "labelme_arm64 7.11.0": "NeuroDesk/neurocontainers",
-            "LabelMe-labelme_arm64 7.11.0": "NeuroDesk/neurocontainers"
+            "LabelMe-labelme_arm64 7.11.0": "NeuroDesk/neurocontainers",
+            "labelme_arm64 7.11.1": "NeuroDesk/neurocontainers",
+            "LabelMe-labelme_arm64 7.11.1": "NeuroDesk/neurocontainers"
         },
         "lazyslide": {
             "lazyslide 0.13.0": "NeuroDesk/neurocontainers"

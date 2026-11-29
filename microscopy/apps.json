@@ -1130,6 +1130,35 @@
                 "license": [
                     "LGPL-3.0-only"
                 ]
+            },
+            "deeplabcut 3.0.3": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "deeplabcut_3.0.3",
+                "doi": "https://doi.org/10.5281/zenodo.24639366",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "machine learning"
+        ],
+        "description": "DeepLabCut is a toolbox for state-of-the-art markerless pose estimation of animals performing various behaviors. As long as you can see (label) what you want to track, you can use this toolbox, as it is animal and object agnostic.",
+        "citation": "@article{Mathisetal2018,\n    title = {DeepLabCut: markerless pose estimation of user-defined body parts with deep learning},\n    author = {Alexander Mathis and Pranav Mamidanna and Kevin M. Cury and Taiga Abe  and Venkatesh N. Murthy and Mackenzie W. Mathis and Matthias Bethge},\n    journal = {Nature Neuroscience},\n    year = {2018},\n    url = {https://www.nature.com/articles/s41593-018-0209-y}}\n\n @article{NathMathisetal2019,\n    title = {Using DeepLabCut for 3D markerless pose estimation across species and behaviors},\n    author = {Nath*, Tanmay and Mathis*, Alexander and Chen, An Chi and Patel, Amir and Bethge, Matthias and Mathis, Mackenzie W},\n    journal = {Nature Protocols},\n    year = {2019},\n    url = {https://doi.org/10.1038/s41596-019-0176-0}}\n    \n@InProceedings{Mathis_2021_WACV,\n    author    = {Mathis, Alexander and Biasi, Thomas and Schneider, Steffen and Yuksekgonul, Mert and Rogers, Byron and Bethge, Matthias and Mathis, Mackenzie W.},\n    title     = {Pretraining Boosts Out-of-Domain Robustness for Pose Estimation},\n    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},\n    month     = {January},\n    year      = {2021},\n    pages     = {1859-1868}}\n    \n@article{Lauer2022MultianimalPE,\n    title={Multi-animal pose estimation, identification and tracking with DeepLabCut},\n    author={Jessy Lauer and Mu Zhou and Shaokai Ye and William Menegas and Steffen Schneider and Tanmay Nath and Mohammed Mostafizur Rahman and     Valentina Di Santo and Daniel Soberanes and Guoping Feng and Venkatesh N. Murthy and George Lauder and Catherine Dulac and M. Mathis and Alexander Mathis},\n    journal={Nature Methods},\n    year={2022},\n    volume={19},\n    pages={496 - 504}}\n\n@article{Ye2024SuperAnimal,\n    title={SuperAnimal pretrained pose estimation models for behavioral analysis},\n    author={Shaokai Ye and Anastasiia Filippova and Jessy Lauer and Steffen Schneider and Maxime Vidal and and Tian Qiu and Alexander Mathis and Mackenzie W. Mathis},\n    journal={Nature Communications},\n    year={2024},\n    volume={15}}"
+    },
+    "deeplabcut_arm64": {
+        "apps": {
+            "deeplabcut_arm64 3.0.3": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "deeplabcut_arm64_3.0.3",
+                "doi": "https://doi.org/10.5281/zenodo.24639282",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -1903,6 +1932,28 @@
                         "url": "https://github.com/hyperspy/rosettasciio/blob/v0.15.0/COPYING.txt"
                     }
                 ]
+            },
+            "hyperspy 2.6.0": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "hyperspy_2.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24639298",
+                "license": [
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "HyperSpy license",
+                        "url": "https://github.com/hyperspy/hyperspy/blob/v2.6.0/COPYING.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "RosettaSciIO license",
+                        "url": "https://github.com/hyperspy/rosettasciio/blob/v0.16.0/COPYING.txt"
+                    }
+                ]
             }
         },
         "categories": [
@@ -1910,7 +1961,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.15.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
+        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
     },
     "hyperspy_arm64": {
         "apps": {
@@ -1935,6 +1986,28 @@
                         "url": "https://github.com/hyperspy/rosettasciio/blob/v0.15.0/COPYING.txt"
                     }
                 ]
+            },
+            "hyperspy_arm64 2.6.0": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "hyperspy_arm64_2.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24639445",
+                "license": [
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "HyperSpy license",
+                        "url": "https://github.com/hyperspy/hyperspy/blob/v2.6.0/COPYING.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "RosettaSciIO license",
+                        "url": "https://github.com/hyperspy/rosettasciio/blob/v0.16.0/COPYING.txt"
+                    }
+                ]
             }
         },
         "categories": [
@@ -1942,7 +2015,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.15.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
+        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
     },
     "icy": {
         "apps": {
@@ -2392,6 +2465,40 @@
                         "url": "https://github.com/wkentaro/labelme/blob/v7.11.0/LICENSE"
                     }
                 ]
+            },
+            "labelme 7.11.1": {
+                "version": "20261126",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "labelme_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639499",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
+                    }
+                ]
+            },
+            "LabelMe-labelme 7.11.1": {
+                "version": "20261126",
+                "exec": "labelme",
+                "apptainer_args": [],
+                "image": "labelme_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639499",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
+                    }
+                ]
             }
         },
         "categories": [
@@ -2434,6 +2541,40 @@
                         "license": "GPL-3.0-only",
                         "name": "Labelme license",
                         "url": "https://github.com/wkentaro/labelme/blob/v7.11.0/LICENSE"
+                    }
+                ]
+            },
+            "labelme_arm64 7.11.1": {
+                "version": "20261126",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "labelme_arm64_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639320",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
+                    }
+                ]
+            },
+            "LabelMe-labelme_arm64 7.11.1": {
+                "version": "20261126",
+                "exec": "labelme",
+                "apptainer_args": [],
+                "image": "labelme_arm64_7.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24639320",
+                "license": [
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-only",
+                        "name": "Labelme license",
+                        "url": "https://github.com/wkentaro/labelme/blob/v7.11.1/LICENSE"
                     }
                 ]
             }
@@ -4311,6 +4452,26 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "plantseg 2.3.0": {
+                "version": "20261127",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "plantseg_2.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.24639276",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "PlantSeg (PanSeg)-plantseg 2.3.0": {
+                "version": "20261127",
+                "exec": "plantseg-gui",
+                "apptainer_args": [],
+                "image": "plantseg_2.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.24639276",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -5613,6 +5774,16 @@
                 "apptainer_args": [],
                 "image": "webknossos_5.0.0",
                 "doi": "https://doi.org/10.5281/zenodo.24493042",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "webknossos 5.1.0": {
+                "version": "20261127",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "webknossos_5.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.24639272",
                 "license": [
                     "AGPL-3.0-only"
                 ]

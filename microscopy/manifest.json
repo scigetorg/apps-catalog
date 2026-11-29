@@ -1,7 +1,7 @@
 {
-    "entries": 221,
+    "entries": 229,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "1154aae789ece9ec2fc94dec6e41be74e3019e4c"
+        "NeuroDesk/neurocontainers": "a9421d1017398f6038de6a857ab8e65eb8547771"
     },
     "app_sources": {
         "ants": {
@@ -121,7 +121,11 @@
         },
         "deeplabcut": {
             "deeplabcut 2.3.11": "NeuroDesk/neurocontainers",
-            "deeplabcut 3.0.2": "NeuroDesk/neurocontainers"
+            "deeplabcut 3.0.2": "NeuroDesk/neurocontainers",
+            "deeplabcut 3.0.3": "NeuroDesk/neurocontainers"
+        },
+        "deeplabcut_arm64": {
+            "deeplabcut_arm64 3.0.3": "NeuroDesk/neurocontainers"
         },
         "dicom-validator": {
             "dicom-validator 0.9.0": "NeuroDesk/neurocontainers"
@@ -194,10 +198,12 @@
             "histoqc_arm64 2.0.0": "NeuroDesk/neurocontainers"
         },
         "hyperspy": {
-            "hyperspy 2.5.0": "NeuroDesk/neurocontainers"
+            "hyperspy 2.5.0": "NeuroDesk/neurocontainers",
+            "hyperspy 2.6.0": "NeuroDesk/neurocontainers"
         },
         "hyperspy_arm64": {
-            "hyperspy_arm64 2.5.0": "NeuroDesk/neurocontainers"
+            "hyperspy_arm64 2.5.0": "NeuroDesk/neurocontainers",
+            "hyperspy_arm64 2.6.0": "NeuroDesk/neurocontainers"
         },
         "icy": {
             "icy 2.5.4.0": "NeuroDesk/neurocontainers",
@@ -243,11 +249,15 @@
         },
         "labelme": {
             "labelme 7.11.0": "NeuroDesk/neurocontainers",
-            "LabelMe-labelme 7.11.0": "NeuroDesk/neurocontainers"
+            "LabelMe-labelme 7.11.0": "NeuroDesk/neurocontainers",
+            "labelme 7.11.1": "NeuroDesk/neurocontainers",
+            "LabelMe-labelme 7.11.1": "NeuroDesk/neurocontainers"
         },
         "labelme_arm64": {
             "labelme_arm64 7.11.0": "NeuroDesk/neurocontainers",
-            "LabelMe-labelme_arm64 7.11.0": "NeuroDesk/neurocontainers"
+            "LabelMe-labelme_arm64 7.11.0": "NeuroDesk/neurocontainers",
+            "labelme_arm64 7.11.1": "NeuroDesk/neurocontainers",
+            "LabelMe-labelme_arm64 7.11.1": "NeuroDesk/neurocontainers"
         },
         "lazyslide": {
             "lazyslide 0.13.0": "NeuroDesk/neurocontainers"
@@ -437,7 +447,9 @@
         },
         "plantseg": {
             "plantseg 2.2.0": "NeuroDesk/neurocontainers",
-            "PlantSeg (PanSeg)-plantseg 2.2.0": "NeuroDesk/neurocontainers"
+            "PlantSeg (PanSeg)-plantseg 2.2.0": "NeuroDesk/neurocontainers",
+            "plantseg 2.3.0": "NeuroDesk/neurocontainers",
+            "PlantSeg (PanSeg)-plantseg 2.3.0": "NeuroDesk/neurocontainers"
         },
         "pyem": {
             "pyem 0.69.0": "NeuroDesk/neurocontainers"
@@ -576,7 +588,8 @@
         },
         "webknossos": {
             "webknossos 4.4.0": "NeuroDesk/neurocontainers",
-            "webknossos 5.0.0": "NeuroDesk/neurocontainers"
+            "webknossos 5.0.0": "NeuroDesk/neurocontainers",
+            "webknossos 5.1.0": "NeuroDesk/neurocontainers"
         },
         "wsidicomizer": {
             "wsidicomizer 0.32.0": "NeuroDesk/neurocontainers"

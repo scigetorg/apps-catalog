@@ -3364,11 +3364,11 @@
                 ]
             },
             "code 240320": {
-                "version": "20261119",
+                "version": "20261126",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_240320",
-                "doi": "https://doi.org/10.5281/zenodo.24384865",
+                "doi": "https://doi.org/10.5281/zenodo.24639332",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3389,11 +3389,11 @@
     "code_arm64": {
         "apps": {
             "code_arm64 240320": {
-                "version": "20261119",
+                "version": "20261126",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
-                "doi": "https://doi.org/10.5281/zenodo.24410158",
+                "doi": "https://doi.org/10.5281/zenodo.24639305",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -4352,6 +4352,35 @@
                 "license": [
                     "LGPL-3.0-only"
                 ]
+            },
+            "deeplabcut 3.0.3": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "deeplabcut_3.0.3",
+                "doi": "https://doi.org/10.5281/zenodo.24639366",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "machine learning"
+        ],
+        "description": "DeepLabCut is a toolbox for state-of-the-art markerless pose estimation of animals performing various behaviors. As long as you can see (label) what you want to track, you can use this toolbox, as it is animal and object agnostic.",
+        "citation": "@article{Mathisetal2018,\n    title = {DeepLabCut: markerless pose estimation of user-defined body parts with deep learning},\n    author = {Alexander Mathis and Pranav Mamidanna and Kevin M. Cury and Taiga Abe  and Venkatesh N. Murthy and Mackenzie W. Mathis and Matthias Bethge},\n    journal = {Nature Neuroscience},\n    year = {2018},\n    url = {https://www.nature.com/articles/s41593-018-0209-y}}\n\n @article{NathMathisetal2019,\n    title = {Using DeepLabCut for 3D markerless pose estimation across species and behaviors},\n    author = {Nath*, Tanmay and Mathis*, Alexander and Chen, An Chi and Patel, Amir and Bethge, Matthias and Mathis, Mackenzie W},\n    journal = {Nature Protocols},\n    year = {2019},\n    url = {https://doi.org/10.1038/s41596-019-0176-0}}\n    \n@InProceedings{Mathis_2021_WACV,\n    author    = {Mathis, Alexander and Biasi, Thomas and Schneider, Steffen and Yuksekgonul, Mert and Rogers, Byron and Bethge, Matthias and Mathis, Mackenzie W.},\n    title     = {Pretraining Boosts Out-of-Domain Robustness for Pose Estimation},\n    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},\n    month     = {January},\n    year      = {2021},\n    pages     = {1859-1868}}\n    \n@article{Lauer2022MultianimalPE,\n    title={Multi-animal pose estimation, identification and tracking with DeepLabCut},\n    author={Jessy Lauer and Mu Zhou and Shaokai Ye and William Menegas and Steffen Schneider and Tanmay Nath and Mohammed Mostafizur Rahman and     Valentina Di Santo and Daniel Soberanes and Guoping Feng and Venkatesh N. Murthy and George Lauder and Catherine Dulac and M. Mathis and Alexander Mathis},\n    journal={Nature Methods},\n    year={2022},\n    volume={19},\n    pages={496 - 504}}\n\n@article{Ye2024SuperAnimal,\n    title={SuperAnimal pretrained pose estimation models for behavioral analysis},\n    author={Shaokai Ye and Anastasiia Filippova and Jessy Lauer and Steffen Schneider and Maxime Vidal and and Tian Qiu and Alexander Mathis and Mackenzie W. Mathis},\n    journal={Nature Communications},\n    year={2024},\n    volume={15}}"
+    },
+    "deeplabcut_arm64": {
+        "apps": {
+            "deeplabcut_arm64 3.0.3": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "deeplabcut_arm64_3.0.3",
+                "doi": "https://doi.org/10.5281/zenodo.24639282",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -4551,6 +4580,16 @@
                     "MIT"
                 ]
             },
+            "dicompare 0.15.7": {
+                "version": "20261126",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dicompare_0.15.7",
+                "doi": "https://doi.org/10.5281/zenodo.24639288",
+                "license": [
+                    "MIT"
+                ]
+            },
             "dicompare 0.5.4": {
                 "version": "20260506",
                 "exec": "",
@@ -4607,6 +4646,16 @@
                 "apptainer_args": [],
                 "image": "dicompare_arm64_0.15.6",
                 "doi": "https://doi.org/10.5281/zenodo.24047782",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "dicompare_arm64 0.15.7": {
+                "version": "20261126",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dicompare_arm64_0.15.7",
+                "doi": "https://doi.org/10.5281/zenodo.24639406",
                 "license": [
                     "MIT"
                 ]
@@ -6218,6 +6267,40 @@
                     }
                 ]
             },
+            "fsl 6.0.7.24": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "fsl_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24639270",
+                "license": [
+                    "fsl license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "fsl license",
+                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
+                    }
+                ]
+            },
+            "fsleyesGUI-fsl 6.0.7.24": {
+                "version": "20261128",
+                "exec": "fsleyes",
+                "apptainer_args": [],
+                "image": "fsl_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24639270",
+                "license": [
+                    "fsl license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "fsl license",
+                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
+                    }
+                ]
+            },
             "fsl 6.0.7.8": {
                 "version": "20240913",
                 "exec": "",
@@ -6287,6 +6370,40 @@
                 "apptainer_args": [],
                 "image": "fsl_arm64_6.0.7.23",
                 "doi": "https://doi.org/10.5281/zenodo.23629717",
+                "license": [
+                    "fsl license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "fsl license",
+                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
+                    }
+                ]
+            },
+            "fsl_arm64 6.0.7.24": {
+                "version": "20261128",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "fsl_arm64_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24639422",
+                "license": [
+                    "fsl license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "fsl license",
+                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
+                    }
+                ]
+            },
+            "fsleyesGUI-fsl_arm64 6.0.7.24": {
+                "version": "20261128",
+                "exec": "fsleyes",
+                "apptainer_args": [],
+                "image": "fsl_arm64_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24639422",
                 "license": [
                     "fsl license"
                 ],
@@ -9295,6 +9412,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "minc_1.9.18",
+                "doi": "https://doi.org/10.5281/zenodo.24615994",
                 "license": [
                     "GPL-3.0"
                 ]
@@ -9304,6 +9422,7 @@
                 "exec": "register",
                 "apptainer_args": [],
                 "image": "minc_1.9.18",
+                "doi": "https://doi.org/10.5281/zenodo.24615994",
                 "license": [
                     "GPL-3.0"
                 ]
@@ -9324,6 +9443,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "minc_arm64_1.9.18",
+                "doi": "https://doi.org/10.5281/zenodo.24616000",
                 "license": [
                     "GPL-3.0"
                 ]
@@ -9333,6 +9453,7 @@
                 "exec": "register",
                 "apptainer_args": [],
                 "image": "minc_arm64_1.9.18",
+                "doi": "https://doi.org/10.5281/zenodo.24616000",
                 "license": [
                     "GPL-3.0"
                 ]
@@ -9568,11 +9689,11 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261121",
+                "version": "20261126",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24432202",
+                "doi": "https://doi.org/10.5281/zenodo.24639501",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -9587,11 +9708,11 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261121",
+                "version": "20261126",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24432266",
+                "doi": "https://doi.org/10.5281/zenodo.24639430",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -9616,11 +9737,11 @@
                 ]
             },
             "mneextended 1.2.0": {
-                "version": "20261121",
+                "version": "20261128",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24432220",
+                "doi": "https://doi.org/10.5281/zenodo.24639278",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -9636,11 +9757,11 @@
     "mneextended_arm64": {
         "apps": {
             "mneextended_arm64 1.2.0": {
-                "version": "20261121",
+                "version": "20261128",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24432213",
+                "doi": "https://doi.org/10.5281/zenodo.24639459",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -10291,11 +10412,11 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261017",
+                "version": "20261127",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
-                "doi": "https://doi.org/10.5281/zenodo.23629921",
+                "doi": "https://doi.org/10.5281/zenodo.24639303",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11954,11 +12075,11 @@
                 ]
             },
             "prostatefiducialseg 8.0.4": {
-                "version": "20261124",
+                "version": "20261127",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "prostatefiducialseg_8.0.4",
-                "doi": "https://doi.org/10.5281/zenodo.24493036",
+                "doi": "https://doi.org/10.5281/zenodo.24639336",
                 "license": [
                     "seedseg"
                 ],
@@ -13635,6 +13756,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "simcortex_2.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.24615998",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-SA-4.0"

@@ -1,7 +1,7 @@
 {
-    "entries": 815,
+    "entries": 821,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "1154aae789ece9ec2fc94dec6e41be74e3019e4c"
+        "NeuroDesk/neurocontainers": "a9421d1017398f6038de6a857ab8e65eb8547771"
     },
     "app_sources": {
         "afni": {
@@ -489,7 +489,11 @@
         },
         "deeplabcut": {
             "deeplabcut 2.3.11": "NeuroDesk/neurocontainers",
-            "deeplabcut 3.0.2": "NeuroDesk/neurocontainers"
+            "deeplabcut 3.0.2": "NeuroDesk/neurocontainers",
+            "deeplabcut 3.0.3": "NeuroDesk/neurocontainers"
+        },
+        "deeplabcut_arm64": {
+            "deeplabcut_arm64 3.0.3": "NeuroDesk/neurocontainers"
         },
         "deepretinotopy": {
             "deepretinotopy 1.0.11": "NeuroDesk/neurocontainers",
@@ -515,13 +519,15 @@
             "dicompare 0.15.3": "NeuroDesk/neurocontainers",
             "dicompare 0.15.4": "NeuroDesk/neurocontainers",
             "dicompare 0.15.6": "NeuroDesk/neurocontainers",
+            "dicompare 0.15.7": "NeuroDesk/neurocontainers",
             "dicompare 0.5.4": "NeuroDesk/neurocontainers"
         },
         "dicompare_arm64": {
             "dicompare_arm64 0.15.2": "NeuroDesk/neurocontainers",
             "dicompare_arm64 0.15.3": "NeuroDesk/neurocontainers",
             "dicompare_arm64 0.15.4": "NeuroDesk/neurocontainers",
-            "dicompare_arm64 0.15.6": "NeuroDesk/neurocontainers"
+            "dicompare_arm64 0.15.6": "NeuroDesk/neurocontainers",
+            "dicompare_arm64 0.15.7": "NeuroDesk/neurocontainers"
         },
         "dicomtools": {
             "dicomtools 1.0.0": "NeuroDesk/neurocontainers",
@@ -686,12 +692,16 @@
             "fsleyesGUI-fsl 6.0.7.22": "NeuroDesk/neurocontainers",
             "fsl 6.0.7.23": "NeuroDesk/neurocontainers",
             "fsleyesGUI-fsl 6.0.7.23": "NeuroDesk/neurocontainers",
+            "fsl 6.0.7.24": "NeuroDesk/neurocontainers",
+            "fsleyesGUI-fsl 6.0.7.24": "NeuroDesk/neurocontainers",
             "fsl 6.0.7.8": "NeuroDesk/neurocontainers",
             "fsleyesGUI-fsl 6.0.7.8": "NeuroDesk/neurocontainers"
         },
         "fsl_arm64": {
             "fsl_arm64 6.0.7.23": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl_arm64 6.0.7.23": "NeuroDesk/neurocontainers"
+            "fsleyesGUI-fsl_arm64 6.0.7.23": "NeuroDesk/neurocontainers",
+            "fsl_arm64 6.0.7.24": "NeuroDesk/neurocontainers",
+            "fsleyesGUI-fsl_arm64 6.0.7.24": "NeuroDesk/neurocontainers"
         },
         "fsqc": {
             "fsqc 2.1.7": "NeuroDesk/neurocontainers"
