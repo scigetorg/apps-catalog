@@ -20,7 +20,7 @@ import { RESERVED_DOMAIN_IDS, STACK_ID } from "./eessi.mjs";
 
 export const DOMAINS_PATH = "domains.json";
 export const DOMAINS_SCHEMA_URL =
-  "https://raw.githubusercontent.com/scigetorg/sciget-app/release-v2.2.0/src/main/config/domains.schema.json";
+  "https://raw.githubusercontent.com/scigetorg/sciget-app/master/src/main/config/domains.schema.json";
 const SCHEMA_FETCH_TIMEOUT_MS = 15000;
 
 let compiled;

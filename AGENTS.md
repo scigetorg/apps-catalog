@@ -85,8 +85,7 @@ domain's `title` and `appJsonUrl`.
   by those names.
 - The schema is not stored here. `scripts/domains.mjs` fetches
   `src/main/config/domains.schema.json` from the app repository
-  (`DOMAINS_SCHEMA_URL` in that file: `scigetorg/sciget-app`, branch
-  `release-v2.2.0` for now; move it to the release branch once merged).
+  (`DOMAINS_SCHEMA_URL` in that file: `scigetorg/sciget-app`, branch `master`).
   Override with `DOMAINS_SCHEMA_FILE` for a local copy or the
   `DOMAINS_SCHEMA_URL` env var for another ref. That file's source of truth is
   `containerCatalogSchema.ts`, whose tests check the two match. A fetch
