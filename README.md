@@ -333,7 +333,7 @@ Cloudflare deploy, and the Worker keeps serving the previous files.
 
 The schema is not kept in this repository. `scripts/domains.mjs` fetches it
 from the app repository (`src/main/config/domains.schema.json` on
-`scigetorg/sciget-app` branch `release-v2.2.0`, set by `DOMAINS_SCHEMA_URL`),
+`scigetorg/sciget-app` branch `master`, set by `DOMAINS_SCHEMA_URL`),
 so a schema change is pushed there first and applies here at once. To validate
 offline, or against an unmerged schema, set `DOMAINS_SCHEMA_FILE` to a local
 copy (`DOMAINS_SCHEMA_URL` selects another branch or fork).
