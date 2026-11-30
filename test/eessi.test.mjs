@@ -897,6 +897,11 @@ test("moduleCatalog derives sciget's module catalog for a stack", () => {
     { name: "a GPU build without targets", apps: { a: gpuApp({ gpu_targets: undefined }) }, wantError: /NVIDIA GPUs only/ },
     { name: "an AMD GPU build", apps: { a: gpuApp({ gpu_targets: ["nvidia/cc80", "amd/gfx90a"] }) },
       wantError: /NVIDIA GPUs only/ },
+    { name: "a CUDA module with no GPU targets", apps: { a: app({ module: "GROMACS/2026.2-foss-2025b-CUDA-12.9.1" }) },
+      wantError: /no GPU targets/ },
+    { name: "a stack with no builds", apps: { a: app({ stack: "2023.06" }) }, want: null },
+    { name: "a CPU version that collides with a GPU build's name",
+      apps: { a: app({ software_version: "2026.2-cuda" }), b: gpuApp() }, wantError: /two builds/ },
     { name: "a GPU build without a CUDA module", apps: { a: gpuApp({ module: "GROMACS/2026.2-foss-2025b" }) },
       wantError: /-CUDA- module/ },
     { name: "launchers of one build give one entry", apps: { a: app(), b: app() }, want: [entry] },
@@ -939,6 +944,8 @@ test("the repository's eessi/catalog.json gives a module catalog for every stack
   for (const stack of global.stacks) {
     assert.ok(moduleCatalog(global, stack)?.apps.length, stack);
   }
+  const gromacs = moduleCatalog(global, "2025.06").apps.find((a) => a.version === "2026.2-cuda");
+  assert.equal(gromacs?.gpu, "cuda");
 });
 
 test("consolidateEessi refuses a build sciget would refuse, softly under failSoft", async () => {

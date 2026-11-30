@@ -1026,6 +1026,8 @@ export function moduleCatalog(globalCatalog, stack) {
         if (!app.module.includes("-CUDA-")) {
           throw new Error(`${label}: a GPU build must load a -CUDA- module, not ${app.module}`);
         }
+      } else if (app.module.includes("-CUDA-")) {
+        throw new Error(`${label}: ${app.module} is a -CUDA- module, but the feed gives it no GPU targets`);
       }
       if (!scigetSafeName(entry.name) || !scigetSafeName(entry.version)) {
         throw new Error(`${label}: sciget needs a name and version without "/", ":" or ".."`);
