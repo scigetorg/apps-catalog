@@ -1000,21 +1000,33 @@ function scigetSafeName(value) {
 
 // moduleCatalog returns the sciget module catalog for one stack of the
 // global EESSI catalog: { catalog, apps }, the catalog JSON (schemaVersion 2)
-// and its apps list, or null when the stack has no CPU builds. Builds with
-// GPU targets are left out. It throws on an entry sciget would refuse.
+// and its apps list, or null when the stack has no builds. A GPU build is
+// named with a "-cuda" version suffix and marked "gpu": "cuda"; it must
+// target NVIDIA GPUs only and load a -CUDA- module. It throws on an entry
+// sciget would refuse.
 export function moduleCatalog(globalCatalog, stack) {
   const entries = new Map();
   for (const [id, tool] of Object.entries(globalCatalog.tools)) {
     for (const app of Object.values(tool.apps)) {
-      if (app.stack !== stack || app.gpu) continue;
+      if (app.stack !== stack) continue;
       const entry = {
         name: id,
-        version: app.software_version,
+        version: app.gpu ? `${app.software_version}-cuda` : app.software_version,
         ...(tool.description ? { description: tool.description } : {}),
         categories: [...tool.categories],
         modules: [...app.required_modules, app.module],
+        ...(app.gpu ? { gpu: "cuda" } : {}),
       };
       const label = `EESSI/${stack} ${entry.name}/${entry.version}`;
+      if (app.gpu) {
+        const targets = app.gpu_targets ?? [];
+        if (!targets.length || !targets.every((t) => t.startsWith("nvidia/"))) {
+          throw new Error(`${label}: a GPU build must target NVIDIA GPUs only, not [${targets.join(", ")}]`);
+        }
+        if (!app.module.includes("-CUDA-")) {
+          throw new Error(`${label}: a GPU build must load a -CUDA- module, not ${app.module}`);
+        }
+      }
       if (!scigetSafeName(entry.name) || !scigetSafeName(entry.version)) {
         throw new Error(`${label}: sciget needs a name and version without "/", ":" or ".."`);
       }

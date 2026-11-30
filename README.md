@@ -357,7 +357,7 @@ domain as a Worker static asset at `/<domain>/apps.json` (plus `/<domain>/eessi.
 and `/eessi/catalog.json` when domains configure `eessi_stacks`), together with
 `/licenses/zenodo.json` and `/domains.json`. For each EESSI stack it also
 publishes a sciget module catalog, `/eessi/<stack>/catalog.json` and its
-`apps.json`, derived from `eessi/catalog.json` at publish time (CPU builds only;
+`apps.json`, derived from `eessi/catalog.json` at publish time (a GPU build named `<version>-cuda` with `"gpu": "cuda"`;
 not committed), for `sciget catalog add eessi-<stack> <url>`. Every generated EESSI catalog sets
 `explicitSelectionRequired: true` (Neurocontainers remain default; EESSI requires
 explicit selection), uses argv arrays in `exec` (`[]` means load the module in an
