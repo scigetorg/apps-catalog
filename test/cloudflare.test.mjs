@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
-import { mkdir, mkdtemp, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -410,4 +410,22 @@ test("ships per-domain eessi.json and global /eessi/catalog.json when eessi_stac
     "/eessi/catalog.json",
     "/domains.json",
   ]);
+});
+
+test("ships sciget's module catalogs derived from the repository's eessi/catalog.json", async () => {
+  const root = new URL("..", import.meta.url).pathname;
+  const assets = await catalogAssets(root, { schema: { type: "object" } });
+  const global = JSON.parse(await readFile(join(root, "eessi", "catalog.json"), "utf8"));
+  for (const stack of global.stacks) {
+    const catalog = JSON.parse(assets.get(`/eessi/${stack}/catalog.json`).bytes.toString());
+    assert.deepEqual(catalog, {
+      schemaVersion: 2,
+      title: `EESSI ${stack}`,
+      init: `/cvmfs/software.eessi.io/versions/${stack}/init/lmod/bash`,
+      appJsonUrl: "apps.json",
+    });
+    const apps = JSON.parse(assets.get(`/eessi/${stack}/apps.json`).bytes.toString());
+    assert.ok(apps.length > 0);
+    assert.ok(apps.every((a) => a.modules[0] === `EESSI/${stack}`));
+  }
 });

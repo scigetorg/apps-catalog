@@ -12,6 +12,7 @@ import {
   CURATION_PATH,
   fetchEessiFeed,
   GLOBAL_EESSI_CATALOG_PATH,
+  moduleCatalog,
   readCuration,
   selectVersionsForStack,
   validateCuration,
@@ -840,4 +841,100 @@ test("global eessi/catalog.json merges per-domain stacks without leaking stacks 
   assert.equal(protoRes.updated, true);
   const protoGlobal = JSON.parse(await readFile(join(root, GLOBAL_EESSI_CATALOG_PATH), "utf8"));
   assert.equal(protoGlobal.tools.constructor.package, "ParaViewAlt");
+});
+
+test("moduleCatalog derives sciget's module catalog for a stack", () => {
+  const app = (over = {}) => ({
+    stack: "2025.06",
+    module: "GROMACS/2026.2-foss-2025b",
+    required_modules: ["EESSI/2025.06"],
+    software_version: "2026.2",
+    gpu: false,
+    ...over,
+  });
+  const global = (apps, tool = {}) => ({
+    cvmfsRepo: "software.eessi.io",
+    tools: { gromacs: { categories: ["molecular biology"], description: "Molecular dynamics", apps, ...tool } },
+  });
+  const entry = {
+    name: "gromacs",
+    version: "2026.2",
+    description: "Molecular dynamics",
+    categories: ["molecular biology"],
+    modules: ["EESSI/2025.06", "GROMACS/2026.2-foss-2025b"],
+  };
+
+  assert.deepEqual(moduleCatalog(global({ "GROMACS 2026.2 (EESSI/2025.06)": app() }), "2025.06"), {
+    catalog: {
+      schemaVersion: 2,
+      title: "EESSI 2025.06",
+      init: "/cvmfs/software.eessi.io/versions/2025.06/init/lmod/bash",
+      appJsonUrl: "apps.json",
+    },
+    apps: [entry],
+  });
+
+  const rows = [
+    { name: "GPU builds and other stacks are left out", apps: {
+      a: app(),
+      b: app({ gpu: true, module: "GROMACS/2026.2-foss-2025b-CUDA-12.9.1" }),
+      c: app({ stack: "2023.06", required_modules: ["EESSI/2023.06"] }),
+    }, want: [entry] },
+    { name: "launchers of one build give one entry", apps: { a: app(), b: app() }, want: [entry] },
+    { name: "no description", apps: { a: app() }, tool: { description: undefined },
+      want: [{ ...entry, description: undefined }] },
+    { name: "sorted by name then version", apps: {
+      a: app({ software_version: "2026.10", module: "GROMACS/2026.10-foss-2025b" }),
+      b: app(),
+    }, wantVersions: ["2026.2", "2026.10"] },
+    { name: "only GPU builds", apps: { a: app({ gpu: true }) }, want: null },
+    { name: "two builds of one version", apps: { a: app(), b: app({ module: "GROMACS/2026.2-foss-2025a" }) },
+      wantError: /two builds/ },
+    { name: "version with ..", apps: { a: app({ software_version: "1..2" }) }, wantError: /without "\/", ":" or "\.\."/ },
+    { name: "version .", apps: { a: app({ software_version: "." }) }, wantError: /without/ },
+    { name: "version with :", apps: { a: app({ software_version: "1:2" }) }, wantError: /without/ },
+    { name: "format character in the description", apps: { a: app() },
+      tool: { description: "Molecular\u00addynamics" }, wantError: /control or format character/ },
+    { name: "control character in a category", apps: { a: app() },
+      tool: { categories: ["molecular\tbiology"] }, wantError: /control or format character/ },
+    { name: "invalid module name", apps: { a: app({ module: "-GROMACS/2026.2" }) }, wantError: /invalid module name/ },
+  ];
+  for (const row of rows) {
+    const run = () => moduleCatalog(global(row.apps, row.tool), "2025.06");
+    if (row.wantError) {
+      assert.throws(run, row.wantError, row.name);
+      continue;
+    }
+    const got = run();
+    if (row.want === null) {
+      assert.equal(got, null, row.name);
+    } else if (row.wantVersions) {
+      assert.deepEqual(got.apps.map((a) => a.version), row.wantVersions, row.name);
+    } else {
+      assert.deepEqual(got.apps, row.want.map((e) => JSON.parse(JSON.stringify(e))), row.name);
+    }
+  }
+});
+
+test("the repository's eessi/catalog.json gives a module catalog for every stack", async () => {
+  const global = JSON.parse(await readFile(join(repoRoot, GLOBAL_EESSI_CATALOG_PATH), "utf8"));
+  for (const stack of global.stacks) {
+    assert.ok(moduleCatalog(global, stack)?.apps.length, stack);
+  }
+});
+
+test("consolidateEessi refuses a build sciget would refuse, softly under failSoft", async () => {
+  const root = await mkdtemp(join(tmpdir(), "eessi-sciget-"));
+  await mkdir(join(root, "eessi"));
+  await writeFile(join(root, CURATION_PATH), YAML.stringify(sampleCuration()));
+  const feed = {
+    software: {
+      ParaView: { versions: [makeVersion({ pkg: "ParaView", version: "6..0", tcVersion: "2025b" })] },
+      GROMACS: { versions: [makeVersion({ pkg: "GROMACS", version: "2026.2", tcVersion: "2025b" })] },
+    },
+  };
+  const soft = await consolidateEessi(root, sampleDomains, { feed, failSoft: true });
+  assert.equal(soft.updated, true); // only the EESSI-only compat files
+  assert.match(soft.error, /paraview\/6\.\.0: sciget needs/);
+  await assert.rejects(consolidateEessi(root, sampleDomains, { feed }), /paraview\/6\.\.0: sciget needs/);
 });

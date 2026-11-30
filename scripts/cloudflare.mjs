@@ -4,7 +4,7 @@ import { extname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { DOMAINS_PATH, readPublishedDomains } from "./domains.mjs";
 import {
-  expectedGlobalEessiConfig, GLOBAL_EESSI_CATALOG_PATH, validateEessiCatalog,
+  expectedGlobalEessiConfig, GLOBAL_EESSI_CATALOG_PATH, moduleCatalog, validateEessiCatalog,
 } from "./eessi.mjs";
 import { readDomains } from "./workflow.mjs";
 
@@ -55,6 +55,16 @@ export async function catalogAssets(root, domainOptions) {
       expectedDomainStacks: domainStacks,
     });
     assets.set(globalPath, { bytes: globalBytes, hash: assetHash(globalBytes, globalPath) });
+    // sciget's module catalogs, one per stack, derived here and not committed.
+    for (const stack of globalStacks) {
+      const derived = moduleCatalog(globalCatalog, stack);
+      if (!derived) continue;
+      for (const [name, value] of [["catalog.json", derived.catalog], ["apps.json", derived.apps]]) {
+        const path = `/eessi/${stack}/${name}`;
+        const bytes = Buffer.from(`${JSON.stringify(value, null, 4)}\n`);
+        assets.set(path, { bytes, hash: assetHash(bytes, path) });
+      }
+    }
   }
   // Every deploy replaces the whole asset set, so the license list ships with
   // each catalog publish rather than on its own.
