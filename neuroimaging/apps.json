@@ -12106,6 +12106,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.24698567",
                 "license": [
                     "MIT"
                 ]
@@ -12123,6 +12124,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_arm64_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.24698561",
                 "license": [
                     "MIT"
                 ]
