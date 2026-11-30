@@ -992,6 +992,9 @@ function assertNoLostPublishedStacks({ domain, stacks, curation, feed, previousC
 // any text, and module names outside this pattern.
 const SCIGET_BAD_TEXT = /[\x00-\x1f\x7f-\x9f\p{Cf}]/u;
 const SCIGET_MODULE = /^[A-Za-z0-9][A-Za-z0-9._+-]*(?:\/[A-Za-z0-9][A-Za-z0-9._+-]*)*$/;
+// The first word of a launcher's command: a program name, no path, not an
+// option. The rest match EXEC_ARG.
+const SCIGET_EXEC_FIRST = /^[A-Za-z0-9._@:+=][A-Za-z0-9._@:+=-]{0,127}$/;
 
 function scigetSafeName(value) {
   return typeof value === "string" && value !== "" && value !== "." &&
@@ -1002,12 +1005,14 @@ function scigetSafeName(value) {
 // global EESSI catalog: { catalog, apps }, the catalog JSON (schemaVersion 2)
 // and its apps list, or null when the stack has no builds. A GPU build is
 // named with a "-cuda" version suffix and marked "gpu": "cuda"; it must
-// target NVIDIA GPUs only and load a -CUDA- module. It throws on an entry
-// sciget would refuse.
+// target NVIDIA GPUs only and load a -CUDA- module. A build's graphical
+// apps become its "launchers", labelled with the launcher name from the app
+// key. It throws on an entry sciget would refuse.
 export function moduleCatalog(globalCatalog, stack) {
   const entries = new Map();
   for (const [id, tool] of Object.entries(globalCatalog.tools)) {
-    for (const app of Object.values(tool.apps)) {
+    for (const appKey of Object.keys(tool.apps).sort()) {
+      const app = tool.apps[appKey];
       if (app.stack !== stack) continue;
       const entry = {
         name: id,
@@ -1044,7 +1049,11 @@ export function moduleCatalog(globalCatalog, stack) {
       if (seen && seen.modules.join(" ") !== entry.modules.join(" ")) {
         throw new Error(`${label}: two builds, ${seen.modules.at(-1)} and ${app.module}`);
       }
-      entries.set(key, entry);
+      const kept = seen ?? entry;
+      if (app.gui) {
+        (kept.launchers ??= []).push(scigetLauncher(appKey, app, label));
+      }
+      entries.set(key, kept);
     }
   }
   if (!entries.size) return null;
@@ -1059,6 +1068,27 @@ export function moduleCatalog(globalCatalog, stack) {
     },
     apps,
   };
+}
+
+// scigetLauncher returns the sciget launcher for app, a graphical app
+// whose key is "<launcher name> <software_version> (<qualifier>)".
+function scigetLauncher(appKey, app, where) {
+  const shown = formatUntrusted(appKey);
+  if (app.show_in_applist === false) {
+    throw new Error(`${where}: graphical app ${shown} is hidden, which a sciget launcher cannot be`);
+  }
+  const suffix = ` ${app.software_version} (EESSI/${app.stack}${app.gpu ? ", GPU" : ""})`;
+  const name = appKey.endsWith(suffix) ? appKey.slice(0, -suffix.length) : "";
+  if (name === "" || name !== name.trim() || SCIGET_BAD_TEXT.test(name)) {
+    throw new Error(`${where}: app key ${shown} does not give a launcher name before "${suffix.trimStart()}"`);
+  }
+  const exec = Array.isArray(app.exec) ? app.exec : [];
+  if (!exec.length || !exec.every((arg) => typeof arg === "string") ||
+      !SCIGET_EXEC_FIRST.test(exec[0]) || exec[0] === "." || exec[0] === ".." ||
+      !exec.slice(1).every((arg) => EXEC_ARG.test(arg))) {
+    throw new Error(`${where}: graphical app ${shown} needs an exec that starts with a program name, then plain arguments`);
+  }
+  return { label: name, exec: exec.join(" ") };
 }
 
 export async function consolidateEessi(

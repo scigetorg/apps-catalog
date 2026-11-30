@@ -187,7 +187,8 @@ domain's `title` and `appJsonUrl`.
   `pin` overrides). `scripts/cloudflare.mjs` derives sciget's module catalogs,
   `/eessi/<stack>/catalog.json` and `apps.json`, from `eessi/catalog.json` at
   publish (`moduleCatalog` in `scripts/eessi.mjs`; CPU builds, and GPU builds
-  as `<version>-cuda` with `"gpu": "cuda"`; never
+  as `<version>-cuda` with `"gpu": "cuda"`; graphical apps as the entry's
+  `launchers`, `{label, exec}` with exec joined by spaces; never
   committed); consolidation runs the same check so a build sciget would refuse
   fails softly there instead of at deploy. Every EESSI catalog sets `explicitSelectionRequired: true`
   so Neurocontainers stay default and EESSI requires explicit selection. Feed
