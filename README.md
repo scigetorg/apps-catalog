@@ -355,7 +355,10 @@ CVMFS. Unreferenced SIFs older than 7 days are deleted from Nectar and S3.
 The workflow commits the generated catalogs, then publishes every configured
 domain as a Worker static asset at `/<domain>/apps.json` (plus `/<domain>/eessi.json`
 and `/eessi/catalog.json` when domains configure `eessi_stacks`), together with
-`/licenses/zenodo.json` and `/domains.json`. Every generated EESSI catalog sets
+`/licenses/zenodo.json` and `/domains.json`. For each EESSI stack it also
+publishes a sciget module catalog, `/eessi/<stack>/catalog.json` and its
+`apps.json`, derived from `eessi/catalog.json` at publish time (CPU builds only;
+not committed), for `sciget catalog add eessi-<stack> <url>`. Every generated EESSI catalog sets
 `explicitSelectionRequired: true` (Neurocontainers remain default; EESSI requires
 explicit selection), uses argv arrays in `exec` (`[]` means load the module in an
 interactive shell / library context), and carries upstream `description` text that

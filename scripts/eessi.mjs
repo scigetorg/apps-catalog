@@ -988,6 +988,65 @@ function assertNoLostPublishedStacks({ domain, stacks, curation, feed, previousC
   }
 }
 
+// What sciget refuses in a module catalog: control and format characters in
+// any text, and module names outside this pattern.
+const SCIGET_BAD_TEXT = /[\x00-\x1f\x7f-\x9f\p{Cf}]/u;
+const SCIGET_MODULE = /^[A-Za-z0-9][A-Za-z0-9._+-]*(?:\/[A-Za-z0-9][A-Za-z0-9._+-]*)*$/;
+
+function scigetSafeName(value) {
+  return typeof value === "string" && value !== "" && value !== "." &&
+    !value.includes("..") && !/[/:]/.test(value) && !SCIGET_BAD_TEXT.test(value);
+}
+
+// moduleCatalog returns the sciget module catalog for one stack of the
+// global EESSI catalog: { catalog, apps }, the catalog JSON (schemaVersion 2)
+// and its apps list, or null when the stack has no CPU builds. Builds with
+// GPU targets are left out. It throws on an entry sciget would refuse.
+export function moduleCatalog(globalCatalog, stack) {
+  const entries = new Map();
+  for (const [id, tool] of Object.entries(globalCatalog.tools)) {
+    for (const app of Object.values(tool.apps)) {
+      if (app.stack !== stack || app.gpu) continue;
+      const entry = {
+        name: id,
+        version: app.software_version,
+        ...(tool.description ? { description: tool.description } : {}),
+        categories: [...tool.categories],
+        modules: [...app.required_modules, app.module],
+      };
+      const label = `EESSI/${stack} ${entry.name}/${entry.version}`;
+      if (!scigetSafeName(entry.name) || !scigetSafeName(entry.version)) {
+        throw new Error(`${label}: sciget needs a name and version without "/", ":" or ".."`);
+      }
+      if ([entry.description ?? "", ...entry.categories].some((text) => SCIGET_BAD_TEXT.test(text))) {
+        throw new Error(`${label}: control or format character in the description or categories`);
+      }
+      if (!entry.modules.every((m) => SCIGET_MODULE.test(m))) {
+        throw new Error(`${label}: invalid module name in ${entry.modules.join(", ")}`);
+      }
+      // One entry per build: several launchers of a build share its module.
+      const key = `${entry.name}/${entry.version}`;
+      const seen = entries.get(key);
+      if (seen && seen.modules.join(" ") !== entry.modules.join(" ")) {
+        throw new Error(`${label}: two builds, ${seen.modules.at(-1)} and ${app.module}`);
+      }
+      entries.set(key, entry);
+    }
+  }
+  if (!entries.size) return null;
+  const apps = [...entries.values()].sort((a, b) =>
+    a.name.localeCompare(b.name) || compareVersionStrings(a.version, b.version));
+  return {
+    catalog: {
+      schemaVersion: 2,
+      title: `EESSI ${stack}`,
+      init: `/cvmfs/${globalCatalog.cvmfsRepo}/versions/${stack}/init/lmod/bash`,
+      appJsonUrl: "apps.json",
+    },
+    apps,
+  };
+}
+
 export async function consolidateEessi(
   root,
   domains,
@@ -1052,6 +1111,8 @@ export async function consolidateEessi(
         expectedStacks: globalStacks,
         expectedDomainStacks: domainStacks,
       });
+      // The sciget module catalogs are derived at publish; check them now.
+      for (const stack of globalStacks) moduleCatalog(globalCatalog, stack);
     } catch (error) {
       throw new EessiFeedError(error.message);
     }
