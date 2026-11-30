@@ -852,6 +852,12 @@ test("moduleCatalog derives sciget's module catalog for a stack", () => {
     gpu: false,
     ...over,
   });
+  const gpuApp = (over = {}) => app({
+    gpu: true,
+    gpu_targets: ["nvidia/cc70", "nvidia/cc80"],
+    module: "GROMACS/2026.2-foss-2025b-CUDA-12.9.1",
+    ...over,
+  });
   const global = (apps, tool = {}) => ({
     cvmfsRepo: "software.eessi.io",
     tools: { gromacs: { categories: ["molecular biology"], description: "Molecular dynamics", apps, ...tool } },
@@ -862,6 +868,12 @@ test("moduleCatalog derives sciget's module catalog for a stack", () => {
     description: "Molecular dynamics",
     categories: ["molecular biology"],
     modules: ["EESSI/2025.06", "GROMACS/2026.2-foss-2025b"],
+  };
+  const gpuEntry = {
+    ...entry,
+    version: "2026.2-cuda",
+    modules: ["EESSI/2025.06", "GROMACS/2026.2-foss-2025b-CUDA-12.9.1"],
+    gpu: "cuda",
   };
 
   assert.deepEqual(moduleCatalog(global({ "GROMACS 2026.2 (EESSI/2025.06)": app() }), "2025.06"), {
@@ -875,11 +887,23 @@ test("moduleCatalog derives sciget's module catalog for a stack", () => {
   });
 
   const rows = [
-    { name: "GPU builds and other stacks are left out", apps: {
+    { name: "a GPU build gets its own name; other stacks are left out", apps: {
       a: app(),
-      b: app({ gpu: true, module: "GROMACS/2026.2-foss-2025b-CUDA-12.9.1" }),
+      b: gpuApp(),
       c: app({ stack: "2023.06", required_modules: ["EESSI/2023.06"] }),
-    }, want: [entry] },
+    }, want: [entry, gpuEntry] },
+    { name: "only GPU builds", apps: { a: gpuApp() }, want: [gpuEntry] },
+    { name: "a GPU build with no targets", apps: { a: gpuApp({ gpu_targets: [] }) }, wantError: /NVIDIA GPUs only/ },
+    { name: "a GPU build without targets", apps: { a: gpuApp({ gpu_targets: undefined }) }, wantError: /NVIDIA GPUs only/ },
+    { name: "an AMD GPU build", apps: { a: gpuApp({ gpu_targets: ["nvidia/cc80", "amd/gfx90a"] }) },
+      wantError: /NVIDIA GPUs only/ },
+    { name: "a CUDA module with no GPU targets", apps: { a: app({ module: "GROMACS/2026.2-foss-2025b-CUDA-12.9.1" }) },
+      wantError: /no GPU targets/ },
+    { name: "a stack with no builds", apps: { a: app({ stack: "2023.06" }) }, want: null },
+    { name: "a CPU version that collides with a GPU build's name",
+      apps: { a: app({ software_version: "2026.2-cuda" }), b: gpuApp() }, wantError: /two builds/ },
+    { name: "a GPU build without a CUDA module", apps: { a: gpuApp({ module: "GROMACS/2026.2-foss-2025b" }) },
+      wantError: /-CUDA- module/ },
     { name: "launchers of one build give one entry", apps: { a: app(), b: app() }, want: [entry] },
     { name: "no description", apps: { a: app() }, tool: { description: undefined },
       want: [{ ...entry, description: undefined }] },
@@ -887,7 +911,6 @@ test("moduleCatalog derives sciget's module catalog for a stack", () => {
       a: app({ software_version: "2026.10", module: "GROMACS/2026.10-foss-2025b" }),
       b: app(),
     }, wantVersions: ["2026.2", "2026.10"] },
-    { name: "only GPU builds", apps: { a: app({ gpu: true }) }, want: null },
     { name: "two builds of one version", apps: { a: app(), b: app({ module: "GROMACS/2026.2-foss-2025a" }) },
       wantError: /two builds/ },
     { name: "version with ..", apps: { a: app({ software_version: "1..2" }) }, wantError: /without "\/", ":" or "\.\."/ },
@@ -921,6 +944,8 @@ test("the repository's eessi/catalog.json gives a module catalog for every stack
   for (const stack of global.stacks) {
     assert.ok(moduleCatalog(global, stack)?.apps.length, stack);
   }
+  const gromacs = moduleCatalog(global, "2025.06").apps.find((a) => a.version === "2026.2-cuda");
+  assert.equal(gromacs?.gpu, "cuda");
 });
 
 test("consolidateEessi refuses a build sciget would refuse, softly under failSoft", async () => {
