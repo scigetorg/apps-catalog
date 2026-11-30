@@ -858,6 +858,7 @@ test("moduleCatalog derives sciget's module catalog for a stack", () => {
     module: "GROMACS/2026.2-foss-2025b-CUDA-12.9.1",
     ...over,
   });
+  const gui = (over = {}) => app({ gui: true, exec: ["viewer", "--gui"], ...over });
   const global = (apps, tool = {}) => ({
     cvmfsRepo: "software.eessi.io",
     tools: { gromacs: { categories: ["molecular biology"], description: "Molecular dynamics", apps, ...tool } },
@@ -921,6 +922,41 @@ test("moduleCatalog derives sciget's module catalog for a stack", () => {
     { name: "control character in a category", apps: { a: app() },
       tool: { categories: ["molecular\tbiology"] }, wantError: /control or format character/ },
     { name: "invalid module name", apps: { a: app({ module: "-GROMACS/2026.2" }) }, wantError: /invalid module name/ },
+    { name: "a graphical app is a launcher", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui() },
+      want: [{ ...entry, launchers: [{ label: "Viewer", exec: "viewer --gui" }] }] },
+    { name: "a graphical GPU app", apps: { "Viewer 2026.2 (EESSI/2025.06, GPU)": gpuApp({ gui: true, exec: ["viewer"] }) },
+      want: [{ ...gpuEntry, launchers: [{ label: "Viewer", exec: "viewer" }] }] },
+    { name: "a build's launchers in key order, kept past a terminal app", apps: {
+      "Zed 2026.2 (EESSI/2025.06)": app({ exec: ["zed"] }),
+      "B 2026.2 (EESSI/2025.06)": gui({ exec: ["b"] }),
+      "A 2026.2 (EESSI/2025.06)": gui({ exec: ["a"] }),
+    }, want: [{ ...entry, launchers: [{ label: "A", exec: "a" }, { label: "B", exec: "b" }] }] },
+    { name: "a terminal app is no launcher", apps: { "GROMACS 2026.2 (EESSI/2025.06)": app({ exec: ["gmx"], gui: false }) },
+      want: [entry] },
+    { name: "a graphical app key without the suffix", apps: { "Viewer 2026.2 (EESSI/2025.06, GPU)": gui() },
+      wantError: /does not give a launcher name/ },
+    { name: "a graphical app key with only the suffix", apps: { " 2026.2 (EESSI/2025.06)": gui() },
+      wantError: /does not give a launcher name/ },
+    { name: "a graphical app key whose name ends in a space", apps: { "Viewer  2026.2 (EESSI/2025.06)": gui() },
+      wantError: /does not give a launcher name/ },
+    { name: "a graphical app key whose name has a format character", apps: { "Viewer\u200e 2026.2 (EESSI/2025.06)": gui() },
+      wantError: /does not give a launcher name/ },
+    { name: "a graphical app whose exec is a dot", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ exec: ["."] }) },
+      wantError: /needs an exec/ },
+    { name: "a graphical app whose exec is two dots", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ exec: [".."] }) },
+      wantError: /needs an exec/ },
+    { name: "a graphical app with a null argument", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ exec: ["viewer", null] }) },
+      wantError: /needs an exec/ },
+    { name: "a graphical app with no exec", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ exec: [] }) },
+      wantError: /needs an exec that starts with a program name/ },
+    { name: "a graphical app whose exec is a path", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ exec: ["/usr/bin/viewer"] }) },
+      wantError: /needs an exec/ },
+    { name: "a graphical app whose exec is an option", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ exec: ["-x"] }) },
+      wantError: /needs an exec/ },
+    { name: "a graphical app with a space in an argument", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ exec: ["viewer", "a b"] }) },
+      wantError: /needs an exec/ },
+    { name: "a hidden graphical app", apps: { "Viewer 2026.2 (EESSI/2025.06)": gui({ show_in_applist: false }) },
+      wantError: /is hidden/ },
   ];
   for (const row of rows) {
     const run = () => moduleCatalog(global(row.apps, row.tool), "2025.06");
@@ -946,6 +982,11 @@ test("the repository's eessi/catalog.json gives a module catalog for every stack
   }
   const gromacs = moduleCatalog(global, "2025.06").apps.find((a) => a.version === "2026.2-cuda");
   assert.equal(gromacs?.gpu, "cuda");
+  const launchers = moduleCatalog(global, "2025.06").apps.filter((a) => a.launchers)
+    .map((a) => `${a.name} ${a.launchers.map((l) => `${l.label}=${l.exec}`).join(",")}`);
+  assert.deepEqual(launchers, [
+    "fastqc FastQC=fastqc", "napari napari=napari", "octave GNU Octave=octave --gui", "paraview ParaView=paraview",
+  ]);
 });
 
 test("consolidateEessi refuses a build sciget would refuse, softly under failSoft", async () => {

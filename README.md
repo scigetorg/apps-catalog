@@ -358,9 +358,10 @@ and `/eessi/catalog.json` when domains configure `eessi_stacks`), together with
 `/licenses/zenodo.json` and `/domains.json`. For each EESSI stack it also
 publishes a sciget module catalog, `/eessi/<stack>/catalog.json` and its
 `apps.json`, derived from `eessi/catalog.json` at publish time (CPU builds, and
-GPU builds as `<version>-cuda` with `"gpu": "cuda"`;
-not committed), for `sciget catalog add --append eessi-<stack> <url>` (after
-the container catalogs). Every v1 EESSI catalog (`eessi.json`, `/eessi/catalog.json`) sets
+GPU builds as `<version>-cuda` with `"gpu": "cuda"`; a build's graphical
+apps as its `launchers`, each a label and a command; not committed), for
+`sciget catalog add --append eessi-<stack> <url>` (after the container
+catalogs). Every v1 EESSI catalog (`eessi.json`, `/eessi/catalog.json`) sets
 `explicitSelectionRequired: true` (Neurocontainers remain default; EESSI requires
 explicit selection), uses argv arrays in `exec` (`[]` means load the module in an
 interactive shell / library context), and carries upstream `description` text that
