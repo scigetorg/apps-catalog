@@ -1,7 +1,7 @@
 {
-    "entries": 821,
+    "entries": 823,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "a9421d1017398f6038de6a857ab8e65eb8547771"
+        "NeuroDesk/neurocontainers": "61083ea13dcda441ed2f37c1aac8374792e4733e"
     },
     "app_sources": {
         "afni": {
@@ -1375,6 +1375,12 @@
             "prostatefiducialseg 8.0.2": "NeuroDesk/neurocontainers",
             "prostatefiducialseg 8.0.3": "NeuroDesk/neurocontainers",
             "prostatefiducialseg 8.0.4": "NeuroDesk/neurocontainers"
+        },
+        "protoqc": {
+            "protoqc 0.1.0": "NeuroDesk/neurocontainers"
+        },
+        "protoqc_arm64": {
+            "protoqc_arm64 0.1.0": "NeuroDesk/neurocontainers"
         },
         "pycortex": {
             "pycortex 1.4.0": "NeuroDesk/neurocontainers"
