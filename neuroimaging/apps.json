@@ -7019,6 +7019,33 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "gouhfi 2.0.1": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "gouhfi_2.0.1",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "image segmentation"
+        ],
+        "description": "GOUHFI is a fully automatic, contrast- and resolution-agnostic, DL-based brain segmentation tool optimized for Ultra-High Field MRI (UHF-MRI)",
+        "citation": "@article{fortin2025gouhfi,\n  title={GOUHFI: a novel contrast- and resolution-agnostic segmentation tool for Ultra-High Field MRI},\n  author={Fortin, Marc-Antoine and Kristoffersen, Anne Louise and Larsen, Michael Staff and Lamalle, Laurent and Stirnberg, Ruediger and Goa, Paal Erik},\n  journal={arXiv preprint arXiv:2505.11445},\n  year={2025},\n  doi={10.48550/arXiv.2505.11445}\n}"
+    },
+    "gouhfi_arm64": {
+        "apps": {
+            "gouhfi_arm64 2.0.1": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "gouhfi_arm64_2.0.1",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -7431,6 +7458,24 @@
                 "apptainer_args": [],
                 "image": "itksnap_4.4.0",
                 "doi": "https://doi.org/10.5281/zenodo.18931493",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
+            },
+            "itksnap 4.6.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "itksnap_4.6.0",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
+            },
+            "itksnapGUI-itksnap 4.6.0": {
+                "version": "20261201",
+                "exec": "itksnap",
+                "apptainer_args": [],
+                "image": "itksnap_4.6.0",
                 "license": [
                     "LGPL-3.0-only"
                 ]
@@ -9689,11 +9734,10 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261126",
+                "version": "20261129",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24639501",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -9708,11 +9752,10 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261126",
+                "version": "20261129",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24639430",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -10412,11 +10455,10 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261127",
+                "version": "20261201",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
-                "doi": "https://doi.org/10.5281/zenodo.24639303",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -12102,11 +12144,10 @@
     "protoqc": {
         "apps": {
             "protoqc 0.1.0": {
-                "version": "20261129",
+                "version": "20261201",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_0.1.0",
-                "doi": "https://doi.org/10.5281/zenodo.24698567",
                 "license": [
                     "MIT"
                 ]
@@ -12120,11 +12161,10 @@
     "protoqc_arm64": {
         "apps": {
             "protoqc_arm64 0.1.0": {
-                "version": "20261129",
+                "version": "20261201",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_arm64_0.1.0",
-                "doi": "https://doi.org/10.5281/zenodo.24698561",
                 "license": [
                     "MIT"
                 ]
@@ -12596,11 +12636,10 @@
                 ]
             },
             "qsmxt 12.2.0": {
-                "version": "20261122",
+                "version": "20261201",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_12.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24452956",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -12854,6 +12893,39 @@
                 "license": [
                     "BSD-2-Clause",
                     "GPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "image reconstruction",
+            "phase processing",
+            "quantitative imaging",
+            "structural imaging",
+            "workflows"
+        ],
+        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 12.2.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
+        "openrecon": true,
+        "citation": "Stewart AW, Robinson SD, O’Brien K, Jin J, Widhalm G, Hangel G, Walls A, Goodwin J, Eckstein K, Tourell M, Morgan C, Narayanan A, Barth M, Bollmann S. “QSMxT: Robust masking and artifact reduction for quantitative susceptibility mapping”. Magnetic resonance in medicine 87.3 (2022): 1289-1300. https://doi.org/10.1002/mrm.29048"
+    },
+    "qsmxt_arm64": {
+        "apps": {
+            "qsmxt_arm64 12.2.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmxt_arm64_12.2.0",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "GPL-3.0-only",
+                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
+                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
+                    }
                 ]
             }
         },
@@ -14433,6 +14505,23 @@
                         "url": "https://pypi.org/project/spm-python/25.1.2.post2/"
                     }
                 ]
+            },
+            "spmpython 26.10.1": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "spmpython_26.10.1",
+                "license": [
+                    "GPL-2.0-or-later",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "Bundled FieldTrip wrappers",
+                        "url": "https://pypi.org/project/spm-python/26.10.1/"
+                    }
+                ]
             }
         },
         "categories": [
@@ -14461,6 +14550,23 @@
                         "license": "GPL-3.0-or-later",
                         "name": "Bundled FieldTrip wrappers",
                         "url": "https://pypi.org/project/spm-python/25.1.2.post2/"
+                    }
+                ]
+            },
+            "spmpython_arm64 26.10.1": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "spmpython_arm64_26.10.1",
+                "license": [
+                    "GPL-2.0-or-later",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "Bundled FieldTrip wrappers",
+                        "url": "https://pypi.org/project/spm-python/26.10.1/"
                     }
                 ]
             }
@@ -14976,6 +15082,24 @@
                 "apptainer_args": [],
                 "image": "topofit_0.8.0",
                 "doi": "https://doi.org/10.5281/zenodo.24385465",
+                "license": [
+                    "CC-BY-4.0",
+                    "FreeSurfer Software License Agreement",
+                    "GPL-3.0-only"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "FreeSurfer Software License Agreement",
+                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
+                    }
+                ]
+            },
+            "topofit 0.9.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "topofit_0.9.0",
                 "license": [
                     "CC-BY-4.0",
                     "FreeSurfer Software License Agreement",

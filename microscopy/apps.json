@@ -2312,6 +2312,24 @@
                 "license": [
                     "LGPL-3.0-only"
                 ]
+            },
+            "itksnap 4.6.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "itksnap_4.6.0",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
+            },
+            "itksnapGUI-itksnap 4.6.0": {
+                "version": "20261201",
+                "exec": "itksnap",
+                "apptainer_args": [],
+                "image": "itksnap_4.6.0",
+                "license": [
+                    "LGPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -5784,6 +5802,15 @@
                 "apptainer_args": [],
                 "image": "webknossos_5.1.0",
                 "doi": "https://doi.org/10.5281/zenodo.24639272",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "webknossos 5.2.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "webknossos_5.2.0",
                 "license": [
                     "AGPL-3.0-only"
                 ]

@@ -1,7 +1,7 @@
 {
-    "entries": 184,
+    "entries": 185,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "89bea5a9a2a48ddd6c3f4a366439d8b38a5d46fb"
+        "NeuroDesk/neurocontainers": "bf23cee91323f13638ed5e1aceed443dee6a6a12"
     },
     "app_sources": {
         "aidamri": {
@@ -195,7 +195,9 @@
             "itksnap 4.2.2": "NeuroDesk/neurocontainers",
             "itksnapGUI-itksnap 4.2.2": "NeuroDesk/neurocontainers",
             "itksnap 4.4.0": "NeuroDesk/neurocontainers",
-            "itksnapGUI-itksnap 4.4.0": "NeuroDesk/neurocontainers"
+            "itksnapGUI-itksnap 4.4.0": "NeuroDesk/neurocontainers",
+            "itksnap 4.6.0": "NeuroDesk/neurocontainers",
+            "itksnapGUI-itksnap 4.6.0": "NeuroDesk/neurocontainers"
         },
         "jamovi": {
             "jamovi 2.7.4": "NeuroDesk/neurocontainers"
