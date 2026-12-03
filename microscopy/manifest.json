@@ -1,7 +1,7 @@
 {
     "entries": 235,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "0c57b18e1938306c9b6c275d3650610a7cbc5052"
+        "NeuroDesk/neurocontainers": "52e8e95d7e7c3552e6b4217eb6766629fc9fac2f"
     },
     "app_sources": {
         "ants": {

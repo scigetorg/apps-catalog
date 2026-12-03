@@ -2378,6 +2378,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781288",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2388,6 +2389,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781288",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2398,6 +2400,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781288",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2408,6 +2411,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781288",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
