@@ -5,7 +5,12 @@ on:
     branches: [main]
     paths: [domains.json, eessi/curation.yaml]
   schedule:
-    - cron: '25 2 * * *'
+    # Run ~20-40 min after neurocommand's 6-hourly apps.json consolidation
+    # (25 */6 * * *) so newly merged releases reach Stratum 0 well within the
+    # 24h CVMFS publication lag window. Scheduled DOI publication is gated to
+    # the single daily 01:15 UTC tick to avoid overlapping 5h Zenodo runs.
+    - cron: '15 1 * * *'
+    - cron: '15 7,13,19 * * *'
   workflow_dispatch: {}
 
 permissions:
@@ -173,7 +178,9 @@ jobs:
 
   dois:
     needs: prepare
-    if: needs.prepare.outputs.regenerate == 'true'
+    if: >-
+      needs.prepare.outputs.regenerate == 'true' &&
+      (github.event_name != 'schedule' || github.event.schedule == '15 1 * * *')
     uses: ./.github/workflows/publish-dois.yml
     with:
       catalog_sha: ${{ needs.prepare.outputs.sha }}

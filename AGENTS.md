@@ -206,8 +206,8 @@ in `apps-catalog-prepare`, `apps-catalog`, and `zenodo-doi-publication`.
 
 | Workflow | Trigger | Does |
 | --- | --- | --- |
-| `consolidate.yml` | daily 02:25 UTC, manual, push to `main` touching `domains.json` or `eessi/curation.yaml` | Prepare every domain (`apps.json` + fail-soft `eessi.json` / `eessi/catalog.json`), refresh the license list (failure keeps the old file), commit outputs, then deploy the prepared revision. EESSI-only pushes skip container checkout and `publish-dois.yml`. |
-| `publish-dois.yml` | called after full preparation, manual | Python tests → plan every missing licensed image (others skipped and listed; `limit` input for a smoke test) into ≤6 batches (`PUBLISH_JOBS`) → matrix publish, 6 in parallel, no new upload after 5 h (skipped when nothing is missing) |
+| `consolidate.yml` | every 6h (`01:15`, `07:15`, `13:15`, `19:15` UTC), manual, push to `main` touching `domains.json` or `eessi/curation.yaml` | Prepare every domain (`apps.json` + fail-soft `eessi.json` / `eessi/catalog.json`), refresh the license list (failure keeps the old file), commit outputs, then deploy the prepared revision. EESSI-only pushes skip container checkout and `publish-dois.yml`; scheduled runs only invoke `publish-dois.yml` on the daily `01:15` UTC tick. |
+| `publish-dois.yml` | called after full preparation (`01:15` UTC daily schedule, manual, or non-EESSI-only push), manual | Python tests → plan every missing licensed image (others skipped and listed; `limit` input for a smoke test) into ≤6 batches (`PUBLISH_JOBS`) → matrix publish, 6 in parallel, no new upload after 5 h (skipped when nothing is missing) |
 | `audit-doi-licenses.yml` | Sundays 05:00 UTC, manual | read-only audit, uploads JSON artifact |
 | `backfill-zenodo-rights.yml` | manual only | dry run by default; `apply` edits `verified_legacy` records' license list (same DOI) |
 | `sync-default-version.yml` | daily 03:40 UTC, manual | bump `defaultVersion` to the `releaseHistoryUrl` Latest once on Docker Hub → `npm test` → open PR (merge triggers consolidate) |
