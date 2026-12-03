@@ -1,7 +1,7 @@
 {
-    "entries": 835,
+    "entries": 839,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "3ce7b7565ecc1005431070333461595b8cb8d24a"
+        "NeuroDesk/neurocontainers": "0c57b18e1938306c9b6c275d3650610a7cbc5052"
     },
     "app_sources": {
         "afni": {
@@ -350,6 +350,12 @@
         },
         "civet": {
             "civet 2.1.1": "NeuroDesk/neurocontainers"
+        },
+        "cleanslide": {
+            "cleanslide 0.2.0": "NeuroDesk/neurocontainers"
+        },
+        "cleanslide_arm64": {
+            "cleanslide_arm64 0.2.0": "NeuroDesk/neurocontainers"
         },
         "clearswi": {
             "clearswi 1.0.0": "NeuroDesk/neurocontainers",
@@ -799,6 +805,12 @@
         "heudiconv_arm64": {
             "heudiconv_arm64 1.5.1": "NeuroDesk/neurocontainers",
             "heudiconv_arm64 1.6.0": "NeuroDesk/neurocontainers"
+        },
+        "histo2mri": {
+            "histo2mri 0.1.0": "NeuroDesk/neurocontainers"
+        },
+        "histo2mri_arm64": {
+            "histo2mri_arm64 0.1.0": "NeuroDesk/neurocontainers"
         },
         "hmri": {
             "hmriGUI-hmri 0.6.0": "NeuroDesk/neurocontainers",

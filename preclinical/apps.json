@@ -2035,6 +2035,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "LGPL-3.0-only"
                 ]
@@ -2044,6 +2045,7 @@
                 "exec": "itksnap",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "LGPL-3.0-only"
                 ]
@@ -2768,6 +2770,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2778,6 +2781,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2788,6 +2792,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2798,6 +2803,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"

@@ -436,6 +436,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "afni_26.3.14",
+                "doi": "https://doi.org/10.5281/zenodo.24767641",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -452,6 +453,7 @@
                 "exec": "suma",
                 "apptainer_args": [],
                 "image": "afni_26.3.14",
+                "doi": "https://doi.org/10.5281/zenodo.24767641",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -3185,6 +3187,46 @@
         ],
         "citation": "Ad-Dab'bagh Y, Einarson D, Lyttelton O, et al. The CIVET image-processing environment: a fully automated comprehensive pipeline for anatomical neuroimaging research. Proceedings of the 12th Annual Meeting of the Organization for Human Brain Mapping. 2006. https://forum.bic.mni.mcgill.ca/t/civet-2-1-0-references/1060"
     },
+    "cleanslide": {
+        "apps": {
+            "cleanslide 0.2.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cleanslide_0.2.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "digital pathology",
+            "image segmentation",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S. cleanslide: artifact removal and tissue masking for\nhistology sections. https://github.com/spittayapong/cleanslide",
+        "description": "Artifact removal and tissue masking for histology sections, producing registration-ready images. One pipeline for any dataset and any stain: the processing stages are fixed and every parameter is a physical size in micrometres. Input is a BIDS microscopy dataset; output is a BIDS derivative of cleaned TIFFs with JSON sidecars."
+    },
+    "cleanslide_arm64": {
+        "apps": {
+            "cleanslide_arm64 0.2.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cleanslide_arm64_0.2.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "digital pathology",
+            "image segmentation",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S. cleanslide: artifact removal and tissue masking for\nhistology sections. https://github.com/spittayapong/cleanslide",
+        "description": "Artifact removal and tissue masking for histology sections, producing registration-ready images. One pipeline for any dataset and any stain: the processing stages are fixed and every parameter is a physical size in micrometres. Input is a BIDS microscopy dataset; output is a BIDS derivative of cleaned TIFFs with JSON sidecars."
+    },
     "clearswi": {
         "apps": {
             "clearswi 1.0.0": {
@@ -5608,6 +5650,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "fmriprep_25.2.7",
+                "doi": "https://doi.org/10.5281/zenodo.24767649",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -6302,6 +6345,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "fsl_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24767633",
                 "license": [
                     "fsl license"
                 ],
@@ -6318,6 +6362,7 @@
                 "exec": "fsleyes",
                 "apptainer_args": [],
                 "image": "fsl_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24767633",
                 "license": [
                     "fsl license"
                 ],
@@ -6414,6 +6459,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "fsl_arm64_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24768422",
                 "license": [
                     "fsl license"
                 ],
@@ -6430,6 +6476,7 @@
                 "exec": "fsleyes",
                 "apptainer_args": [],
                 "image": "fsl_arm64_6.0.7.24",
+                "doi": "https://doi.org/10.5281/zenodo.24768422",
                 "license": [
                     "fsl license"
                 ],
@@ -7244,6 +7291,46 @@
         "description": "heudiconv is a flexible DICOM converter for organizing brain imaging data into structured directory layouts.",
         "citation": "Halchenko, Yaroslav O., Mathias Goncalves, Satrajit Ghosh, Pablo Velasco, Matteo Visconti Di Oleggio Castello, Taylor Salo, John T. Wodder Ii, et al. \\u201CHeuDiConv \\u2014 Flexible DICOM Conversion into Structureddirectory Layouts.\\u201D Journal of Open Source Software 9, no. 99 (July 3, 2024): 5839. https://doi.org/10.21105/joss.05839."
     },
+    "histo2mri": {
+        "apps": {
+            "histo2mri 0.1.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "histo2mri_0.1.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "image registration",
+            "digital pathology",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S, Bachratá B, Erber I, Endmayr V, Menard C, Bogner W,\nHöftberger R, Hametner S, Grabner G. Single-Section Histology-MRI Brain\nRegistration: An Automated 2D-to-3D Approach Without Auxiliary Data.\nhttps://github.com/spittayapong/histo2mri",
+        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch)."
+    },
+    "histo2mri_arm64": {
+        "apps": {
+            "histo2mri_arm64 0.1.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "histo2mri_arm64_0.1.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "image registration",
+            "digital pathology",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S, Bachratá B, Erber I, Endmayr V, Menard C, Bogner W,\nHöftberger R, Hametner S, Grabner G. Single-Section Histology-MRI Brain\nRegistration: An Automated 2D-to-3D Approach Without Auxiliary Data.\nhttps://github.com/spittayapong/histo2mri",
+        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch)."
+    },
     "hmri": {
         "apps": {
             "hmriGUI-hmri 0.6.0": {
@@ -7494,6 +7581,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "LGPL-3.0-only"
                 ]
@@ -7503,6 +7591,7 @@
                 "exec": "itksnap",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "LGPL-3.0-only"
                 ]
@@ -9783,6 +9872,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24769546",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -10025,6 +10115,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mricrogl_1.2.20220720",
+                "doi": "https://doi.org/10.5281/zenodo.24768452",
                 "license": [
                     "mricrogl license"
                 ],
@@ -10040,6 +10131,7 @@
                 "exec": "MRIcroGL",
                 "apptainer_args": [],
                 "image": "mricrogl_1.2.20220720",
+                "doi": "https://doi.org/10.5281/zenodo.24768452",
                 "license": [
                     "mricrogl license"
                 ],
@@ -10702,6 +10794,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -10712,6 +10805,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -10722,6 +10816,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -10732,6 +10827,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -12175,6 +12271,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24769491",
                 "license": [
                     "MIT"
                 ]
@@ -12202,6 +12299,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_arm64_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768619",
                 "license": [
                     "MIT"
                 ]
@@ -12696,6 +12794,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_12.3.1",
+                "doi": "https://doi.org/10.5281/zenodo.24767647",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -12990,6 +13089,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_arm64_12.3.1",
+                "doi": "https://doi.org/10.5281/zenodo.24767653",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",

@@ -402,6 +402,46 @@
         "citation": "Stirling, D. R., Swain-Bowden, M. J., Lucas, A. M., Carpenter, A. E.,\nCimini, B. A., & Goodman, A. (2021). CellProfiler 4: improvements in speed,\nutility and usability. BMC Bioinformatics, 22, 433.\nhttps://doi.org/10.1186/s12859-021-04344-9",
         "description": "CellProfiler is an open-source application for quantitative high-throughput microscopy image analysis, providing both an interactive GUI pipeline builder and headless batch execution via Bio-Formats."
     },
+    "cleanslide": {
+        "apps": {
+            "cleanslide 0.2.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cleanslide_0.2.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "digital pathology",
+            "image segmentation",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S. cleanslide: artifact removal and tissue masking for\nhistology sections. https://github.com/spittayapong/cleanslide",
+        "description": "Artifact removal and tissue masking for histology sections, producing registration-ready images. One pipeline for any dataset and any stain: the processing stages are fixed and every parameter is a physical size in micrometres. Input is a BIDS microscopy dataset; output is a BIDS derivative of cleaned TIFFs with JSON sidecars."
+    },
+    "cleanslide_arm64": {
+        "apps": {
+            "cleanslide_arm64 0.2.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cleanslide_arm64_0.2.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "digital pathology",
+            "image segmentation",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S. cleanslide: artifact removal and tissue masking for\nhistology sections. https://github.com/spittayapong/cleanslide",
+        "description": "Artifact removal and tissue masking for histology sections, producing registration-ready images. One pipeline for any dataset and any stain: the processing stages are fixed and every parameter is a physical size in micrometres. Input is a BIDS microscopy dataset; output is a BIDS derivative of cleaned TIFFs with JSON sidecars."
+    },
     "cloudcompare": {
         "apps": {
             "cloudcompare 2.13.2": {
@@ -1833,6 +1873,46 @@
         ],
         "description": "Globus client"
     },
+    "histo2mri": {
+        "apps": {
+            "histo2mri 0.1.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "histo2mri_0.1.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "image registration",
+            "digital pathology",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S, Bachratá B, Erber I, Endmayr V, Menard C, Bogner W,\nHöftberger R, Hametner S, Grabner G. Single-Section Histology-MRI Brain\nRegistration: An Automated 2D-to-3D Approach Without Auxiliary Data.\nhttps://github.com/spittayapong/histo2mri",
+        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch)."
+    },
+    "histo2mri_arm64": {
+        "apps": {
+            "histo2mri_arm64 0.1.0": {
+                "version": "20261201",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "histo2mri_arm64_0.1.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "image registration",
+            "digital pathology",
+            "bids apps"
+        ],
+        "citation": "Pittayapong S, Bachratá B, Erber I, Endmayr V, Menard C, Bogner W,\nHöftberger R, Hametner S, Grabner G. Single-Section Histology-MRI Brain\nRegistration: An Automated 2D-to-3D Approach Without Auxiliary Data.\nhttps://github.com/spittayapong/histo2mri",
+        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch)."
+    },
     "histoqc": {
         "apps": {
             "histoqc 2.0.0": {
@@ -2318,6 +2398,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "LGPL-3.0-only"
                 ]
@@ -2327,6 +2408,7 @@
                 "exec": "itksnap",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "LGPL-3.0-only"
                 ]
@@ -3663,6 +3745,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3673,6 +3756,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3683,6 +3767,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3693,6 +3778,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24768635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"

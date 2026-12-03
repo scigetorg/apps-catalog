@@ -1,7 +1,7 @@
 {
-    "entries": 231,
+    "entries": 235,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "3ce7b7565ecc1005431070333461595b8cb8d24a"
+        "NeuroDesk/neurocontainers": "0c57b18e1938306c9b6c275d3650610a7cbc5052"
     },
     "app_sources": {
         "ants": {
@@ -47,6 +47,12 @@
         "cellprofiler": {
             "cellprofiler 4.2.8.1": "NeuroDesk/neurocontainers",
             "CellProfiler-cellprofiler 4.2.8.1": "NeuroDesk/neurocontainers"
+        },
+        "cleanslide": {
+            "cleanslide 0.2.0": "NeuroDesk/neurocontainers"
+        },
+        "cleanslide_arm64": {
+            "cleanslide_arm64 0.2.0": "NeuroDesk/neurocontainers"
         },
         "cloudcompare": {
             "cloudcompare 2.13.2": "NeuroDesk/neurocontainers",
@@ -190,6 +196,12 @@
             "globusGUI-globus_arm64 3.3.1": "NeuroDesk/neurocontainers",
             "globus_arm64 3.3.2": "NeuroDesk/neurocontainers",
             "globusGUI-globus_arm64 3.3.2": "NeuroDesk/neurocontainers"
+        },
+        "histo2mri": {
+            "histo2mri 0.1.0": "NeuroDesk/neurocontainers"
+        },
+        "histo2mri_arm64": {
+            "histo2mri_arm64 0.1.0": "NeuroDesk/neurocontainers"
         },
         "histoqc": {
             "histoqc 2.0.0": "NeuroDesk/neurocontainers"
