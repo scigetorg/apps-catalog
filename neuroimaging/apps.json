@@ -430,6 +430,38 @@
                         "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
                     }
                 ]
+            },
+            "afni 26.3.14": {
+                "version": "20261202",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "afni_26.3.14",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
+            },
+            "sumaGUI-afni 26.3.14": {
+                "version": "20261202",
+                "exec": "suma",
+                "apptainer_args": [],
+                "image": "afni_26.3.14",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
             }
         },
         "categories": [
@@ -5572,11 +5604,10 @@
                 ]
             },
             "fmriprep 25.2.7": {
-                "version": "20261016",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "fmriprep_25.2.7",
-                "doi": "https://doi.org/10.5281/zenodo.23630129",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -5832,11 +5863,10 @@
                 ]
             },
             "freesurfer 8.2.0": {
-                "version": "20261019",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.23629797",
                 "license": [
                     "freesurfer license"
                 ],
@@ -5849,11 +5879,10 @@
                 ]
             },
             "freeviewGUI-freesurfer 8.2.0": {
-                "version": "20261019",
+                "version": "20261202",
                 "exec": "freeview",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.23629797",
                 "license": [
                     "freesurfer license"
                 ],
@@ -5868,7 +5897,8 @@
         },
         "categories": [
             "image segmentation",
-            "structural imaging"
+            "structural imaging",
+            "molecular imaging"
         ],
         "description": "FreeSurfer contains a set of programs with a common focus of analyzing magnetic resonance imaging scans of brain tissue. It is an important tool in functional brain mapping and contains tools to conduct both volume based and surface based analysis.",
         "citation": "see https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferMethodsCitation"
@@ -6268,11 +6298,10 @@
                 ]
             },
             "fsl 6.0.7.24": {
-                "version": "20261128",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "fsl_6.0.7.24",
-                "doi": "https://doi.org/10.5281/zenodo.24639270",
                 "license": [
                     "fsl license"
                 ],
@@ -6285,11 +6314,10 @@
                 ]
             },
             "fsleyesGUI-fsl 6.0.7.24": {
-                "version": "20261128",
+                "version": "20261202",
                 "exec": "fsleyes",
                 "apptainer_args": [],
                 "image": "fsl_6.0.7.24",
-                "doi": "https://doi.org/10.5281/zenodo.24639270",
                 "license": [
                     "fsl license"
                 ],
@@ -6382,11 +6410,10 @@
                 ]
             },
             "fsl_arm64 6.0.7.24": {
-                "version": "20261128",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "fsl_arm64_6.0.7.24",
-                "doi": "https://doi.org/10.5281/zenodo.24639422",
                 "license": [
                     "fsl license"
                 ],
@@ -6399,11 +6426,10 @@
                 ]
             },
             "fsleyesGUI-fsl_arm64 6.0.7.24": {
-                "version": "20261128",
+                "version": "20261202",
                 "exec": "fsleyes",
                 "apptainer_args": [],
                 "image": "fsl_arm64_6.0.7.24",
-                "doi": "https://doi.org/10.5281/zenodo.24639422",
                 "license": [
                     "fsl license"
                 ],
@@ -7043,6 +7069,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "gouhfi_arm64_2.0.1",
+                "doi": "https://doi.org/10.5281/zenodo.24735970",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -7463,7 +7490,7 @@
                 ]
             },
             "itksnap 4.6.0": {
-                "version": "20261201",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
@@ -7472,7 +7499,7 @@
                 ]
             },
             "itksnapGUI-itksnap 4.6.0": {
-                "version": "20261201",
+                "version": "20261202",
                 "exec": "itksnap",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
@@ -9994,11 +10021,10 @@
                 ]
             },
             "mricrogl 1.2.20220720": {
-                "version": "20261003",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mricrogl_1.2.20220720",
-                "doi": "https://doi.org/10.5281/zenodo.23129720",
                 "license": [
                     "mricrogl license"
                 ],
@@ -10010,11 +10036,10 @@
                 ]
             },
             "mricroglGUI-mricrogl 1.2.20220720": {
-                "version": "20261003",
+                "version": "20261202",
                 "exec": "MRIcroGL",
                 "apptainer_args": [],
                 "image": "mricrogl_1.2.20220720",
-                "doi": "https://doi.org/10.5281/zenodo.23129720",
                 "license": [
                     "mricrogl license"
                 ],
@@ -10142,11 +10167,10 @@
                 ]
             },
             "mriqc 26.1.1": {
-                "version": "20261115",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mriqc_26.1.1",
-                "doi": "https://doi.org/10.5281/zenodo.24268542",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -10459,6 +10483,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
+                "doi": "https://doi.org/10.5281/zenodo.24735968",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -10534,44 +10559,40 @@
     "napari": {
         "apps": {
             "napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "napari GUI-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "VoxTell-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "nnInteractive-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -10677,44 +10698,40 @@
     "napari_arm64": {
         "apps": {
             "napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "napari GUI-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "VoxTell-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "nnInteractive-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -12148,6 +12165,16 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.24735964",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "protoqc 0.2.0": {
+                "version": "20261202",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "protoqc_0.2.0",
                 "license": [
                     "MIT"
                 ]
@@ -12156,7 +12183,7 @@
         "categories": [
             "quality control"
         ],
-        "description": "`protoqc` is a deterministic, protocol-customisable MRI quality control (QC) CLI supporting both NIfTI (+ BIDS JSON/`.bval`) and DICOM (classic single-frame and Enhanced MR multi-frame) inputs across `x86_64` and `aarch64`. Reports, TSV tables, HTML, and `.nii.gz` maps are byte-identical across repeated runs within the same container image and CPU architecture (cross-architecture `x86_64` vs `aarch64` floating-point rounding may differ at machine epsilon). ### Key Capabilities - **Fully customisable MRI scan protocols**: Declarative YAML/JSON profiles with strict schema validation, `extends` inheritance from built-in presets (`t1w-3d`, `t2w-2d`, `flair`, `epi-bold`, `dwi-4d`, `gre-swi`, `generic-3d`), acquisition/metadata conformance rules, ROI exclusions, and deterministic reference-scan baseline calibration (`protoqc calibrate`). - **Missing slices & slice integrity (header + image)**: - DICOM normal-projected slice position gaps (with estimated missing count, including 2x/interleaved drops relative to `SpacingBetweenSlices`), duplicate positions + pixel hashing, irregular spacing, full 3D orientation/origin/pixel-spacing consistency, multi-echo isolation (`--echo`), explicit component separation (`ComplexImageComponent`/`FrameType`/`ImageType`/`RescaleType`; untagged unsigned phase without component metadata cannot be inferred purely from pixel sign), and multi-volume completeness. Note: terminal first/last slice drops are caught via `acquisition.num_slices` (automatically populated by `protoqc init-profile`). - Image-level non-finite/blank/constant slice detection (across all 4D volumes), local sliding-median detrended adjacent correlation and neighbour-prediction error with 2-hop skip-correlation disambiguation (separating single corrupted slices from omitted-slice gaps), interior two-sided slice intensity jumps, duplicated slices, odd/even interleave modulation, 4D/b-shell temporal intensity dropout & non-finite detection (intensity-preserving single-volume corruption is outside intensity-based temporal dropout), and opt-in slab truncation. - **Localised quality effects (native-space mm tiles, 3D isotropic & 2D anisotropic)**: - Edge-excluded Immerkaer 70%-trimmed half-normal local noise & SNR (works even when air background is zeroed) plus non-zero Rayleigh air noise and 4D repeat-difference noise. - Edge-gated local sharpness loss (two-scale Parseval sharpness ratio, Marziliano edge-rise width, mid-band Hann FFT HFER), directional PE-vs-RO motion blur anisotropy, and calibrated air-background signal elevation. - Masked smooth relative-field signal voids (with attenuated-halo core recovery and enclosed sharp total-void 3D EDT detection), peripheral coil-element dropout, and B1 shading. - Per-slice 2D FFT RF spike/herringbone detection (zero-fill/support-edge verified) and background-air column/row zipper line detection across all 4D volumes. - Phase-encode Nyquist ghosting with readout-axis null control and readout-strip localisation across all 4D volumes. - Axis-aligned strong-edge Gibbs ringing oscillation maps. - **External masks (`--mask` / `mask.file`)**: Supplying an external mask scopes slice-integrity and tissue-domain local checks to the masked ROI (while background-air checks such as `zipper_line` and `pe_ghosting` continue to inspect the full background air region). Masks should tightly match imaged tissue: masks extending into zeroed background air, or broad EPI masks covering normal orbitofrontal/temporal susceptibility-dropout pockets, are evaluated as requested and can trigger `blank_slice` or `local_signal_void` findings, while very small ROIs under ~8 voxels per slice are more sensitive to head motion in 4D `temporal_slice_dropout`. ### Example Usage"
+        "description": "`protoqc` is a deterministic, protocol-customisable MRI quality control (QC) CLI supporting both NIfTI (+ BIDS JSON/`.bval`) and DICOM (classic single-frame and Enhanced MR multi-frame) inputs across `x86_64` and `aarch64`. Reports, TSV tables, HTML, and `.nii.gz` maps are byte-identical across repeated runs within the same container image and CPU architecture (cross-architecture `x86_64` vs `aarch64` floating-point rounding may differ at machine epsilon). ### Key Capabilities - **Fully customisable MRI scan protocols**: Declarative YAML/JSON profiles with strict schema validation, `extends` inheritance from built-in presets (`t1w-3d`, `t2w-2d`, `flair`, `epi-bold`, `dwi-4d`, `gre-swi`, `generic-3d`), compact profile drafting (`protoqc init-profile --slice-axis --defaced`), BIDS sidecar inheritance (root-to-leaf, symlink-safe for DataLad datasets), acquisition/metadata conformance rules, ROI exclusions, and deterministic reference-scan baseline calibration (`protoqc calibrate`). - **Missing slices & slice integrity (header + image)**: - DICOM normal-projected slice position gaps (with estimated missing count, including 2x/interleaved drops relative to `SpacingBetweenSlices`), duplicate positions + pixel hashing, irregular spacing, full 3D orientation/origin/pixel-spacing consistency, multi-echo isolation (`--echo`), explicit component separation (`ComplexImageComponent`/`FrameType`/`ImageType`/`RescaleType`; untagged unsigned phase without component metadata cannot be inferred purely from pixel sign), and multi-volume completeness. Note: terminal first/last slice drops are caught via `acquisition.num_slices` (automatically populated by `protoqc init-profile`). - Image-level non-finite/blank/constant slice detection (across all 4D volumes), local sliding-median detrended adjacent correlation and neighbour-prediction error with 2-hop skip-correlation disambiguation (separating single corrupted slices from omitted-slice gaps), interior two-sided slice intensity jumps, duplicated slices, odd/even interleave modulation, 4D/b-shell temporal intensity dropout & non-finite detection (intensity-preserving single-volume corruption is outside intensity-based temporal dropout), and opt-in slab truncation. - **Localised quality effects (native-space mm tiles, 3D isotropic & 2D anisotropic)**: - Edge-excluded Immerkaer 70%-trimmed half-normal local noise & SNR (works even when air background is zeroed) plus non-zero Rayleigh air noise and 4D repeat-difference noise. - Edge-gated local sharpness loss (two-scale Parseval sharpness ratio, Marziliano edge-rise width, mid-band Hann FFT HFER), directional PE-vs-RO motion blur anisotropy, and calibrated air-background signal elevation. - Masked smooth relative-field signal voids (with attenuated-halo core recovery and enclosed sharp total-void 3D EDT detection), peripheral coil-element dropout, and B1 shading. - Per-slice 2D FFT RF spike/herringbone detection (zero-fill/support-edge verified) and background-air column/row zipper line detection across all 4D volumes. - Phase-encode Nyquist ghosting with readout-axis null control and readout-strip localisation across all 4D volumes. - Axis-aligned strong-edge Gibbs ringing oscillation maps. - **External masks (`--mask` / `mask.file`)**: Supplying an external mask scopes slice-integrity and tissue-domain local checks to the masked ROI (while background-air checks such as `zipper_line` and `pe_ghosting` continue to inspect the full background air region). Masks should tightly match imaged tissue: masks extending into zeroed background air, or broad EPI masks covering normal orbitofrontal/temporal susceptibility-dropout pockets, are evaluated as requested and can trigger `blank_slice` or `local_signal_void` findings, while very small ROIs under ~8 voxels per slice are more sensitive to head motion in 4D `temporal_slice_dropout`. - **Notes for 0.2.0**: Baselines calibrated with `protoqc/0.1.0` must be recalibrated (`protoqc calibrate`) due to version/algorithm provenance binding. Pass `-q` / `--quiet` to `protoqc run` if downstream scripts expect single-line stdout. ### Example Usage"
     },
     "protoqc_arm64": {
         "apps": {
@@ -12165,6 +12192,16 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_arm64_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.24735956",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "protoqc_arm64 0.2.0": {
+                "version": "20261202",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "protoqc_arm64_0.2.0",
                 "license": [
                     "MIT"
                 ]
@@ -12173,7 +12210,7 @@
         "categories": [
             "quality control"
         ],
-        "description": "`protoqc` is a deterministic, protocol-customisable MRI quality control (QC) CLI supporting both NIfTI (+ BIDS JSON/`.bval`) and DICOM (classic single-frame and Enhanced MR multi-frame) inputs across `x86_64` and `aarch64`. Reports, TSV tables, HTML, and `.nii.gz` maps are byte-identical across repeated runs within the same container image and CPU architecture (cross-architecture `x86_64` vs `aarch64` floating-point rounding may differ at machine epsilon). ### Key Capabilities - **Fully customisable MRI scan protocols**: Declarative YAML/JSON profiles with strict schema validation, `extends` inheritance from built-in presets (`t1w-3d`, `t2w-2d`, `flair`, `epi-bold`, `dwi-4d`, `gre-swi`, `generic-3d`), acquisition/metadata conformance rules, ROI exclusions, and deterministic reference-scan baseline calibration (`protoqc calibrate`). - **Missing slices & slice integrity (header + image)**: - DICOM normal-projected slice position gaps (with estimated missing count, including 2x/interleaved drops relative to `SpacingBetweenSlices`), duplicate positions + pixel hashing, irregular spacing, full 3D orientation/origin/pixel-spacing consistency, multi-echo isolation (`--echo`), explicit component separation (`ComplexImageComponent`/`FrameType`/`ImageType`/`RescaleType`; untagged unsigned phase without component metadata cannot be inferred purely from pixel sign), and multi-volume completeness. Note: terminal first/last slice drops are caught via `acquisition.num_slices` (automatically populated by `protoqc init-profile`). - Image-level non-finite/blank/constant slice detection (across all 4D volumes), local sliding-median detrended adjacent correlation and neighbour-prediction error with 2-hop skip-correlation disambiguation (separating single corrupted slices from omitted-slice gaps), interior two-sided slice intensity jumps, duplicated slices, odd/even interleave modulation, 4D/b-shell temporal intensity dropout & non-finite detection (intensity-preserving single-volume corruption is outside intensity-based temporal dropout), and opt-in slab truncation. - **Localised quality effects (native-space mm tiles, 3D isotropic & 2D anisotropic)**: - Edge-excluded Immerkaer 70%-trimmed half-normal local noise & SNR (works even when air background is zeroed) plus non-zero Rayleigh air noise and 4D repeat-difference noise. - Edge-gated local sharpness loss (two-scale Parseval sharpness ratio, Marziliano edge-rise width, mid-band Hann FFT HFER), directional PE-vs-RO motion blur anisotropy, and calibrated air-background signal elevation. - Masked smooth relative-field signal voids (with attenuated-halo core recovery and enclosed sharp total-void 3D EDT detection), peripheral coil-element dropout, and B1 shading. - Per-slice 2D FFT RF spike/herringbone detection (zero-fill/support-edge verified) and background-air column/row zipper line detection across all 4D volumes. - Phase-encode Nyquist ghosting with readout-axis null control and readout-strip localisation across all 4D volumes. - Axis-aligned strong-edge Gibbs ringing oscillation maps. - **External masks (`--mask` / `mask.file`)**: Supplying an external mask scopes slice-integrity and tissue-domain local checks to the masked ROI (while background-air checks such as `zipper_line` and `pe_ghosting` continue to inspect the full background air region). Masks should tightly match imaged tissue: masks extending into zeroed background air, or broad EPI masks covering normal orbitofrontal/temporal susceptibility-dropout pockets, are evaluated as requested and can trigger `blank_slice` or `local_signal_void` findings, while very small ROIs under ~8 voxels per slice are more sensitive to head motion in 4D `temporal_slice_dropout`. ### Example Usage"
+        "description": "`protoqc` is a deterministic, protocol-customisable MRI quality control (QC) CLI supporting both NIfTI (+ BIDS JSON/`.bval`) and DICOM (classic single-frame and Enhanced MR multi-frame) inputs across `x86_64` and `aarch64`. Reports, TSV tables, HTML, and `.nii.gz` maps are byte-identical across repeated runs within the same container image and CPU architecture (cross-architecture `x86_64` vs `aarch64` floating-point rounding may differ at machine epsilon). ### Key Capabilities - **Fully customisable MRI scan protocols**: Declarative YAML/JSON profiles with strict schema validation, `extends` inheritance from built-in presets (`t1w-3d`, `t2w-2d`, `flair`, `epi-bold`, `dwi-4d`, `gre-swi`, `generic-3d`), compact profile drafting (`protoqc init-profile --slice-axis --defaced`), BIDS sidecar inheritance (root-to-leaf, symlink-safe for DataLad datasets), acquisition/metadata conformance rules, ROI exclusions, and deterministic reference-scan baseline calibration (`protoqc calibrate`). - **Missing slices & slice integrity (header + image)**: - DICOM normal-projected slice position gaps (with estimated missing count, including 2x/interleaved drops relative to `SpacingBetweenSlices`), duplicate positions + pixel hashing, irregular spacing, full 3D orientation/origin/pixel-spacing consistency, multi-echo isolation (`--echo`), explicit component separation (`ComplexImageComponent`/`FrameType`/`ImageType`/`RescaleType`; untagged unsigned phase without component metadata cannot be inferred purely from pixel sign), and multi-volume completeness. Note: terminal first/last slice drops are caught via `acquisition.num_slices` (automatically populated by `protoqc init-profile`). - Image-level non-finite/blank/constant slice detection (across all 4D volumes), local sliding-median detrended adjacent correlation and neighbour-prediction error with 2-hop skip-correlation disambiguation (separating single corrupted slices from omitted-slice gaps), interior two-sided slice intensity jumps, duplicated slices, odd/even interleave modulation, 4D/b-shell temporal intensity dropout & non-finite detection (intensity-preserving single-volume corruption is outside intensity-based temporal dropout), and opt-in slab truncation. - **Localised quality effects (native-space mm tiles, 3D isotropic & 2D anisotropic)**: - Edge-excluded Immerkaer 70%-trimmed half-normal local noise & SNR (works even when air background is zeroed) plus non-zero Rayleigh air noise and 4D repeat-difference noise. - Edge-gated local sharpness loss (two-scale Parseval sharpness ratio, Marziliano edge-rise width, mid-band Hann FFT HFER), directional PE-vs-RO motion blur anisotropy, and calibrated air-background signal elevation. - Masked smooth relative-field signal voids (with attenuated-halo core recovery and enclosed sharp total-void 3D EDT detection), peripheral coil-element dropout, and B1 shading. - Per-slice 2D FFT RF spike/herringbone detection (zero-fill/support-edge verified) and background-air column/row zipper line detection across all 4D volumes. - Phase-encode Nyquist ghosting with readout-axis null control and readout-strip localisation across all 4D volumes. - Axis-aligned strong-edge Gibbs ringing oscillation maps. - **External masks (`--mask` / `mask.file`)**: Supplying an external mask scopes slice-integrity and tissue-domain local checks to the masked ROI (while background-air checks such as `zipper_line` and `pe_ghosting` continue to inspect the full background air region). Masks should tightly match imaged tissue: masks extending into zeroed background air, or broad EPI masks covering normal orbitofrontal/temporal susceptibility-dropout pockets, are evaluated as requested and can trigger `blank_slice` or `local_signal_void` findings, while very small ROIs under ~8 voxels per slice are more sensitive to head motion in 4D `temporal_slice_dropout`. - **Notes for 0.2.0**: Baselines calibrated with `protoqc/0.1.0` must be recalibrated (`protoqc calibrate`) due to version/algorithm provenance binding. Pass `-q` / `--quiet` to `protoqc run` if downstream scripts expect single-line stdout. ### Example Usage"
     },
     "pycortex": {
         "apps": {
@@ -12654,6 +12691,25 @@
                     }
                 ]
             },
+            "qsmxt 12.3.1": {
+                "version": "20261203",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmxt_12.3.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "GPL-3.0-only",
+                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
+                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
+                    }
+                ]
+            },
             "qsmxt 6.3.2": {
                 "version": "20231101",
                 "exec": "",
@@ -12903,7 +12959,7 @@
             "structural imaging",
             "workflows"
         ],
-        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 12.2.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
+        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 12.3.1. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
         "openrecon": true,
         "citation": "Stewart AW, Robinson SD, O’Brien K, Jin J, Widhalm G, Hangel G, Walls A, Goodwin J, Eckstein K, Tourell M, Morgan C, Narayanan A, Barth M, Bollmann S. “QSMxT: Robust masking and artifact reduction for quantitative susceptibility mapping”. Magnetic resonance in medicine 87.3 (2022): 1289-1300. https://doi.org/10.1002/mrm.29048"
     },
@@ -12914,6 +12970,26 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_arm64_12.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24739209",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "GPL-3.0-only",
+                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
+                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
+                    }
+                ]
+            },
+            "qsmxt_arm64 12.3.1": {
+                "version": "20261203",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmxt_arm64_12.3.1",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -12936,7 +13012,7 @@
             "structural imaging",
             "workflows"
         ],
-        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 12.2.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
+        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 12.3.1. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
         "openrecon": true,
         "citation": "Stewart AW, Robinson SD, O’Brien K, Jin J, Widhalm G, Hangel G, Walls A, Goodwin J, Eckstein K, Tourell M, Morgan C, Narayanan A, Barth M, Bollmann S. “QSMxT: Robust masking and artifact reduction for quantitative susceptibility mapping”. Magnetic resonance in medicine 87.3 (2022): 1289-1300. https://doi.org/10.1002/mrm.29048"
     },
@@ -14048,11 +14124,10 @@
                 ]
             },
             "slicer 5.12.4": {
-                "version": "20261010",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
-                "doi": "https://doi.org/10.5281/zenodo.23996405",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -14065,11 +14140,10 @@
                 ]
             },
             "slicerGUI-slicer 5.12.4": {
-                "version": "20261010",
+                "version": "20261202",
                 "exec": "Slicer",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
-                "doi": "https://doi.org/10.5281/zenodo.23996405",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -14511,6 +14585,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spmpython_26.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.24736001",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -14558,6 +14633,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spmpython_arm64_26.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.24737245",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -15100,6 +15176,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "topofit_0.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.24735980",
                 "license": [
                     "CC-BY-4.0",
                     "FreeSurfer Software License Agreement",

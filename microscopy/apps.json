@@ -2314,7 +2314,7 @@
                 ]
             },
             "itksnap 4.6.0": {
-                "version": "20261201",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
@@ -2323,7 +2323,7 @@
                 ]
             },
             "itksnapGUI-itksnap 4.6.0": {
-                "version": "20261201",
+                "version": "20261202",
                 "exec": "itksnap",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
@@ -3520,44 +3520,40 @@
     "napari": {
         "apps": {
             "napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "napari GUI-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "VoxTell-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "nnInteractive-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3663,44 +3659,40 @@
     "napari_arm64": {
         "apps": {
             "napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "napari GUI-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "VoxTell-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "nnInteractive-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -5124,11 +5116,10 @@
                 ]
             },
             "slicer 5.12.4": {
-                "version": "20261010",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
-                "doi": "https://doi.org/10.5281/zenodo.23996405",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -5141,11 +5132,10 @@
                 ]
             },
             "slicerGUI-slicer 5.12.4": {
-                "version": "20261010",
+                "version": "20261202",
                 "exec": "Slicer",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
-                "doi": "https://doi.org/10.5281/zenodo.23996405",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -5811,6 +5801,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "webknossos_5.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24735976",
                 "license": [
                     "AGPL-3.0-only"
                 ]

@@ -1665,11 +1665,10 @@
                 ]
             },
             "freesurfer 8.2.0": {
-                "version": "20261019",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.23629797",
                 "license": [
                     "freesurfer license"
                 ],
@@ -1682,11 +1681,10 @@
                 ]
             },
             "freeviewGUI-freesurfer 8.2.0": {
-                "version": "20261019",
+                "version": "20261202",
                 "exec": "freeview",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.23629797",
                 "license": [
                     "freesurfer license"
                 ],
@@ -1701,7 +1699,8 @@
         },
         "categories": [
             "image segmentation",
-            "structural imaging"
+            "structural imaging",
+            "molecular imaging"
         ],
         "description": "FreeSurfer contains a set of programs with a common focus of analyzing magnetic resonance imaging scans of brain tissue. It is an important tool in functional brain mapping and contains tools to conduct both volume based and surface based analysis.",
         "citation": "see https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferMethodsCitation"
@@ -2032,7 +2031,7 @@
                 ]
             },
             "itksnap 4.6.0": {
-                "version": "20261201",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
@@ -2041,7 +2040,7 @@
                 ]
             },
             "itksnapGUI-itksnap 4.6.0": {
-                "version": "20261201",
+                "version": "20261202",
                 "exec": "itksnap",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
@@ -2626,44 +2625,40 @@
     "napari": {
         "apps": {
             "napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "napari GUI-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "VoxTell-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "nnInteractive-napari 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23875810",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2769,44 +2764,40 @@
     "napari_arm64": {
         "apps": {
             "napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "napari GUI-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "VoxTell-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
                 ]
             },
             "nnInteractive-napari_arm64 0.10.0": {
-                "version": "20261101",
+                "version": "20261202",
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
-                "doi": "https://doi.org/10.5281/zenodo.23933483",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3712,11 +3703,10 @@
                 ]
             },
             "slicer 5.12.4": {
-                "version": "20261010",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
-                "doi": "https://doi.org/10.5281/zenodo.23996405",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -3729,11 +3719,10 @@
                 ]
             },
             "slicerGUI-slicer 5.12.4": {
-                "version": "20261010",
+                "version": "20261202",
                 "exec": "Slicer",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
-                "doi": "https://doi.org/10.5281/zenodo.23996405",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
