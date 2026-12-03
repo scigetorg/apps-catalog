@@ -3194,6 +3194,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cleanslide_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781277",
                 "license": [
                     "MIT"
                 ]
@@ -3214,6 +3215,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cleanslide_arm64_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781294",
                 "license": [
                     "MIT"
                 ]
@@ -7298,6 +7300,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "histo2mri_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.24782041",
                 "license": [
                     "MIT"
                 ]
@@ -9854,6 +9857,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24781337",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -10263,6 +10267,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mriqc_26.1.1",
+                "doi": "https://doi.org/10.5281/zenodo.24781286",
                 "license": [
                     "Apache-2.0"
                 ]

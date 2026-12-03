@@ -409,6 +409,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cleanslide_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781277",
                 "license": [
                     "MIT"
                 ]
@@ -429,6 +430,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cleanslide_arm64_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24781294",
                 "license": [
                     "MIT"
                 ]
@@ -1880,6 +1882,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "histo2mri_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.24782041",
                 "license": [
                     "MIT"
                 ]
