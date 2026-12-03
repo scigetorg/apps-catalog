@@ -12,7 +12,7 @@ metadata and release files, not generated `apps.json` files.
                      neurocontainers repo                      Zenodo (production)
                 (releases/*.json, recipes/*/build.yaml)
                               │
- ┌─ consolidate.yml ── daily 02:25 UTC, manual, or domains.json / curation push ──┐
+ ┌─ consolidate.yml ── 6-hourly 01:15/07:15/13:15/19:15 UTC, manual, or push ─────┐
  │  prepare: reuse existing catalogs for launch-only pushes                        │
  │  container sources (when needed or scheduled):                                  │
  │  clone sources ─► build catalog from release JSON (domains from build.yaml)     │
@@ -28,7 +28,8 @@ metadata and release files, not generated `apps.json` files.
  │  ─► commit + push main                                                          │
  │  deploy: validate and publish the prepared commit to Cloudflare                 │
  └─────────────────────────────────────────────────────────────────────────────────┘
-                              │ after container preparation only (not EESSI-only)
+                              │ after full preparation (01:15 UTC daily schedule,
+                              │ manual, or non-EESSI-only push)
                               ▼
  ┌─ publish-dois.yml ── called with the prepared commit, or run manually ─────────┐
  │  plan:    unit tests ─► licensed images in apps.json with no Zenodo record      │
@@ -285,7 +286,9 @@ Set `ZENODO_API_ROOT=https://sandbox.zenodo.org/api` with a sandbox token to try
    before the first full run, because DOIs are permanent. Check the files under `neuroimaging/` and website consumption before
    archiving `neurocommand` or disabling its old queue.
 
-The catalog workflow runs daily at 02:25 UTC. Full preparation triggers DOI publication.
+The catalog workflow runs every 6 hours at 01:15, 07:15, 13:15, and 19:15 UTC.
+Scheduled DOI publication runs once daily on the 01:15 UTC tick (as well as on
+manual and non-EESSI-only push runs).
 The DOI license audit runs Sundays at 05:00 UTC.
 The catalog workflow commits generated files using the repository `GITHUB_TOKEN`. GitHub may
 disable scheduled workflows in public
@@ -346,7 +349,7 @@ The DOI planner no longer selects the removed image. A previously published DOI
 remains on Zenodo and is omitted from the catalog license audit.
 
 The SIF is removed on a timer, not by an event. Neurocontainers'
-`cleanup-stale-containers` runs daily at 11:25 UTC, after the 02:25 catalog run,
+`cleanup-stale-containers` runs daily at 11:25 UTC, after the 07:15 UTC catalog run,
 and keeps any SIF named in a domain `apps.json`, a source release JSON, or signed
 CVMFS. Unreferenced SIFs older than 7 days are deleted from Nectar and S3.
 
