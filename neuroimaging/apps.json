@@ -2567,11 +2567,10 @@
     "brainqcnet": {
         "apps": {
             "brainqcnet 1.0.1": {
-                "version": "20261031",
+                "version": "20261204",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brainqcnet_1.0.1",
-                "doi": "https://doi.org/10.5281/zenodo.23852159",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-NC-SA-4.0"
@@ -3277,6 +3276,15 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "clearswi 1.8.0": {
+                "version": "20261204",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clearswi_1.8.0",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -3284,7 +3292,7 @@
             "structural imaging"
         ],
         "citation": "Eckstein, K., Bachrata, B., Hangel, G., Widhalm, G., Enzinger, C., Barth, M., Trattnig, S., Robinson, S.D., 2021. Improved susceptibility weighted imaging at ultra-high field using bipolar multi-echo acquisition and optimized image processing: CLEAR-SWI. NeuroImage 237, 118175. https://doi.org/10.1016/j.neuroimage.2021.118175",
-        "description": "Published as CLEAR-SWI. It provides magnetic resonance images with improved vein and iron contrast by weighting a combined magnitude image with a preprocessed phase image.\n\nThe container exposes both the `clearswi` command line program and the `julia` interpreter with the CLEARSWI package preinstalled."
+        "description": "Published as CLEAR-SWI. It provides magnetic resonance images with improved vein and iron contrast by weighting a combined magnitude image with a preprocessed phase image.\n\nThe container exposes both the `clearswi` command line program and the `julia` interpreter with the CLEARSWI package preinstalled.\n\nNote: CLEARSWI 1.8.0 changed the default SWI output (`phase_mask=:voxelquality` with quality-weighted phase scaling). Use the same version across a study; pass `phase_mask=:robustmask` in Julia to keep the magnitude-based mask."
     },
     "clearswi_arm64": {
         "apps": {
@@ -3307,6 +3315,15 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "clearswi_arm64 1.8.0": {
+                "version": "20261204",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clearswi_arm64_1.8.0",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -3314,7 +3331,7 @@
             "structural imaging"
         ],
         "citation": "Eckstein, K., Bachrata, B., Hangel, G., Widhalm, G., Enzinger, C., Barth, M., Trattnig, S., Robinson, S.D., 2021. Improved susceptibility weighted imaging at ultra-high field using bipolar multi-echo acquisition and optimized image processing: CLEAR-SWI. NeuroImage 237, 118175. https://doi.org/10.1016/j.neuroimage.2021.118175",
-        "description": "Published as CLEAR-SWI. It provides magnetic resonance images with improved vein and iron contrast by weighting a combined magnitude image with a preprocessed phase image.\n\nThe container exposes both the `clearswi` command line program and the `julia` interpreter with the CLEARSWI package preinstalled."
+        "description": "Published as CLEAR-SWI. It provides magnetic resonance images with improved vein and iron contrast by weighting a combined magnitude image with a preprocessed phase image.\n\nThe container exposes both the `clearswi` command line program and the `julia` interpreter with the CLEARSWI package preinstalled.\n\nNote: CLEARSWI 1.8.0 changed the default SWI output (`phase_mask=:voxelquality` with quality-weighted phase scaling). Use the same version across a study; pass `phase_mask=:robustmask` in Julia to keep the magnitude-based mask."
     },
     "clinica": {
         "apps": {
@@ -3448,11 +3465,10 @@
                 ]
             },
             "code 240320": {
-                "version": "20261126",
+                "version": "20261203",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_240320",
-                "doi": "https://doi.org/10.5281/zenodo.24639332",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3473,11 +3489,10 @@
     "code_arm64": {
         "apps": {
             "code_arm64 240320": {
-                "version": "20261126",
+                "version": "20261203",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
-                "doi": "https://doi.org/10.5281/zenodo.24639305",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -5265,7 +5280,15 @@
                 "image": "esilpd_0.1.0",
                 "doi": "https://doi.org/10.5281/zenodo.23719946",
                 "license": [
-                    "BSD-3-Clause"
+                    "BSD-3-Clause",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },
@@ -5664,6 +5687,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "fmriprep 25.2.8": {
+                "version": "20261203",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "fmriprep_25.2.8",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -5920,6 +5952,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24807591",
                 "license": [
                     "freesurfer license"
                 ],
@@ -5936,6 +5969,7 @@
                 "exec": "freeview",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24807591",
                 "license": [
                     "freesurfer license"
                 ],
@@ -7108,6 +7142,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "gouhfi_2.0.1",
+                "doi": "https://doi.org/10.5281/zenodo.24807585",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -7792,7 +7827,15 @@
                 "image": "julia_1.13.4",
                 "doi": "https://doi.org/10.5281/zenodo.24236691",
                 "license": [
-                    "MIT"
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             },
             "vscodeGUI-julia 1.13.4": {
@@ -7802,7 +7845,15 @@
                 "image": "julia_1.13.4",
                 "doi": "https://doi.org/10.5281/zenodo.24236691",
                 "license": [
-                    "MIT"
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             },
             "REPLGUI-julia 1.13.4": {
@@ -7812,7 +7863,15 @@
                 "image": "julia_1.13.4",
                 "doi": "https://doi.org/10.5281/zenodo.24236691",
                 "license": [
-                    "MIT"
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             },
             "julia 1.4.1": {
@@ -7956,7 +8015,15 @@
                 "image": "julia_arm64_1.13.4",
                 "doi": "https://doi.org/10.5281/zenodo.24236638",
                 "license": [
-                    "MIT"
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             },
             "vscodeGUI-julia_arm64 1.13.4": {
@@ -7966,7 +8033,15 @@
                 "image": "julia_arm64_1.13.4",
                 "doi": "https://doi.org/10.5281/zenodo.24236638",
                 "license": [
-                    "MIT"
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             },
             "REPLGUI-julia_arm64 1.13.4": {
@@ -7976,7 +8051,15 @@
                 "image": "julia_arm64_1.13.4",
                 "doi": "https://doi.org/10.5281/zenodo.24236638",
                 "license": [
-                    "MIT"
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },
@@ -9862,13 +9945,20 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261129",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24781337",
                 "license": [
-                    "BSD-3-Clause"
+                    "BSD-3-Clause",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },
@@ -9881,13 +9971,20 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261129",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24769546",
                 "license": [
-                    "BSD-3-Clause"
+                    "BSD-3-Clause",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },
@@ -9910,13 +10007,20 @@
                 ]
             },
             "mneextended 1.2.0": {
-                "version": "20261128",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24639278",
                 "license": [
-                    "BSD-3-Clause"
+                    "BSD-3-Clause",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },
@@ -9930,13 +10034,20 @@
     "mneextended_arm64": {
         "apps": {
             "mneextended_arm64 1.2.0": {
-                "version": "20261128",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24639459",
                 "license": [
-                    "BSD-3-Clause"
+                    "BSD-3-Clause",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },
@@ -10302,6 +10413,15 @@
                     "MIT"
                 ]
             },
+            "mritools 4.10.0": {
+                "version": "20261202",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mritools_4.10.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "mritools 4.9.0": {
                 "version": "20261013",
                 "exec": "",
@@ -10337,10 +10457,19 @@
             "phase processing"
         ],
         "description": "Unwrapping of 3D and 4D datasets. Coil combination of 5D datasets. And Susceptibility weighted imaging mritools contains ROMEO, CLEARSWI and MCPC3DS",
-        "citation": "romeo: Dymerska, B., Eckstein, K., Bachrata, B., Siow, B., Trattnig, S., Shmueli, K., Robinson, S.D., 2020. Phase Unwrapping with a Rapid Opensource Minimum Spanning TreE AlgOrithm (mritools). Magnetic Resonance in Medicine. https://doi.org/10.1002/mrm.28563\n\nMCPC-3D-S Coil Combination: Eckstein, K., Dymerska, B., Bachrata, B., Bogner, W., Poljanc, K., Trattnig, S., Robinson, S.D., 2018. Computationally Efficient Combination of Multi-channel Phase Data From Multi-echo Acquisitions (ASPIRE). Magnetic Resonance in Medicine 79, 2996\\u20133006. https://doi.org/10.1002/mrm.26963\n\nclearswi: Korbinian Eckstein, Beata Bachrata, Gilbert Hangel, Georg Widhalm, Christian Enzinger, Markus Barth, Siegfried Trattnig, Simon Daniel Robinson,\nImproved susceptibility weighted imaging at ultra-high field using bipolar multi-echo acquisition and optimized image processing: CLEAR-SWI,\nNeuroImage, Volume 237, 2021, https://doi.org/10.1016/j.neuroimage.2021.118175.https://doi.org/10.1016/j.neuroimage.2021.118175"
+        "citation": "romeo: Dymerska, B., Eckstein, K., Bachrata, B., Siow, B., Trattnig, S., Shmueli, K., Robinson, S.D., 2020. Phase Unwrapping with a Rapid Opensource Minimum Spanning TreE AlgOrithm (mritools). Magnetic Resonance in Medicine. https://doi.org/10.1002/mrm.28563\n\nMCPC-3D-S Coil Combination: Eckstein, K., Dymerska, B., Bachrata, B., Bogner, W., Poljanc, K., Trattnig, S., Robinson, S.D., 2018. Computationally Efficient Combination of Multi-channel Phase Data From Multi-echo Acquisitions (ASPIRE). Magnetic Resonance in Medicine 79, 2996–3006. https://doi.org/10.1002/mrm.26963\n\nclearswi: Korbinian Eckstein, Beata Bachrata, Gilbert Hangel, Georg Widhalm, Christian Enzinger, Markus Barth, Siegfried Trattnig, Simon Daniel Robinson,\nImproved susceptibility weighted imaging at ultra-high field using bipolar multi-echo acquisition and optimized image processing: CLEAR-SWI,\nNeuroImage, Volume 237, 2021, https://doi.org/10.1016/j.neuroimage.2021.118175"
     },
     "mritools_arm64": {
         "apps": {
+            "mritools_arm64 4.10.0": {
+                "version": "20261202",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mritools_arm64_4.10.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "mritools_arm64 4.9.0": {
                 "version": "20261013",
                 "exec": "",
@@ -10376,7 +10505,7 @@
             "phase processing"
         ],
         "description": "Unwrapping of 3D and 4D datasets. Coil combination of 5D datasets. And Susceptibility weighted imaging mritools contains ROMEO, CLEARSWI and MCPC3DS",
-        "citation": "romeo: Dymerska, B., Eckstein, K., Bachrata, B., Siow, B., Trattnig, S., Shmueli, K., Robinson, S.D., 2020. Phase Unwrapping with a Rapid Opensource Minimum Spanning TreE AlgOrithm (mritools). Magnetic Resonance in Medicine. https://doi.org/10.1002/mrm.28563\n\nMCPC-3D-S Coil Combination: Eckstein, K., Dymerska, B., Bachrata, B., Bogner, W., Poljanc, K., Trattnig, S., Robinson, S.D., 2018. Computationally Efficient Combination of Multi-channel Phase Data From Multi-echo Acquisitions (ASPIRE). Magnetic Resonance in Medicine 79, 2996\\u20133006. https://doi.org/10.1002/mrm.26963\n\nclearswi: Korbinian Eckstein, Beata Bachrata, Gilbert Hangel, Georg Widhalm, Christian Enzinger, Markus Barth, Siegfried Trattnig, Simon Daniel Robinson,\nImproved susceptibility weighted imaging at ultra-high field using bipolar multi-echo acquisition and optimized image processing: CLEAR-SWI,\nNeuroImage, Volume 237, 2021, https://doi.org/10.1016/j.neuroimage.2021.118175.https://doi.org/10.1016/j.neuroimage.2021.118175"
+        "citation": "romeo: Dymerska, B., Eckstein, K., Bachrata, B., Siow, B., Trattnig, S., Shmueli, K., Robinson, S.D., 2020. Phase Unwrapping with a Rapid Opensource Minimum Spanning TreE AlgOrithm (mritools). Magnetic Resonance in Medicine. https://doi.org/10.1002/mrm.28563\n\nMCPC-3D-S Coil Combination: Eckstein, K., Dymerska, B., Bachrata, B., Bogner, W., Poljanc, K., Trattnig, S., Robinson, S.D., 2018. Computationally Efficient Combination of Multi-channel Phase Data From Multi-echo Acquisitions (ASPIRE). Magnetic Resonance in Medicine 79, 2996–3006. https://doi.org/10.1002/mrm.26963\n\nclearswi: Korbinian Eckstein, Beata Bachrata, Gilbert Hangel, Georg Widhalm, Christian Enzinger, Markus Barth, Siegfried Trattnig, Simon Daniel Robinson,\nImproved susceptibility weighted imaging at ultra-high field using bipolar multi-echo acquisition and optimized image processing: CLEAR-SWI,\nNeuroImage, Volume 237, 2021, https://doi.org/10.1016/j.neuroimage.2021.118175"
     },
     "mrsimetabolicconnectome": {
         "apps": {
@@ -10585,11 +10714,10 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261201",
+                "version": "20261202",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
-                "doi": "https://doi.org/10.5281/zenodo.24735968",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11474,7 +11602,15 @@
                 "image": "nipype_1.11.0",
                 "doi": "https://doi.org/10.5281/zenodo.23828758",
                 "license": [
-                    "Apache-2.0"
+                    "Apache-2.0",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             },
             "code-nipype 1.8.3": {
@@ -12793,6 +12929,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_12.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24807587",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -14246,6 +14383,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
+                "doi": "https://doi.org/10.5281/zenodo.24807581",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -14262,6 +14400,7 @@
                 "exec": "Slicer",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
+                "doi": "https://doi.org/10.5281/zenodo.24807581",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -14415,7 +14554,15 @@
                 "image": "sovabids_0.4.7",
                 "doi": "https://doi.org/10.5281/zenodo.23850190",
                 "license": [
-                    "BSD-3-Clause"
+                    "BSD-3-Clause",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },
@@ -14436,7 +14583,15 @@
                 "image": "sovabids_arm64_0.4.7",
                 "doi": "https://doi.org/10.5281/zenodo.23850344",
                 "license": [
-                    "BSD-3-Clause"
+                    "BSD-3-Clause",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
                 ]
             }
         },

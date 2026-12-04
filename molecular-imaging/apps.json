@@ -1416,6 +1416,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24807591",
                 "license": [
                     "freesurfer license"
                 ],
@@ -1432,6 +1433,7 @@
                 "exec": "freeview",
                 "apptainer_args": [],
                 "image": "freesurfer_8.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24807591",
                 "license": [
                     "freesurfer license"
                 ],
@@ -3299,6 +3301,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
+                "doi": "https://doi.org/10.5281/zenodo.24807581",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -3315,6 +3318,7 @@
                 "exec": "Slicer",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
+                "doi": "https://doi.org/10.5281/zenodo.24807581",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],

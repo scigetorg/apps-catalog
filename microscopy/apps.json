@@ -392,6 +392,24 @@
                 "license": [
                     "BSD-3-Clause"
                 ]
+            },
+            "cellprofiler 4.2.9": {
+                "version": "20261203",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cellprofiler_4.2.9",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "CellProfiler-cellprofiler 4.2.9": {
+                "version": "20261203",
+                "exec": "cellprofiler",
+                "apptainer_args": [],
+                "image": "cellprofiler_4.2.9",
+                "license": [
+                    "BSD-3-Clause"
+                ]
             }
         },
         "categories": [
@@ -763,6 +781,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cryosparc_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.24807583",
                 "license": [
                     "CryoSPARC licence (not included; installed with each user's own licence ID)",
                     "MIT"
@@ -5213,6 +5232,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
+                "doi": "https://doi.org/10.5281/zenodo.24807581",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],
@@ -5229,6 +5249,7 @@
                 "exec": "Slicer",
                 "apptainer_args": [],
                 "image": "slicer_5.12.4",
+                "doi": "https://doi.org/10.5281/zenodo.24807581",
                 "license": [
                     "3D Slicer Software License Agreement"
                 ],

@@ -1,7 +1,7 @@
 {
-    "entries": 839,
+    "entries": 844,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "3d2817383725ac91d0e1a7e855d233fb6ad7ba0e"
+        "NeuroDesk/neurocontainers": "41a20c815fe4788e26619ce8d3128beaab7ccd11"
     },
     "app_sources": {
         "afni": {
@@ -361,11 +361,13 @@
             "clearswi 1.0.0": "NeuroDesk/neurocontainers",
             "clearswi 1.6.1": "NeuroDesk/neurocontainers",
             "clearswi 1.7.0": "NeuroDesk/neurocontainers",
-            "clearswi 1.7.1": "NeuroDesk/neurocontainers"
+            "clearswi 1.7.1": "NeuroDesk/neurocontainers",
+            "clearswi 1.8.0": "NeuroDesk/neurocontainers"
         },
         "clearswi_arm64": {
             "clearswi_arm64 1.7.0": "NeuroDesk/neurocontainers",
-            "clearswi_arm64 1.7.1": "NeuroDesk/neurocontainers"
+            "clearswi_arm64 1.7.1": "NeuroDesk/neurocontainers",
+            "clearswi_arm64 1.8.0": "NeuroDesk/neurocontainers"
         },
         "clinica": {
             "clinica 0.10.0": "NeuroDesk/neurocontainers",
@@ -650,7 +652,8 @@
             "fmriprep 25.2.3": "NeuroDesk/neurocontainers",
             "fmriprep 25.2.5": "NeuroDesk/neurocontainers",
             "fmriprep 25.2.6": "NeuroDesk/neurocontainers",
-            "fmriprep 25.2.7": "NeuroDesk/neurocontainers"
+            "fmriprep 25.2.7": "NeuroDesk/neurocontainers",
+            "fmriprep 25.2.8": "NeuroDesk/neurocontainers"
         },
         "freesurfer": {
             "freesurfer 5.3.0": "NeuroDesk/neurocontainers",
@@ -1154,11 +1157,13 @@
         },
         "mritools": {
             "mritools 3.3.0": "NeuroDesk/neurocontainers",
+            "mritools 4.10.0": "NeuroDesk/neurocontainers",
             "mritools 4.9.0": "NeuroDesk/neurocontainers",
             "mritools 4.9.1": "NeuroDesk/neurocontainers",
             "mritools 4.9.2": "NeuroDesk/neurocontainers"
         },
         "mritools_arm64": {
+            "mritools_arm64 4.10.0": "NeuroDesk/neurocontainers",
             "mritools_arm64 4.9.0": "NeuroDesk/neurocontainers",
             "mritools_arm64 4.9.1": "NeuroDesk/neurocontainers",
             "mritools_arm64 4.9.2": "NeuroDesk/neurocontainers"
