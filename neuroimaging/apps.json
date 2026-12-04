@@ -2573,7 +2573,15 @@
                 "image": "brainqcnet_1.0.1",
                 "doi": "https://doi.org/10.5281/zenodo.23852159",
                 "license": [
-                    "Apache-2.0"
+                    "Apache-2.0",
+                    "CC-BY-NC-SA-4.0"
+                ],
+                "license_details": [
+                    {
+                        "license": "CC-BY-NC-SA-4.0",
+                        "name": "BrainQCNet trained weights",
+                        "url": "https://github.com/garciaml/BrainQCNet_CPU/blob/a1c01c004cfb02384cad43067fd2c80891500bae/README.md#licenses"
+                    }
                 ]
             }
         },
@@ -2583,7 +2591,7 @@
             "machine learning",
             "bids apps"
         ],
-        "description": "BrainQCNet detects artifacts in brain T1-weighted MRI scans. An interpretable ProtoPNet with a ResNet152 backbone scores about 450 to 600 2D slices along all three axes and reports the probability that the scan fails quality control. This container runs the CPU BIDS app at upstream commit 1bfb80a9d9ec9ac196ba87c8d9c22650b806f310 with the published checkpoint `saved_models/resnet152/19112020/10push0.8167.pth`. Run the BIDS app from your working directory:",
+        "description": "BrainQCNet detects artifacts in brain T1-weighted MRI scans. An interpretable ProtoPNet with a ResNet152 backbone scores about 450 to 600 2D slices along all three axes and reports the probability that the scan fails quality control. This container runs the CPU BIDS app at upstream commit a1c01c004cfb02384cad43067fd2c80891500bae with the published checkpoint `saved_models/resnet152/19112020/10push0.8167.pth`. Run the BIDS app from your working directory:",
         "openrecon": true,
         "citation": "Garcia M, Dosenbach N, Kelly C. BrainQCNet: A Deep Learning\nattention-based model for the automated detection of artifacts in brain\nstructural MRI scans. Imaging Neuroscience 2024; 2: 1-16.\nhttps://doi.org/10.1162/imag_a_00300\n\nUpstream: https://github.com/garciaml/BrainQCNet"
     },

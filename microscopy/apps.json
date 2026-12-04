@@ -759,11 +759,10 @@
     "cryosparc": {
         "apps": {
             "cryosparc 1.0.0": {
-                "version": "20261124",
+                "version": "20261203",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cryosparc_1.0.0",
-                "doi": "https://doi.org/10.5281/zenodo.24492964",
                 "license": [
                     "CryoSPARC licence (not included; installed with each user's own licence ID)",
                     "MIT"
