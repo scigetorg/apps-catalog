@@ -2571,6 +2571,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brainqcnet_1.0.1",
+                "doi": "https://doi.org/10.5281/zenodo.24851035",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-NC-SA-4.0"
@@ -3282,6 +3283,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "clearswi_1.8.0",
+                "doi": "https://doi.org/10.5281/zenodo.24851045",
                 "license": [
                     "MIT"
                 ]
@@ -3321,6 +3323,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "clearswi_arm64_1.8.0",
+                "doi": "https://doi.org/10.5281/zenodo.24851037",
                 "license": [
                     "MIT"
                 ]
@@ -3469,6 +3472,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_240320",
+                "doi": "https://doi.org/10.5281/zenodo.24851041",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3493,6 +3497,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
+                "doi": "https://doi.org/10.5281/zenodo.24851039",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -5693,6 +5698,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "fmriprep_25.2.8",
+                "doi": "https://doi.org/10.5281/zenodo.24851066",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -9949,6 +9955,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24851061",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -9975,6 +9982,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24851049",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10011,6 +10019,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24851059",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10038,6 +10047,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.24851081",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10418,6 +10428,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mritools_4.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24851073",
                 "license": [
                     "MIT"
                 ]
@@ -10466,6 +10477,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mritools_arm64_4.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.24851100",
                 "license": [
                     "MIT"
                 ]
@@ -10718,6 +10730,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
+                "doi": "https://doi.org/10.5281/zenodo.24851088",
                 "license": [
                     "MPL-2.0"
                 ]

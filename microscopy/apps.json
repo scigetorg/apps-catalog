@@ -398,6 +398,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cellprofiler_4.2.9",
+                "doi": "https://doi.org/10.5281/zenodo.24851033",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -407,6 +408,7 @@
                 "exec": "cellprofiler",
                 "apptainer_args": [],
                 "image": "cellprofiler_4.2.9",
+                "doi": "https://doi.org/10.5281/zenodo.24851033",
                 "license": [
                     "BSD-3-Clause"
                 ]
