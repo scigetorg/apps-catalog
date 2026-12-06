@@ -9503,6 +9503,33 @@
                         "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
                     }
                 ]
+            },
+            "metabody 1.0.6": {
+                "version": "20261206",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "metabody_1.0.6",
+                "license": [
+                    "AFNI license and exceptions",
+                    "BSD-3-Clause",
+                    "MIT"
+                ],
+                "license_details": [
+                    {
+                        "license": "MIT",
+                        "name": "NeuroDesk Metabody integration",
+                        "url": "https://github.com/NeuroDesk/neurocontainers/blob/main/LICENSE"
+                    },
+                    {
+                        "name": "AFNI license and exceptions",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "BodyLocaliser",
+                        "url": "https://github.com/thomshaw92/BodyLocaliser/blob/main/LICENSE"
+                    }
+                ]
             }
         },
         "categories": [
