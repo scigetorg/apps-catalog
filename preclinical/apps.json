@@ -536,11 +536,10 @@
                 ]
             },
             "bidstools 1.3.0": {
-                "version": "20261111",
+                "version": "20261204",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_1.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.24150129",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -570,7 +569,9 @@
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "molecular imaging",
+            "preclinical imaging"
         ],
         "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
         "citation": "Halchenko YO, Goncalves M, Ghosh S, et al. HeuDiConv: flexible DICOM conversion into structured directory layouts (Zenodo). 2026. doi:10.5281/zenodo.1012598\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
@@ -611,11 +612,10 @@
                 ]
             },
             "bidstools_arm64 1.3.0": {
-                "version": "20261111",
+                "version": "20261204",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_arm64_1.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.24150131",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -645,7 +645,9 @@
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "molecular imaging",
+            "preclinical imaging"
         ],
         "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
         "citation": "Halchenko YO, Goncalves M, Ghosh S, et al. HeuDiConv: flexible DICOM conversion into structured directory layouts (Zenodo). 2026. doi:10.5281/zenodo.1012598\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"

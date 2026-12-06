@@ -464,6 +464,38 @@
                         "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
                     }
                 ]
+            },
+            "afni 26.3.16": {
+                "version": "20261204",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "afni_26.3.16",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
+            },
+            "sumaGUI-afni 26.3.16": {
+                "version": "20261204",
+                "exec": "suma",
+                "apptainer_args": [],
+                "image": "afni_26.3.16",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
             }
         },
         "categories": [
@@ -1987,11 +2019,10 @@
                 ]
             },
             "bidstools 1.3.0": {
-                "version": "20261111",
+                "version": "20261204",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_1.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.24150129",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -2021,7 +2052,9 @@
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "molecular imaging",
+            "preclinical imaging"
         ],
         "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
         "citation": "Halchenko YO, Goncalves M, Ghosh S, et al. HeuDiConv: flexible DICOM conversion into structured directory layouts (Zenodo). 2026. doi:10.5281/zenodo.1012598\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
@@ -2062,11 +2095,10 @@
                 ]
             },
             "bidstools_arm64 1.3.0": {
-                "version": "20261111",
+                "version": "20261204",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_arm64_1.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.24150131",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -2096,7 +2128,9 @@
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "molecular imaging",
+            "preclinical imaging"
         ],
         "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
         "citation": "Halchenko YO, Goncalves M, Ghosh S, et al. HeuDiConv: flexible DICOM conversion into structured directory layouts (Zenodo). 2026. doi:10.5281/zenodo.1012598\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
@@ -3287,6 +3321,15 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "clearswi 1.8.1": {
+                "version": "20261205",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clearswi_1.8.1",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -3324,6 +3367,15 @@
                 "apptainer_args": [],
                 "image": "clearswi_arm64_1.8.0",
                 "doi": "https://doi.org/10.5281/zenodo.24851037",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "clearswi_arm64 1.8.1": {
+                "version": "20261205",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clearswi_arm64_1.8.1",
                 "license": [
                     "MIT"
                 ]
@@ -4694,6 +4746,15 @@
                     "MIT"
                 ]
             },
+            "dicompare 0.15.8": {
+                "version": "20261205",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dicompare_0.15.8",
+                "license": [
+                    "MIT"
+                ]
+            },
             "dicompare 0.5.4": {
                 "version": "20260506",
                 "exec": "",
@@ -4760,6 +4821,15 @@
                 "apptainer_args": [],
                 "image": "dicompare_arm64_0.15.7",
                 "doi": "https://doi.org/10.5281/zenodo.24639406",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "dicompare_arm64 0.15.8": {
+                "version": "20261205",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dicompare_arm64_0.15.8",
                 "license": [
                     "MIT"
                 ]
@@ -7305,6 +7375,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "heudiconv 1.7.0": {
+                "version": "20261204",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "heudiconv_1.7.0",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -7331,6 +7410,15 @@
                 "apptainer_args": [],
                 "image": "heudiconv_arm64_1.6.0",
                 "doi": "https://doi.org/10.5281/zenodo.24211412",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "heudiconv_arm64 1.7.0": {
+                "version": "20261204",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "heudiconv_arm64_1.7.0",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -9978,11 +10066,10 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261202",
+                "version": "20261205",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24851061",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10005,11 +10092,10 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261202",
+                "version": "20261205",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24851049",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10460,6 +10546,15 @@
                     "MIT"
                 ]
             },
+            "mritools 4.11.0": {
+                "version": "20261205",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mritools_4.11.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "mritools 4.9.0": {
                 "version": "20261013",
                 "exec": "",
@@ -10505,6 +10600,15 @@
                 "apptainer_args": [],
                 "image": "mritools_arm64_4.10.0",
                 "doi": "https://doi.org/10.5281/zenodo.24851100",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "mritools_arm64 4.11.0": {
+                "version": "20261205",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mritools_arm64_4.11.0",
                 "license": [
                     "MIT"
                 ]
@@ -10753,11 +10857,10 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261202",
+                "version": "20261205",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
-                "doi": "https://doi.org/10.5281/zenodo.24851088",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -12424,11 +12527,10 @@
                 ]
             },
             "prostatefiducialseg 8.0.4": {
-                "version": "20261127",
+                "version": "20261206",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "prostatefiducialseg_8.0.4",
-                "doi": "https://doi.org/10.5281/zenodo.24639336",
                 "license": [
                     "seedseg"
                 ],
@@ -12836,6 +12938,15 @@
                     "MIT"
                 ]
             },
+            "qsmbly 0.30.0": {
+                "version": "20261206",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmbly_0.30.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "qsmbly 0.4.0": {
                 "version": "20260211",
                 "exec": "",
@@ -12871,6 +12982,15 @@
                 "apptainer_args": [],
                 "image": "qsmbly_arm64_0.29.0",
                 "doi": "https://doi.org/10.5281/zenodo.23629759",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "qsmbly_arm64 0.30.0": {
+                "version": "20261206",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmbly_arm64_0.30.0",
                 "license": [
                     "MIT"
                 ]

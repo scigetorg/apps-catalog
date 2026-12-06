@@ -1,7 +1,7 @@
 {
-    "entries": 176,
+    "entries": 181,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "abd7b41bbe6a01c49628af4a01b488c5dfa47400"
+        "NeuroDesk/neurocontainers": "2ae0cad0851adaa6f4da43c95f1760d16a40833c"
     },
     "app_sources": {
         "ants": {
@@ -111,10 +111,12 @@
             "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers"
         },
         "dicom-validator": {
-            "dicom-validator 0.9.0": "NeuroDesk/neurocontainers"
+            "dicom-validator 0.9.0": "NeuroDesk/neurocontainers",
+            "dicom-validator 0.9.1": "NeuroDesk/neurocontainers"
         },
         "dicom-validator_arm64": {
-            "dicom-validator_arm64 0.9.0": "NeuroDesk/neurocontainers"
+            "dicom-validator_arm64 0.9.0": "NeuroDesk/neurocontainers",
+            "dicom-validator_arm64 0.9.1": "NeuroDesk/neurocontainers"
         },
         "dicomtools": {
             "dicomtools 1.0.0": "NeuroDesk/neurocontainers",
@@ -233,10 +235,12 @@
             "LabelMe-labelme_arm64 7.11.1": "NeuroDesk/neurocontainers"
         },
         "lazyslide": {
-            "lazyslide 0.13.0": "NeuroDesk/neurocontainers"
+            "lazyslide 0.13.0": "NeuroDesk/neurocontainers",
+            "lazyslide 0.14.0": "NeuroDesk/neurocontainers"
         },
         "lazyslide_arm64": {
-            "lazyslide_arm64 0.13.0": "NeuroDesk/neurocontainers"
+            "lazyslide_arm64 0.13.0": "NeuroDesk/neurocontainers",
+            "lazyslide_arm64 0.14.0": "NeuroDesk/neurocontainers"
         },
         "libreoffice": {
             "libreoffice 26.2.4": "NeuroDesk/neurocontainers",
@@ -357,7 +361,9 @@
         },
         "omero": {
             "omero 5.8.6": "NeuroDesk/neurocontainers",
-            "OMERO.insight-omero 5.8.6": "NeuroDesk/neurocontainers"
+            "OMERO.insight-omero 5.8.6": "NeuroDesk/neurocontainers",
+            "omero 5.9.0": "NeuroDesk/neurocontainers",
+            "OMERO.insight-omero 5.9.0": "NeuroDesk/neurocontainers"
         },
         "open3d": {
             "open3d 0.20.0": "NeuroDesk/neurocontainers"
