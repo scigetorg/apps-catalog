@@ -1081,6 +1081,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dicom-validator_0.9.1",
+                "doi": "https://doi.org/10.5281/zenodo.24911515",
                 "license": [
                     "BSD-3-Clause",
                     "MIT"
@@ -1156,6 +1157,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dicom-validator_arm64_0.9.1",
+                "doi": "https://doi.org/10.5281/zenodo.24911518",
                 "license": [
                     "BSD-3-Clause",
                     "MIT"
@@ -1659,6 +1661,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "histoqc_2.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.24912734",
                 "license": [
                     "BSD-3-Clause-Clear",
                     "MIT"
@@ -1696,6 +1699,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "histoqc_arm64_2.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911611",
                 "license": [
                     "BSD-3-Clause-Clear",
                     "MIT"
@@ -2492,6 +2496,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "lazyslide_0.14.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911520",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -2582,6 +2587,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "lazyslide_arm64_0.14.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911526",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -3871,6 +3877,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "omero_5.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911522",
                 "license": [
                     "GPL-2.0-or-later"
                 ]
@@ -3880,6 +3887,7 @@
                 "exec": "omero-insight",
                 "apptainer_args": [],
                 "image": "omero_5.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911522",
                 "license": [
                     "GPL-2.0-or-later"
                 ]

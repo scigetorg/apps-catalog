@@ -436,6 +436,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_1.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911589",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -512,6 +513,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_arm64_1.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911595",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",

@@ -470,6 +470,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "afni_26.3.16",
+                "doi": "https://doi.org/10.5281/zenodo.24911950",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -486,6 +487,7 @@
                 "exec": "suma",
                 "apptainer_args": [],
                 "image": "afni_26.3.16",
+                "doi": "https://doi.org/10.5281/zenodo.24911950",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -2023,6 +2025,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_1.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911589",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -2099,6 +2102,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "bidstools_arm64_1.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911595",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -3327,6 +3331,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "clearswi_1.8.1",
+                "doi": "https://doi.org/10.5281/zenodo.24911582",
                 "license": [
                     "MIT"
                 ]
@@ -3376,6 +3381,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "clearswi_arm64_1.8.1",
+                "doi": "https://doi.org/10.5281/zenodo.24911562",
                 "license": [
                     "MIT"
                 ]
@@ -4751,6 +4757,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dicompare_0.15.8",
+                "doi": "https://doi.org/10.5281/zenodo.24911538",
                 "license": [
                     "MIT"
                 ]
@@ -4830,6 +4837,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dicompare_arm64_0.15.8",
+                "doi": "https://doi.org/10.5281/zenodo.24911870",
                 "license": [
                     "MIT"
                 ]
@@ -7381,6 +7389,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "heudiconv_1.7.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911578",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -7419,6 +7428,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "heudiconv_arm64_1.7.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911937",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -9597,6 +9607,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "metabody_1.0.6",
+                "doi": "https://doi.org/10.5281/zenodo.24911513",
                 "license": [
                     "AFNI license and exceptions",
                     "BSD-3-Clause",
@@ -10070,6 +10081,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24911536",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10096,6 +10108,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24911574",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10551,6 +10564,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mritools_4.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911603",
                 "license": [
                     "MIT"
                 ]
@@ -10609,6 +10623,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mritools_arm64_4.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911570",
                 "license": [
                     "MIT"
                 ]
@@ -10861,6 +10876,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
+                "doi": "https://doi.org/10.5281/zenodo.24911555",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -12531,6 +12547,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "prostatefiducialseg_8.0.4",
+                "doi": "https://doi.org/10.5281/zenodo.24911528",
                 "license": [
                     "seedseg"
                 ],
@@ -12943,6 +12960,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmbly_0.30.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911524",
                 "license": [
                     "MIT"
                 ]
@@ -12991,6 +13009,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmbly_arm64_0.30.0",
+                "doi": "https://doi.org/10.5281/zenodo.24911565",
                 "license": [
                     "MIT"
                 ]
