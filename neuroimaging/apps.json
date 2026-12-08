@@ -9318,6 +9318,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "md-dmri_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.24960138",
                 "license": [
                     "Random Walk Imaging Code Non-Commercial License"
                 ],
@@ -9343,6 +9344,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "md-dmri_arm64_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.24960140",
                 "license": [
                     "Random Walk Imaging Code Non-Commercial License"
                 ],
