@@ -9311,6 +9311,56 @@
         ],
         "description": "Standalone MATLAB Runtime environment for running applications compiled with MATLAB Compiler or MATLAB Compiler SDK."
     },
+    "md-dmri": {
+        "apps": {
+            "md-dmri 1.0.0": {
+                "version": "20261207",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "md-dmri_1.0.0",
+                "license": [
+                    "Random Walk Imaging Code Non-Commercial License"
+                ],
+                "license_details": [
+                    {
+                        "name": "Random Walk Imaging Code Non-Commercial License",
+                        "url": "https://github.com/markus-nilsson/md-dmri/blob/78ef0e60cc9765133ae017f39e7d15f29c7e954d/LICENSE.md"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "diffusion imaging",
+            "quantitative imaging"
+        ],
+        "description": "Multidimensional diffusion MRI (MD-dMRI) is a source-available framework (free for non-commercial research, educational, and clinical medical care use) developed by Markus Nilsson, Daniel Topgaard, Filip Szczepankiewicz, and collaborators for analyzing free-waveform / tensor-valued diffusion MRI data (diffusion tensor distributions, Q-space trajectory imaging, DIVIDE/CODIVIDE, diffusional exchange / FEXI, and flow-compensated IVIM). This container runs the MATLAB codebase on open-source GNU Octave (with Octave Forge packages `optim`, `statistics`, `image`, `signal`, `io`, `struct`, plus `elastix` for motion/eddy-current correction on `x86_64`) with no MATLAB",
+        "citation": "Markus Nilsson, Filip Szczepankiewicz, Björn Lampinen, André Ahlgren,\nJoão P. de Almeida Martins, Samo Lasič, Carl-Fredrik Westin, and Daniel Topgaard.\nAn open-source framework for analysis of multidimensional diffusion MRI data\nimplemented in MATLAB. Proc. Intl. Soc. Mag. Reson. Med. (26), Paris, France, 2018.\n\nD. Topgaard. Multidimensional diffusion MRI. J. Magn. Reson. 275, 98-113 (2017)."
+    },
+    "md-dmri_arm64": {
+        "apps": {
+            "md-dmri_arm64 1.0.0": {
+                "version": "20261207",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "md-dmri_arm64_1.0.0",
+                "license": [
+                    "Random Walk Imaging Code Non-Commercial License"
+                ],
+                "license_details": [
+                    {
+                        "name": "Random Walk Imaging Code Non-Commercial License",
+                        "url": "https://github.com/markus-nilsson/md-dmri/blob/78ef0e60cc9765133ae017f39e7d15f29c7e954d/LICENSE.md"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "diffusion imaging",
+            "quantitative imaging"
+        ],
+        "description": "Multidimensional diffusion MRI (MD-dMRI) is a source-available framework (free for non-commercial research, educational, and clinical medical care use) developed by Markus Nilsson, Daniel Topgaard, Filip Szczepankiewicz, and collaborators for analyzing free-waveform / tensor-valued diffusion MRI data (diffusion tensor distributions, Q-space trajectory imaging, DIVIDE/CODIVIDE, diffusional exchange / FEXI, and flow-compensated IVIM). This container runs the MATLAB codebase on open-source GNU Octave (with Octave Forge packages `optim`, `statistics`, `image`, `signal`, `io`, `struct`, plus `elastix` for motion/eddy-current correction on `x86_64`) with no MATLAB",
+        "citation": "Markus Nilsson, Filip Szczepankiewicz, Björn Lampinen, André Ahlgren,\nJoão P. de Almeida Martins, Samo Lasič, Carl-Fredrik Westin, and Daniel Topgaard.\nAn open-source framework for analysis of multidimensional diffusion MRI data\nimplemented in MATLAB. Proc. Intl. Soc. Mag. Reson. Med. (26), Paris, France, 2018.\n\nD. Topgaard. Multidimensional diffusion MRI. J. Magn. Reson. 275, 98-113 (2017)."
+    },
     "mede": {
         "apps": {
             "mede 0.0.12": {

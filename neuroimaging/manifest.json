@@ -1,7 +1,7 @@
 {
-    "entries": 856,
+    "entries": 858,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "2ae0cad0851adaa6f4da43c95f1760d16a40833c"
+        "NeuroDesk/neurocontainers": "8b9180dcc1b33b7f726a6407ce6f954818a38297"
     },
     "app_sources": {
         "afni": {
@@ -1021,6 +1021,12 @@
             "matlabruntime 2024b": "NeuroDesk/neurocontainers",
             "matlabruntime 2025b": "NeuroDesk/neurocontainers",
             "matlabruntime 2026a": "NeuroDesk/neurocontainers"
+        },
+        "md-dmri": {
+            "md-dmri 1.0.0": "NeuroDesk/neurocontainers"
+        },
+        "md-dmri_arm64": {
+            "md-dmri_arm64 1.0.0": "NeuroDesk/neurocontainers"
         },
         "mede": {
             "mede 0.0.12": "NeuroDesk/neurocontainers"
