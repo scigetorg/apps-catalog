@@ -3564,11 +3564,10 @@
                 ]
             },
             "code 240320": {
-                "version": "20261203",
+                "version": "20261209",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_240320",
-                "doi": "https://doi.org/10.5281/zenodo.24851041",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3589,11 +3588,10 @@
     "code_arm64": {
         "apps": {
             "code_arm64 240320": {
-                "version": "20261203",
+                "version": "20261209",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
-                "doi": "https://doi.org/10.5281/zenodo.24851039",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
