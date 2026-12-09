@@ -2317,6 +2317,24 @@
                 "license": [
                     "GPL-3.0-or-later"
                 ]
+            },
+            "blender 5.3.1": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "blender_5.3.1",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            },
+            "blenderGUI-blender 5.3.1": {
+                "version": "20261209",
+                "exec": "blender",
+                "apptainer_args": [],
+                "image": "blender_5.3.1",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
             }
         },
         "categories": [
@@ -2915,10 +2933,20 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "brkraw 0.6.1": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_0.6.1",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "preclinical imaging"
         ],
         "description": "[![DOI](https://zenodo.org/badge/245546149.svg)](https://zenodo.org/badge/latestdoi/245546149) [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/BrkRaw/tutorials/master)",
         "citation": "Lee SH, Devenyi GA, Ban W, Shih YYI. BrkRaw: A modular toolkit for Bruker MRI raw-data handling (Zenodo). 2026. doi:10.5281/zenodo.3818614"
@@ -2934,10 +2962,20 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "brkraw_arm64 0.6.1": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_arm64_0.6.1",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "preclinical imaging"
         ],
         "description": "[![DOI](https://zenodo.org/badge/245546149.svg)](https://zenodo.org/badge/latestdoi/245546149) [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/BrkRaw/tutorials/master)",
         "citation": "Lee SH, Devenyi GA, Ban W, Shih YYI. BrkRaw: A modular toolkit for Bruker MRI raw-data handling (Zenodo). 2026. doi:10.5281/zenodo.3818614"
@@ -10129,11 +10167,10 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261205",
+                "version": "20261208",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24911536",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10156,11 +10193,10 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261205",
+                "version": "20261208",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24911574",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10193,11 +10229,10 @@
                 ]
             },
             "mneextended 1.2.0": {
-                "version": "20261202",
+                "version": "20261208",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24851059",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10221,11 +10256,10 @@
     "mneextended_arm64": {
         "apps": {
             "mneextended_arm64 1.2.0": {
-                "version": "20261202",
+                "version": "20261208",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24851081",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10924,11 +10958,10 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261205",
+                "version": "20261207",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
-                "doi": "https://doi.org/10.5281/zenodo.24911555",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11952,11 +11985,10 @@
     "openadscpu": {
         "apps": {
             "openadscpu 1.0.0": {
-                "version": "20261014",
+                "version": "20261209",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openadscpu_1.0.0",
-                "doi": "https://doi.org/10.5281/zenodo.23630481",
                 "license": [
                     "JHU Non-Profit Research Software License Agreement"
                 ],
@@ -11978,11 +12010,10 @@
     "openadscpu_arm64": {
         "apps": {
             "openadscpu_arm64 1.0.0": {
-                "version": "20261014",
+                "version": "20261209",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openadscpu_arm64_1.0.0",
-                "doi": "https://doi.org/10.5281/zenodo.23629819",
                 "license": [
                     "JHU Non-Profit Research Software License Agreement"
                 ],
@@ -13017,6 +13048,15 @@
                     "MIT"
                 ]
             },
+            "qsmbly 0.32.0": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmbly_0.32.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "qsmbly 0.4.0": {
                 "version": "20260211",
                 "exec": "",
@@ -13062,6 +13102,15 @@
                 "apptainer_args": [],
                 "image": "qsmbly_arm64_0.30.0",
                 "doi": "https://doi.org/10.5281/zenodo.24911565",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "qsmbly_arm64 0.32.0": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmbly_arm64_0.32.0",
                 "license": [
                     "MIT"
                 ]
@@ -13181,6 +13230,25 @@
                 "apptainer_args": [],
                 "image": "qsmxt_12.3.1",
                 "doi": "https://doi.org/10.5281/zenodo.24767647",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "GPL-3.0-only",
+                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
+                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
+                    }
+                ]
+            },
+            "qsmxt 13.1.0": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmxt_13.1.0",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -13444,7 +13512,7 @@
             "structural imaging",
             "workflows"
         ],
-        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 12.3.1. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
+        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 13.1.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
         "openrecon": true,
         "citation": "Stewart AW, Robinson SD, O’Brien K, Jin J, Widhalm G, Hangel G, Walls A, Goodwin J, Eckstein K, Tourell M, Morgan C, Narayanan A, Barth M, Bollmann S. “QSMxT: Robust masking and artifact reduction for quantitative susceptibility mapping”. Magnetic resonance in medicine 87.3 (2022): 1289-1300. https://doi.org/10.1002/mrm.29048"
     },
@@ -13489,6 +13557,25 @@
                         "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
                     }
                 ]
+            },
+            "qsmxt_arm64 13.1.0": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmxt_arm64_13.1.0",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "GPL-3.0-only",
+                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
+                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
+                    }
+                ]
             }
         },
         "categories": [
@@ -13498,7 +13585,7 @@
             "structural imaging",
             "workflows"
         ],
-        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 12.3.1. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
+        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 13.1.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
         "openrecon": true,
         "citation": "Stewart AW, Robinson SD, O’Brien K, Jin J, Widhalm G, Hangel G, Walls A, Goodwin J, Eckstein K, Tourell M, Morgan C, Narayanan A, Barth M, Bollmann S. “QSMxT: Robust masking and artifact reduction for quantitative susceptibility mapping”. Magnetic resonance in medicine 87.3 (2022): 1289-1300. https://doi.org/10.1002/mrm.29048"
     },
@@ -13843,6 +13930,15 @@
                     "MIT"
                 ]
             },
+            "romeo 4.11.0": {
+                "version": "20261207",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "romeo_4.11.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "romeo 4.9.0": {
                 "version": "20261013",
                 "exec": "",
@@ -13882,6 +13978,15 @@
     },
     "romeo_arm64": {
         "apps": {
+            "romeo_arm64 4.11.0": {
+                "version": "20261207",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "romeo_arm64_4.11.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "romeo_arm64 4.9.0": {
                 "version": "20261013",
                 "exec": "",
@@ -15281,11 +15386,10 @@
     "svrtk": {
         "apps": {
             "svrtk 20260626": {
-                "version": "20261101",
+                "version": "20261208",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "svrtk_20260626",
-                "doi": "https://doi.org/10.5281/zenodo.23904250",
                 "license": [
                     "Apache-2.0",
                     "GPL-3.0-only"
@@ -16400,15 +16504,15 @@
                 ]
             },
             "whitematterlesions 0.5.20261119": {
-                "version": "20261120",
+                "version": "20261209",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whitematterlesions_0.5.20261119",
-                "doi": "https://doi.org/10.5281/zenodo.24410153",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
-                    "FreeSurfer Software License Agreement"
+                    "FreeSurfer Software License Agreement",
+                    "MIT"
                 ],
                 "license_details": [
                     {
@@ -16423,7 +16527,7 @@
             "image segmentation",
             "machine learning"
         ],
-        "description": "FLAMeS white matter lesion segmentation from one FLAIR image, as the Neurodesk White matter lesions web app runs it. SynthStrip finds the brain, then FLAMeS (nnU-Net, converted to ONNX) segments the lesions on the CPU. It needs no GPU and no network connection. Segment a FLAIR:",
+        "description": "FLAMeS white matter lesion segmentation from one FLAIR image, as the Neurodesk White matter lesions web app runs it. SynthStrip finds the brain, then FLAMeS (nnU-Net, converted to ONNX) segments the lesions on CPU (`flames`) or optionally on an NVIDIA GPU via CUDA 11.8 (`flames-gpu`). It needs no network connection. Segment a FLAIR:",
         "openrecon": true,
         "citation": "Dereskewicz E, La Rosa F, dos Santos Silva J, et al. FLAMeS: a robust deep\nlearning model for automated multiple sclerosis lesion segmentation. medRxiv.\n2025. doi:10.1101/2025.05.19.25327707\nHoopes A, Mora JS, Dalca AV, Fischl B, Hoffmann M. SynthStrip: skull-stripping\nfor any brain image. NeuroImage 260 (2022): 119474."
     },

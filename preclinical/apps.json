@@ -685,10 +685,20 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "brkraw 0.6.1": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_0.6.1",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "preclinical imaging"
         ],
         "description": "[![DOI](https://zenodo.org/badge/245546149.svg)](https://zenodo.org/badge/latestdoi/245546149) [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/BrkRaw/tutorials/master)",
         "citation": "Lee SH, Devenyi GA, Ban W, Shih YYI. BrkRaw: A modular toolkit for Bruker MRI raw-data handling (Zenodo). 2026. doi:10.5281/zenodo.3818614"
@@ -704,10 +714,20 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "brkraw_arm64 0.6.1": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_arm64_0.6.1",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
-            "data organisation"
+            "data organisation",
+            "preclinical imaging"
         ],
         "description": "[![DOI](https://zenodo.org/badge/245546149.svg)](https://zenodo.org/badge/latestdoi/245546149) [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/BrkRaw/tutorials/master)",
         "citation": "Lee SH, Devenyi GA, Ban W, Shih YYI. BrkRaw: A modular toolkit for Bruker MRI raw-data handling (Zenodo). 2026. doi:10.5281/zenodo.3818614"

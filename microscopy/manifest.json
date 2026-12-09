@@ -1,7 +1,7 @@
 {
-    "entries": 241,
+    "entries": 242,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "8b9180dcc1b33b7f726a6407ce6f954818a38297"
+        "NeuroDesk/neurocontainers": "004455e796d86bcb9cec8c0cdb0c094f443f77f8"
     },
     "app_sources": {
         "ants": {
@@ -32,7 +32,9 @@
             "blender 5.2.3": "NeuroDesk/neurocontainers",
             "blenderGUI-blender 5.2.3": "NeuroDesk/neurocontainers",
             "blender 5.3.0": "NeuroDesk/neurocontainers",
-            "blenderGUI-blender 5.3.0": "NeuroDesk/neurocontainers"
+            "blenderGUI-blender 5.3.0": "NeuroDesk/neurocontainers",
+            "blender 5.3.1": "NeuroDesk/neurocontainers",
+            "blenderGUI-blender 5.3.1": "NeuroDesk/neurocontainers"
         },
         "cellpose": {
             "cellpose 4.2.1.1": "NeuroDesk/neurocontainers",
