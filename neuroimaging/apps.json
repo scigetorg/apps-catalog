@@ -12149,6 +12149,25 @@
         ],
         "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
     },
+    "opensim": {
+        "apps": {
+            "opensim 4.6.0": {
+                "version": "20261209",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "opensim_4.6.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "body",
+            "workflows"
+        ],
+        "citation": "Seth A, Hicks JL, Uchida TK, Habib A, Dembia CL, Dunne JJ, et al. (2018).\nOpenSim: Simulating musculoskeletal dynamics and neuromuscular control to\nstudy human and animal movement. PLOS Computational Biology, 14(7), e1006223.\nhttps://doi.org/10.1371/journal.pcbi.1006223\n\nDelp SL, Anderson FC, Arnold AS, Loan P, Habib A, John CT, Guendelman E,\nThelen DG (2007). OpenSim: Open-Source Software to Create and Analyze\nDynamic Simulations of Movement. IEEE Transactions on Biomedical Engineering,\n54(11), 1940-1950. https://doi.org/10.1109/TBME.2007.901024",
+        "description": "OpenSim is an open-source software framework for building musculoskeletal models and creating dynamic simulations of human and animal movement. This container packages the OpenSim Core command-line tools (opensim-cmd and opensense), Python bindings with OpenSim Moco optimal control (CasADi and Ipopt) and Simbody, C++ SDK headers and libraries, and example scripts."
+    },
     "oshyx": {
         "apps": {
             "oshyx 0.4": {
