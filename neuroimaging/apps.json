@@ -2323,6 +2323,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "blender_5.3.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028898",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -2332,6 +2333,7 @@
                 "exec": "blender",
                 "apptainer_args": [],
                 "image": "blender_5.3.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028898",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -2939,6 +2941,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brkraw_0.6.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028908",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -2968,6 +2971,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brkraw_arm64_0.6.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028904",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -3568,6 +3572,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_240320",
+                "doi": "https://doi.org/10.5281/zenodo.25028901",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3592,6 +3597,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
+                "doi": "https://doi.org/10.5281/zenodo.25028906",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -4388,6 +4394,25 @@
         ],
         "description": "DeepComBat harmonizes multi-batch neuroimaging features. It trains a conditional variational autoencoder and applies ComBat in its latent space and to its residuals, removing multivariate scanner and site effects while preserving the effects of biological covariates.",
         "citation": "Hu, F., Lucas, A., Chen, A.A., Coleman, K., Horng, H., Ng, R.W., Tustison, N.J., Davis, K.A., Shou, H., Li, M., Shinohara, R.T., The Alzheimer's Disease Neuroimaging Initiative. (2023). DeepComBat: A Statistically Motivated, Hyperparameter-Robust, Deep Learning Approach to Harmonization of Neuroimaging Data. bioRxiv. https://doi.org/10.1101/2023.04.24.537396"
+    },
+    "deepcor": {
+        "apps": {
+            "deepcor 0.1.0": {
+                "version": "20261210",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "deepcor_0.1.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "functional imaging",
+            "machine learning"
+        ],
+        "citation": "Zhu Y, Aglinskas A, Anzellotti S. DeepCor: denoising fMRI data with\ncontrastive autoencoders. Nature Methods. 2026;23(2):334-337.\nhttps://doi.org/10.1038/s41592-025-02967-x",
+        "description": "DeepCor denoises task-based and resting-state 4D fMRI data using Contrastive Variational Autoencoders (CVAEs). It trains an ensemble of subject-specific CVAEs to disentangle neural BOLD signals in gray matter (ROI) from shared physiological, motion, and scanner noise in non-gray-matter voxels (RONI), without requiring external pretrained weights. The container provides a `deepcor` CLI wrapper around `DeepCorDenoiser` as well as `deepcor-python` for running custom Python scripts against the high-level and low-level `deepcor` APIs. CUDA 13.2 PyTorch is included for NVIDIA GPU acceleration (requiring a compute capability sm_75+ / Turing or newer GPU and an NVIDIA driver from the 580 series or newer when run with `--nv`; CPU-only hosts automatically use CPU, and older GPUs such as P100/V100 should pass `--device cpu`). For faster non-interactive batch runs, pass `--dashboard none`."
     },
     "deepdisco": {
         "apps": {
@@ -10169,6 +10194,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25028915",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10195,6 +10221,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25029147",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10231,6 +10258,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.25028945",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10258,6 +10286,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.25029076",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10960,6 +10989,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
+                "doi": "https://doi.org/10.5281/zenodo.25029005",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11987,6 +12017,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openadscpu_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25028902",
                 "license": [
                     "JHU Non-Profit Research Software License Agreement"
                 ],
@@ -12012,6 +12043,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openadscpu_arm64_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25028918",
                 "license": [
                     "JHU Non-Profit Research Software License Agreement"
                 ],
@@ -12156,6 +12188,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "opensim_4.6.0",
+                "doi": "https://doi.org/10.5281/zenodo.25028913",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -13070,6 +13103,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmbly_0.32.0",
+                "doi": "https://doi.org/10.5281/zenodo.25029116",
                 "license": [
                     "MIT"
                 ]
@@ -13128,6 +13162,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmbly_arm64_0.32.0",
+                "doi": "https://doi.org/10.5281/zenodo.25028942",
                 "license": [
                     "MIT"
                 ]
@@ -13266,6 +13301,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_13.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25029028",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -13580,6 +13616,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_arm64_13.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25028928",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -13952,6 +13989,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "romeo_4.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.25029805",
                 "license": [
                     "MIT"
                 ]
@@ -14000,6 +14038,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "romeo_arm64_4.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.25028988",
                 "license": [
                     "MIT"
                 ]
@@ -15407,6 +15446,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "svrtk_20260626",
+                "doi": "https://doi.org/10.5281/zenodo.25028967",
                 "license": [
                     "Apache-2.0",
                     "GPL-3.0-only"
@@ -16525,6 +16565,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whitematterlesions_0.5.20261119",
+                "doi": "https://doi.org/10.5281/zenodo.25028937",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",

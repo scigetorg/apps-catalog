@@ -1,7 +1,7 @@
 {
-    "entries": 868,
+    "entries": 869,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "93bb3d84ca8914730a9ef920f2cd97f724d8e22c"
+        "NeuroDesk/neurocontainers": "fc173796978abaf301c1ce5d6e26ac8d420be8d1"
     },
     "app_sources": {
         "afni": {
@@ -491,6 +491,9 @@
         },
         "deepcombat": {
             "deepcombat 0.0.0.9000": "NeuroDesk/neurocontainers"
+        },
+        "deepcor": {
+            "deepcor 0.1.0": "NeuroDesk/neurocontainers"
         },
         "deepdisco": {
             "deepdisco 20251008.1.0": "NeuroDesk/neurocontainers",

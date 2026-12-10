@@ -288,6 +288,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "blender_5.3.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028898",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -297,6 +298,7 @@
                 "exec": "blender",
                 "apptainer_args": [],
                 "image": "blender_5.3.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028898",
                 "license": [
                     "GPL-3.0-or-later"
                 ]

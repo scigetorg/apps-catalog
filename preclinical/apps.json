@@ -691,6 +691,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brkraw_0.6.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028908",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -720,6 +721,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brkraw_arm64_0.6.1",
+                "doi": "https://doi.org/10.5281/zenodo.25028904",
                 "license": [
                     "GPL-3.0-only"
                 ]
