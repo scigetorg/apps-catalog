@@ -1,7 +1,7 @@
 {
-    "entries": 182,
+    "entries": 184,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "fc173796978abaf301c1ce5d6e26ac8d420be8d1"
+        "NeuroDesk/neurocontainers": "f3bd3979d4ac6cbda5b45bcaf18c0d55616ddfdd"
     },
     "app_sources": {
         "ants": {
@@ -399,11 +399,15 @@
             "qupath 0.6.0": "NeuroDesk/neurocontainers",
             "qupathGUI-qupath 0.6.0": "NeuroDesk/neurocontainers",
             "qupath 0.7.0": "NeuroDesk/neurocontainers",
-            "qupathGUI-qupath 0.7.0": "NeuroDesk/neurocontainers"
+            "qupathGUI-qupath 0.7.0": "NeuroDesk/neurocontainers",
+            "qupath 0.7.1": "NeuroDesk/neurocontainers",
+            "qupathGUI-qupath 0.7.1": "NeuroDesk/neurocontainers"
         },
         "qupath_arm64": {
             "qupath_arm64 0.7.0": "NeuroDesk/neurocontainers",
-            "qupathGUI-qupath_arm64 0.7.0": "NeuroDesk/neurocontainers"
+            "qupathGUI-qupath_arm64 0.7.0": "NeuroDesk/neurocontainers",
+            "qupath_arm64 0.7.1": "NeuroDesk/neurocontainers",
+            "qupathGUI-qupath_arm64 0.7.1": "NeuroDesk/neurocontainers"
         },
         "rclone": {
             "rclone 1.76.0": "NeuroDesk/neurocontainers"

@@ -1,7 +1,7 @@
 {
-    "entries": 869,
+    "entries": 873,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "fc173796978abaf301c1ce5d6e26ac8d420be8d1"
+        "NeuroDesk/neurocontainers": "f3bd3979d4ac6cbda5b45bcaf18c0d55616ddfdd"
     },
     "app_sources": {
         "afni": {
@@ -888,6 +888,9 @@
             "julia 1.13.4": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia 1.13.4": "NeuroDesk/neurocontainers",
             "REPLGUI-julia 1.13.4": "NeuroDesk/neurocontainers",
+            "julia 1.13.5": "NeuroDesk/neurocontainers",
+            "vscodeGUI-julia 1.13.5": "NeuroDesk/neurocontainers",
+            "REPLGUI-julia 1.13.5": "NeuroDesk/neurocontainers",
             "julia 1.4.1": "NeuroDesk/neurocontainers",
             "julia 1.9.4": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia 1.9.4": "NeuroDesk/neurocontainers",
@@ -905,7 +908,10 @@
             "REPLGUI-julia_arm64 1.13.3": "NeuroDesk/neurocontainers",
             "julia_arm64 1.13.4": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia_arm64 1.13.4": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia_arm64 1.13.4": "NeuroDesk/neurocontainers"
+            "REPLGUI-julia_arm64 1.13.4": "NeuroDesk/neurocontainers",
+            "julia_arm64 1.13.5": "NeuroDesk/neurocontainers",
+            "vscodeGUI-julia_arm64 1.13.5": "NeuroDesk/neurocontainers",
+            "REPLGUI-julia_arm64 1.13.5": "NeuroDesk/neurocontainers"
         },
         "kinfitr": {
             "kinfitr 0.9.3": "NeuroDesk/neurocontainers"
@@ -1496,6 +1502,7 @@
             "qsmxt 12.2.0": "NeuroDesk/neurocontainers",
             "qsmxt 12.3.1": "NeuroDesk/neurocontainers",
             "qsmxt 13.1.0": "NeuroDesk/neurocontainers",
+            "qsmxt 13.2.0": "NeuroDesk/neurocontainers",
             "qsmxt 6.3.2": "NeuroDesk/neurocontainers",
             "qsmxt 6.4.4": "NeuroDesk/neurocontainers",
             "qsmxt 7.3.3": "NeuroDesk/neurocontainers",
@@ -1522,7 +1529,8 @@
         "qsmxt_arm64": {
             "qsmxt_arm64 12.2.0": "NeuroDesk/neurocontainers",
             "qsmxt_arm64 12.3.1": "NeuroDesk/neurocontainers",
-            "qsmxt_arm64 13.1.0": "NeuroDesk/neurocontainers"
+            "qsmxt_arm64 13.1.0": "NeuroDesk/neurocontainers",
+            "qsmxt_arm64 13.2.0": "NeuroDesk/neurocontainers"
         },
         "quantiphyse": {
             "quantiphyse 0.9.10": "NeuroDesk/neurocontainers",

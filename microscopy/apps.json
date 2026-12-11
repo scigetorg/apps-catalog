@@ -4944,6 +4944,28 @@
                     "BSD-3-Clause",
                     "GPL-3.0-only"
                 ]
+            },
+            "qupath 0.7.1": {
+                "version": "20261211",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qupath_0.7.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "GPL-3.0-only"
+                ]
+            },
+            "qupathGUI-qupath 0.7.1": {
+                "version": "20261211",
+                "exec": "QuPath",
+                "apptainer_args": [],
+                "image": "qupath_0.7.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -4974,6 +4996,28 @@
                 "apptainer_args": [],
                 "image": "qupath_arm64_0.7.0",
                 "doi": "https://doi.org/10.5281/zenodo.23630247",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "GPL-3.0-only"
+                ]
+            },
+            "qupath_arm64 0.7.1": {
+                "version": "20261211",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qupath_arm64_0.7.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "GPL-3.0-only"
+                ]
+            },
+            "qupathGUI-qupath_arm64 0.7.1": {
+                "version": "20261211",
+                "exec": "QuPath",
+                "apptainer_args": [],
+                "image": "qupath_arm64_0.7.1",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",

@@ -1209,11 +1209,10 @@
     "postgresanalytics": {
         "apps": {
             "postgresanalytics 18.7.0": {
-                "version": "20261128",
+                "version": "20261210",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_18.7.0",
-                "doi": "https://doi.org/10.5281/zenodo.24639382",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later",
@@ -1232,11 +1231,10 @@
     "postgresanalytics_arm64": {
         "apps": {
             "postgresanalytics_arm64 18.7.0": {
-                "version": "20261128",
+                "version": "20261210",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_arm64_18.7.0",
-                "doi": "https://doi.org/10.5281/zenodo.24639274",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later",
