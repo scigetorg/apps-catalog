@@ -4402,6 +4402,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deepcor_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25075701",
                 "license": [
                     "MIT"
                 ]
