@@ -4227,6 +4227,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qupath_0.7.1",
+                "doi": "https://doi.org/10.5281/zenodo.25109727",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -4238,6 +4239,7 @@
                 "exec": "QuPath",
                 "apptainer_args": [],
                 "image": "qupath_0.7.1",
+                "doi": "https://doi.org/10.5281/zenodo.25109727",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -4284,6 +4286,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qupath_arm64_0.7.1",
+                "doi": "https://doi.org/10.5281/zenodo.25109874",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -4295,6 +4298,7 @@
                 "exec": "QuPath",
                 "apptainer_args": [],
                 "image": "qupath_arm64_0.7.1",
+                "doi": "https://doi.org/10.5281/zenodo.25109874",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
