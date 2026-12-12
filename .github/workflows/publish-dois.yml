@@ -30,7 +30,7 @@ jobs:
     outputs:
       batches: ${{ steps.plan.outputs.batches }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.catalog_sha || github.sha }}
       - uses: actions/setup-python@v6
@@ -69,7 +69,7 @@ jobs:
       matrix:
         artifacts: ${{ fromJSON(needs.plan.outputs.batches) }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ inputs.catalog_sha || github.sha }}
       - uses: actions/setup-python@v6
