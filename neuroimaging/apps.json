@@ -7447,20 +7447,32 @@
                 ]
             },
             "heudiconv 1.7.0": {
-                "version": "20261204",
+                "version": "20261214",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "heudiconv_1.7.0",
-                "doi": "https://doi.org/10.5281/zenodo.24911578",
                 "license": [
-                    "Apache-2.0"
+                    "Apache-2.0",
+                    "BSD-2-Clause"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "HeuDiConv license",
+                        "url": "https://github.com/nipy/heudiconv/blob/master/LICENSE"
+                    },
+                    {
+                        "license": "BSD-2-Clause",
+                        "name": "dcm2niix license",
+                        "url": "https://github.com/rordenlab/dcm2niix/blob/v1.0.20261029/license.txt"
+                    }
                 ]
             }
         },
         "categories": [
             "data organisation"
         ],
-        "description": "heudiconv is a flexible DICOM converter for organizing brain imaging data into structured directory layouts.",
+        "description": "heudiconv is a flexible DICOM converter for organizing brain imaging data into structured directory layouts. This container bundles `dcm2niix` (v1.0.20261029) with OpenJPEG and JPEG-LS support.",
         "citation": "Halchenko, Yaroslav O., Mathias Goncalves, Satrajit Ghosh, Pablo Velasco, Matteo Visconti Di Oleggio Castello, Taylor Salo, John T. Wodder Ii, et al. \\u201CHeuDiConv \\u2014 Flexible DICOM Conversion into Structureddirectory Layouts.\\u201D Journal of Open Source Software 9, no. 99 (July 3, 2024): 5839. https://doi.org/10.21105/joss.05839."
     },
     "heudiconv_arm64": {
@@ -7486,20 +7498,32 @@
                 ]
             },
             "heudiconv_arm64 1.7.0": {
-                "version": "20261204",
+                "version": "20261214",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "heudiconv_arm64_1.7.0",
-                "doi": "https://doi.org/10.5281/zenodo.24911937",
                 "license": [
-                    "Apache-2.0"
+                    "Apache-2.0",
+                    "BSD-2-Clause"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "HeuDiConv license",
+                        "url": "https://github.com/nipy/heudiconv/blob/master/LICENSE"
+                    },
+                    {
+                        "license": "BSD-2-Clause",
+                        "name": "dcm2niix license",
+                        "url": "https://github.com/rordenlab/dcm2niix/blob/v1.0.20261029/license.txt"
+                    }
                 ]
             }
         },
         "categories": [
             "data organisation"
         ],
-        "description": "heudiconv is a flexible DICOM converter for organizing brain imaging data into structured directory layouts.",
+        "description": "heudiconv is a flexible DICOM converter for organizing brain imaging data into structured directory layouts. This container bundles `dcm2niix` (v1.0.20261029) with OpenJPEG and JPEG-LS support.",
         "citation": "Halchenko, Yaroslav O., Mathias Goncalves, Satrajit Ghosh, Pablo Velasco, Matteo Visconti Di Oleggio Castello, Taylor Salo, John T. Wodder Ii, et al. \\u201CHeuDiConv \\u2014 Flexible DICOM Conversion into Structureddirectory Layouts.\\u201D Journal of Open Source Software 9, no. 99 (July 3, 2024): 5839. https://doi.org/10.21105/joss.05839."
     },
     "histo2mri": {
