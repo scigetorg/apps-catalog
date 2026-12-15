@@ -1,7 +1,7 @@
 {
-    "entries": 873,
+    "entries": 874,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "44a38ea083157037c7dca25f5805c314ec91cdf9"
+        "NeuroDesk/neurocontainers": "5609f1a3a4649a47ed16cf6a2e7619e4d19bcca5"
     },
     "app_sources": {
         "afni": {
@@ -515,6 +515,9 @@
         },
         "deeplabcut_arm64": {
             "deeplabcut_arm64 3.0.3": "NeuroDesk/neurocontainers"
+        },
+        "deepprep": {
+            "deepprep 25.1.1": "NeuroDesk/neurocontainers"
         },
         "deepretinotopy": {
             "deepretinotopy 1.0.11": "NeuroDesk/neurocontainers",
