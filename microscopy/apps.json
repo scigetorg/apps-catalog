@@ -3581,11 +3581,10 @@
                 ]
             },
             "matlab 2026b": {
-                "version": "20260929",
+                "version": "20261215",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2026b",
-                "doi": "https://doi.org/10.5281/zenodo.23997672",
                 "license": [
                     "MATLAB"
                 ],

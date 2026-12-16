@@ -5176,6 +5176,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dwipreproc_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25263259",
                 "license": [
                     "Apache-2.0",
                     "FSL Licence",
@@ -5201,6 +5202,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dwipreproc_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.25263255",
                 "license": [
                     "Apache-2.0",
                     "FSL Licence",
@@ -9509,11 +9511,10 @@
                 ]
             },
             "matlab 2026b": {
-                "version": "20260929",
+                "version": "20261215",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2026b",
-                "doi": "https://doi.org/10.5281/zenodo.23997672",
                 "license": [
                     "MATLAB"
                 ],
