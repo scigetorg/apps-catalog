@@ -1,7 +1,7 @@
 {
-    "entries": 876,
+    "entries": 878,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "5ac229dce918e4d209816deb90079032d250d77c"
+        "NeuroDesk/neurocontainers": "11f974cb62da35f24d111a11c47e03a659df94e6"
     },
     "app_sources": {
         "afni": {
@@ -1639,6 +1639,12 @@
         },
         "shim-toolbox": {
             "shim-toolbox 1.5.0": "NeuroDesk/neurocontainers"
+        },
+        "siam": {
+            "siam 0.4.0": "NeuroDesk/neurocontainers"
+        },
+        "siam_arm64": {
+            "siam_arm64 0.4.0": "NeuroDesk/neurocontainers"
         },
         "sigviewer": {
             "sigviewer 0.6.4": "NeuroDesk/neurocontainers",
