@@ -136,7 +136,7 @@
             "optical imaging",
             "data organisation"
         ],
-        "description": "`bioformats2raw` (Glencoe Software) converts proprietary whole-slide microscopy, reflectance confocal microscopy (RCM), and multiphoton acquisitions supported by Bio-Formats into cloud-native OME-Zarr (OME-NGFF) pyramids for downstream viewing and analysis in `napari`, `qupath`, and `webknossos`. ### Included CLI Tool"
+        "description": "`bioformats2raw` (Glencoe Software) converts proprietary whole-slide microscopy, reflectance confocal microscopy (RCM), and multiphoton acquisitions supported by Bio-Formats into cloud-native OME-Zarr (OME-NGFF) pyramids for downstream viewing and analysis in `napari`, `qupath`, and `webknossos`."
     },
     "bioformats2raw_arm64": {
         "apps": {
@@ -179,7 +179,7 @@
             "optical imaging",
             "data organisation"
         ],
-        "description": "`bioformats2raw` (Glencoe Software) converts proprietary whole-slide microscopy, reflectance confocal microscopy (RCM), and multiphoton acquisitions supported by Bio-Formats into cloud-native OME-Zarr (OME-NGFF) pyramids for downstream viewing and analysis in `napari`, `qupath`, and `webknossos`. ### Included CLI Tool"
+        "description": "`bioformats2raw` (Glencoe Software) converts proprietary whole-slide microscopy, reflectance confocal microscopy (RCM), and multiphoton acquisitions supported by Bio-Formats into cloud-native OME-Zarr (OME-NGFF) pyramids for downstream viewing and analysis in `napari`, `qupath`, and `webknossos`."
     },
     "blender": {
         "apps": {
@@ -485,7 +485,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking. ### Included Tools"
+        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
     },
     "cloudcompare_arm64": {
         "apps": {
@@ -530,7 +530,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking. ### Included Tools"
+        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
     },
     "colmap": {
         "apps": {
@@ -574,7 +574,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "COLMAP is a general-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) photogrammetry pipeline — useful for reconstructing 3D wound, scar, and body surface geometry from overlapping clinical photographs. ### Included Tool"
+        "description": "COLMAP is a general-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) photogrammetry pipeline — useful for reconstructing 3D wound, scar, and body surface geometry from overlapping clinical photographs."
     },
     "colmap_arm64": {
         "apps": {
@@ -618,7 +618,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "COLMAP is a general-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) photogrammetry pipeline — useful for reconstructing 3D wound, scar, and body surface geometry from overlapping clinical photographs. ### Included Tool"
+        "description": "COLMAP is a general-purpose Structure-from-Motion (SfM) and Multi-View Stereo (MVS) photogrammetry pipeline — useful for reconstructing 3D wound, scar, and body surface geometry from overlapping clinical photographs."
     },
     "colour-science": {
         "apps": {
@@ -662,7 +662,7 @@
             "quantitative imaging",
             "quality control"
         ],
-        "description": "Provides `colour-science` (0.4.7) and `colour-checker-detection` (0.2.3) using the classical BSD-3-Clause segmentation detector (backed by Ubuntu's system `python3-opencv` package and excluding the optional AGPL Ultralytics extra), together with the `colour-derm` CLI for dermatology colorimetry, CIELAB/ITA skin-tone quantification, and ColorChecker reference chart detection. ### Included CLI Tool"
+        "description": "Provides `colour-science` (0.4.7) and `colour-checker-detection` (0.2.3) using the classical BSD-3-Clause segmentation detector (backed by Ubuntu's system `python3-opencv` package and excluding the optional AGPL Ultralytics extra), together with the `colour-derm` CLI for dermatology colorimetry, CIELAB/ITA skin-tone quantification, and ColorChecker reference chart detection."
     },
     "colour-science_arm64": {
         "apps": {
@@ -706,7 +706,7 @@
             "quantitative imaging",
             "quality control"
         ],
-        "description": "Provides `colour-science` (0.4.7) and `colour-checker-detection` (0.2.3) using the classical BSD-3-Clause segmentation detector (backed by Ubuntu's system `python3-opencv` package and excluding the optional AGPL Ultralytics extra), together with the `colour-derm` CLI for dermatology colorimetry, CIELAB/ITA skin-tone quantification, and ColorChecker reference chart detection. ### Included CLI Tool"
+        "description": "Provides `colour-science` (0.4.7) and `colour-checker-detection` (0.2.3) using the classical BSD-3-Clause segmentation detector (backed by Ubuntu's system `python3-opencv` package and excluding the optional AGPL Ultralytics extra), together with the `colour-derm` CLI for dermatology colorimetry, CIELAB/ITA skin-tone quantification, and ColorChecker reference chart detection."
     },
     "convert3d": {
         "apps": {
@@ -776,7 +776,7 @@
             "optical imaging",
             "visualization"
         ],
-        "description": "darktable is an open-source photography workflow application and non-destructive RAW developer — suited for calibrated RAW DSLR clinical photography, dermoscopy macro shots, and reproducible ICC-profiled batch export via `darktable-cli`. ### Included Tools"
+        "description": "darktable is an open-source photography workflow application and non-destructive RAW developer — suited for calibrated RAW DSLR clinical photography, dermoscopy macro shots, and reproducible ICC-profiled batch export via `darktable-cli`."
     },
     "darktable_arm64": {
         "apps": {
@@ -819,7 +819,7 @@
             "optical imaging",
             "visualization"
         ],
-        "description": "darktable is an open-source photography workflow application and non-destructive RAW developer — suited for calibrated RAW DSLR clinical photography, dermoscopy macro shots, and reproducible ICC-profiled batch export via `darktable-cli`. ### Included Tools"
+        "description": "darktable is an open-source photography workflow application and non-destructive RAW developer — suited for calibrated RAW DSLR clinical photography, dermoscopy macro shots, and reproducible ICC-profiled batch export via `darktable-cli`."
     },
     "datalad": {
         "apps": {
@@ -1135,7 +1135,7 @@
             "quality control",
             "data organisation"
         ],
-        "description": "`dicom-validator` (0.9.1) validates DICOM files against DICOM PS3.3/PS3.4/PS3.6 standard IOD definitions — including Supplement 221 Dermoscopic Photography (`1.2.840.10008.5.1.4.1.1.77.1.7`) and Supplement 145 VL Whole Slide Microscopy (`1.2.840.10008.5.1.4.1.1.77.1.6`). This container also includes `highdicom` (0.29.1) for DICOM segmentation, structured reporting (SR), and microscopy/clinical annotation workflows (note: `highdicom` does not provide dedicated image constructors for the Dermoscopic Photography or WSI image IODs). ### Included CLI Tools"
+        "description": "`dicom-validator` (0.9.1) validates DICOM files against DICOM PS3.3/PS3.4/PS3.6 standard IOD definitions — including Supplement 221 Dermoscopic Photography (`1.2.840.10008.5.1.4.1.1.77.1.7`) and Supplement 145 VL Whole Slide Microscopy (`1.2.840.10008.5.1.4.1.1.77.1.6`). This container also includes `highdicom` (0.29.1) for DICOM segmentation, structured reporting (SR), and microscopy/clinical annotation workflows (note: `highdicom` does not provide dedicated image constructors for the Dermoscopic Photography or WSI image IODs)."
     },
     "dicom-validator_arm64": {
         "apps": {
@@ -1211,7 +1211,7 @@
             "quality control",
             "data organisation"
         ],
-        "description": "`dicom-validator` (0.9.1) validates DICOM files against DICOM PS3.3/PS3.4/PS3.6 standard IOD definitions — including Supplement 221 Dermoscopic Photography (`1.2.840.10008.5.1.4.1.1.77.1.7`) and Supplement 145 VL Whole Slide Microscopy (`1.2.840.10008.5.1.4.1.1.77.1.6`). This container also includes `highdicom` (0.29.1) for DICOM segmentation, structured reporting (SR), and microscopy/clinical annotation workflows (note: `highdicom` does not provide dedicated image constructors for the Dermoscopic Photography or WSI image IODs). ### Included CLI Tools"
+        "description": "`dicom-validator` (0.9.1) validates DICOM files against DICOM PS3.3/PS3.4/PS3.6 standard IOD definitions — including Supplement 221 Dermoscopic Photography (`1.2.840.10008.5.1.4.1.1.77.1.7`) and Supplement 145 VL Whole Slide Microscopy (`1.2.840.10008.5.1.4.1.1.77.1.6`). This container also includes `highdicom` (0.29.1) for DICOM segmentation, structured reporting (SR), and microscopy/clinical annotation workflows (note: `highdicom` does not provide dedicated image constructors for the Dermoscopic Photography or WSI image IODs)."
     },
     "dicomtools": {
         "apps": {
@@ -1710,7 +1710,7 @@
             "quality control",
             "optical imaging"
         ],
-        "description": "HistoQC (commit `37c3afa3cdffda1e182e99a234e740016034897c`) is an open-source quality control pipeline for digital pathology whole-slide images (WSIs), detecting tissue area, pen markings, out-of-focus blur, air bubbles, and staining outliers. ### Included CLI Tools"
+        "description": "HistoQC (commit `37c3afa3cdffda1e182e99a234e740016034897c`) is an open-source quality control pipeline for digital pathology whole-slide images (WSIs), detecting tissue area, pen markings, out-of-focus blur, air bubbles, and staining outliers."
     },
     "histoqc_arm64": {
         "apps": {
@@ -1748,7 +1748,7 @@
             "quality control",
             "optical imaging"
         ],
-        "description": "HistoQC (commit `37c3afa3cdffda1e182e99a234e740016034897c`) is an open-source quality control pipeline for digital pathology whole-slide images (WSIs), detecting tissue area, pen markings, out-of-focus blur, air bubbles, and staining outliers. ### Included CLI Tools"
+        "description": "HistoQC (commit `37c3afa3cdffda1e182e99a234e740016034897c`) is an open-source quality control pipeline for digital pathology whole-slide images (WSIs), detecting tissue area, pen markings, out-of-focus blur, air bubbles, and staining outliers."
     },
     "hyperspy": {
         "apps": {
@@ -1802,7 +1802,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
+        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging."
     },
     "hyperspy_arm64": {
         "apps": {
@@ -1856,7 +1856,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging. ### Included CLI Tool"
+        "description": "HyperSpy is an open-source Python library for multi-dimensional spectroscopic and hyperspectral data analysis (decomposition, blind source separation, curve fitting, and HDF5/TIFF I/O via RosettaSciIO 0.16.0) — suited for Raman, reflectance, and fluorescence optical skin imaging."
     },
     "icy": {
         "apps": {
@@ -2000,7 +2000,7 @@
             "image segmentation",
             "machine learning"
         ],
-        "description": "`InstanSeg` (`instanseg-torch`) is an Apache-2.0 embedding-based nuclei and cell instance segmentation toolkit supporting brightfield H&E dermatopathology and multichannel fluorescence microscopy. This container ships the official open-source CPU PyTorch (`2.15.0+cpu`) build on both `x86_64` and `aarch64` without proprietary CUDA wheels. ### Included CLI Tool"
+        "description": "`InstanSeg` (`instanseg-torch`) is an Apache-2.0 embedding-based nuclei and cell instance segmentation toolkit supporting brightfield H&E dermatopathology and multichannel fluorescence microscopy. This container ships the official open-source CPU PyTorch (`2.15.0+cpu`) build on both `x86_64` and `aarch64` without proprietary CUDA wheels."
     },
     "instanseg_arm64": {
         "apps": {
@@ -2039,7 +2039,7 @@
             "image segmentation",
             "machine learning"
         ],
-        "description": "`InstanSeg` (`instanseg-torch`) is an Apache-2.0 embedding-based nuclei and cell instance segmentation toolkit supporting brightfield H&E dermatopathology and multichannel fluorescence microscopy. This container ships the official open-source CPU PyTorch (`2.15.0+cpu`) build on both `x86_64` and `aarch64` without proprietary CUDA wheels. ### Included CLI Tool"
+        "description": "`InstanSeg` (`instanseg-torch`) is an Apache-2.0 embedding-based nuclei and cell instance segmentation toolkit supporting brightfield H&E dermatopathology and multichannel fluorescence microscopy. This container ships the official open-source CPU PyTorch (`2.15.0+cpu`) build on both `x86_64` and `aarch64` without proprietary CUDA wheels."
     },
     "irkernel": {
         "apps": {
@@ -2078,13 +2078,34 @@
                         "url": "https://github.com/ImageMarkup/isic-cli/blob/v12.8.0/LICENSE"
                     }
                 ]
+            },
+            "isic-cli 13.0.0": {
+                "version": "20261217",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "isic-cli_13.0.0",
+                "license": [
+                    "Apache-2.0"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "ISIC CLI license",
+                        "url": "https://github.com/ImageMarkup/isic-cli/blob/v13.0.0/LICENSE"
+                    },
+                    {
+                        "license": "Apache-2.0",
+                        "name": "Resonant CLI OAuth client license",
+                        "url": "https://github.com/kitware-resonant/resonant-cli-oauth-client/blob/787342f22d471ccd695d70bbaae55cb0ac0fd057/LICENSE"
+                    }
+                ]
             }
         },
         "categories": [
             "optical imaging",
             "data organisation"
         ],
-        "description": "`isic-cli` is the official International Skin Imaging Collaboration (ISIC) command-line interface for querying, downloading, uploading, and validating metadata for dermoscopy, clinical macro, and 3D total-body photography collections in the ISIC Archive. ### Included CLI Tool"
+        "description": "`isic-cli` is the official International Skin Imaging Collaboration (ISIC) command-line interface for querying, downloading, uploading, and validating metadata for dermoscopy, clinical macro, and 3D total-body photography collections in the ISIC Archive."
     },
     "isic-cli_arm64": {
         "apps": {
@@ -2104,13 +2125,34 @@
                         "url": "https://github.com/ImageMarkup/isic-cli/blob/v12.8.0/LICENSE"
                     }
                 ]
+            },
+            "isic-cli_arm64 13.0.0": {
+                "version": "20261217",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "isic-cli_arm64_13.0.0",
+                "license": [
+                    "Apache-2.0"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "ISIC CLI license",
+                        "url": "https://github.com/ImageMarkup/isic-cli/blob/v13.0.0/LICENSE"
+                    },
+                    {
+                        "license": "Apache-2.0",
+                        "name": "Resonant CLI OAuth client license",
+                        "url": "https://github.com/kitware-resonant/resonant-cli-oauth-client/blob/787342f22d471ccd695d70bbaae55cb0ac0fd057/LICENSE"
+                    }
+                ]
             }
         },
         "categories": [
             "optical imaging",
             "data organisation"
         ],
-        "description": "`isic-cli` is the official International Skin Imaging Collaboration (ISIC) command-line interface for querying, downloading, uploading, and validating metadata for dermoscopy, clinical macro, and 3D total-body photography collections in the ISIC Archive. ### Included CLI Tool"
+        "description": "`isic-cli` is the official International Skin Imaging Collaboration (ISIC) command-line interface for querying, downloading, uploading, and validating metadata for dermoscopy, clinical macro, and 3D total-body photography collections in the ISIC Archive."
     },
     "itksnap": {
         "apps": {
@@ -2389,7 +2431,7 @@
             "optical imaging",
             "visualization"
         ],
-        "description": "Labelme is an open-source graphical image annotation tool for polygon, rectangle, circle, line, point, and mask labeling — well suited for offline dermoscopic lesion delineation, clinical macro photography, and chronic wound boundary annotation. This container ships code only (no pre-downloaded AI/SAM weights) and uses Ubuntu 26.04 system `PySide6` packages. ### Included GUI Tool"
+        "description": "Labelme is an open-source graphical image annotation tool for polygon, rectangle, circle, line, point, and mask labeling — well suited for offline dermoscopic lesion delineation, clinical macro photography, and chronic wound boundary annotation. This container ships code only (no pre-downloaded AI/SAM weights) and uses Ubuntu 26.04 system `PySide6` packages."
     },
     "labelme_arm64": {
         "apps": {
@@ -2467,7 +2509,7 @@
             "optical imaging",
             "visualization"
         ],
-        "description": "Labelme is an open-source graphical image annotation tool for polygon, rectangle, circle, line, point, and mask labeling — well suited for offline dermoscopic lesion delineation, clinical macro photography, and chronic wound boundary annotation. This container ships code only (no pre-downloaded AI/SAM weights) and uses Ubuntu 26.04 system `PySide6` packages. ### Included GUI Tool"
+        "description": "Labelme is an open-source graphical image annotation tool for polygon, rectangle, circle, line, point, and mask labeling — well suited for offline dermoscopic lesion delineation, clinical macro photography, and chronic wound boundary annotation. This container ships code only (no pre-downloaded AI/SAM weights) and uses Ubuntu 26.04 system `PySide6` packages."
     },
     "lazyslide": {
         "apps": {
@@ -2558,7 +2600,7 @@
             "machine learning",
             "optical imaging"
         ],
-        "description": "LazySlide (CPU-only PyTorch build, code-only without baked foundation-model checkpoints) provides whole-slide image (WSI) reading, tissue segmentation, tiling, and SpatialData/WSIData integration for computational dermatopathology. ### Included CLI & Python Environment"
+        "description": "LazySlide (CPU-only PyTorch build, code-only without baked foundation-model checkpoints) provides whole-slide image (WSI) reading, tissue segmentation, tiling, and SpatialData/WSIData integration for computational dermatopathology."
     },
     "lazyslide_arm64": {
         "apps": {
@@ -2649,7 +2691,7 @@
             "machine learning",
             "optical imaging"
         ],
-        "description": "LazySlide (CPU-only PyTorch build, code-only without baked foundation-model checkpoints) provides whole-slide image (WSI) reading, tissue segmentation, tiling, and SpatialData/WSIData integration for computational dermatopathology. ### Included CLI & Python Environment"
+        "description": "LazySlide (CPU-only PyTorch build, code-only without baked foundation-model checkpoints) provides whole-slide image (WSI) reading, tissue segmentation, tiling, and SpatialData/WSIData integration for computational dermatopathology."
     },
     "libreoffice": {
         "apps": {
@@ -3372,7 +3414,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "MeshLab is an open-source system for processing, cleaning, remeshing, inspecting, and measuring 3D triangular meshes — useful for textured `.obj`/`.ply` exports from 3D total-body photography (3D-TBP) systems and 3D wound or scar surface reconstructions. ### Included GUI Tool"
+        "description": "MeshLab is an open-source system for processing, cleaning, remeshing, inspecting, and measuring 3D triangular meshes — useful for textured `.obj`/`.ply` exports from 3D total-body photography (3D-TBP) systems and 3D wound or scar surface reconstructions."
     },
     "meshlab_arm64": {
         "apps": {
@@ -3416,7 +3458,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "MeshLab is an open-source system for processing, cleaning, remeshing, inspecting, and measuring 3D triangular meshes — useful for textured `.obj`/`.ply` exports from 3D total-body photography (3D-TBP) systems and 3D wound or scar surface reconstructions. ### Included GUI Tool"
+        "description": "MeshLab is an open-source system for processing, cleaning, remeshing, inspecting, and measuring 3D triangular meshes — useful for textured `.obj`/`.ply` exports from 3D total-body photography (3D-TBP) systems and 3D wound or scar surface reconstructions."
     },
     "napari": {
         "apps": {
@@ -3819,7 +3861,7 @@
             "digital pathology",
             "optical imaging"
         ],
-        "description": "nnU-Net v2 (CPU PyTorch 2.15.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology. ### Included CLI Tools"
+        "description": "nnU-Net v2 (CPU PyTorch 2.15.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology."
     },
     "nnunetv2_arm64": {
         "apps": {
@@ -3859,7 +3901,7 @@
             "digital pathology",
             "optical imaging"
         ],
-        "description": "nnU-Net v2 (CPU PyTorch 2.15.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology. ### Included CLI Tools"
+        "description": "nnU-Net v2 (CPU PyTorch 2.15.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology."
     },
     "octproz": {
         "apps": {
@@ -3998,7 +4040,7 @@
             "visualization",
             "body"
         ],
-        "description": "Open3D is an open-source 3D data processing library (CPU build) for point-cloud and triangle-mesh registration (ICP, FPFH), surface reconstruction, normal estimation, and morphometric measurement in 3D total-body photography (3D-TBP) and wound/scar imaging. ### Included CLI & Python Environment"
+        "description": "Open3D is an open-source 3D data processing library (CPU build) for point-cloud and triangle-mesh registration (ICP, FPFH), surface reconstruction, normal estimation, and morphometric measurement in 3D total-body photography (3D-TBP) and wound/scar imaging."
     },
     "open3d_arm64": {
         "apps": {
@@ -4043,7 +4085,7 @@
             "visualization",
             "body"
         ],
-        "description": "Open3D is an open-source 3D data processing library (CPU build) for point-cloud and triangle-mesh registration (ICP, FPFH), surface reconstruction, normal estimation, and morphometric measurement in 3D total-body photography (3D-TBP) and wound/scar imaging. ### Included CLI & Python Environment"
+        "description": "Open3D is an open-source 3D data processing library (CPU build) for point-cloud and triangle-mesh registration (ICP, FPFH), surface reconstruction, normal estimation, and morphometric measurement in 3D total-body photography (3D-TBP) and wound/scar imaging."
     },
     "openrefine": {
         "apps": {
@@ -4136,7 +4178,7 @@
             "quality control",
             "image segmentation"
         ],
-        "description": "panoptica is a Python framework for instance-wise evaluation of 3D segmentation maps (instance matching, panoptic quality, Dice, IoU, ASSD). Part of the BrainLesion Suite (BLS): https://github.com/BrainLesion This container provides both a command line tool and the Python library. ### Command line",
+        "description": "panoptica is a Python framework for instance-wise evaluation of 3D segmentation maps (instance matching, panoptic quality, Dice, IoU, ASSD). Part of the BrainLesion Suite (BLS): https://github.com/BrainLesion This container provides both a command line tool and the Python library.",
         "citation": "https://doi.org/10.1101/2024.10.03.24314745"
     },
     "panoptica_arm64": {
@@ -4156,7 +4198,7 @@
             "quality control",
             "image segmentation"
         ],
-        "description": "panoptica is a Python framework for instance-wise evaluation of 3D segmentation maps (instance matching, panoptic quality, Dice, IoU, ASSD). Part of the BrainLesion Suite (BLS): https://github.com/BrainLesion This container provides both a command line tool and the Python library. ### Command line",
+        "description": "panoptica is a Python framework for instance-wise evaluation of 3D segmentation maps (instance matching, panoptic quality, Dice, IoU, ASSD). Part of the BrainLesion Suite (BLS): https://github.com/BrainLesion This container provides both a command line tool and the Python library.",
         "citation": "https://doi.org/10.1101/2024.10.03.24314745"
     },
     "phasorpy": {
@@ -4184,7 +4226,7 @@
             "quantitative imaging",
             "spectroscopy"
         ],
-        "description": "PhasorPy is an open-source Python library and CLI for phasor-space analysis of fluorescence lifetime imaging microscopy (FLIM) and hyperspectral fluorescence data — useful for multiphoton and NADH/FAD autofluorescence skin imaging. ### Included CLI Tool"
+        "description": "PhasorPy is an open-source Python library and CLI for phasor-space analysis of fluorescence lifetime imaging microscopy (FLIM) and hyperspectral fluorescence data — useful for multiphoton and NADH/FAD autofluorescence skin imaging."
     },
     "phasorpy_arm64": {
         "apps": {
@@ -4211,7 +4253,7 @@
             "quantitative imaging",
             "spectroscopy"
         ],
-        "description": "PhasorPy is an open-source Python library and CLI for phasor-space analysis of fluorescence lifetime imaging microscopy (FLIM) and hyperspectral fluorescence data — useful for multiphoton and NADH/FAD autofluorescence skin imaging. ### Included CLI Tool"
+        "description": "PhasorPy is an open-source Python library and CLI for phasor-space analysis of fluorescence lifetime imaging microscopy (FLIM) and hyperspectral fluorescence data — useful for multiphoton and NADH/FAD autofluorescence skin imaging."
     },
     "qupath": {
         "apps": {
@@ -4851,7 +4893,7 @@
             "optical imaging",
             "visualization"
         ],
-        "description": "Slideflow (Apache-2.0 core only, CPU PyTorch + libvips backend) provides whole-slide image reading, tile extraction, stain normalization, and deep learning workflows for computational dermatopathology. Non-commercial add-ons (`slideflow-noncommercial`, `triangle`) are intentionally excluded. ### Included CLI & Python Environment"
+        "description": "Slideflow (Apache-2.0 core only, CPU PyTorch + libvips backend) provides whole-slide image reading, tile extraction, stain normalization, and deep learning workflows for computational dermatopathology. Non-commercial add-ons (`slideflow-noncommercial`, `triangle`) are intentionally excluded."
     },
     "spectral": {
         "apps": {
@@ -4878,7 +4920,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "Spectral Python (SPy) is a pure-Python module for processing hyperspectral and multispectral image cubes (ENVI I/O, spectral unmixing, PCA, and Spectral Angle Mapper classification) — suited for VIS-NIR skin chromophore and lesion hyperspectral imaging. ### Included CLI Tool"
+        "description": "Spectral Python (SPy) is a pure-Python module for processing hyperspectral and multispectral image cubes (ENVI I/O, spectral unmixing, PCA, and Spectral Angle Mapper classification) — suited for VIS-NIR skin chromophore and lesion hyperspectral imaging."
     },
     "spectral_arm64": {
         "apps": {
@@ -4905,7 +4947,7 @@
             "spectroscopy",
             "quantitative imaging"
         ],
-        "description": "Spectral Python (SPy) is a pure-Python module for processing hyperspectral and multispectral image cubes (ENVI I/O, spectral unmixing, PCA, and Spectral Angle Mapper classification) — suited for VIS-NIR skin chromophore and lesion hyperspectral imaging. ### Included CLI Tool"
+        "description": "Spectral Python (SPy) is a pure-Python module for processing hyperspectral and multispectral image cubes (ENVI I/O, spectral unmixing, PCA, and Spectral Angle Mapper classification) — suited for VIS-NIR skin chromophore and lesion hyperspectral imaging."
     },
     "stardist": {
         "apps": {
@@ -4950,7 +4992,7 @@
             "machine learning",
             "optical imaging"
         ],
-        "description": "StarDist (CPU-only TensorFlow/Keras build, code-only without baked pretrained weights) performs star-convex polygon (2D) and polyhedron (3D) instance segmentation of nuclei and cells in H&E histopathology and fluorescence dermatology microscopy. ### Included CLI & Python Environment"
+        "description": "StarDist (CPU-only TensorFlow/Keras build, code-only without baked pretrained weights) performs star-convex polygon (2D) and polyhedron (3D) instance segmentation of nuclei and cells in H&E histopathology and fluorescence dermatology microscopy."
     },
     "terastitcher": {
         "apps": {
@@ -5163,7 +5205,7 @@
             "image registration",
             "optical imaging"
         ],
-        "description": "VALIS (Virtual Alignment of pathoLogy Image Series) performs automated rigid and non-rigid registration of serial H&E, IHC, and multiplex dermatopathology whole-slide images using OpenCV contrib (`xfeatures2d`, `optflow`), `pyvips`, `SimpleITK`, and CPU PyTorch. Proprietary non-commercial Magic Leap SuperPoint/SuperGlue code and weights are intentionally omitted; open-licensed detectors/matchers (`VggFD`, `BriskFD`, `OrbFD`, `KazeFD`, `AkazeFD`, `DaisyFD`, `DiskFD`, `LightGlueMatcher`) are included. ### Included CLI & Python Environment"
+        "description": "VALIS (Virtual Alignment of pathoLogy Image Series) performs automated rigid and non-rigid registration of serial H&E, IHC, and multiplex dermatopathology whole-slide images using OpenCV contrib (`xfeatures2d`, `optflow`), `pyvips`, `SimpleITK`, and CPU PyTorch. Proprietary non-commercial Magic Leap SuperPoint/SuperGlue code and weights are intentionally omitted; open-licensed detectors/matchers (`VggFD`, `BriskFD`, `OrbFD`, `KazeFD`, `AkazeFD`, `DaisyFD`, `DiskFD`, `LightGlueMatcher`) are included."
     },
     "vesselvio": {
         "apps": {
@@ -5298,7 +5340,7 @@
             "digital pathology",
             "data organisation"
         ],
-        "description": "`wsidicomizer` (IMI Bigpicture) reads proprietary whole-slide microscopy formats (`.svs`, `.ndpi`, `.mrxs`, `.czi`, `.tiff`) and converts them to standard DICOM VL Whole Slide Microscopy Image objects (DICOM Supplement 145). This container bundles OpenSlide 4.x (`openslide-bin` 4.0.1.2, `openslide-python` 1.4.7), `imagecodecs`, OpenJPEG, JPEG-LS (`pyjpegls` 1.5.1), and SIMD pyramid downsampling (`wsidicom-kernels`). ### Included CLI Tool"
+        "description": "`wsidicomizer` (IMI Bigpicture) reads proprietary whole-slide microscopy formats (`.svs`, `.ndpi`, `.mrxs`, `.czi`, `.tiff`) and converts them to standard DICOM VL Whole Slide Microscopy Image objects (DICOM Supplement 145). This container bundles OpenSlide 4.x (`openslide-bin` 4.0.1.2, `openslide-python` 1.4.7), `imagecodecs`, OpenJPEG, JPEG-LS (`pyjpegls` 1.5.1), and SIMD pyramid downsampling (`wsidicom-kernels`)."
     },
     "wsidicomizer_arm64": {
         "apps": {
@@ -5386,7 +5428,7 @@
             "digital pathology",
             "data organisation"
         ],
-        "description": "`wsidicomizer` (IMI Bigpicture) reads proprietary whole-slide microscopy formats (`.svs`, `.ndpi`, `.mrxs`, `.czi`, `.tiff`) and converts them to standard DICOM VL Whole Slide Microscopy Image objects (DICOM Supplement 145). This container bundles OpenSlide 4.x (`openslide-bin` 4.0.1.2, `openslide-python` 1.4.7), `imagecodecs`, OpenJPEG, JPEG-LS (`pyjpegls` 1.5.1), and SIMD pyramid downsampling (`wsidicom-kernels`). ### Included CLI Tool"
+        "description": "`wsidicomizer` (IMI Bigpicture) reads proprietary whole-slide microscopy formats (`.svs`, `.ndpi`, `.mrxs`, `.czi`, `.tiff`) and converts them to standard DICOM VL Whole Slide Microscopy Image objects (DICOM Supplement 145). This container bundles OpenSlide 4.x (`openslide-bin` 4.0.1.2, `openslide-python` 1.4.7), `imagecodecs`, OpenJPEG, JPEG-LS (`pyjpegls` 1.5.1), and SIMD pyramid downsampling (`wsidicom-kernels`)."
     },
     "xnat": {
         "apps": {

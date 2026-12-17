@@ -1,7 +1,7 @@
 {
-    "entries": 192,
+    "entries": 194,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "a918a5484bb4ca85faca71151e2f8f498c33f8ba"
+        "NeuroDesk/neurocontainers": "de3bdd5a8124ff3761e9071c34ac707f203e5b64"
     },
     "app_sources": {
         "ants": {
@@ -198,10 +198,12 @@
             "irkernel 4.4.3 arm64": "NeuroDesk/neurocontainers"
         },
         "isic-cli": {
-            "isic-cli 12.8.0": "NeuroDesk/neurocontainers"
+            "isic-cli 12.8.0": "NeuroDesk/neurocontainers",
+            "isic-cli 13.0.0": "NeuroDesk/neurocontainers"
         },
         "isic-cli_arm64": {
-            "isic-cli_arm64 12.8.0": "NeuroDesk/neurocontainers"
+            "isic-cli_arm64 12.8.0": "NeuroDesk/neurocontainers",
+            "isic-cli_arm64 13.0.0": "NeuroDesk/neurocontainers"
         },
         "itksnap": {
             "itksnapGUI-itksnap 3.8.0": "NeuroDesk/neurocontainers",
