@@ -498,6 +498,38 @@
                         "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
                     }
                 ]
+            },
+            "afni 26.3.17": {
+                "version": "20261215",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "afni_26.3.17",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
+            },
+            "sumaGUI-afni 26.3.17": {
+                "version": "20261215",
+                "exec": "suma",
+                "apptainer_args": [],
+                "image": "afni_26.3.17",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
             }
         },
         "categories": [
@@ -1115,11 +1147,21 @@
                 "license": [
                     "BSD-3-Clause"
                 ]
+            },
+            "aslprep 26.1.0": {
+                "version": "20261216",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "aslprep_26.1.0",
+                "license": [
+                    "BSD-3-Clause"
+                ]
             }
         },
         "categories": [
             "quantitative imaging",
-            "workflows"
+            "workflows",
+            "arterial spin labelling"
         ],
         "description": "This pipeline is developed by the Satterthwaite lab at the University of Pennysilvania for use at the The Lifespan Informatics and Neuroimaging Center at the University of Pennylvannia, as well as for open-source software distribution. ASLPrep is a Arterial Spin Labeling (ASL) data preprocessing and Cerebral Blood FLow (CBF) computation pipeline that is designed to provide an easily accessible, state-of-the-art interface that is robust to variations in scan acquisition protocols and that requires minimal user input, while providing easily interpretable and comprehensive error and output reporting. It performs basic processing steps (coregistration, normalization, unwarping, noise component extraction, segmentation, skullstripping etc.), CBF computation, denoising CBF, CBF partial volume correction and providing outputs that can be easily submitted to a variety of group level analyses, including task-based or resting-state CBF, graph theory measures, surface or volume-based statistics, etc. The input dataset is required to be in valid BIDS format, and it must include at least one T1w structural image.",
         "citation": "Adebimpe A, Bertolero M, Dolui S, et al. ASLPrep: a platform for processing of arterial spin labeled MRI and quantification of regional brain perfusion. Nat Methods. 2022;19(6):683-686. doi:10.1038/s41592-022-01458-7\n\nSalo T, Adebimpe A, Bertolero M, et al. ASLPrep: A Robust Preprocessing Pipeline for ASL Data (Zenodo). 2026. doi:10.5281/zenodo.3759082"
@@ -3568,11 +3610,10 @@
                 ]
             },
             "code 240320": {
-                "version": "20261210",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_240320",
-                "doi": "https://doi.org/10.5281/zenodo.25109745",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3593,11 +3634,10 @@
     "code_arm64": {
         "apps": {
             "code_arm64 240320": {
-                "version": "20261210",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
-                "doi": "https://doi.org/10.5281/zenodo.25109730",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -5927,6 +5967,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "fmriprep 26.0.0": {
+                "version": "20261216",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "fmriprep_26.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -7624,6 +7673,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "histo2mri 0.2.0": {
+                "version": "20261216",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "histo2mri_0.2.0",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -7632,7 +7691,7 @@
             "bids apps"
         ],
         "citation": "Pittayapong S, Bachratá B, Erber I, Endmayr V, Menard C, Bogner W,\nHöftberger R, Hametner S, Grabner G. Single-Section Histology-MRI Brain\nRegistration: An Automated 2D-to-3D Approach Without Auxiliary Data.\nhttps://github.com/spittayapong/histo2mri",
-        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch)."
+        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch). A raw T1w head scan can be prepared for registration with the preprocess-mri subcommand or the --preprocess-mri flag: N4 bias correction, a SynthSeg 2.0 brain mask (ONNX Runtime on CPU), masking, crop and, for anisotropic voxels, isotropic resampling. The SynthSeg 2.0 model is included and set through HISTO2MRI_SYNTHSEG_MODEL, so no download is needed at runtime."
     },
     "histo2mri_arm64": {
         "apps": {
@@ -7645,6 +7704,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "histo2mri_arm64 0.2.0": {
+                "version": "20261216",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "histo2mri_arm64_0.2.0",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -7653,7 +7722,7 @@
             "bids apps"
         ],
         "citation": "Pittayapong S, Bachratá B, Erber I, Endmayr V, Menard C, Bogner W,\nHöftberger R, Hametner S, Grabner G. Single-Section Histology-MRI Brain\nRegistration: An Automated 2D-to-3D Approach Without Auxiliary Data.\nhttps://github.com/spittayapong/histo2mri",
-        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch)."
+        "description": "Registration of 2D histology sections to a 3D MRI volume. For each section histo2mri estimates the corresponding, potentially curved surface in MRI space and resamples both images onto it, giving bidirectional coordinate mapping. Works on single images or a BIDS dataset. The container also includes cleanslide, so raw histology can be cleaned before registration with --cleanslide. Runs on CPU; on x86_64, CUDA 13.2 PyTorch is included so GPU acceleration is used when started with NVIDIA support and a compatible CUDA 13 driver (falling back to CPU otherwise; aarch64 uses CPU PyTorch). A raw T1w head scan can be prepared for registration with the preprocess-mri subcommand or the --preprocess-mri flag: N4 bias correction, a SynthSeg 2.0 brain mask (ONNX Runtime on CPU), masking, crop and, for anisotropic voxels, isotropic resampling. The SynthSeg 2.0 model is included and set through HISTO2MRI_SYNTHSEG_MODEL, so no download is needed at runtime."
     },
     "hmri": {
         "apps": {
@@ -9341,11 +9410,10 @@
     "maestro": {
         "apps": {
             "maestro 20260803": {
-                "version": "20261211",
+                "version": "20261212",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "maestro_20260803",
-                "doi": "https://doi.org/10.5281/zenodo.25109717",
                 "license": [
                     "MAESTRO authors (upstream does not declare a license)"
                 ],
@@ -9362,7 +9430,7 @@
             "structural imaging",
             "machine learning"
         ],
-        "description": "Stroke lesion segmentation of T1-weighted MRI using the ATLAS-trained MAESTRO model and nnU-Net. Includes pretrained weights and the custom PrimusV3S trainer. Upstream source snapshot: aa3f2f65cdf16a49f897adb3872e53d06836ead2. Upstream does not currently publish a software license."
+        "description": "Stroke lesion segmentation of T1-weighted MRI using the ATLAS-trained MAESTRO model and nnU-Net. Includes pretrained weights and the custom PrimusV3S trainer. Upstream source snapshot: 0940d8b402c9042e9cd7160df6b34980074d9d16. Upstream does not currently publish a software license."
     },
     "matlab": {
         "apps": {
@@ -10409,11 +10477,10 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261210",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.25109734",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10436,11 +10503,10 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261210",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.25109738",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10473,11 +10539,10 @@
                 ]
             },
             "mneextended 1.2.0": {
-                "version": "20261211",
+                "version": "20261215",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.25109714",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10501,11 +10566,10 @@
     "mneextended_arm64": {
         "apps": {
             "mneextended_arm64 1.2.0": {
-                "version": "20261211",
+                "version": "20261215",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.25109706",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10653,11 +10717,10 @@
     "mp2ragedenoise": {
         "apps": {
             "mp2ragedenoise 0.1.0": {
-                "version": "20261124",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mp2ragedenoise_0.1.0",
-                "doi": "https://doi.org/10.5281/zenodo.24493158",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -11204,11 +11267,10 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261210",
+                "version": "20261215",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
-                "doi": "https://doi.org/10.5281/zenodo.25109759",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11262,11 +11324,10 @@
                 ]
             },
             "musclemap 1.4.0": {
-                "version": "20261029",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "musclemap_1.4.0",
-                "doi": "https://doi.org/10.5281/zenodo.23995590",
                 "license": [
                     "CC-BY-4.0",
                     "LGPL-3.0",
@@ -11727,6 +11788,36 @@
         "description": "PyD is an installable Python package designed to perform pre- and post- processing of dMRI acquisitions.",
         "citation": "Siddhartha Dhiman, Joshua B Teves, Kathryn E Thorn, Emilie T McKinnon,\nHunter G Moss, Vitria Adisetiyo, Benjamin Ades-Aron, Jelle Veraart, Jenny Chen,\nEls Fieremans, Andreana Benitez, Joseph A Helpern, Jens H Jensen. PyDesigner: A\nPythonic Implementation of the DESIGNER Pipeline for Diffusion Tensor and\nDiffusional Kurtosis Imaging. bioRxiv 2021.10.20.465189. doi:\nhttps://doi.org/10.1101/2021.10.20.465189```\n\nLicense: Custom license non-commerical, non-clinical care: https://github.com/muscbridge/PyDesigner?tab=License-1-ov-file#readme\n\n----------------------------------"
     },
+    "neurovue": {
+        "apps": {
+            "neurovue 0.2.14": {
+                "version": "20261217",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "neurovue_0.2.14",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "BSD-3-Clause"
+                ]
+            },
+            "neurovue 0.2.15": {
+                "version": "20261216",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "neurovue_0.2.15",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "visualization"
+        ],
+        "description": "NeuroVue is a viewer for NIfTI brain volumes and BIDS datasets, rendered with NiiVue (WebGL2, with WebGPU where available). This container runs its web version: a small server that serves the viewer UI and the volumes you open, which you browse from the server's file picker."
+    },
     "nextflow": {
         "apps": {
             "nextflow 26.10.7": {
@@ -11735,6 +11826,15 @@
                 "apptainer_args": [],
                 "image": "nextflow_26.10.7",
                 "doi": "https://doi.org/10.5281/zenodo.24498222",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "nextflow 26.10.8": {
+                "version": "20261212",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_26.10.8",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -11755,6 +11855,15 @@
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.7",
                 "doi": "https://doi.org/10.5281/zenodo.24493388",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "nextflow_arm64 26.10.8": {
+                "version": "20261212",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_arm64_26.10.8",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -11867,6 +11976,15 @@
                 "license": [
                     "BSD-3-Clause"
                 ]
+            },
+            "niftyreg 2.1.3": {
+                "version": "20261215",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_2.1.3",
+                "license": [
+                    "BSD-3-Clause"
+                ]
             }
         },
         "categories": [
@@ -11882,6 +12000,15 @@
                 "apptainer_args": [],
                 "image": "niftyreg_arm64_2.1.2",
                 "doi": "https://doi.org/10.5281/zenodo.23129758",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "niftyreg_arm64 2.1.3": {
+                "version": "20261215",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_arm64_2.1.3",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -12312,11 +12439,10 @@
                 ]
             },
             "openmsk 0.2.0": {
-                "version": "20261024",
+                "version": "20261216",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openmsk_0.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24072834",
                 "license": [
                     "NOASSERTION"
                 ],
@@ -12895,11 +13021,10 @@
                 ]
             },
             "prostatefiducialseg 8.0.4": {
-                "version": "20261206",
+                "version": "20261216",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "prostatefiducialseg_8.0.4",
-                "doi": "https://doi.org/10.5281/zenodo.24911528",
                 "license": [
                     "seedseg"
                 ],
@@ -13327,6 +13452,15 @@
                     "MIT"
                 ]
             },
+            "qsmbly 0.33.0": {
+                "version": "20261212",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmbly_0.33.0",
+                "license": [
+                    "MIT"
+                ]
+            },
             "qsmbly 0.4.0": {
                 "version": "20260211",
                 "exec": "",
@@ -13382,6 +13516,15 @@
                 "apptainer_args": [],
                 "image": "qsmbly_arm64_0.32.0",
                 "doi": "https://doi.org/10.5281/zenodo.25028942",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "qsmbly_arm64 0.33.0": {
+                "version": "20261212",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmbly_arm64_0.33.0",
                 "license": [
                     "MIT"
                 ]
@@ -13536,11 +13679,10 @@
                 ]
             },
             "qsmxt 13.2.0": {
-                "version": "20261211",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_13.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.25109710",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -13871,11 +14013,10 @@
                 ]
             },
             "qsmxt_arm64 13.2.0": {
-                "version": "20261211",
+                "version": "20261217",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qsmxt_arm64_13.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.25109725",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -14196,6 +14337,15 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "rclone 1.76.1": {
+                "version": "20261213",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rclone_1.76.1",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -14212,6 +14362,15 @@
                 "apptainer_args": [],
                 "image": "rclone_arm64_1.76.0",
                 "doi": "https://doi.org/10.5281/zenodo.24514952",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "rclone_arm64 1.76.1": {
+                "version": "20261213",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rclone_arm64_1.76.1",
                 "license": [
                     "MIT"
                 ]
@@ -15810,11 +15969,10 @@
     "synthseg": {
         "apps": {
             "synthseg 8.2.0": {
-                "version": "20261025",
+                "version": "20261216",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "synthseg_8.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.23850168",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
@@ -15851,6 +16009,31 @@
                         "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
                     }
                 ]
+            },
+            "synthseg 8.3.0": {
+                "version": "20261217",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "synthseg_8.3.0",
+                "license": [
+                    "Apache-2.0",
+                    "CC-BY-4.0",
+                    "CC-BY-SA-3.0",
+                    "FreeSurfer Software License Agreement",
+                    "ICBM2009a template redistribution notice"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "FreeSurfer Software License Agreement",
+                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "ICBM2009a template redistribution notice",
+                        "url": "https://www.bic.mni.mcgill.ca/ServicesAtlases/ICBM152NLin2009"
+                    }
+                ]
             }
         },
         "categories": [
@@ -15858,7 +16041,7 @@
             "structural imaging",
             "machine learning"
         ],
-        "description": "SynthSeg is a contrast- and resolution-agnostic brain MRI segmentation tool. It is trained on synthetic data generated with domain randomisation, so a single network segments scans of any contrast and resolution without retraining or preprocessing. This container packages `mri_synthseg` and the trained weights from FreeSurfer 8.2.0: SynthSeg 2.0 (default), SynthSeg 1.0 (`--v1`), SynthSeg-robust (`--robust`), the cortical parcellation and QC networks, and Photo-SynthSeg 1.0 (`--photo`). Only that subtree is installed, so this is much smaller than a full FreeSurfer image. Segmentation runs at 1 mm isotropic regardless of the input resolution. Pass `--keepgeom` to resample the label map back onto the input grid.",
+        "description": "SynthSeg is a contrast- and resolution-agnostic brain MRI segmentation tool. It is trained on synthetic data generated with domain randomisation, so a single network segments scans of any contrast and resolution without retraining or preprocessing. This container packages `mri_synthseg` and the trained weights from FreeSurfer 8.3.0: SynthSeg 2.0 (default), SynthSeg 1.0 (`--v1`), SynthSeg-robust (`--robust`), the cortical parcellation and QC networks, and Photo-SynthSeg 1.0 (`--photo`). Only that subtree is installed, so this is much smaller than a full FreeSurfer image. Segmentation runs at 1 mm isotropic regardless of the input resolution. Pass `--keepgeom` to resample the label map back onto the input grid.",
         "openrecon": true,
         "citation": "@article{Billot2023,\nauthor = {Billot, Benjamin and Greve, Douglas N. and Puonti, Oula and Thielscher, Axel and Van Leemput, Koen and Fischl, Bruce and Dalca, Adrian V. and Iglesias, Juan Eugenio},\ntitle = {{SynthSeg: Segmentation of brain MRI scans of any contrast and resolution without retraining}},\njournal = {Medical Image Analysis},\nvolume = {86},\npages = {102789},\nyear = {2023},\ndoi = {10.1016/j.media.2023.102789}\n}\n\n@article{Billot2023pnas,\nauthor = {Billot, Benjamin and Magdamo, Colin and Cheng, You and Arnold, Steven E. and Das, Sudeshna and Iglesias, Juan Eugenio},\ntitle = {{Robust machine learning segmentation for large-scale analysis of heterogeneous clinical brain MRI datasets}},\njournal = {Proceedings of the National Academy of Sciences},\nvolume = {120},\nnumber = {9},\npages = {e2216399120},\nyear = {2023},\ndoi = {10.1073/pnas.2216399120}\n}"
     },
@@ -15897,6 +16080,22 @@
                         "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
                     }
                 ]
+            },
+            "synthstrip 8.3.0": {
+                "version": "20261213",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "synthstrip_8.3.0",
+                "license": [
+                    "FreeSurfer Software License Agreement"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "FreeSurfer Software License Agreement",
+                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
+                    }
+                ]
             }
         },
         "categories": [
@@ -15924,6 +16123,22 @@
                         "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
                     }
                 ]
+            },
+            "synthstrip_arm64 8.3.0": {
+                "version": "20261213",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "synthstrip_arm64_8.3.0",
+                "license": [
+                    "FreeSurfer Software License Agreement"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "FreeSurfer Software License Agreement",
+                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
+                    }
+                ]
             }
         },
         "categories": [
@@ -15936,11 +16151,10 @@
     "synthstroke": {
         "apps": {
             "synthstroke 0.0.0": {
-                "version": "20261031",
+                "version": "20261214",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "synthstroke_0.0.0",
-                "doi": "https://doi.org/10.5281/zenodo.23850410",
                 "license": [
                     "MIT"
                 ]

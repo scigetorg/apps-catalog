@@ -1,7 +1,7 @@
 {
-    "entries": 244,
+    "entries": 255,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "2902c46f7680716ccd39053370a83c581a0d7381"
+        "NeuroDesk/neurocontainers": "a918a5484bb4ca85faca71151e2f8f498c33f8ba"
     },
     "app_sources": {
         "ants": {
@@ -204,10 +204,12 @@
             "globusGUI-globus_arm64 3.3.2": "NeuroDesk/neurocontainers"
         },
         "histo2mri": {
-            "histo2mri 0.1.0": "NeuroDesk/neurocontainers"
+            "histo2mri 0.1.0": "NeuroDesk/neurocontainers",
+            "histo2mri 0.2.0": "NeuroDesk/neurocontainers"
         },
         "histo2mri_arm64": {
-            "histo2mri_arm64 0.1.0": "NeuroDesk/neurocontainers"
+            "histo2mri_arm64 0.1.0": "NeuroDesk/neurocontainers",
+            "histo2mri_arm64 0.2.0": "NeuroDesk/neurocontainers"
         },
         "histoqc": {
             "histoqc 2.0.0": "NeuroDesk/neurocontainers"
@@ -388,20 +390,24 @@
             "nnInteractive-napari_arm64 0.9.2": "NeuroDesk/neurocontainers"
         },
         "nextflow": {
-            "nextflow 26.10.7": "NeuroDesk/neurocontainers"
+            "nextflow 26.10.7": "NeuroDesk/neurocontainers",
+            "nextflow 26.10.8": "NeuroDesk/neurocontainers"
         },
         "nextflow_arm64": {
-            "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers"
+            "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers",
+            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers"
         },
         "nextpyp": {
             "nextpyp 0.7.3": "NeuroDesk/neurocontainers"
         },
         "niftyreg": {
             "niftyreg 1.4.0": "NeuroDesk/neurocontainers",
-            "niftyreg 2.1.2": "NeuroDesk/neurocontainers"
+            "niftyreg 2.1.2": "NeuroDesk/neurocontainers",
+            "niftyreg 2.1.3": "NeuroDesk/neurocontainers"
         },
         "niftyreg_arm64": {
-            "niftyreg_arm64 2.1.2": "NeuroDesk/neurocontainers"
+            "niftyreg_arm64 2.1.2": "NeuroDesk/neurocontainers",
+            "niftyreg_arm64 2.1.3": "NeuroDesk/neurocontainers"
         },
         "nighres": {
             "nighres 1.5.1": "NeuroDesk/neurocontainers",
@@ -501,10 +507,12 @@
             "qupathGUI-qupath_arm64 0.7.1": "NeuroDesk/neurocontainers"
         },
         "rclone": {
-            "rclone 1.76.0": "NeuroDesk/neurocontainers"
+            "rclone 1.76.0": "NeuroDesk/neurocontainers",
+            "rclone 1.76.1": "NeuroDesk/neurocontainers"
         },
         "rclone_arm64": {
-            "rclone_arm64 1.76.0": "NeuroDesk/neurocontainers"
+            "rclone_arm64 1.76.0": "NeuroDesk/neurocontainers",
+            "rclone_arm64 1.76.1": "NeuroDesk/neurocontainers"
         },
         "relion": {
             "relion 4.0.1.sm61": "NeuroDesk/neurocontainers",
@@ -618,13 +626,16 @@
             "webknossos 4.4.0": "NeuroDesk/neurocontainers",
             "webknossos 5.0.0": "NeuroDesk/neurocontainers",
             "webknossos 5.1.0": "NeuroDesk/neurocontainers",
-            "webknossos 5.2.0": "NeuroDesk/neurocontainers"
+            "webknossos 5.2.0": "NeuroDesk/neurocontainers",
+            "webknossos 5.3.2": "NeuroDesk/neurocontainers"
         },
         "wsidicomizer": {
-            "wsidicomizer 0.32.0": "NeuroDesk/neurocontainers"
+            "wsidicomizer 0.32.0": "NeuroDesk/neurocontainers",
+            "wsidicomizer 0.33.0": "NeuroDesk/neurocontainers"
         },
         "wsidicomizer_arm64": {
-            "wsidicomizer_arm64 0.32.0": "NeuroDesk/neurocontainers"
+            "wsidicomizer_arm64 0.32.0": "NeuroDesk/neurocontainers",
+            "wsidicomizer_arm64 0.33.0": "NeuroDesk/neurocontainers"
         },
         "xmipp": {
             "xmipp 6.0.0": "NeuroDesk/neurocontainers"

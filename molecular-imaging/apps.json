@@ -2639,6 +2639,15 @@
                 "license": [
                     "BSD-3-Clause"
                 ]
+            },
+            "niftyreg 2.1.3": {
+                "version": "20261215",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_2.1.3",
+                "license": [
+                    "BSD-3-Clause"
+                ]
             }
         },
         "categories": [
@@ -2654,6 +2663,15 @@
                 "apptainer_args": [],
                 "image": "niftyreg_arm64_2.1.2",
                 "doi": "https://doi.org/10.5281/zenodo.23129758",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "niftyreg_arm64 2.1.3": {
+                "version": "20261215",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_arm64_2.1.3",
                 "license": [
                     "BSD-3-Clause"
                 ]
