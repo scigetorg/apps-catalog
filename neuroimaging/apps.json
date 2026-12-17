@@ -5490,6 +5490,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "enigmatoolbox_3.0.1",
+                "doi": "https://doi.org/10.5281/zenodo.25329364",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -10740,6 +10741,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mp2ragedenoise_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25329493",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -12238,6 +12240,23 @@
                 "apptainer_args": [],
                 "image": "nipype_1.11.0",
                 "doi": "https://doi.org/10.5281/zenodo.23828758",
+                "license": [
+                    "Apache-2.0",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
+                ]
+            },
+            "nipype 1.12.0": {
+                "version": "20261217",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nipype_1.12.0",
                 "license": [
                     "Apache-2.0",
                     "Microsoft Visual Studio Code product license"

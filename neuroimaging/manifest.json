@@ -1,7 +1,7 @@
 {
-    "entries": 897,
+    "entries": 898,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "de3bdd5a8124ff3761e9071c34ac707f203e5b64"
+        "NeuroDesk/neurocontainers": "5aba894ce8908c933330b29278ef7953a93de2c3"
     },
     "app_sources": {
         "afni": {
@@ -1356,6 +1356,7 @@
         },
         "nipype": {
             "nipype 1.11.0": "NeuroDesk/neurocontainers",
+            "nipype 1.12.0": "NeuroDesk/neurocontainers",
             "code-nipype 1.8.3": "NeuroDesk/neurocontainers",
             "nipype 1.8.3": "NeuroDesk/neurocontainers"
         },
