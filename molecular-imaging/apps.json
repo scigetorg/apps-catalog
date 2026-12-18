@@ -2344,6 +2344,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "moosez 4.0.1": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "moosez_4.0.1",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -2363,6 +2372,15 @@
                 "apptainer_args": [],
                 "image": "moosez_arm64_3.2.2",
                 "doi": "https://doi.org/10.5281/zenodo.24489017",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "moosez_arm64 4.0.1": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "moosez_arm64_4.0.1",
                 "license": [
                     "Apache-2.0"
                 ]

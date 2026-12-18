@@ -1,7 +1,7 @@
 {
     "entries": 258,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "5aba894ce8908c933330b29278ef7953a93de2c3"
+        "NeuroDesk/neurocontainers": "caa744e24d29fc90de6e1abef7d86d4642fef63e"
     },
     "app_sources": {
         "ants": {
@@ -335,7 +335,6 @@
         },
         "matlab": {
             "matlab 2022a": "NeuroDesk/neurocontainers",
-            "matlabGUI-matlab 2022a": "NeuroDesk/neurocontainers",
             "matlab 2022b": "NeuroDesk/neurocontainers",
             "matlabGUI-matlab 2022b": "NeuroDesk/neurocontainers",
             "matlab 2023b": "NeuroDesk/neurocontainers",

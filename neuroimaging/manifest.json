@@ -1,7 +1,7 @@
 {
-    "entries": 898,
+    "entries": 903,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "5aba894ce8908c933330b29278ef7953a93de2c3"
+        "NeuroDesk/neurocontainers": "caa744e24d29fc90de6e1abef7d86d4642fef63e"
     },
     "app_sources": {
         "afni": {
@@ -1036,7 +1036,6 @@
         },
         "matlab": {
             "matlab 2022a": "NeuroDesk/neurocontainers",
-            "matlabGUI-matlab 2022a": "NeuroDesk/neurocontainers",
             "matlab 2022b": "NeuroDesk/neurocontainers",
             "matlabGUI-matlab 2022b": "NeuroDesk/neurocontainers",
             "matlab 2023b": "NeuroDesk/neurocontainers",
@@ -1066,10 +1065,12 @@
         "meganorm": {
             "meganorm 0.2.0": "NeuroDesk/neurocontainers",
             "meganorm 0.2.1": "NeuroDesk/neurocontainers",
-            "meganorm 0.2.2": "NeuroDesk/neurocontainers"
+            "meganorm 0.2.2": "NeuroDesk/neurocontainers",
+            "meganorm 0.2.3": "NeuroDesk/neurocontainers"
         },
         "meganorm_arm64": {
-            "meganorm_arm64 0.2.2": "NeuroDesk/neurocontainers"
+            "meganorm_arm64 0.2.2": "NeuroDesk/neurocontainers",
+            "meganorm_arm64 0.2.3": "NeuroDesk/neurocontainers"
         },
         "megnet": {
             "megnet 1.0.1": "NeuroDesk/neurocontainers",
@@ -1169,10 +1170,12 @@
             "modsort-modsort_arm64 0.0.2": "NeuroDesk/neurocontainers"
         },
         "moosez": {
-            "moosez 3.2.2": "NeuroDesk/neurocontainers"
+            "moosez 3.2.2": "NeuroDesk/neurocontainers",
+            "moosez 4.0.1": "NeuroDesk/neurocontainers"
         },
         "moosez_arm64": {
-            "moosez_arm64 3.2.2": "NeuroDesk/neurocontainers"
+            "moosez_arm64 3.2.2": "NeuroDesk/neurocontainers",
+            "moosez_arm64 4.0.1": "NeuroDesk/neurocontainers"
         },
         "mp2ragedenoise": {
             "mp2ragedenoise 0.1.0": "NeuroDesk/neurocontainers"
@@ -1901,7 +1904,8 @@
             "whitematterlesions 0.5.20261103": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.5.20261108": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.5.20261111": "NeuroDesk/neurocontainers",
-            "whitematterlesions 0.5.20261119": "NeuroDesk/neurocontainers"
+            "whitematterlesions 0.5.20261119": "NeuroDesk/neurocontainers",
+            "whitematterlesions 0.6.20261218": "NeuroDesk/neurocontainers"
         },
         "workshopdemo": {
             "workshopdemo 1.0.0": "NeuroDesk/neurocontainers"

@@ -3457,26 +3457,10 @@
     "matlab": {
         "apps": {
             "matlab 2022a": {
-                "version": "20231207",
+                "version": "20261218",
                 "exec": "",
+                "apptainer_args": [],
                 "image": "matlab_2022a",
-                "doi": "https://doi.org/10.5281/zenodo.18931604",
-                "license": [
-                    "MATLAB"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "MATLAB",
-                        "url": "https://www.mathworks.com/products/matlab.html"
-                    }
-                ]
-            },
-            "matlabGUI-matlab 2022a": {
-                "version": "20231207",
-                "exec": "matlab",
-                "image": "matlab_2022a",
-                "doi": "https://doi.org/10.5281/zenodo.18931604",
                 "license": [
                     "MATLAB"
                 ],
@@ -3619,8 +3603,8 @@
         },
         "categories": [
             "programming",
-            "visualization",
-            "machine learning"
+            "machine learning",
+            "visualization"
         ],
         "description": "MATLAB with the Deep Learning Toolbox Converter for ONNX Model Format preinstalled.",
         "citation": "The MathWorks Inc. MATLAB. Natick, Massachusetts: The MathWorks Inc. https://www.mathworks.com"

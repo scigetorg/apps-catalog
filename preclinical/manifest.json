@@ -1,7 +1,7 @@
 {
-    "entries": 189,
+    "entries": 191,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "5aba894ce8908c933330b29278ef7953a93de2c3"
+        "NeuroDesk/neurocontainers": "caa744e24d29fc90de6e1abef7d86d4642fef63e"
     },
     "app_sources": {
         "aidamri": {
@@ -255,10 +255,12 @@
             "mipav 11.3.3": "NeuroDesk/neurocontainers"
         },
         "moosez": {
-            "moosez 3.2.2": "NeuroDesk/neurocontainers"
+            "moosez 3.2.2": "NeuroDesk/neurocontainers",
+            "moosez 4.0.1": "NeuroDesk/neurocontainers"
         },
         "moosez_arm64": {
-            "moosez_arm64 3.2.2": "NeuroDesk/neurocontainers"
+            "moosez_arm64 3.2.2": "NeuroDesk/neurocontainers",
+            "moosez_arm64 4.0.1": "NeuroDesk/neurocontainers"
         },
         "napari": {
             "napari 0.10.0": "NeuroDesk/neurocontainers",

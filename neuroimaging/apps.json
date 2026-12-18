@@ -9455,26 +9455,10 @@
     "matlab": {
         "apps": {
             "matlab 2022a": {
-                "version": "20231207",
+                "version": "20261218",
                 "exec": "",
+                "apptainer_args": [],
                 "image": "matlab_2022a",
-                "doi": "https://doi.org/10.5281/zenodo.18931604",
-                "license": [
-                    "MATLAB"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "MATLAB",
-                        "url": "https://www.mathworks.com/products/matlab.html"
-                    }
-                ]
-            },
-            "matlabGUI-matlab 2022a": {
-                "version": "20231207",
-                "exec": "matlab",
-                "image": "matlab_2022a",
-                "doi": "https://doi.org/10.5281/zenodo.18931604",
                 "license": [
                     "MATLAB"
                 ],
@@ -9617,8 +9601,8 @@
         },
         "categories": [
             "programming",
-            "visualization",
-            "machine learning"
+            "machine learning",
+            "visualization"
         ],
         "description": "MATLAB with the Deep Learning Toolbox Converter for ONNX Model Format preinstalled.",
         "citation": "The MathWorks Inc. MATLAB. Natick, Massachusetts: The MathWorks Inc. https://www.mathworks.com"
@@ -9814,6 +9798,15 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "meganorm 0.2.3": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "meganorm_0.2.3",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -9832,6 +9825,15 @@
                 "apptainer_args": [],
                 "image": "meganorm_arm64_0.2.2",
                 "doi": "https://doi.org/10.5281/zenodo.23629792",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            },
+            "meganorm_arm64 0.2.3": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "meganorm_arm64_0.2.3",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -10497,7 +10499,7 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261217",
+                "version": "20261218",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
@@ -10523,7 +10525,7 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261217",
+                "version": "20261218",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
@@ -10559,7 +10561,7 @@
                 ]
             },
             "mneextended 1.2.0": {
-                "version": "20261215",
+                "version": "20261218",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
@@ -10586,7 +10588,7 @@
     "mneextended_arm64": {
         "apps": {
             "mneextended_arm64 1.2.0": {
-                "version": "20261215",
+                "version": "20261218",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
@@ -10701,6 +10703,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "moosez 4.0.1": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "moosez_4.0.1",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -10720,6 +10731,15 @@
                 "apptainer_args": [],
                 "image": "moosez_arm64_3.2.2",
                 "doi": "https://doi.org/10.5281/zenodo.24489017",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "moosez_arm64 4.0.1": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "moosez_arm64_4.0.1",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -11288,7 +11308,7 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261215",
+                "version": "20261218",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
@@ -17118,6 +17138,25 @@
                 "apptainer_args": [],
                 "image": "whitematterlesions_0.5.20261119",
                 "doi": "https://doi.org/10.5281/zenodo.25028937",
+                "license": [
+                    "Apache-2.0",
+                    "CC-BY-4.0",
+                    "FreeSurfer Software License Agreement",
+                    "MIT"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "FreeSurfer Software License Agreement",
+                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
+                    }
+                ]
+            },
+            "whitematterlesions 0.6.20261218": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "whitematterlesions_0.6.20261218",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
