@@ -12522,6 +12522,33 @@
                         "url": "https://github.com/gattia/pymskt"
                     }
                 ]
+            },
+            "openmsk 0.2.1": {
+                "version": "20261218",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openmsk_0.2.1",
+                "license": [
+                    "NOASSERTION"
+                ],
+                "license_details": [
+                    {
+                        "license": "NOASSERTION",
+                        "url": "https://github.com/gattia/KneePipeline"
+                    },
+                    {
+                        "license": "NOASSERTION",
+                        "url": "https://github.com/gattia/DOSMA"
+                    },
+                    {
+                        "license": "NOASSERTION",
+                        "url": "https://github.com/gattia/nsm"
+                    },
+                    {
+                        "license": "NOASSERTION",
+                        "url": "https://github.com/gattia/pymskt"
+                    }
+                ]
             }
         },
         "categories": [
