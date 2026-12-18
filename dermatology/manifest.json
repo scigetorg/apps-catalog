@@ -1,7 +1,7 @@
 {
-    "entries": 184,
+    "entries": 196,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "f3bd3979d4ac6cbda5b45bcaf18c0d55616ddfdd"
+        "NeuroDesk/neurocontainers": "5aba894ce8908c933330b29278ef7953a93de2c3"
     },
     "app_sources": {
         "ants": {
@@ -198,10 +198,12 @@
             "irkernel 4.4.3 arm64": "NeuroDesk/neurocontainers"
         },
         "isic-cli": {
-            "isic-cli 12.8.0": "NeuroDesk/neurocontainers"
+            "isic-cli 12.8.0": "NeuroDesk/neurocontainers",
+            "isic-cli 13.0.0": "NeuroDesk/neurocontainers"
         },
         "isic-cli_arm64": {
-            "isic-cli_arm64 12.8.0": "NeuroDesk/neurocontainers"
+            "isic-cli_arm64 12.8.0": "NeuroDesk/neurocontainers",
+            "isic-cli_arm64 13.0.0": "NeuroDesk/neurocontainers"
         },
         "itksnap": {
             "itksnapGUI-itksnap 3.8.0": "NeuroDesk/neurocontainers",
@@ -339,17 +341,21 @@
             "nnInteractive-napari_arm64 0.9.2": "NeuroDesk/neurocontainers"
         },
         "nextflow": {
-            "nextflow 26.10.7": "NeuroDesk/neurocontainers"
+            "nextflow 26.10.7": "NeuroDesk/neurocontainers",
+            "nextflow 26.10.8": "NeuroDesk/neurocontainers"
         },
         "nextflow_arm64": {
-            "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers"
+            "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers",
+            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers"
         },
         "niftyreg": {
             "niftyreg 1.4.0": "NeuroDesk/neurocontainers",
-            "niftyreg 2.1.2": "NeuroDesk/neurocontainers"
+            "niftyreg 2.1.2": "NeuroDesk/neurocontainers",
+            "niftyreg 2.1.3": "NeuroDesk/neurocontainers"
         },
         "niftyreg_arm64": {
-            "niftyreg_arm64 2.1.2": "NeuroDesk/neurocontainers"
+            "niftyreg_arm64 2.1.2": "NeuroDesk/neurocontainers",
+            "niftyreg_arm64 2.1.3": "NeuroDesk/neurocontainers"
         },
         "nnunetv2": {
             "nnunetv2 2.8.1": "NeuroDesk/neurocontainers"
@@ -410,10 +416,12 @@
             "qupathGUI-qupath_arm64 0.7.1": "NeuroDesk/neurocontainers"
         },
         "rclone": {
-            "rclone 1.76.0": "NeuroDesk/neurocontainers"
+            "rclone 1.76.0": "NeuroDesk/neurocontainers",
+            "rclone 1.76.1": "NeuroDesk/neurocontainers"
         },
         "rclone_arm64": {
-            "rclone_arm64 1.76.0": "NeuroDesk/neurocontainers"
+            "rclone_arm64 1.76.0": "NeuroDesk/neurocontainers",
+            "rclone_arm64 1.76.1": "NeuroDesk/neurocontainers"
         },
         "rstudio": {
             "rstudio 1.4.1106": "NeuroDesk/neurocontainers",
@@ -475,10 +483,12 @@
             "terastitcher_arm64 1.11.10": "NeuroDesk/neurocontainers"
         },
         "tiatoolbox": {
-            "tiatoolbox 2.1.3": "NeuroDesk/neurocontainers"
+            "tiatoolbox 2.1.3": "NeuroDesk/neurocontainers",
+            "tiatoolbox 2.2.1": "NeuroDesk/neurocontainers"
         },
         "tiatoolbox_arm64": {
-            "tiatoolbox_arm64 2.1.3": "NeuroDesk/neurocontainers"
+            "tiatoolbox_arm64 2.1.3": "NeuroDesk/neurocontainers",
+            "tiatoolbox_arm64 2.2.1": "NeuroDesk/neurocontainers"
         },
         "tissuumaps": {
             "tissuumaps 3.2.1.14": "NeuroDesk/neurocontainers",
@@ -495,10 +505,12 @@
             "vessynth 2026.10.9": "NeuroDesk/neurocontainers"
         },
         "wsidicomizer": {
-            "wsidicomizer 0.32.0": "NeuroDesk/neurocontainers"
+            "wsidicomizer 0.32.0": "NeuroDesk/neurocontainers",
+            "wsidicomizer 0.33.0": "NeuroDesk/neurocontainers"
         },
         "wsidicomizer_arm64": {
-            "wsidicomizer_arm64 0.32.0": "NeuroDesk/neurocontainers"
+            "wsidicomizer_arm64 0.32.0": "NeuroDesk/neurocontainers",
+            "wsidicomizer_arm64 0.33.0": "NeuroDesk/neurocontainers"
         },
         "xnat": {
             "xnat 1.10.0": "NeuroDesk/neurocontainers",

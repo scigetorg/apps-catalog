@@ -1114,7 +1114,7 @@
             "data organisation",
             "bids apps"
         ],
-        "description": "ezBIDS is a secure, web-based tool for converting neuroimaging data to the Brain Imaging Data Structure (BIDS) format. This container includes the full ezBIDS web application with support for: - MRI data conversion (DICOM to BIDS) - PET imaging support (via pypet2bids) - MEG data support (via MNE-BIDS) - Automatic defacing options - BIDS validation ### Quick Start (Neurodesk) After loading the module, simply run:",
+        "description": "ezBIDS is a secure, web-based tool for converting neuroimaging data to the Brain Imaging Data Structure (BIDS) format. This container includes the full ezBIDS web application with support for: - MRI data conversion (DICOM to BIDS) - PET imaging support (via pypet2bids) - MEG data support (via MNE-BIDS) - Automatic defacing options - BIDS validation",
         "citation": "Levitas, Daniel, et al. \"ezBIDS: Guided standardization of neuroimaging data\ninteroperable with major data archives and platforms.\" Nature Scientific Data\n13, no. 130 (2024)."
     },
     "fiji": {
@@ -2639,6 +2639,15 @@
                 "license": [
                     "BSD-3-Clause"
                 ]
+            },
+            "niftyreg 2.1.3": {
+                "version": "20261215",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_2.1.3",
+                "license": [
+                    "BSD-3-Clause"
+                ]
             }
         },
         "categories": [
@@ -2654,6 +2663,15 @@
                 "apptainer_args": [],
                 "image": "niftyreg_arm64_2.1.2",
                 "doi": "https://doi.org/10.5281/zenodo.23129758",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "niftyreg_arm64 2.1.3": {
+                "version": "20261215",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_arm64_2.1.3",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -2885,7 +2903,7 @@
             "data organisation",
             "bids apps"
         ],
-        "description": "pypet2bids (OpenNeuroPET/PET2BIDS) converts source Positron Emission Tomography (PET) imaging data (DICOM and ECAT) and blood radioactivity measurements into the Brain Imaging Data Structure (BIDS). It bundles a modern `dcm2niix` (v1.0.20261029) so DICOM-to-BIDS conversion works out of the box. ### Included CLI Tools",
+        "description": "pypet2bids (OpenNeuroPET/PET2BIDS) converts source Positron Emission Tomography (PET) imaging data (DICOM and ECAT) and blood radioactivity measurements into the Brain Imaging Data Structure (BIDS). It bundles a modern `dcm2niix` (v1.0.20261029) so DICOM-to-BIDS conversion works out of the box.",
         "citation": "Galassi A, Norgaard M, Thomas AG, Gonzalez-Escamilla G, Svarer C, Rorden C, Matheson GJ, Knudsen GM, Innis RB, Ganz M, Eierud C, Bilgel M, Pernet C. PET2BIDS: a library for converting Positron Emission Tomography data to BIDS. Journal of Open Source Software. 2024;9(100):6067. doi:10.21105/joss.06067\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "pypet2bids_arm64": {
@@ -2919,7 +2937,7 @@
             "data organisation",
             "bids apps"
         ],
-        "description": "pypet2bids (OpenNeuroPET/PET2BIDS) converts source Positron Emission Tomography (PET) imaging data (DICOM and ECAT) and blood radioactivity measurements into the Brain Imaging Data Structure (BIDS). It bundles a modern `dcm2niix` (v1.0.20261029) so DICOM-to-BIDS conversion works out of the box. ### Included CLI Tools",
+        "description": "pypet2bids (OpenNeuroPET/PET2BIDS) converts source Positron Emission Tomography (PET) imaging data (DICOM and ECAT) and blood radioactivity measurements into the Brain Imaging Data Structure (BIDS). It bundles a modern `dcm2niix` (v1.0.20261029) so DICOM-to-BIDS conversion works out of the box.",
         "citation": "Galassi A, Norgaard M, Thomas AG, Gonzalez-Escamilla G, Svarer C, Rorden C, Matheson GJ, Knudsen GM, Innis RB, Ganz M, Eierud C, Bilgel M, Pernet C. PET2BIDS: a library for converting Positron Emission Tomography data to BIDS. Journal of Open Source Software. 2024;9(100):6067. doi:10.21105/joss.06067\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "quantiphyse": {
@@ -2969,7 +2987,7 @@
             "visualization",
             "workflows"
         ],
-        "description": "Quantiphyse is a volumetric medical-image viewer and analysis application. This recipe includes its ASL and Fabber plugins, OXASL Python extensions, and a minimal FSL backend with ASL models, image utilities, BET and FLIRT. Start the graphical application with quantiphyse. A display is required. Use quantiphyse-python for Python scripts in the same environment. Headless batch scripts run with quantiphyse --batch /path/to/script.yaml. Quantiphyse: 0.9.10 ASL plugin: 0.9.3.post4 Fabber plugin: 0.9.2 The smoke test checks plugin discovery, label/control subtraction, a small ASL model fit and the GUI's ASL controls under Xvfb. These checks do not validate clinical accuracy. This is not a complete FSL installation: standard space templates, FAST, FNIRT and MCFLIRT are not bundled. OXASL workflows that require those tools need a full FSL environment and separate validation. The minimal backend uses an explicit artifact/checksum lock. Refresh the whole lock together when changing backend versions, then repeat model and GUI tests. Dependency source checks verify the pinned FSL artifacts. OXASL_ENABLE is not included: its Oxford academic licence forbids redistribution, and oxasl treats it as optional. oxasl_mp is built from the Apache-2.0 upstream commit because the only PyPI release (2.0.1) predates the relicensing and lacks the run() entrypoint that oxasl 0.2.3 calls. The bundled pyfab 0.3.6 has a Python 3.10 compatibility patch that moves Sequence lookups to collections.abc. The smoke test exercises the model parameter-evaluation path that requires it. Quantiphyse and its plugins are Apache-2.0. FSL components have separate terms, including restrictions on commercial use. See the upstream licenses and /opt/licenses/quantiphyse before use or redistribution. Upstream: https://quantiphyse.readthedocs.io/en/latest/asl/asl.html"
+        "description": "Quantiphyse is a volumetric medical-image viewer and analysis application. This recipe includes its ASL and Fabber plugins, OXASL Python extensions, and a minimal FSL backend with ASL models, image utilities, BET and FLIRT."
     },
     "root": {
         "apps": {

@@ -1,7 +1,7 @@
 {
-    "entries": 50,
+    "entries": 54,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "f3bd3979d4ac6cbda5b45bcaf18c0d55616ddfdd"
+        "NeuroDesk/neurocontainers": "5aba894ce8908c933330b29278ef7953a93de2c3"
     },
     "app_sources": {
         "datalad": {
@@ -94,10 +94,12 @@
             "libreofficeMathGUI-libreoffice_arm64 26.8.3.1": "NeuroDesk/neurocontainers"
         },
         "nextflow": {
-            "nextflow 26.10.7": "NeuroDesk/neurocontainers"
+            "nextflow 26.10.7": "NeuroDesk/neurocontainers",
+            "nextflow 26.10.8": "NeuroDesk/neurocontainers"
         },
         "nextflow_arm64": {
-            "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers"
+            "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers",
+            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers"
         },
         "openrefine": {
             "openrefine 3.10.1": "NeuroDesk/neurocontainers"
@@ -109,10 +111,12 @@
             "postgresanalytics_arm64 18.7.0": "NeuroDesk/neurocontainers"
         },
         "rclone": {
-            "rclone 1.76.0": "NeuroDesk/neurocontainers"
+            "rclone 1.76.0": "NeuroDesk/neurocontainers",
+            "rclone 1.76.1": "NeuroDesk/neurocontainers"
         },
         "rclone_arm64": {
-            "rclone_arm64 1.76.0": "NeuroDesk/neurocontainers"
+            "rclone_arm64 1.76.0": "NeuroDesk/neurocontainers",
+            "rclone_arm64 1.76.1": "NeuroDesk/neurocontainers"
         },
         "rstudio": {
             "rstudio 1.4.1106": "NeuroDesk/neurocontainers",

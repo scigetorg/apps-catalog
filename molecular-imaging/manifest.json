@@ -1,7 +1,7 @@
 {
-    "entries": 163,
+    "entries": 165,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "f3bd3979d4ac6cbda5b45bcaf18c0d55616ddfdd"
+        "NeuroDesk/neurocontainers": "5aba894ce8908c933330b29278ef7953a93de2c3"
     },
     "app_sources": {
         "amide": {
@@ -255,10 +255,12 @@
         },
         "niftyreg": {
             "niftyreg 1.4.0": "NeuroDesk/neurocontainers",
-            "niftyreg 2.1.2": "NeuroDesk/neurocontainers"
+            "niftyreg 2.1.2": "NeuroDesk/neurocontainers",
+            "niftyreg 2.1.3": "NeuroDesk/neurocontainers"
         },
         "niftyreg_arm64": {
-            "niftyreg_arm64 2.1.2": "NeuroDesk/neurocontainers"
+            "niftyreg_arm64 2.1.2": "NeuroDesk/neurocontainers",
+            "niftyreg_arm64 2.1.3": "NeuroDesk/neurocontainers"
         },
         "niimath": {
             "niimath 1.0.0": "NeuroDesk/neurocontainers",

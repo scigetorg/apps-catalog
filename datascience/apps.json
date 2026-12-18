@@ -1123,11 +1123,10 @@
                 ]
             },
             "matlab 2026b": {
-                "version": "20260929",
+                "version": "20261215",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2026b",
-                "doi": "https://doi.org/10.5281/zenodo.23997672",
                 "license": [
                     "MATLAB"
                 ],
@@ -1159,6 +1158,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "nextflow 26.10.8": {
+                "version": "20261212",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_26.10.8",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -1176,6 +1184,15 @@
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.7",
                 "doi": "https://doi.org/10.5281/zenodo.24493388",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "nextflow_arm64 26.10.8": {
+                "version": "20261212",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_arm64_26.10.8",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1209,7 +1226,7 @@
     "postgresanalytics": {
         "apps": {
             "postgresanalytics 18.7.0": {
-                "version": "20261210",
+                "version": "20261212",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_18.7.0",
@@ -1226,12 +1243,12 @@
             "statistics",
             "programming"
         ],
-        "description": "Bundled PostgreSQL 18 advanced analytics container for data science desktops (`scidesktop`, `aidesktop`) loaded via `ml` (Lmod / Apptainer). ### Bundled Extensions - **Geospatial**: `postgis`, `postgis_topology`, `postgis_raster` (plus `shp2pgsql` and `raster2pgsql`) - **Vector & AI Embeddings**: `vector` (`pgvector`) and `pgedge_vectorizer` (`v1.1`) - **Horizontal Partitioning**: `plproxy` - **Time-Series & Streaming Analytics**: `timescaledb` (Apache-2.0 edition), `hll` (HyperLogLog), `tdigest` - **Query Optimization & Contrib**: `hypopg`, `pg_stat_statements`, `btree_gin`, `btree_gist`, `pg_trgm`, `hstore`, `uuid-ossp`, `citext`, `cube`, `earthdistance`, `tablefunc` ### Quick Start (Read-Only Apptainer / Non-Root Desktops) The `pg-analytics` helper runs PostgreSQL in user space on port `5433` by default (avoiding port `5432` used by Airflow/MLflow in `aidesktop`):"
+        "description": "Bundled PostgreSQL 18 advanced analytics container for data science desktops (`scidesktop`, `aidesktop`) loaded via `ml` (Lmod / Apptainer)."
     },
     "postgresanalytics_arm64": {
         "apps": {
             "postgresanalytics_arm64 18.7.0": {
-                "version": "20261210",
+                "version": "20261212",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_arm64_18.7.0",
@@ -1248,7 +1265,7 @@
             "statistics",
             "programming"
         ],
-        "description": "Bundled PostgreSQL 18 advanced analytics container for data science desktops (`scidesktop`, `aidesktop`) loaded via `ml` (Lmod / Apptainer). ### Bundled Extensions - **Geospatial**: `postgis`, `postgis_topology`, `postgis_raster` (plus `shp2pgsql` and `raster2pgsql`) - **Vector & AI Embeddings**: `vector` (`pgvector`) and `pgedge_vectorizer` (`v1.1`) - **Horizontal Partitioning**: `plproxy` - **Time-Series & Streaming Analytics**: `timescaledb` (Apache-2.0 edition), `hll` (HyperLogLog), `tdigest` - **Query Optimization & Contrib**: `hypopg`, `pg_stat_statements`, `btree_gin`, `btree_gist`, `pg_trgm`, `hstore`, `uuid-ossp`, `citext`, `cube`, `earthdistance`, `tablefunc` ### Quick Start (Read-Only Apptainer / Non-Root Desktops) The `pg-analytics` helper runs PostgreSQL in user space on port `5433` by default (avoiding port `5432` used by Airflow/MLflow in `aidesktop`):"
+        "description": "Bundled PostgreSQL 18 advanced analytics container for data science desktops (`scidesktop`, `aidesktop`) loaded via `ml` (Lmod / Apptainer)."
     },
     "rclone": {
         "apps": {
@@ -1258,6 +1275,15 @@
                 "apptainer_args": [],
                 "image": "rclone_1.76.0",
                 "doi": "https://doi.org/10.5281/zenodo.24514954",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "rclone 1.76.1": {
+                "version": "20261213",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rclone_1.76.1",
                 "license": [
                     "MIT"
                 ]
@@ -1277,6 +1303,15 @@
                 "apptainer_args": [],
                 "image": "rclone_arm64_1.76.0",
                 "doi": "https://doi.org/10.5281/zenodo.24514952",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "rclone_arm64 1.76.1": {
+                "version": "20261213",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rclone_arm64_1.76.1",
                 "license": [
                     "MIT"
                 ]
