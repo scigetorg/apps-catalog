@@ -30,7 +30,7 @@ jobs:
       regenerate: ${{ steps.mode.outputs.regenerate }}
     steps:
       - name: Check out catalog
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
           fetch-depth: 0
@@ -142,7 +142,7 @@ jobs:
       group: apps-catalog
       queue: max
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ needs.prepare.outputs.sha }}
       # A delayed job or a retry may hold an older catalog. Compare deploy inputs
