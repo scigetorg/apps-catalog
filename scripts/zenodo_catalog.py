@@ -58,7 +58,16 @@ WRITE_RETRY_BASE_SECONDS = 2.0
 WRITE_RETRY_MAX_SECONDS = 60.0
 WRITE_RETRY_MAX_RETRY_AFTER_SECONDS = 60.0
 CLEANUP_BUDGET_SECONDS = 120.0
+CONSECUTIVE_SERVER_ERROR_LIMIT = 3
 _NOT_RECOVERED = object()
+
+
+def _is_zenodo_server_error(exc: Exception) -> bool:
+    """Return True for upstream Zenodo 5xx or transport failures (not local/validation errors)."""
+    if isinstance(exc, requests.HTTPError):
+        resp = exc.response
+        return resp is not None and resp.status_code >= 500
+    return isinstance(exc, (requests.ConnectionError, requests.Timeout, MaxRetryError, ReadTimeoutError))
 
 
 class _CappedRetry(Retry):
@@ -898,12 +907,14 @@ def publish_deposition(
 def publish_batch(
     artifacts: dict[str, dict[str, Any]], selected: list[str], session: requests.Session,
     catalogue: dict[str, dict[str, Any]], recipes: SourceRecipes, deadline: float | None = None,
+    *, max_consecutive_server_errors: int = CONSECUTIVE_SERVER_ERROR_LIMIT,
 ) -> int:
     """Publish `selected`; start no new upload after `deadline` (time.monotonic())."""
     known_titles = {title for title in selected if title in artifacts}
     existing = user_records(session, known_titles) if known_titles else {}
     count = 0
     failures = {}
+    consecutive_server_errors = 0
     total = len(selected)
     for i, title in enumerate(selected, 1):
         if deadline is not None and time.monotonic() > deadline:
@@ -937,10 +948,28 @@ def publish_batch(
             doi = publish_deposition(title, license_info, session, deadline=deadline)
             existing[title] = {"pids": {"doi": {"identifier": doi}}}
             count += 1
+            consecutive_server_errors = 0
             print(f"{prefix}: published {doi}", flush=True)
         except Exception as exc:
             print(f"{prefix}: FAILED - {type(exc).__name__}: {exc}", file=sys.stderr, flush=True)
             failures[title] = f"{type(exc).__name__}: {exc}"
+            if _is_zenodo_server_error(exc):
+                consecutive_server_errors += 1
+                if (
+                    max_consecutive_server_errors > 0
+                    and consecutive_server_errors >= max_consecutive_server_errors
+                    and i < total
+                ):
+                    remaining = total - i
+                    print(
+                        f"Zenodo returned {consecutive_server_errors} consecutive server errors; "
+                        f"aborting remaining {remaining} image(s) in this batch for the next run.",
+                        file=sys.stderr,
+                        flush=True,
+                    )
+                    break
+            else:
+                consecutive_server_errors = 0
     if failures:
         summary = "\n".join(f"  {title}: {error}" for title, error in failures.items())
         raise RuntimeError(
