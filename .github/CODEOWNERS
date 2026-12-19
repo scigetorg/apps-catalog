@@ -1,11 +1,11 @@
 # Security-sensitive configuration, automation, and build dependencies.
-/.github/workflows/ @stebo85 @aswinnarayanan @micmas @iishiishii
-/.github/CODEOWNERS @stebo85 @aswinnarayanan @micmas @iishiishii
-/scripts/ @stebo85 @aswinnarayanan @micmas @iishiishii
-/domains.json @stebo85 @aswinnarayanan @micmas @iishiishii
-/eessi/curation.yaml @stebo85 @aswinnarayanan @micmas @iishiishii
-/package.json @stebo85 @aswinnarayanan @micmas @iishiishii
-/package-lock.json @stebo85 @aswinnarayanan @micmas @iishiishii
-/requirements.in @stebo85 @aswinnarayanan @micmas @iishiishii
-/requirements.lock @stebo85 @aswinnarayanan @micmas @iishiishii
-/renovate.json @stebo85 @aswinnarayanan @micmas @iishiishii
+/.github/workflows/ @scigetorg/catalog-maintainers
+/.github/CODEOWNERS @scigetorg/catalog-maintainers
+/scripts/ @scigetorg/catalog-maintainers
+/domains.json @scigetorg/catalog-maintainers
+/eessi/curation.yaml @scigetorg/catalog-maintainers
+/package.json @scigetorg/catalog-maintainers
+/package-lock.json @scigetorg/catalog-maintainers
+/requirements.in @scigetorg/catalog-maintainers
+/requirements.lock @scigetorg/catalog-maintainers
+/renovate.json @scigetorg/catalog-maintainers
