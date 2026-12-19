@@ -97,6 +97,18 @@ test("publishes configured domain paths and requested asset batches", async () =
     metadata.assets.config._headers,
     /Access-Control-Allow-Origin: \*/,
   );
+  assert.match(
+    metadata.assets.config._headers,
+    /X-Content-Type-Options: nosniff/,
+  );
+  assert.match(
+    metadata.assets.config._headers,
+    /Referrer-Policy: no-referrer/,
+  );
+  assert.match(
+    metadata.assets.config._headers,
+    /Content-Security-Policy: default-src 'none'; frame-ancestors 'none'/,
+  );
   assert.equal(calls[4].url.endsWith("/subdomain"), true);
   assert.deepEqual(JSON.parse(calls[4].options.body), {
     enabled: true,

@@ -330,3 +330,30 @@ test("enforces EESSI cross-field invariants against an EESSI-aware schema", asyn
   }, { schema: eessiSchema });
   assert.ok(reserved.some((e) => e.includes("reserved domain ID")));
 });
+
+test("enforces local safety floor even against a permissive schema and requires https schema URL", async () => {
+  const permissive = { type: "object" };
+  for (const [field, value] of [
+    ["registry", "docker.io/vnmd/x;id"],
+    ["defaultVersion", "latest|sh"],
+    ["containerName", "bad name"],
+    ["volumeMount", "../host"],
+    ["defaultStorageMount", ".."],
+    ["title", "<script>x</script>"],
+    ["appJsonUrl", "http://example.org/apps.json"],
+    ["downloadUrls", ["javascript:alert(1)"]],
+  ]) {
+    const errors = await domainsErrors(
+      withContainer(container({ [field]: value })),
+      { schema: permissive },
+    );
+    assert.ok(
+      errors.some((e) => e.includes(`/domains/neuroimaging/${field}`)),
+      `expected local safety error for ${field}, got ${JSON.stringify(errors)}`,
+    );
+  }
+  await assert.rejects(
+    loadSchema({ DOMAINS_SCHEMA_URL: "http://example.org/schema.json" }, async () => assert.fail()),
+    /must use https:\/\//,
+  );
+});

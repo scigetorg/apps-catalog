@@ -2,6 +2,7 @@
 
 from datetime import datetime, timezone
 from html import escape
+from urllib.parse import quote
 
 
 def build_metadata(container_name, license_info, today=None):
@@ -16,7 +17,10 @@ def build_metadata(container_name, license_info, today=None):
     recipe = license_info["recipe"]
     version = license_info["version"]
     source_repository = license_info["source_repository"]
-    recipe_url = f"https://github.com/{source_repository}/tree/{revision}/recipes/{recipe}"
+    recipe_url = (
+        f"https://github.com/{source_repository}/tree/"
+        f"{quote(str(revision), safe='')}/recipes/{quote(str(recipe), safe='')}"
+    )
     metadata = {
         "resource_type": {"id": "software"},
         "title": container_name,
@@ -29,7 +33,7 @@ def build_metadata(container_name, license_info, today=None):
         "publisher": "Zenodo",
         "description": (f"<p>{escape(container_name)}</p>"
                         f"<p>Recipe for version {escape(version)}: "
-                        f'<a href="{recipe_url}">{revision}</a></p>'),
+                        f'<a href="{escape(recipe_url, quote=True)}">{escape(str(revision))}</a></p>'),
     }
     if license_info["rights"]:
         metadata["rights"] = license_info["rights"]

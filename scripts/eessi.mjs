@@ -19,10 +19,24 @@ const EXEC_ARG = /^[A-Za-z0-9._/@:+=-]{1,128}$/;
 const CVMFS_REPO = /^[a-z0-9][a-z0-9.-]*\.[a-z]{2,}$/;
 const ARCH_NAME = /^[a-z0-9_+-]{2,32}$/;
 const GPU_TARGET = /^[a-z0-9._+-]+\/[a-z0-9._+-]+$/;
-const SAFE_LABEL = /^[^<>&\r\n]{1,128}$/;
+const SAFE_LABEL = /^[^<>&\x00-\x1f\x7f-\x9f\p{Cf}]{1,128}$/u;
 const SAFE_LICENSE = /^[^\r\n\x00-\x1f]{1,128}$/;
-const SAFE_URL = /^https?:\/\/[^\s"'<>`\\]+$/;
+const SAFE_URL = /^https?:\/\/[^\s"'<>`\\\x00-\x1f\x7f]+$/;
+const MAX_FEED_BYTES = 64 * 1024 * 1024;
 const MAX_DESCRIPTION_LENGTH = 4000;
+
+function isSafeUrl(value, { httpsOnly = false } = {}) {
+  if (typeof value !== "string" || !SAFE_URL.test(value)) return false;
+  if (httpsOnly && !value.startsWith("https://")) return false;
+  try {
+    const parsed = new URL(value);
+    if (httpsOnly && parsed.protocol !== "https:") return false;
+    if (parsed.protocol !== "https:" && parsed.protocol !== "http:") return false;
+    return !parsed.username && !parsed.password;
+  } catch {
+    return false;
+  }
+}
 const GPU_POLICIES = new Set(["exclude", "optional", "only"]);
 const TOP_LEVEL_KEYS = new Set(["schemaVersion", "sourceUrl", "cvmfsRepo", "packages"]);
 const PACKAGE_KEYS = new Set(["id", "domains", "categories", "gpu", "version_pattern", "pin", "launchers"]);
@@ -74,7 +88,7 @@ export function validateCuration(document, domains) {
   if (document.schemaVersion !== 1)
     throw new Error(`${CURATION_PATH} schemaVersion must be 1`);
   const sourceUrl = document.sourceUrl ?? DEFAULT_EESSI_FEED_URL;
-  if (typeof sourceUrl !== "string" || !sourceUrl.startsWith("https://") || !SAFE_URL.test(sourceUrl))
+  if (!isSafeUrl(sourceUrl, { httpsOnly: true }))
     throw new Error(`${CURATION_PATH} sourceUrl must be a valid https URL`);
   const cvmfsRepo = document.cvmfsRepo ?? "software.eessi.io";
   if (typeof cvmfsRepo !== "string" || !CVMFS_REPO.test(cvmfsRepo))
@@ -213,8 +227,13 @@ export async function fetchEessiFeed(
   }
   let feed;
   try {
-    feed = JSON.parse(await response.text());
+    const text = await response.text();
+    if (Buffer.byteLength(text, "utf8") > MAX_FEED_BYTES) {
+      throw new EessiFeedError(`EESSI metadata at ${url} exceeds ${MAX_FEED_BYTES} bytes`);
+    }
+    feed = JSON.parse(text);
   } catch (error) {
+    if (error instanceof EessiFeedError) throw error;
     throw new EessiFeedError(`EESSI metadata at ${url} is not valid JSON: ${error.message}`);
   }
   if (!feed || typeof feed !== "object" || Array.isArray(feed) ||
@@ -591,7 +610,7 @@ export function buildEessiCatalog({
         description ??= rawDesc && rawDesc.length > MAX_DESCRIPTION_LENGTH
           ? `${rawDesc.slice(0, MAX_DESCRIPTION_LENGTH - 1).trimEnd()}…`
           : rawDesc;
-        if (!homepage && typeof entry.homepage === "string" && SAFE_URL.test(entry.homepage.trim())) {
+        if (!homepage && typeof entry.homepage === "string" && isSafeUrl(entry.homepage.trim())) {
           homepage = entry.homepage.trim();
         }
 
@@ -727,7 +746,7 @@ export function validateEessiCatalog(
           tool.description.length > MAX_DESCRIPTION_LENGTH)) {
       throw new Error(`${path} has invalid description for ${toolId}`);
     }
-    if (tool.homepage !== undefined && (typeof tool.homepage !== "string" || !SAFE_URL.test(tool.homepage)))
+    if (tool.homepage !== undefined && !isSafeUrl(tool.homepage))
       throw new Error(`${path} has invalid homepage for ${toolId}`);
     if (!tool.apps || typeof tool.apps !== "object" || Array.isArray(tool.apps) ||
         !Object.keys(tool.apps).length) {
@@ -993,8 +1012,8 @@ function assertNoLostPublishedStacks({ domain, stacks, curation, feed, previousC
 const SCIGET_BAD_TEXT = /[\x00-\x1f\x7f-\x9f\p{Cf}]/u;
 const SCIGET_MODULE = /^[A-Za-z0-9][A-Za-z0-9._+-]*(?:\/[A-Za-z0-9][A-Za-z0-9._+-]*)*$/;
 // The first word of a launcher's command: a program name, no path, not an
-// option. The rest match EXEC_ARG.
-const SCIGET_EXEC_FIRST = /^[A-Za-z0-9._@:+=][A-Za-z0-9._@:+=-]{0,127}$/;
+// option, and no `=` (which would be an env assignment in a shell).
+const SCIGET_EXEC_FIRST = /^[A-Za-z0-9][A-Za-z0-9._+-]{0,127}$/;
 
 function scigetSafeName(value) {
   return typeof value === "string" && value !== "" && value !== "." &&

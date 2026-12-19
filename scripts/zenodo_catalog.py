@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import math
 import os
@@ -28,10 +29,20 @@ from .doi_metadata import build_metadata
 from .recipe_history import SourceRecipes, source_roots
 
 
-ZENODO_API = os.environ.get("ZENODO_API_ROOT", "https://zenodo.org/api").rstrip("/")
-SIF_BASE = os.environ.get(
-    "ZENODO_SIF_BASE_URL", "https://neurocontainers.s3.us-east-2.amazonaws.com"
-).rstrip("/")
+def _https_url(value: str, name: str) -> str:
+    cleaned = value.rstrip("/")
+    if not cleaned.startswith("https://"):
+        raise ValueError(f"{name} must use https://: {value!r}")
+    return cleaned
+
+
+ZENODO_API = _https_url(
+    os.environ.get("ZENODO_API_ROOT", "https://zenodo.org/api"), "ZENODO_API_ROOT"
+)
+SIF_BASE = _https_url(
+    os.environ.get("ZENODO_SIF_BASE_URL", "https://neurocontainers.s3.us-east-2.amazonaws.com"),
+    "ZENODO_SIF_BASE_URL",
+)
 IMAGE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]*$")
 BUILDDATE = re.compile(r"^[0-9]{8}$")
 STACK_ID = re.compile(r"^[0-9]{4}\.[0-9]{2}$")
@@ -325,6 +336,12 @@ class RemoteStream:
         self.response = response
         self.length = length
         self.deadline = deadline
+        self._md5 = hashlib.md5()
+        self.bytes_read = 0
+
+    @property
+    def md5_hex(self) -> str:
+        return self._md5.hexdigest()
 
     def __len__(self) -> int:
         return self.length
@@ -349,7 +366,11 @@ class RemoteStream:
     def read(self, size: int = -1) -> bytes:
         raw = self.response.raw
         if self.deadline is None:
-            return raw.read(size)
+            chunk = raw.read(size)
+            if chunk:
+                self._md5.update(chunk)
+                self.bytes_read += len(chunk)
+            return chunk
         remaining = self.deadline - time.monotonic()
         if remaining <= 0:
             raise requests.ReadTimeout("upload deadline exceeded")
@@ -376,6 +397,9 @@ class RemoteStream:
             raise requests.ReadTimeout("upload deadline exceeded") from exc
         if time.monotonic() >= self.deadline:
             raise requests.ReadTimeout("upload deadline exceeded")
+        if chunk:
+            self._md5.update(chunk)
+            self.bytes_read += len(chunk)
         return chunk
 
 
@@ -757,15 +781,19 @@ def publish_deposition(
                         f"{retry_length} != {length}"
                     )
 
+            last_stream: RemoteStream | None = None
+
             def upload_attempt(_: int, req_timeout: tuple[float, float]) -> requests.Response:
-                nonlocal download
+                nonlocal download, last_stream
                 assert download is not None
                 stream_response = download
                 download = None
+                stream = RemoteStream(stream_response, length, deadline=deadline)
+                last_stream = stream
                 try:
                     return session.put(
                         f"{file_url}/content",
-                        data=RemoteStream(stream_response, length, deadline=deadline),
+                        data=stream,
                         headers={**headers, "Content-Type": "application/octet-stream",
                                  "Content-Length": str(length)},
                         timeout=req_timeout,
@@ -815,6 +843,14 @@ def publish_deposition(
             commit_json = committed_resp.json() if committed_resp is not None else committed_body
             if commit_json.get("size") != length:
                 raise ValueError(f"Zenodo stored {commit_json.get('size')} bytes, expected {length}")
+            stored_checksum = commit_json.get("checksum")
+            if (last_stream is not None and last_stream.bytes_read == length
+                    and isinstance(stored_checksum, str) and stored_checksum.startswith("md5:")):
+                expected_checksum = f"md5:{last_stream.md5_hex}"
+                if stored_checksum.lower() != expected_checksum:
+                    raise ValueError(
+                        f"Zenodo checksum mismatch for {title}: {stored_checksum} != {expected_checksum}"
+                    )
 
             def check_record_published() -> Any:
                 # Even past the retry deadline, allow one short bounded check so an
@@ -864,7 +900,8 @@ def publish_batch(
     catalogue: dict[str, dict[str, Any]], recipes: SourceRecipes, deadline: float | None = None,
 ) -> int:
     """Publish `selected`; start no new upload after `deadline` (time.monotonic())."""
-    existing = user_records(session, set(selected))
+    known_titles = {title for title in selected if title in artifacts}
+    existing = user_records(session, known_titles) if known_titles else {}
     count = 0
     failures = {}
     total = len(selected)

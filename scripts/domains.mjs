@@ -22,6 +22,13 @@ export const DOMAINS_PATH = "domains.json";
 export const DOMAINS_SCHEMA_URL =
   "https://raw.githubusercontent.com/scigetorg/sciget-app/master/src/main/config/domains.schema.json";
 const SCHEMA_FETCH_TIMEOUT_MS = 15000;
+const MAX_SCHEMA_BYTES = 1024 * 1024;
+// Local defense-in-depth floor for fields reaching docker run / HTML even if
+// the remote schema is unexpectedly loosened.
+const SAFE_REGISTRY = /^[a-z0-9][a-z0-9.-]*(?:\/[a-z0-9._-]+)+$/i;
+const SAFE_DOCKER_TOKEN = /^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$/;
+const SAFE_HTTPS_URL = /^https:\/\/[^\s"'<>`\\\x00-\x1f\x7f]+$/;
+const SAFE_DISPLAY_TEXT = /^[^<>&"'\x00-\x1f\x7f]+$/;
 
 let compiled;
 
@@ -30,6 +37,9 @@ export async function loadSchema(env = process.env, fetchImpl = fetch) {
     return JSON.parse(await readFile(env.DOMAINS_SCHEMA_FILE, "utf8"));
   }
   const url = env.DOMAINS_SCHEMA_URL || DOMAINS_SCHEMA_URL;
+  if (typeof url !== "string" || !url.startsWith("https://")) {
+    throw new Error(`DOMAINS_SCHEMA_URL must use https://: ${url}`);
+  }
   let response;
   try {
     response = await fetchImpl(url, {
@@ -43,8 +53,12 @@ export async function loadSchema(env = process.env, fetchImpl = fetch) {
       `Could not fetch the domains schema from ${url}: HTTP ${response.status}`,
     );
   }
+  const text = await response.text();
+  if (Buffer.byteLength(text, "utf8") > MAX_SCHEMA_BYTES) {
+    throw new Error(`The domains schema at ${url} exceeds ${MAX_SCHEMA_BYTES} bytes`);
+  }
   try {
-    return JSON.parse(await response.text());
+    return JSON.parse(text);
   } catch (error) {
     throw new Error(`The domains schema at ${url} is not valid JSON: ${error.message}`);
   }
@@ -93,6 +107,36 @@ export async function domainsErrors(document, { schema } = {}) {
           domain.eessi_stacks.some((stack) => typeof stack !== "string" || !STACK_ID.test(stack)) ||
           new Set(domain.eessi_stacks).size !== domain.eessi_stacks.length) {
         errors.push(`/domains/${id}/eessi_stacks must list unique YYYY.MM stacks`);
+      }
+    }
+    if (domain.registry !== undefined &&
+        (typeof domain.registry !== "string" || !SAFE_REGISTRY.test(domain.registry))) {
+      errors.push(`/domains/${id}/registry fails local safety pattern`);
+    }
+    for (const field of ["defaultVersion", "containerName", "volumeMount", "defaultStorageMount"]) {
+      const value = domain[field];
+      if (value !== undefined && (typeof value !== "string" || value === "." || value === ".." ||
+          !SAFE_DOCKER_TOKEN.test(value))) {
+        errors.push(`/domains/${id}/${field} fails local safety pattern`);
+      }
+    }
+    for (const field of ["title", "description"]) {
+      const value = domain[field];
+      if (value !== undefined && (typeof value !== "string" || !SAFE_DISPLAY_TEXT.test(value))) {
+        errors.push(`/domains/${id}/${field} contains disallowed characters`);
+      }
+    }
+    for (const field of ["appJsonUrl", "eessiCatalogUrl", "releaseHistoryUrl"]) {
+      const value = domain[field];
+      if (value !== undefined && (typeof value !== "string" || !SAFE_HTTPS_URL.test(value))) {
+        errors.push(`/domains/${id}/${field} must be a safe https:// URL`);
+      }
+    }
+    for (const field of ["remoteUrl", "downloadUrls"]) {
+      const list = domain[field];
+      if (list !== undefined && (!Array.isArray(list) ||
+          list.some((value) => typeof value !== "string" || !SAFE_HTTPS_URL.test(value)))) {
+        errors.push(`/domains/${id}/${field} must contain only safe https:// URLs`);
       }
     }
     if (!domain.containerName) continue;

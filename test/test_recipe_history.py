@@ -219,6 +219,54 @@ class RecipeHistoryTests(unittest.TestCase):
             {"demo_1.0_20260101": source})
         self.assertIn("needs a url", result["errors"]["demo_1.0_20260101"])
 
+    def test_consolidate_resolver_rejects_unsafe_license_urls(self):
+        for bad_url in ("javascript:alert(1)", "https://user:pass@example.org/LICENSE"):
+            text = "\n".join([
+                "name: demo", "version: '1.0'",
+                "copyright:",
+                "  - license: other-closed",
+                "    name: Demo terms",
+                f"    url: \"{bad_url}\"",
+            ]) + "\n"
+            self.clone.commit({"recipes/demo/build.yaml": text,
+                               "releases/demo/1.0.json": release("1.0", "20260101")})
+            source = {"repository": REPO, "root": str(self.clone.root)}
+            result = catalog_licenses.resolve_artifacts({"demo_1.0_20260101": source})
+            self.assertNotIn("demo_1.0_20260101", result["resolved"], bad_url)
+            self.assertIn("demo_1.0_20260101", result["errors"], bad_url)
+
+    def test_template_expansion_length_is_bounded(self):
+        text = "\n".join([
+            "name: demo", "version: '1.0'",
+            "variables:",
+            "  a: \"{{ a }}{{ a }}{{ a }}{{ a }}{{ a }}{{ a }}{{ a }}{{ a }}{{ a }}{{ a }}\"",
+            "copyright:",
+            "  - license: other-open",
+            "    name: Demo",
+            "    url: \"https://example.org/{{ a }}\"",
+        ]) + "\n"
+        self.clone.commit({"recipes/demo/build.yaml": text,
+                           "releases/demo/1.0.json": release("1.0", "20260101")})
+        recipes = SourceRecipes({REPO: self.clone.root})
+        with self.assertRaisesRegex(LicenseValidationError, "exceeds"):
+            recipes.license("demo_1.0_20260101", [REPO])
+
+    def test_index_rejects_symlinked_release_and_conflicting_titles(self):
+        self.clone.commit({"recipes/demo/build.yaml": recipe("1.0", "MIT"),
+                           "releases/demo/1.0.json": release("1.0", "20260101"),
+                           "releases/other/1.0.json": json.dumps({
+                               "apps": {"other": {"image": "demo_1.0", "version": "20260101"}},
+                               "categories": ["viz"],
+                           })})
+        with self.assertRaisesRegex(LicenseValidationError, "Conflicting release mapping"):
+            RecipeHistory(self.clone.root, REPO).index()
+        (self.clone.root / "releases/other/1.0.json").unlink()
+        (self.clone.root / "releases/other/1.0.json").symlink_to(
+            self.clone.root / "releases/demo/1.0.json"
+        )
+        with self.assertRaisesRegex(RuntimeError, "Refusing symlinked release path"):
+            RecipeHistory(self.clone.root, REPO).index()
+
 
 if __name__ == "__main__":
     unittest.main()

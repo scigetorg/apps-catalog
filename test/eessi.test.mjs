@@ -1004,3 +1004,34 @@ test("consolidateEessi refuses a build sciget would refuse, softly under failSof
   assert.match(soft.error, /paraview\/6\.\.0: sciget needs/);
   await assert.rejects(consolidateEessi(root, sampleDomains, { feed }), /paraview\/6\.\.0: sciget needs/);
 });
+
+test("security: rejects env-assignment exec[0], credentialed URLs, and control chars in labels", () => {
+  const withEnvExec = sampleCuration();
+  withEnvExec.packages.ParaView.launchers[0].exec = ["LD_PRELOAD=/tmp/x", "paraview"];
+  const catalog = buildEessiCatalog({
+    curation: validateCuration(withEnvExec, sampleDomains),
+    feed: { software: { ParaView: { versions: [makeVersion()] }, GROMACS: { versions: [makeVersion({ pkg: "GROMACS", version: "2026.2" })] } } },
+    stacks: ["2025.06"],
+    domainStacks: { neuroimaging: ["2025.06"] },
+  });
+  assert.throws(() => moduleCatalog(catalog, "2025.06"), /starts with a program name/);
+
+  const credSource = sampleCuration({ sourceUrl: "https://user:pass@www.eessi.io/feed.json" });
+  assert.throws(() => validateCuration(credSource, sampleDomains), /sourceUrl/);
+
+  const ctrlLabel = sampleCuration();
+  ctrlLabel.packages.ParaView.launchers[0].name = "Para\x07View";
+  assert.throws(() => validateCuration(ctrlLabel, sampleDomains), /Invalid launcher name/);
+
+  const credHomepage = buildEessiCatalog({
+    curation: validateCuration(sampleCuration(), sampleDomains),
+    feed: {
+      software: {
+        ParaView: { versions: [makeVersion({ homepage: "https://user:pass@example.org/" })] },
+        GROMACS: { versions: [makeVersion({ pkg: "GROMACS", version: "2026.2" })] },
+      },
+    },
+    stacks: ["2025.06"],
+  });
+  assert.equal(credHomepage.tools.paraview.homepage, undefined);
+});

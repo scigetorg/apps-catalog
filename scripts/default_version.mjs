@@ -19,9 +19,11 @@ import { DOMAINS_PATH, domainsErrors } from "./domains.mjs";
 // Merging the PR triggers the catalog workflow to publish domains.json.
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const DOCKER_REPO = /^[a-z0-9._-]+(?:\/[a-z0-9._-]+)?$/;
 const LATEST_HEADING =
   /^#{2,4}[ \t]+(\d{4}-\d{2}-\d{2})[ \t]+<Badge\b[^>]*\btext=["']Latest["'][^>]*>/gm;
 const FETCH_TIMEOUT_MS = 15000;
+const MAX_HISTORY_BYTES = 10 * 1024 * 1024;
 
 /** The one release dated and marked Latest on a release-history page. */
 export function latestRelease(text) {
@@ -36,8 +38,9 @@ export function latestRelease(text) {
 
 /** Docker Hub API URL for a tag, or null for a registry other than Docker Hub. */
 export function dockerHubTagUrl(registry, tag) {
+  if (typeof registry !== "string") return null;
   const match = /^(?:docker\.io|registry-1\.docker\.io)\/(.+)$/.exec(registry);
-  if (!match) return null;
+  if (!match || !DOCKER_REPO.test(match[1])) return null;
   const repository = match[1].includes("/") ? match[1] : `library/${match[1]}`;
   return `https://hub.docker.com/v2/repositories/${repository}/tags/${encodeURIComponent(tag)}`;
 }
@@ -69,10 +72,17 @@ export async function planBumps(document, { fetchImpl = fetch } = {}) {
     if (!domain.releaseHistoryUrl) continue;
     const current = domain.defaultVersion;
     try {
+      if (typeof domain.releaseHistoryUrl !== "string" || !domain.releaseHistoryUrl.startsWith("https://")) {
+        throw new Error(`releaseHistoryUrl must use https://: ${domain.releaseHistoryUrl}`);
+      }
       const response = await get(fetchImpl, domain.releaseHistoryUrl);
       if (!response.ok)
         throw new Error(`${domain.releaseHistoryUrl} answered HTTP ${response.status}`);
-      const latest = latestRelease(await response.text());
+      const body = await response.text();
+      if (Buffer.byteLength(body, "utf8") > MAX_HISTORY_BYTES) {
+        throw new Error(`${domain.releaseHistoryUrl} exceeds ${MAX_HISTORY_BYTES} bytes`);
+      }
+      const latest = latestRelease(body);
       if (latest === current) {
         notes.push(`${id}: already at ${current}`);
       } else if (!DATE.test(current)) {
@@ -136,6 +146,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     for (const { id, from, to } of bumps) console.log(`${id}: ${from} -> ${to}`);
     if (bumps.length && process.env.GITHUB_OUTPUT) {
       const { branch, title } = pullRequestFor(bumps);
+      if (/[\r\n]/.test(branch) || /[\r\n]/.test(title)) {
+        throw new Error("Refusing multiline GITHUB_OUTPUT values");
+      }
       await appendFile(process.env.GITHUB_OUTPUT, `branch=${branch}\ntitle=${title}\n`);
     }
     // Bumps that succeeded are still written; a failing domain fails the run

@@ -108,6 +108,11 @@ def audit_rows(artifacts, records):
             ((record.get("metadata") or {}).get("resource_type") or {}).get("id") == "software"]
 
 
+def _md_inline(value):
+    """Keep untrusted text single-line and safe inside Markdown bullets."""
+    return " ".join(str(value or "").splitlines()).replace("`", "'")
+
+
 def write_summary(path, report):
     lines = [
         "## Zenodo license audit",
@@ -115,11 +120,13 @@ def write_summary(path, report):
         f"- Audited container records: {len(report['records'])}",
     ]
     for status, count in sorted(report["summary"].items()):
-        lines.append(f"- {status}: {count}")
+        lines.append(f"- {_md_inline(status)}: {count}")
     lines.extend(["", "Detailed results are in the `zenodo-license-audit` artifact.", ""])
     findings = [row for row in report["records"] if row["status"] != "verified"]
     for row in findings[:100]:
-        lines.append(f"- **{row['status']}** `{row['title']}`: {row['reason']}")
+        lines.append(
+            f"- **{_md_inline(row['status'])}** `{_md_inline(row['title'])}`: {_md_inline(row['reason'])}"
+        )
     if len(findings) > 100:
         lines.append(f"- … and {len(findings) - 100} more findings in the JSON artifact")
     with open(path, "a", encoding="utf-8") as stream:
