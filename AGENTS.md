@@ -114,10 +114,29 @@ domain's `title` and `appJsonUrl`.
   `show_in_menu` / `show_in_applist` appear only if the release JSON sets them.
   The catalog omits a `domains` field (the path implies it).
 - Tool-level `citation` and `description` come from the source repository's
-  own `tools/generate_apps_json.py`, run once per source on every consolidate
-  (`readToolText`); only those two keys are taken from its output, by tool key.
-  A source without that script contributes none. If the script fails, the run
-  warns and keeps the published text. The child process gets no `ZENODO_TOKEN`.
+  own `tools/generate_apps_json.py`. In CI (`consolidate.yml`), that external
+  script runs in an isolated, secret-free `tool-text` job (`permissions: contents: read`,
+  no persisted credentials, no caches) and passes validated JSON via artifact to
+  `prepare`, which never executes external source-repo code (locally pass
+  `--tool-text-file` or `--allow-source-generator`). Only `citation` and
+  `description` are taken from its output, by tool key; a source without that
+  script contributes none, and if it fails the run warns and keeps the
+  published text.
+- `checkout` clones with `-c core.symlinks=false`; `prepare` checks out the
+  exact commits recorded by `tool-text`, and `publish-dois.yml` runs
+  `checkout --from-manifests` so recipe history is bound to the prepared
+  catalog's manifest commits.
+- Incoming release JSON app entries are allowlisted and have `license` /
+  `license_details` stripped in `buildCatalog` so release JSON cannot bypass
+  recipe-history license provenance.
+- `scripts/domains.mjs` enforces a local regex safety floor in `domainsErrors`
+  for `docker run` / HTML / URL fields in addition to validating against the
+  remote `domains.schema.json`.
+- Privileged Python workflows install hash-pinned dependencies from
+  `requirements.lock` (`--require-hashes --only-binary :all:`), and all GitHub
+  Actions are pinned to commit SHAs (managed by Renovate). Production jobs run
+  under `main`-only GitHub Environments (`cloudflare-production`,
+  `zenodo-production`, `zenodo-backfill`).
 - When the generator gives no `description`, the recipe's is used: the
   `build.yaml` `readme`, else `README.md`: the text after the `## name/version ##`
   title up to the first usage section, with `{{ context.* }}` rendered from

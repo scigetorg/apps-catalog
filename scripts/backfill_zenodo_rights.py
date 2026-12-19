@@ -26,6 +26,7 @@ import argparse
 import os
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 import requests
 
@@ -94,7 +95,7 @@ def unknown_ids(rights, catalogue):
 def replace_rights(session, record_id, rights):
     """Edit one published record so its rights are exactly `rights`; return it."""
     headers = {"Accept": RDM_JSON}
-    draft_url = f"{ZENODO_API}/records/{record_id}/draft"
+    draft_url = f"{ZENODO_API}/records/{quote(str(record_id), safe='')}/draft"
     opened = session.post(draft_url, headers=headers, timeout=(15, 60))
     raise_for_zenodo(opened)
     try:

@@ -55,9 +55,12 @@ def is_custom_term(value):
 COPYRIGHT_TEMPLATE = re.compile(r"\{\{\s*(?:context\.)?([A-Za-z_]\w*)\s*\}\}")
 COPYRIGHT_FIELDS = ("license", "name", "url")
 MAX_RENDER_PASSES = 10
+MAX_RENDERED_LENGTH = 4096
 
 
 def _render(text, values, where):
+    if len(text) > MAX_RENDERED_LENGTH:
+        raise ValueError(f"{where}: value exceeds {MAX_RENDERED_LENGTH} characters")
     for _ in range(MAX_RENDER_PASSES):
         def substitute(match):
             if match.group(1) not in values:
@@ -65,6 +68,8 @@ def _render(text, values, where):
                                  "(only version, name or a scalar top-level variable)")
             return values[match.group(1)]
         rendered = COPYRIGHT_TEMPLATE.sub(substitute, text)
+        if len(rendered) > MAX_RENDERED_LENGTH:
+            raise ValueError(f"{where}: rendered value exceeds {MAX_RENDERED_LENGTH} characters")
         if rendered == text:
             break
         text = rendered

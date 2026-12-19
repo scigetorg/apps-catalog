@@ -27,14 +27,14 @@ jobs:
     runs-on: ubuntu-26.04
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
-      - uses: actions/setup-node@v7
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26.15.1'
-          cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
       # Writes domains.json and the `branch`/`title` outputs when a domain has
       # a newer Latest release. Fails if any domain could not be checked, but
       # bumps for the other domains are still proposed below.
@@ -42,10 +42,11 @@ jobs:
         id: sync
         run: node scripts/default_version.mjs
       - name: Test the updated domains.json
+        id: test
         if: ${{ !cancelled() && steps.sync.outputs.branch != '' }}
         run: npm test
       - name: Open pull request
-        if: ${{ !cancelled() && steps.sync.outputs.branch != '' }}
+        if: ${{ !cancelled() && steps.test.outcome == 'success' && steps.sync.outputs.branch != '' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BRANCH: ${{ steps.sync.outputs.branch }}
@@ -53,8 +54,9 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          git_auth=(-c "credential.helper=!f() { echo \"username=x-access-token\"; echo \"password=\$GH_TOKEN\"; }; f")
           # An existing branch means this bump was already proposed.
-          if git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
+          if git "${git_auth[@]}" ls-remote --exit-code --heads origin "$BRANCH" >/dev/null; then
             echo "Branch $BRANCH already exists; PR already opened."
             exit 0
           fi
@@ -62,6 +64,6 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git switch -c "$BRANCH"
           git commit -m "$TITLE" -- domains.json
-          git push origin "$BRANCH"
+          git "${git_auth[@]}" push origin "$BRANCH"
           gh pr create --base main --head "$BRANCH" --title "$TITLE" --body \
             "The release history marks a newer release as Latest and its tag is on Docker Hub. Tests passed in the workflow run that opened this PR. Merging triggers the catalog workflow to publish \`domains.json\`, and Neurodesk App then offers this version as the default."

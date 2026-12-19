@@ -1,0 +1,11 @@
+# Security-sensitive configuration, automation, and build dependencies.
+/.github/workflows/ @stebo85 @aswinnarayanan @micmas @iishiishii
+/.github/CODEOWNERS @stebo85 @aswinnarayanan @micmas @iishiishii
+/scripts/ @stebo85 @aswinnarayanan @micmas @iishiishii
+/domains.json @stebo85 @aswinnarayanan @micmas @iishiishii
+/eessi/curation.yaml @stebo85 @aswinnarayanan @micmas @iishiishii
+/package.json @stebo85 @aswinnarayanan @micmas @iishiishii
+/package-lock.json @stebo85 @aswinnarayanan @micmas @iishiishii
+/requirements.in @stebo85 @aswinnarayanan @micmas @iishiishii
+/requirements.lock @stebo85 @aswinnarayanan @micmas @iishiishii
+/renovate.json @stebo85 @aswinnarayanan @micmas @iishiishii

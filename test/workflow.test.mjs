@@ -4,8 +4,9 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
 import {
-  consolidateDomains, eessiOutputPaths, needsConsolidation, needsEessiConsolidation,
-  outputPaths, readDomains, sourcePath,
+  collectToolText, consolidateDomains, eessiOutputPaths, manifestSourceCommits,
+  needsConsolidation, needsEessiConsolidation, outputPaths, readDomains,
+  readToolTextArtifact, sourcePath,
 } from "../scripts/workflow.mjs";
 import { catalogAssets } from "../scripts/cloudflare.mjs";
 import { readReleases, readSourceDomains } from "../scripts/catalog.mjs";
@@ -321,10 +322,17 @@ async function publishedText(root, text) {
 }
 
 async function runWithToken(root) {
+  // Simulate the isolated tool-text job (no secrets) -> validated artifact ->
+  // credentialed consolidation (never executes external generators).
+  const collected = await collectToolText(root, domains, { sourceCommits: { [repo]: sha } });
+  const artifact = join(root, "tool-text.json");
+  await writeFile(artifact, JSON.stringify(collected));
+  const { toolTextBySource } = await readToolTextArtifact(artifact, domains);
   process.env.ZENODO_TOKEN = "secret";
   try {
     await consolidateDomains(root, domains, {
       sourceCommits: { [repo]: sha }, resolveLicenses, publishedDois: {},
+      toolTextBySource,
     });
   } finally {
     delete process.env.ZENODO_TOKEN;
@@ -652,4 +660,63 @@ test("converting a domain to EESSI-only preserves stored licenses and DOIs acros
   });
   const currentTarget = JSON.parse(await readFile(join(root, "z-target", "apps.json"), "utf8"));
   assert.equal(currentTarget.demo.apps["demo 1.0"].doi, "https://doi.org/10.123/current-build");
+});
+
+test("consolidateDomains never executes external generators by default and checks artifact commit match", async () => {
+  const { root, source } = await fixture();
+  const marker = join(root, "pwned");
+  await mkdir(join(source, "tools"), { recursive: true });
+  await writeFile(join(source, "tools", "generate_apps_json.py"),
+    `open(${JSON.stringify(marker)}, "w").write("executed")\n`);
+  await publishedText(root, { citation: "Published citation" });
+  await consolidateDomains(root, domains, {
+    sourceCommits: { [repo]: sha }, resolveLicenses, publishedDois: {},
+  });
+  await assert.rejects(readFile(marker, "utf8"), { code: "ENOENT" });
+  const catalog = JSON.parse(await readFile(join(root, "neuroimaging", "apps.json"), "utf8"));
+  assert.equal(catalog.demo.citation, "Published citation");
+
+  // Precomputed tool text for a different commit falls back to published text.
+  const stale = { [repo]: { commit: "b".repeat(40), text: { demo: { citation: "Stale" } } } };
+  await consolidateDomains(root, domains, {
+    sourceCommits: { [repo]: sha }, resolveLicenses, publishedDois: {},
+    toolTextBySource: stale,
+  });
+  const afterStale = JSON.parse(await readFile(join(root, "neuroimaging", "apps.json"), "utf8"));
+  assert.equal(afterStale.demo.citation, "Published citation");
+});
+
+test("manifestSourceCommits enforces consistent source commits across domains", async () => {
+  const { root } = await fixture();
+  await consolidateDomains(root, domains, {
+    sourceCommits: { [repo]: sha }, resolveLicenses, publishedDois: {},
+  });
+  assert.deepEqual({ ...(await manifestSourceCommits(root, domains)) }, { [repo]: sha });
+  await writeFile(join(root, "microscopy", "manifest.json"), JSON.stringify({
+    entries: 0, source_commits: { [repo]: "b".repeat(40) }, app_sources: {},
+  }));
+  await assert.rejects(manifestSourceCommits(root, domains), /Conflicting manifest commits/);
+});
+
+test("release-supplied license cannot bypass recipe-history provenance when resolution fails", async () => {
+  const { root, source } = await fixture();
+  await writeFile(join(root, "neuroimaging", "apps.json"), "{}\n");
+  await writeFile(join(source, "releases", "demo", "1.0.json"), JSON.stringify({
+    apps: {
+      "demo 1.0": {
+        version: "20260921",
+        license: ["MIT"],
+        license_details: [{ license: "other-open", name: "Fake", url: "javascript:alert(1)" }],
+      },
+    },
+    categories: ["visualization"],
+  }));
+  await consolidateDomains(root, domains, {
+    sourceCommits: { [repo]: sha },
+    resolveLicenses: async () => ({ resolved: {}, errors: { "demo_1.0_20260921": "no history" } }),
+    publishedDois: {},
+  });
+  const catalog = JSON.parse(await readFile(join(root, "neuroimaging", "apps.json"), "utf8"));
+  assert.equal(Object.hasOwn(catalog.demo.apps["demo 1.0"], "license"), false);
+  assert.equal(Object.hasOwn(catalog.demo.apps["demo 1.0"], "license_details"), false);
 });

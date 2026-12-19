@@ -13,12 +13,15 @@ jobs:
   audit:
     runs-on: ubuntu-26.04
     timeout-minutes: 180
+    environment: zenodo-production
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.15'
-      - run: python -m pip install requests 'pyyaml>=6.0.2'
+      - run: 'python -m pip install --require-hashes --only-binary=:all: -r requirements.lock'
       - name: Audit published software licenses and catalog entries
         id: audit
         env:
@@ -29,7 +32,7 @@ jobs:
             --output "$RUNNER_TEMP/zenodo-license-audit.json"
       - name: Upload audit report
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: zenodo-license-audit
           path: ${{ runner.temp }}/zenodo-license-audit.json
@@ -46,12 +49,14 @@ jobs:
           if [ -f "$REPORT" ]; then
             summary="$(python3 -c "
           import json, sys
+          def clean(value):
+              return ' '.join(str(value or '').splitlines()).replace('\`', \"'\")
           report = json.load(open(sys.argv[1]))
           for status, count in sorted(report.get('summary', {}).items()):
-              print(f'- {status}: {count}')
+              print(f'- {clean(status)}: {count}')
           findings = [r for r in report.get('records', []) if r['status'] != 'verified']
           for r in findings[:50]:
-              print(f\"- **{r['status']}** \`{r['title']}\`: {r['reason']}\")
+              print(f\"- **{clean(r['status'])}** \`{clean(r['title'])}\`: {clean(r['reason'])}\")
           if len(findings) > 50:
               print(f'- … and {len(findings) - 50} more (see the workflow artifact)')
           " "$REPORT")"

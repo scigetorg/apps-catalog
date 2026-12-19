@@ -86,6 +86,8 @@ test("dockerHubTagUrl maps Docker Hub names and rejects other registries", () =>
     "https://hub.docker.com/v2/repositories/library/ubuntu/tags/24.04",
   );
   assert.equal(dockerHubTagUrl("ghcr.io/neurodesk/x", "1"), null);
+  assert.equal(dockerHubTagUrl("docker.io/vnmd/neurodesktop?foo=bar", "1"), null);
+  assert.equal(dockerHubTagUrl("docker.io/a/b/c", "1"), null);
 });
 
 test("tagExists: 200 yes, 404 no, other statuses and registries throw", async () => {
@@ -174,6 +176,15 @@ test("updateDefaultVersions bumps only the selected domains in compact JSON", as
   document.domains.neuroimaging.defaultVersion = "2026-11-01";
   document.domains.analysis.defaultVersion = "2026-11-01";
   assert.equal(await readFile(join(root, "domains.json"), "utf8"), JSON.stringify(document));
+});
+
+test("planBumps rejects non-https releaseHistoryUrl without fetching", async () => {
+  const plan = await planBumps(
+    documentWith(container({ releaseHistoryUrl: "http://example.org/history.mdx" })),
+    { fetchImpl: async () => assert.fail("must not fetch non-https URL") },
+  );
+  assert.deepEqual(plan.bumps, []);
+  assert.match(plan.errors.join("\n"), /must use https:\/\//);
 });
 
 test("pullRequestFor names a branch and title from the bumps", () => {

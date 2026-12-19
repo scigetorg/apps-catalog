@@ -1,0 +1,7 @@
+# Privileged Python dependencies used by consolidation, DOI publishing,
+# license list generation, audit, backfill, and unit tests.
+# Regenerate requirements.lock with:
+#   uv pip compile --universal --generate-hashes --python-version 3.15 -o requirements.lock requirements.in
+packaging
+pyyaml>=6.0.2
+requests

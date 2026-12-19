@@ -17,9 +17,68 @@ permissions:
   contents: read
 
 jobs:
+  # Untrusted source-repository code (tools/generate_apps_json.py) runs here
+  # in isolation: no secrets, no write permissions, no persisted git
+  # credentials, and no Actions caches. Only validated citation/description JSON
+  # crosses to the privileged prepare job via an artifact.
+  tool-text:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out catalog
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26.15.1'
+      - name: Install dependencies
+        run: npm ci --ignore-scripts
+      - name: Decide whether container tool text is needed
+        id: mode
+        run: |
+          regenerate=true
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            regenerate=$(node scripts/workflow.mjs needs-consolidation)
+          fi
+          echo "regenerate=$regenerate" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        if: steps.mode.outputs.regenerate == 'true'
+        with:
+          python-version: '3.15'
+      # jinja2 and attrs run neurocontainers' tools/generate_apps_json.py,
+      # which supplies tool citations and descriptions.
+      - name: Install source generator dependencies
+        if: steps.mode.outputs.regenerate == 'true'
+        run: python -m pip install requests 'pyyaml>=6.0.2' packaging jinja2 attrs
+      - name: Check out configured containers repositories
+        if: steps.mode.outputs.regenerate == 'true'
+        run: node scripts/workflow.mjs checkout
+      - name: Extract tool citations and descriptions
+        if: steps.mode.outputs.regenerate == 'true'
+        continue-on-error: true
+        run: node scripts/workflow.mjs tool-text --output "$RUNNER_TEMP/tool-text.json"
+      - name: Upload tool text artifact
+        if: steps.mode.outputs.regenerate == 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tool-text
+          path: ${{ runner.temp }}/tool-text.json
+          retention-days: 1
+          if-no-files-found: ignore
+
   prepare:
+    needs: tool-text
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-26.04
     timeout-minutes: 240
+    environment: zenodo-production
     permissions:
       contents: write
     concurrency:
@@ -30,17 +89,17 @@ jobs:
       regenerate: ${{ steps.mode.outputs.regenerate }}
     steps:
       - name: Check out catalog
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
           fetch-depth: 0
+          persist-credentials: false
       - name: Set up Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26.15.1'
-          cache: npm
       - name: Install dependencies
-        run: npm ci
+        run: npm ci --ignore-scripts
       - name: Decide whether to regenerate
         id: mode
         env:
@@ -66,23 +125,28 @@ jobs:
           fi
           echo "regenerate=$regenerate" >> "$GITHUB_OUTPUT"
           echo "regenerate_eessi=$regenerate_eessi" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-python@v7
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         if: steps.mode.outputs.regenerate == 'true'
         with:
           python-version: '3.15'
-      # jinja2 and attrs run neurocontainers' tools/generate_apps_json.py,
-      # which supplies tool citations and descriptions.
-      - name: Install license lookup and source generator dependencies
+      - name: Install pinned Python dependencies
         if: steps.mode.outputs.regenerate == 'true'
-        run: python -m pip install requests 'pyyaml>=6.0.2' packaging jinja2 attrs
+        run: 'python -m pip install --require-hashes --only-binary=:all: -r requirements.lock'
+      - name: Download precomputed tool text artifact
+        if: steps.mode.outputs.regenerate == 'true'
+        continue-on-error: true
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: tool-text
+          path: ${{ runner.temp }}/tool-text
       - name: Check out configured containers repositories
         if: steps.mode.outputs.regenerate == 'true'
-        run: node scripts/workflow.mjs checkout
+        run: node scripts/workflow.mjs checkout --tool-text-file "$RUNNER_TEMP/tool-text/tool-text.json"
       - name: Consolidate every domain and recipe licenses
         if: steps.mode.outputs.regenerate == 'true'
         env:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
-        run: npm run consolidate
+        run: node scripts/workflow.mjs run --tool-text-file "$RUNNER_TEMP/tool-text/tool-text.json"
       # Public Zenodo API (no token, ~5 requests). A failure keeps the committed
       # list and must not block the catalog update.
       - name: Refresh Zenodo license list
@@ -105,6 +169,7 @@ jobs:
         shell: bash
         env:
           REGENERATE: ${{ steps.mode.outputs.regenerate }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           paths="$(node scripts/workflow.mjs output-paths)"
           while IFS= read -r path; do
@@ -127,7 +192,8 @@ jobs:
           else
             git commit -m 'Update EESSI software catalogs'
           fi
-          git push origin HEAD:main
+          git -c credential.helper='!f() { echo "username=x-access-token"; echo "password=$GITHUB_TOKEN"; }; f' \
+            push origin HEAD:main
       - name: Record prepared revision
         id: revision
         run: |
@@ -138,19 +204,26 @@ jobs:
     needs: prepare
     runs-on: ubuntu-26.04
     timeout-minutes: 15
+    environment: cloudflare-production
     concurrency:
       group: apps-catalog
       queue: max
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ needs.prepare.outputs.sha }}
-      # A delayed job or a retry may hold an older catalog. Compare deploy inputs
-      # under the deploy lock so unrelated commits on main still allow publication.
-      - name: Check for a superseding catalog
+          fetch-depth: 0
+          persist-credentials: false
+      # Verify the prepared revision belongs to origin/main, and compare deploy
+      # inputs under the deploy lock so unrelated commits on main still allow publication.
+      - name: Verify prepared revision and check for a superseding catalog
         id: current
         run: |
-          git fetch --no-tags --depth=1 origin main
+          git fetch --no-tags origin main
+          git merge-base --is-ancestor HEAD FETCH_HEAD || {
+            echo "Refusing to deploy commit not on origin/main: $(git rev-parse HEAD)" >&2
+            exit 1
+          }
           changed=$(git diff --name-only HEAD FETCH_HEAD -- \
             domains.json eessi/curation.yaml ':(glob)*/apps.json' ':(glob)*/eessi.json' \
             eessi/catalog.json licenses/zenodo.json \
@@ -161,12 +234,11 @@ jobs:
           else
             echo 'publish=true' >> "$GITHUB_OUTPUT"
           fi
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.current.outputs.publish == 'true'
         with:
           node-version: '26.15.1'
-          cache: npm
-      - run: npm ci
+      - run: npm ci --ignore-scripts
         if: steps.current.outputs.publish == 'true'
       - name: Publish apps catalogs to Cloudflare
         if: steps.current.outputs.publish == 'true'

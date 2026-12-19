@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { mkdir, mkdtemp, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, symlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -196,4 +196,59 @@ test("a readme without description text yields none", () => {
   assert.equal(describeReadme("## demo/1 ##\nExample:\ndemo"), undefined);
   assert.equal(describeReadme("demo/{{ context.version }}\n{{ context.missing }} stays", {}), "{{ context.missing }} stays");
   assert.equal(describeReadme(undefined), undefined);
+});
+
+test("security: rejects path traversal in recipe, symlinked files, unknown app keys, and ReDoS/expansion", async () => {
+  const root = await mkdtemp(join(tmpdir(), "catalog-security-"));
+  const registry = { neuroimaging: { source_repositories: [repository] } };
+  await mkdir(join(root, "releases", "demo"), { recursive: true });
+  await mkdir(join(root, "recipes", "demo"), { recursive: true });
+
+  // Path traversal in data.recipe
+  await writeFile(join(root, "releases", "demo", "1.0.json"), JSON.stringify({
+    recipe: "../../etc",
+    apps: { "demo 1.0": { version: "20260921", exec: "" } },
+    categories: ["visualization"],
+  }));
+  await assert.rejects(
+    readSourceDomains(root, await readReleases(root), registry, repository),
+    /Invalid recipe name/,
+  );
+
+  // Symlinked README.md in recipe directory
+  await writeFile(join(root, "releases", "demo", "1.0.json"), JSON.stringify({
+    apps: { "demo 1.0": { version: "20260921", exec: "" } },
+    categories: ["visualization"],
+  }));
+  await writeFile(join(root, "recipes", "demo", "build.yaml"), "domains: [neuroimaging]\n");
+  await writeFile(join(root, "secret.txt"), "TOP_SECRET");
+  await symlink(join(root, "secret.txt"), join(root, "recipes", "demo", "README.md"));
+  await assert.rejects(
+    readSourceDomains(root, await readReleases(root), registry, repository),
+    /Refusing non-regular file/,
+  );
+
+  // Unknown app field and invalid apptainer_args rejected
+  assert.throws(() => buildCatalog([{
+    path: "releases/demo/1.0.json",
+    data: { repository, apps: { "demo 1.0": { version: "20260921", rogue: true } }, categories: ["viz"] },
+  }], { catalog: {} }), /Unknown app field/);
+  assert.throws(() => buildCatalog([{
+    path: "releases/demo/1.0.json",
+    data: { repository, apps: { "demo 1.0": { version: "20260921", apptainer_args: ["--bind", "a\x00b"] } }, categories: ["viz"] },
+  }], { catalog: {} }), /Invalid apptainer_args/);
+
+  // Prototype property names as app keys do not collide
+  const protoCatalog = buildCatalog([{
+    path: "releases/constructor/1.0.json",
+    data: { repository, apps: { toString: { version: "20260921", exec: "" } }, categories: ["viz"] },
+  }], { catalog: {} });
+  assert.equal(protoCatalog.constructor.apps.toString.image, "constructor_1.0");
+
+  // TITLE regex is linear-time (no ReDoS) and placeholder expansion is bounded
+  const t0 = performance.now();
+  describeReadme(`demo/${"{{a}}".repeat(40)} \nBody text`, {});
+  assert.ok(performance.now() - t0 < 200, "TITLE regex must not backtrack exponentially");
+  const expanded = describeReadme("demo/1\n{{ a }}", { a: "{{ a }}".repeat(50) });
+  assert.ok(expanded.length <= 65536);
 });

@@ -8,13 +8,16 @@ license_details}}, "errors": {title: reason}}.
 import json
 import sys
 
+from .doi_license import canonical_url
 from .license_terms import is_custom_term
 from .recipe_history import SourceRecipes
 
 
 def _validate_custom_details(license_details):
-    """Raise ValueError when a custom license entry is missing its name or URL."""
+    """Raise ValueError when license_details has an unsafe URL or missing custom fields."""
     for detail in license_details:
+        if detail.get("url") is not None:
+            canonical_url(detail["url"])
         identifier = detail.get("license", "")
         if is_custom_term(identifier):
             if not detail.get("name"):

@@ -1,10 +1,11 @@
 import { execFile } from "node:child_process";
-import { readFile, mkdir } from "node:fs/promises";
-import { join } from "node:path";
+import { mkdir, readFile, rename, stat, writeFile } from "node:fs/promises";
+import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 import {
-  consolidate, imageBuild, readReleases, readSourceDomains, readPreviousCatalog, readToolText,
+  consolidate, imageBuild, readReleases, readSourceDomains, readPreviousCatalog,
+  readToolText, validateToolTextMap,
 } from "./catalog.mjs";
 import {
   consolidateEessi, expectedGlobalEessiConfig, GLOBAL_EESSI_CATALOG_PATH,
@@ -18,6 +19,8 @@ const exec = promisify(execFile);
 // be published.
 const DOMAIN_ID = /^[a-z](?:[a-z0-9]|-(?=[a-z0-9])){0,63}$/;
 const REPOSITORY = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
+const COMMIT_SHA = /^[0-9a-f]{40}$/;
+const MAX_TOOL_TEXT_ARTIFACT_BYTES = 32 * 1024 * 1024;
 const GENERATED = ["apps.json", "manifest.json"];
 const DOMAIN_FIELDS = new Set([
   "source_repositories", "title", "description", "registry", "defaultVersion",
@@ -139,16 +142,105 @@ export async function needsEessiConsolidation(root, domains) {
   return false;
 }
 
-export async function checkoutSources(root, domains) {
+export async function manifestSourceCommits(root, domains) {
+  const commits = Object.create(null);
+  for (const [id, config] of Object.entries(domains)) {
+    if (!config.source_repositories.length) continue;
+    const { manifest } = await readPreviousCatalog(join(root, id));
+    if (!manifest || !manifest.source_commits || typeof manifest.source_commits !== "object" ||
+        Array.isArray(manifest.source_commits)) {
+      throw new Error(`Missing or invalid manifest source_commits for ${id}`);
+    }
+    for (const repository of config.source_repositories) {
+      const commit = Object.hasOwn(manifest.source_commits, repository)
+        ? manifest.source_commits[repository]
+        : undefined;
+      if (typeof commit !== "string" || !COMMIT_SHA.test(commit)) {
+        throw new Error(`Invalid or missing manifest commit for ${repository} in ${id}`);
+      }
+      if (commits[repository] && commits[repository] !== commit) {
+        throw new Error(
+          `Conflicting manifest commits for ${repository}: ${commits[repository]} vs ${commit} (${id})`,
+        );
+      }
+      commits[repository] = commit;
+    }
+  }
+  return commits;
+}
+
+export async function checkoutSources(root, domains, { commits = {} } = {}) {
   const sourceBase = join(root, ".catalog-sources");
   await mkdir(sourceBase, { recursive: true });
   const repositories = new Set(Object.values(domains).flatMap((config) => config.source_repositories));
   await Promise.all([...repositories].map(async (repository) => {
     const destination = sourcePath(root, repository);
     // Full history: licenses are read from recipe commits (scripts/recipe_history.py).
-    await exec("git", ["clone", `https://github.com/${repository}.git`, destination]);
-    console.log(`Checked out ${repository}`);
+    // Disable symlinks so an untrusted source repository cannot link local runner files.
+    await exec("git", [
+      "clone", "-c", "core.symlinks=false", "--",
+      `https://github.com/${repository}.git`, destination,
+    ]);
+    const pinned = Object.hasOwn(commits, repository) ? commits[repository] : undefined;
+    if (pinned !== undefined) {
+      if (typeof pinned !== "string" || !COMMIT_SHA.test(pinned)) {
+        throw new Error(`Invalid pinned commit for ${repository}: ${pinned}`);
+      }
+      await exec("git", ["-C", destination, "checkout", "--detach", pinned]);
+      console.log(`Checked out ${repository} at ${pinned}`);
+    } else {
+      console.log(`Checked out ${repository}`);
+    }
   }));
+}
+
+export async function collectToolText(root, domains, { sourceCommits = {} } = {}) {
+  const repositories = [...new Set(Object.values(domains).flatMap((config) => config.source_repositories))];
+  const result = Object.create(null);
+  for (const repository of repositories) {
+    const sourceRoot = sourcePath(root, repository);
+    const commit = sourceCommits[repository] ??
+      (await exec("git", ["-C", sourceRoot, "rev-parse", "HEAD"])).stdout.trim();
+    if (!COMMIT_SHA.test(commit)) throw new Error(`Invalid source commit for ${repository}`);
+    let text;
+    try {
+      text = await readToolText(sourceRoot);
+    } catch (error) {
+      console.warn(`Keeping published citations and descriptions for ${repository}: ${error.message}`);
+      text = null;
+    }
+    result[repository] = { commit, text };
+  }
+  return result;
+}
+
+export async function readToolTextArtifact(filePath, domains) {
+  const info = await stat(filePath);
+  if (info.size > MAX_TOOL_TEXT_ARTIFACT_BYTES) {
+    throw new Error(`Tool text artifact exceeds ${MAX_TOOL_TEXT_ARTIFACT_BYTES} bytes`);
+  }
+  const parsed = JSON.parse(await readFile(filePath, "utf8"));
+  if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+    throw new Error("Tool text artifact must contain a JSON object");
+  }
+  const configured = new Set(Object.values(domains).flatMap((config) => config.source_repositories));
+  const commits = Object.create(null);
+  const toolTextBySource = Object.create(null);
+  for (const [repository, entry] of Object.entries(parsed)) {
+    if (!configured.has(repository)) continue;
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
+      throw new Error(`Invalid tool text entry for ${repository}`);
+    }
+    if (typeof entry.commit !== "string" || !COMMIT_SHA.test(entry.commit)) {
+      throw new Error(`Invalid tool text commit for ${repository}`);
+    }
+    commits[repository] = entry.commit;
+    toolTextBySource[repository] = {
+      commit: entry.commit,
+      text: validateToolTextMap(entry.text, `tool text for ${repository}`),
+    };
+  }
+  return { commits, toolTextBySource };
 }
 
 export function assertUniqueSources(sources) {
@@ -171,6 +263,34 @@ export function assertUniqueSources(sources) {
   }
 }
 
+function safeStoredLicenseUrl(value) {
+  if (typeof value !== "string" || !value.trim() || /[\x00-\x1f\x7f]/.test(value)) return false;
+  try {
+    const parsed = new URL(value.trim());
+    return (parsed.protocol === "https:" || parsed.protocol === "http:") &&
+      !parsed.username && !parsed.password;
+  } catch {
+    return false;
+  }
+}
+
+function sanitizeStoredLicenseDetails(raw) {
+  if (!Array.isArray(raw)) return [];
+  const details = [];
+  for (const item of raw) {
+    if (!item || typeof item !== "object" || Array.isArray(item)) continue;
+    if (item.url !== undefined && !safeStoredLicenseUrl(item.url)) continue;
+    const clean = {};
+    for (const key of ["license", "name", "url"]) {
+      if (typeof item[key] === "string" && item[key].trim() && !/[\x00-\x1f\x7f]/.test(item[key])) {
+        clean[key] = item[key].trim();
+      }
+    }
+    if (Object.keys(clean).length) details.push(clean);
+  }
+  return details;
+}
+
 function rememberBuildLicenses(previousByImage, catalog, {
   activeTitles, replace = false, fillMissingOnly = false,
 } = {}) {
@@ -180,13 +300,14 @@ function rememberBuildLicenses(previousByImage, catalog, {
     if (!apps || typeof apps !== "object" || Array.isArray(apps)) continue;
     for (const app of Object.values(apps)) {
       if (!app || typeof app !== "object" || Array.isArray(app) ||
-          !app.image || !app.version || !Array.isArray(app.license) || !app.license.length)
+          !app.image || !app.version || !Array.isArray(app.license) || !app.license.length ||
+          app.license.some((item) => typeof item !== "string" || !item.trim() || /[\x00-\x1f\x7f]/.test(item)))
         continue;
       const title = `${app.image}_${app.version}`;
       if (activeTitles && !activeTitles.has(title)) continue;
       const metadata = {
         license: app.license,
-        license_details: app.license_details ?? [],
+        license_details: sanitizeStoredLicenseDetails(app.license_details),
       };
       const prior = previousByImage.get(title);
       if (prior) {
@@ -208,6 +329,7 @@ export async function lookupPublishedDois() {
 
 export async function consolidateDomains(root, domains, {
   sourceCommits = {}, resolveLicenses, publishedDois, lookupDois = lookupPublishedDois,
+  toolTextBySource = null, allowSourceGenerator = false,
 } = {}) {
   const repositories = [...new Set(Object.values(domains).flatMap((config) => config.source_repositories))];
   const sources = new Map();
@@ -215,14 +337,34 @@ export async function consolidateDomains(root, domains, {
     const sourceRoot = sourcePath(root, repository);
     const sourceCommit = sourceCommits[repository] ??
       (await exec("git", ["-C", sourceRoot, "rev-parse", "HEAD"])).stdout.trim();
-    if (!/^[0-9a-f]{40}$/.test(sourceCommit)) throw new Error(`Invalid source commit for ${repository}`);
+    if (!COMMIT_SHA.test(sourceCommit)) throw new Error(`Invalid source commit for ${repository}`);
     const releases = await readReleases(sourceRoot);
     const metadata = await readSourceDomains(sourceRoot, releases, domains, repository);
     let toolText;
-    try {
-      toolText = await readToolText(sourceRoot);
-    } catch (error) {
-      console.warn(`Keeping published citations and descriptions for ${repository}: ${error.message}`);
+    if (toolTextBySource !== null) {
+      const precomputed = Object.hasOwn(toolTextBySource, repository)
+        ? toolTextBySource[repository]
+        : undefined;
+      if (!precomputed) {
+        console.warn(`Keeping published citations and descriptions for ${repository}: missing precomputed tool text`);
+        toolText = null;
+      } else if (precomputed.commit && precomputed.commit !== sourceCommit) {
+        console.warn(
+          `Keeping published citations and descriptions for ${repository}: ` +
+          `tool text commit ${precomputed.commit} does not match ${sourceCommit}`,
+        );
+        toolText = null;
+      } else {
+        toolText = precomputed.text;
+      }
+    } else if (allowSourceGenerator) {
+      try {
+        toolText = await readToolText(sourceRoot);
+      } catch (error) {
+        console.warn(`Keeping published citations and descriptions for ${repository}: ${error.message}`);
+        toolText = null;
+      }
+    } else {
       toolText = null;
     }
     sources.set(repository, { sourceRoot, sourceCommit, releases, metadata, toolText });
@@ -321,16 +463,55 @@ export async function consolidateDomains(root, domains, {
   }
 }
 
+function cliOption(argv, name) {
+  const index = argv.indexOf(name);
+  if (index === -1) return undefined;
+  const value = argv[index + 1];
+  if (!value || value.startsWith("--")) throw new Error(`${name} requires a value`);
+  return value;
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const root = process.cwd();
   const domains = await readDomains(root);
   const command = process.argv[2];
+  const args = process.argv.slice(3);
   if (command === "checkout") {
-    await checkoutSources(root, domains);
+    let commits = {};
+    const toolTextFile = cliOption(args, "--tool-text-file");
+    if (args.includes("--from-manifests")) {
+      commits = await manifestSourceCommits(root, domains);
+    } else if (toolTextFile) {
+      try {
+        ({ commits } = await readToolTextArtifact(toolTextFile, domains));
+      } catch (error) {
+        console.warn(`Could not read source commits from ${toolTextFile}: ${error.message}`);
+      }
+    }
+    await checkoutSources(root, domains, { commits });
+  } else if (command === "tool-text") {
+    const output = cliOption(args, "--output");
+    if (!output) throw new Error("tool-text requires --output <path>");
+    const collected = await collectToolText(root, domains);
+    await mkdir(dirname(output), { recursive: true });
+    const temporary = `${output}.tmp`;
+    await writeFile(temporary, `${JSON.stringify(collected, null, 2)}\n`);
+    await rename(temporary, output);
   } else if (command === "run") {
-    await consolidateDomains(root, domains);
+    const toolTextFile = cliOption(args, "--tool-text-file");
+    const allowSourceGenerator = args.includes("--allow-source-generator");
+    let toolTextBySource = null;
+    if (toolTextFile) {
+      try {
+        ({ toolTextBySource } = await readToolTextArtifact(toolTextFile, domains));
+      } catch (error) {
+        console.warn(`Keeping published citations and descriptions: could not read ${toolTextFile}: ${error.message}`);
+        toolTextBySource = Object.create(null);
+      }
+    }
+    await consolidateDomains(root, domains, { toolTextBySource, allowSourceGenerator });
   } else if (command === "eessi") {
-    await consolidateEessi(root, domains, { failSoft: process.argv.includes("--fail-soft") });
+    await consolidateEessi(root, domains, { failSoft: args.includes("--fail-soft") });
   } else if (command === "output-paths") {
     process.stdout.write(`${outputPaths(domains).join("\n")}\n`);
   } else if (command === "eessi-output-paths") {

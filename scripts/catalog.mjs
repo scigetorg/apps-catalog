@@ -1,13 +1,32 @@
 import YAML from "yaml";
 import { execFile, spawn } from "node:child_process";
-import { access, mkdir, mkdtemp, readFile, readdir, rename, rm, writeFile } from "node:fs/promises";
+import { access, lstat, mkdir, mkdtemp, readFile, readdir, rename, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
 
 const IMAGE = /^[A-Za-z0-9][A-Za-z0-9._+-]*$/;
+const SAFE_NAME = IMAGE;
+const ARCHITECTURE = /^[a-z0-9_+-]{2,32}$/;
+const CONTROL_CHARS = /[\x00-\x1f\x7f]/;
+const RELEASE_DOI = /^https:\/\/doi\.org\/10\.\d{3,9}\/[^\s"'<>\\]+$/;
+const ALLOWED_APP_KEYS = new Set([
+  "version", "image", "exec", "apptainer_args", "architecture",
+  "show_in_menu", "show_in_applist", "doi", "license", "license_details",
+]);
 const TOOL_TEXT_FIELDS = ["citation", "description"];
 const TOOL_TEXT_GENERATOR = join("tools", "generate_apps_json.py");
+const MAX_RENDERED_LENGTH = 65536;
+const MAX_TOOL_TEXT_LENGTH = 65536;
+const TOOL_TEXT_TIMEOUT_MS = 10 * 60 * 1000;
+
+async function readRegularFile(path) {
+  const info = await lstat(path);
+  if (info.isSymbolicLink() || !info.isFile()) {
+    throw new Error(`Refusing non-regular file: ${path}`);
+  }
+  return readFile(path, "utf8");
+}
 
 function jsonText(value) {
   return `${JSON.stringify(value, null, 4)}\n`;
@@ -43,15 +62,18 @@ export async function readReleases(sourceRoot) {
     .sort();
   const releases = [];
   for (const tool of tools) {
+    if (!SAFE_NAME.test(tool)) throw new Error(`Invalid release tool directory: ${tool}`);
     const directory = join(releaseRoot, tool);
     for (const item of (await readdir(directory, { withFileTypes: true })).sort(
       (a, b) => a.name.localeCompare(b.name),
     )) {
       if (!item.isFile() || !item.name.endsWith(".json")) continue;
+      const release = item.name.slice(0, -5);
+      if (!SAFE_NAME.test(release)) throw new Error(`Invalid release filename: releases/${tool}/${item.name}`);
       const path = `releases/${tool}/${item.name}`;
       releases.push({
         path,
-        data: JSON.parse(await readFile(join(sourceRoot, path), "utf8")),
+        data: JSON.parse(await readRegularFile(join(sourceRoot, path))),
       });
     }
   }
@@ -73,15 +95,20 @@ export function imageBuild(tool, release, app) {
 // the description, then usage sections. Anything matching SECTION_END ends it.
 const SECTION_END =
   /^(##\s|```|Examples?:?|---+$|More documentation|To setup|Licensing|Usage|Citation)/i;
-const TITLE = /^(##\s.*|[\w.+-]+\/(\{\{[^}]*\}\}|\S)+)$/;
+const TITLE = /^(##\s.*|[\w.+-]+\/(?:\{\{[^}]*\}\}|\{(?!\{)|[^\s{])+)$/;
 const PLACEHOLDER = /\{\{\s*(?:context\.)?(\w+)\s*\}\}/g;
 
 // Variables may reference each other, so render until nothing changes. Unknown
-// keys stay as written.
+// keys stay as written. Output length is capped against self-referential expansion.
 function renderPlaceholders(text, context) {
+  if (text.length > MAX_RENDERED_LENGTH) text = text.slice(0, MAX_RENDERED_LENGTH);
   for (let pass = 0; pass < 5; pass++) {
     const next = text.replace(PLACEHOLDER, (match, key) =>
-      typeof context[key] === "string" || typeof context[key] === "number" ? String(context[key]) : match);
+      Object.hasOwn(context, key) &&
+      (typeof context[key] === "string" || typeof context[key] === "number")
+        ? String(context[key])
+        : match);
+    if (next.length > MAX_RENDERED_LENGTH) return next.slice(0, MAX_RENDERED_LENGTH);
     if (next === text) break;
     text = next;
   }
@@ -105,7 +132,7 @@ export function describeReadme(readme, context = {}) {
 
 async function readOptional(path) {
   try {
-    return await readFile(path, "utf8");
+    return await readRegularFile(path);
   } catch (error) {
     if (error.code === "ENOENT") return undefined;
     throw error;
@@ -129,7 +156,7 @@ export async function readSourceDomains(sourceRoot, releases, domains, repositor
   const result = new Map();
   let retirements = [];
   try {
-    const raw = await readFile(join(sourceRoot, "workflows/retired_recipes.yaml"), "utf8");
+    const raw = await readRegularFile(join(sourceRoot, "workflows/retired_recipes.yaml"));
     retirements = YAML.parse(raw)?.retired ?? [];
     if (!Array.isArray(retirements)) throw new Error("Invalid retirement manifest");
   } catch (error) {
@@ -140,15 +167,21 @@ export async function readSourceDomains(sourceRoot, releases, domains, repositor
     const tool = path.split("/")[1];
     if (result.has(tool)) continue;
     let recipe = data.recipe ?? tool;
+    if (typeof recipe !== "string" || !SAFE_NAME.test(recipe)) {
+      throw new Error(`Invalid recipe name for ${repository}/${tool}: ${recipe}`);
+    }
     let document;
     try {
-      document = YAML.parse(await readFile(join(sourceRoot, "recipes", recipe, "build.yaml"), "utf8"));
+      document = YAML.parse(await readRegularFile(join(sourceRoot, "recipes", recipe, "build.yaml")));
     } catch (error) {
       if (error.code !== "ENOENT") throw error;
       if (recipe === tool && tool.endsWith("_arm64")) {
         recipe = tool.slice(0, -6);
+        if (!SAFE_NAME.test(recipe)) {
+          throw new Error(`Invalid recipe name for ${repository}/${tool}: ${recipe}`);
+        }
         try {
-          document = YAML.parse(await readFile(join(sourceRoot, "recipes", recipe, "build.yaml"), "utf8"));
+          document = YAML.parse(await readRegularFile(join(sourceRoot, "recipes", recipe, "build.yaml")));
         } catch (inner) {
           if (inner.code !== "ENOENT") throw inner;
         }
@@ -189,7 +222,7 @@ function validBuildDate(value) {
 // Cross-repository ownership of apps and images is enforced once, across all
 // sources, by assertUniqueSources in workflow.mjs before any domain is built.
 export function buildCatalog(releases, previous, previousByIdentity = new Map()) {
-  const catalog = {};
+  const catalog = Object.create(null);
   for (const { path, data } of [...releases].sort((a, b) =>
     a.path.localeCompare(b.path),
   )) {
@@ -197,6 +230,8 @@ export function buildCatalog(releases, previous, previousByIdentity = new Map())
     if (!match || !data || typeof data !== "object" || Array.isArray(data))
       throw new Error(`Invalid release ${path}`);
     const [, tool, release] = match;
+    if (!SAFE_NAME.test(tool) || !SAFE_NAME.test(release))
+      throw new Error(`Invalid release path ${path}`);
     if (
       !data.apps ||
       typeof data.apps !== "object" ||
@@ -206,14 +241,16 @@ export function buildCatalog(releases, previous, previousByIdentity = new Map())
     ) {
       throw new Error(`Invalid apps or categories in ${path}`);
     }
-    const entry = (catalog[tool] ??= { apps: {}, categories: [] });
+    const entry = (catalog[tool] ??= { apps: Object.create(null), categories: [] });
     for (const category of data.categories) {
-      if (typeof category !== "string" || !category)
+      if (typeof category !== "string" || !category || CONTROL_CHARS.test(category))
         throw new Error(`Invalid category in ${path}`);
       if (!entry.categories.includes(category)) entry.categories.push(category);
     }
     for (const [name, app] of Object.entries(data.apps)) {
       if (
+        !name ||
+        CONTROL_CHARS.test(name) ||
         !app ||
         typeof app !== "object" ||
         Array.isArray(app) ||
@@ -221,11 +258,42 @@ export function buildCatalog(releases, previous, previousByIdentity = new Map())
       ) {
         throw new Error(`Invalid app ${name} in ${path}`);
       }
+      for (const key of Object.keys(app)) {
+        if (!ALLOWED_APP_KEYS.has(key)) {
+          throw new Error(`Unknown app field ${key} for ${name} in ${path}`);
+        }
+      }
       const key = JSON.stringify([data.repository, tool, name]);
+      const prevTool = Object.hasOwn(previous.catalog ?? {}, tool) ? previous.catalog[tool] : undefined;
+      const prevApps = prevTool?.apps;
       const prior = previousByIdentity.get(key) ??
-        (!data.repository ? previous.catalog[tool]?.apps?.[name] : undefined) ?? {};
+        (!data.repository && prevApps && Object.hasOwn(prevApps, name) ? prevApps[name] : undefined) ?? {};
+      // Copy only allowlisted release fields; license and license_details are
+      // always stripped here so release JSON cannot bypass recipe-history provenance.
+      const combined = { version: app.version };
+      if (app.exec !== undefined) {
+        if (typeof app.exec !== "string" || CONTROL_CHARS.test(app.exec))
+          throw new Error(`Invalid exec for ${name} in ${path}`);
+        combined.exec = app.exec;
+      }
+      if (app.apptainer_args !== undefined) {
+        if (!Array.isArray(app.apptainer_args) ||
+            app.apptainer_args.some((arg) => typeof arg !== "string" || CONTROL_CHARS.test(arg)))
+          throw new Error(`Invalid apptainer_args for ${name} in ${path}`);
+        combined.apptainer_args = [...app.apptainer_args];
+      }
+      if (app.architecture !== undefined) {
+        if (typeof app.architecture !== "string" || !ARCHITECTURE.test(app.architecture))
+          throw new Error(`Invalid architecture for ${name} in ${path}`);
+        combined.architecture = app.architecture;
+      }
       // Every launcher carries its exact SIF image, including GUI-only releases.
-      const combined = { ...app, image: imageKey(tool, release, app) };
+      combined.image = imageKey(tool, release, app);
+      if (app.doi !== undefined) {
+        if (typeof app.doi !== "string" || !RELEASE_DOI.test(app.doi))
+          throw new Error(`Invalid doi for ${name} in ${path}`);
+        combined.doi = app.doi;
+      }
       for (const flag of ["show_in_menu", "show_in_applist"]) {
         const value = app[flag] ?? data[flag];
         if (value !== undefined && typeof value !== "boolean")
@@ -235,16 +303,17 @@ export function buildCatalog(releases, previous, previousByIdentity = new Map())
       if (combined.doi === undefined && prior.image === combined.image &&
           prior.version === combined.version && prior.doi !== undefined)
         combined.doi = prior.doi;
-      if (entry.apps[name] && JSON.stringify(entry.apps[name]) !== JSON.stringify(combined))
+      if (Object.hasOwn(entry.apps, name) &&
+          JSON.stringify(entry.apps[name]) !== JSON.stringify(combined))
         throw new Error(`Conflicting app ${name} in ${path}`);
       entry.apps[name] = combined;
     }
   }
-  return Object.fromEntries(
-    Object.keys(catalog)
-      .sort()
-      .map((tool) => [tool, catalog[tool]]),
-  );
+  const sorted = Object.create(null);
+  for (const tool of Object.keys(catalog).sort()) {
+    sorted[tool] = catalog[tool];
+  }
+  return sorted;
 }
 
 export async function makeFiles(catalog, sourceCommits, releases) {
@@ -253,11 +322,11 @@ export async function makeFiles(catalog, sourceCommits, releases) {
     const [, tool, release] = /^releases\/([^/]+)\/([^/]+)\.json$/.exec(path);
     for (const app of Object.values(data.apps)) images.add(imageBuild(tool, release, app));
   }
-  const appSources = {};
+  const appSources = Object.create(null);
   for (const { path, data } of releases) {
     const tool = path.split("/")[1];
     if (data.repository) {
-      appSources[tool] ??= {};
+      appSources[tool] ??= Object.create(null);
       for (const name of Object.keys(data.apps)) appSources[tool][name] = data.repository;
     }
   }
@@ -276,7 +345,7 @@ export async function collectDoiMetadata(
   releases,
   publishedDois = {},
 ) {
-  const found = {};
+  const found = Object.create(null);
   const groups = new Map();
   for (const { path, data } of releases) {
     const [, tool, release] = /^releases\/([^/]+)\/([^/]+)\.json$/.exec(path);
@@ -289,30 +358,49 @@ export async function collectDoiMetadata(
   }
   for (const { tool, title, names } of groups.values()) {
     const related = [...names].map((name) => [name, catalog[tool].apps[name]]);
-    const doi = publishedDois[title];
+    const doi = Object.hasOwn(publishedDois, title) ? publishedDois[title] : undefined;
     if (doi) {
       for (const [name, app] of related) {
         const resolved = `https://doi.org/${doi}`;
-        if (app.doi !== resolved) (found[tool] ??= {})[name] = resolved;
+        if (app.doi !== resolved) (found[tool] ??= Object.create(null))[name] = resolved;
       }
       continue;
     }
     const existing = related.find(([, app]) => app.doi)?.[1].doi;
     if (existing) {
       for (const [name, app] of related)
-        if (!app.doi) (found[tool] ??= {})[name] = existing;
+        if (!app.doi) (found[tool] ??= Object.create(null))[name] = existing;
     }
   }
   return found;
 }
 
-function toolTextFields(entry) {
+export function toolTextFields(entry) {
   const fields = {};
   for (const field of TOOL_TEXT_FIELDS) {
-    const value = entry?.[field];
-    if (typeof value === "string" && value.trim()) fields[field] = value;
+    const value = entry && Object.hasOwn(entry, field) ? entry[field] : undefined;
+    if (typeof value === "string" && value.trim() && !value.includes("\x00")) {
+      fields[field] = value.length > MAX_TOOL_TEXT_LENGTH
+        ? value.slice(0, MAX_TOOL_TEXT_LENGTH)
+        : value;
+    }
   }
   return fields;
+}
+
+export function validateToolTextMap(raw, label = "tool text") {
+  if (raw === null) return null;
+  if (!raw || typeof raw !== "object" || Array.isArray(raw)) {
+    throw new Error(`${label} must be an object or null`);
+  }
+  const text = Object.create(null);
+  for (const [tool, entry] of Object.entries(raw)) {
+    if (!SAFE_NAME.test(tool)) continue;
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) continue;
+    const fields = toolTextFields(entry);
+    if (Object.keys(fields).length) text[tool] = fields;
+  }
+  return text;
 }
 
 // A source repository that ships tools/generate_apps_json.py owns its tools'
@@ -323,31 +411,30 @@ export async function readToolText(sourceRoot) {
   const generator = join(sourceRoot, TOOL_TEXT_GENERATOR);
   try {
     await access(generator);
+    const info = await lstat(generator);
+    if (info.isSymbolicLink() || !info.isFile()) {
+      throw new Error(`${TOOL_TEXT_GENERATOR} must be a regular file`);
+    }
   } catch (error) {
-    if (error.code === "ENOENT") return {};
+    if (error.code === "ENOENT") return Object.create(null);
     throw error;
   }
   const directory = await mkdtemp(join(tmpdir(), "tool-text-"));
   try {
     const output = join(directory, "apps.json");
-    const { ZENODO_TOKEN, ...env } = process.env;
+    const { ZENODO_TOKEN, GITHUB_TOKEN, GH_TOKEN, CLOUDFLARE_API_TOKEN, ...env } = process.env;
     try {
       await promisify(execFile)("python3",
         [generator, "--releases-dir", join(sourceRoot, "releases"), "--output", output],
-        { cwd: sourceRoot, env, maxBuffer: 64 * 1024 * 1024 });
+        { cwd: sourceRoot, env, maxBuffer: 64 * 1024 * 1024, timeout: TOOL_TEXT_TIMEOUT_MS });
     } catch (error) {
       const detail = error.stderr?.trim().split("\n").at(-1) || error.message;
       throw new Error(`${TOOL_TEXT_GENERATOR} failed: ${detail}`);
     }
-    const generated = JSON.parse(await readFile(output, "utf8"));
+    const generated = JSON.parse(await readRegularFile(output));
     if (!generated || typeof generated !== "object" || Array.isArray(generated))
       throw new Error(`${TOOL_TEXT_GENERATOR} did not write an object`);
-    const text = {};
-    for (const [tool, entry] of Object.entries(generated)) {
-      const fields = toolTextFields(entry);
-      if (Object.keys(fields).length) text[tool] = fields;
-    }
-    return text;
+    return validateToolTextMap(generated, TOOL_TEXT_GENERATOR);
   } finally {
     await rm(directory, { recursive: true, force: true });
   }
@@ -357,9 +444,10 @@ export async function readToolText(sourceRoot) {
 // `titles` maps image title -> { repository, root } of its source clone.
 export async function resolveRecipeLicenses(titles) {
   if (!Object.keys(titles).length) return { resolved: {}, errors: {} };
+  const { ZENODO_TOKEN, CLOUDFLARE_API_TOKEN, ...env } = process.env;
   return new Promise((resolve, reject) => {
     const child = spawn("python3", ["-m", "scripts.catalog_licenses"],
-      { stdio: ["pipe", "pipe", "pipe"] });
+      { stdio: ["pipe", "pipe", "pipe"], env });
     let stdout = "";
     let stderr = "";
     child.stdout.setEncoding("utf8").on("data", (chunk) => { stdout += chunk; });
@@ -401,13 +489,13 @@ export async function collectLicenseMetadata(catalog, sourceRoots, {
   const titles = Object.fromEntries([...artifacts].map(([title, group]) =>
     [title, { repository: group.repository ?? "", root: group.root ?? "" }]));
   const { resolved = {}, errors = {} } = await resolve(titles);
-  const apps = {};
+  const apps = Object.create(null);
   let changed = 0;
   let kept = 0;
   const missing = [];
   for (const [title, group] of artifacts) {
     const stored = previousByImage.get(title);
-    const fresh = resolved[title];
+    const fresh = Object.hasOwn(resolved, title) ? resolved[title] : undefined;
     let metadata;
     if (fresh?.license.length) {
       metadata = fresh;
@@ -423,7 +511,7 @@ export async function collectLicenseMetadata(catalog, sourceRoots, {
       missing.push(`${title}: ${errors[title] ?? "its recipe declares no license for this version"}`);
       continue;
     }
-    for (const { tool, name } of group.apps) (apps[tool] ??= {})[name] = metadata;
+    for (const { tool, name } of group.apps) (apps[tool] ??= Object.create(null))[name] = metadata;
   }
   console.log(`Licenses: ${Object.keys(resolved).length} image(s) read from recipe history, ` +
     `${changed} changed, ${kept} kept from apps.json (no recipe license for their version), ` +
@@ -435,11 +523,13 @@ export async function collectLicenseMetadata(catalog, sourceRoots, {
 export function applyMetadata(catalog, dois, licenses, details = {}) {
   const updated = structuredClone(catalog);
   for (const [tool, entry] of Object.entries(updated)) {
-    Object.assign(entry, details[tool]);
+    if (details && Object.hasOwn(details, tool)) Object.assign(entry, details[tool]);
+    const toolDois = dois && Object.hasOwn(dois, tool) ? dois[tool] : undefined;
+    const toolLicenses = licenses && Object.hasOwn(licenses, tool) ? licenses[tool] : undefined;
     for (const [name, app] of Object.entries(entry.apps)) {
-      if (dois[tool]?.[name]) app.doi = dois[tool][name];
-      if (licenses[tool]?.[name]) {
-        const metadata = licenses[tool][name];
+      if (toolDois && Object.hasOwn(toolDois, name) && toolDois[name]) app.doi = toolDois[name];
+      if (toolLicenses && Object.hasOwn(toolLicenses, name) && toolLicenses[name]) {
+        const metadata = toolLicenses[name];
         if (Array.isArray(metadata)) app.license = metadata;
         else {
           app.license = metadata.license;
@@ -464,9 +554,9 @@ export async function consolidate({
 }) {
   previous ??= await readPreviousCatalog(root);
   const releases = [];
-  const sourceRoots = {};
-  const sourceCommits = {};
-  const details = {};
+  const sourceRoots = Object.create(null);
+  const sourceCommits = Object.create(null);
+  const details = Object.create(null);
   for (const source of sources) {
     sourceCommits[source.repository] = source.sourceCommit;
     for (const release of source.releases) {
@@ -476,9 +566,12 @@ export async function consolidate({
       releases.push({ path: release.path, data: { ...release.data, repository: source.repository } });
       // The source generator's text wins over the description parsed here.
       // toolText null: the generator failed, so keep the published text.
+      const fallbackEntry = Object.hasOwn(previous.catalog, tool) ? previous.catalog[tool] : undefined;
+      const sourceEntry = source.toolText && Object.hasOwn(source.toolText, tool)
+        ? source.toolText[tool] : undefined;
       details[tool] = { ...metadata.details, ...toolTextFields(source.toolText === null
-        ? previous.catalog[tool] : source.toolText?.[tool]) };
-      sourceRoots[tool] ??= {};
+        ? fallbackEntry : sourceEntry) };
+      sourceRoots[tool] ??= Object.create(null);
       for (const name of Object.keys(release.data.apps))
         sourceRoots[tool][name] = {
           root: source.sourceRoot, recipe: metadata.recipe, repository: source.repository,

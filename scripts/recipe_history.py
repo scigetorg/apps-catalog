@@ -16,6 +16,7 @@ No registry or network calls: the source clone needs full history
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 from pathlib import Path
 from typing import Any
@@ -25,6 +26,8 @@ import yaml
 
 from .doi_license import LicenseValidationError, resolve_recipe_license
 from .license_terms import declared_licenses, license_details, render_copyright
+
+SAFE_NAME = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._+-]*$")
 
 
 def _git(root: Path, *args: str) -> str:
@@ -108,15 +111,31 @@ class RecipeHistory:
         """Image title -> (recipe, version) for every release JSON at HEAD."""
         if self._index is None:
             self._index = {}
-            for path in sorted((self.root / "releases").glob("*/*.json")):
+            releases_dir = self.root / "releases"
+            if releases_dir.is_symlink():
+                raise RuntimeError(f"Refusing symlinked releases directory in {self.root}")
+            for path in sorted(releases_dir.glob("*/*.json")):
+                if path.parent.is_symlink() or path.is_symlink():
+                    raise RuntimeError(f"Refusing symlinked release path: {path}")
                 tool, release = path.parent.name, path.stem
+                if not SAFE_NAME.fullmatch(tool) or not SAFE_NAME.fullmatch(release):
+                    raise LicenseValidationError(f"Invalid release path in {self.repository}: {tool}/{release}")
                 data = json.loads(path.read_text(encoding="utf-8"))
                 recipe = data.get("recipe") or tool
+                if not isinstance(recipe, str) or not SAFE_NAME.fullmatch(recipe):
+                    raise LicenseValidationError(f"Invalid recipe name in {self.repository}/{tool}: {recipe!r}")
                 if recipe == tool and tool.endswith("_arm64") and not self.commits(recipe):
                     recipe = tool[:-len("_arm64")]
                 for app in (data.get("apps") or {}).values():
                     image = app.get("image") or f"{tool}_{release}"
-                    self._index[f"{image}_{app.get('version')}"] = (recipe, release)
+                    title = f"{image}_{app.get('version')}"
+                    target = (recipe, release)
+                    prior = self._index.get(title)
+                    if prior is not None and prior != target:
+                        raise LicenseValidationError(
+                            f"Conflicting release mapping for {title} in {self.repository}: {prior} vs {target}"
+                        )
+                    self._index[title] = target
         return self._index
 
     def license(self, title: str, catalogue: dict[str, Any] | None = None) -> dict[str, Any]:

@@ -947,5 +947,44 @@ class ZenodoCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Invalid source_repositories for hpc"):
             catalog_artifacts(self.root)
 
+    def test_security_https_enforcement_checksum_validation_and_metadata_escaping(self) -> None:
+        from scripts.doi_metadata import build_metadata
+        from scripts.zenodo_catalog import _https_url, publish_batch
+
+        with self.assertRaisesRegex(ValueError, "must use https://"):
+            _https_url("http://zenodo.org/api", "ZENODO_API_ROOT")
+
+        meta = build_metadata("demo_1.0_20260101", {
+            "revision": "abc123",
+            "recipe": 'bad"recipe',
+            "version": "1.0",
+            "source_repository": "Example/containers",
+            "rights": [],
+        })
+        self.assertIn("recipes/bad%22recipe", meta["metadata"]["description"])
+        self.assertNotIn('recipes/bad"recipe', meta["metadata"]["description"])
+
+        # Unknown selected titles must not be queried against Zenodo search.
+        with patch("scripts.zenodo_catalog.user_records") as lookup:
+            with self.assertRaisesRegex(RuntimeError, "absent from domain catalogs"):
+                publish_batch({}, ['injected" OR title:"x'], MagicMock(), {}, MagicMock())
+        lookup.assert_not_called()
+
+        # Streamed MD5 mismatch against Zenodo commit checksum discards draft.
+        session = MagicMock()
+        session.post.side_effect = [
+            reply({"id": "12", "errors": []}),
+            reply({"entries": []}),
+            reply({"size": 3, "checksum": "md5:00000000000000000000000000000000"}),
+        ]
+        def consume_put(_url, data=None, **_kwargs):
+            self.assertEqual(data.read(), b"sif")
+            return reply({"size": 3})
+        session.put.side_effect = consume_put
+        session.delete.return_value = reply({}, status=204)
+        with self.assertRaisesRegex(ValueError, "checksum mismatch"):
+            self.publish(session)
+        session.delete.assert_called_once()
+
 if __name__ == "__main__":
     unittest.main()
