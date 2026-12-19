@@ -3158,6 +3158,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2022a",
+                "doi": "https://doi.org/10.5281/zenodo.25402224",
                 "license": [
                     "MATLAB"
                 ],
@@ -3286,6 +3287,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2026b",
+                "doi": "https://doi.org/10.5281/zenodo.25402534",
                 "license": [
                     "MATLAB"
                 ],
@@ -3705,6 +3707,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.8",
+                "doi": "https://doi.org/10.5281/zenodo.25402625",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -3734,6 +3737,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.8",
+                "doi": "https://doi.org/10.5281/zenodo.25402472",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -3772,6 +3776,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niftyreg_2.1.3",
+                "doi": "https://doi.org/10.5281/zenodo.25402459",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -3799,6 +3804,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niftyreg_arm64_2.1.3",
+                "doi": "https://doi.org/10.5281/zenodo.25402574",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -4394,6 +4400,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_1.76.1",
+                "doi": "https://doi.org/10.5281/zenodo.25402620",
                 "license": [
                     "MIT"
                 ]
@@ -4422,6 +4429,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_arm64_1.76.1",
+                "doi": "https://doi.org/10.5281/zenodo.25402464",
                 "license": [
                     "MIT"
                 ]
@@ -5072,6 +5080,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "tiatoolbox_2.2.1",
+                "doi": "https://doi.org/10.5281/zenodo.25402364",
                 "license": [
                     "BSD-3-Clause",
                     "LGPL-2.1-only"
@@ -5147,6 +5156,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "tiatoolbox_arm64_2.2.1",
+                "doi": "https://doi.org/10.5281/zenodo.25402355",
                 "license": [
                     "BSD-3-Clause",
                     "LGPL-2.1-only"
@@ -5351,6 +5361,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "wsidicomizer_0.33.0",
+                "doi": "https://doi.org/10.5281/zenodo.25402468",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -5439,6 +5450,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "wsidicomizer_arm64_0.33.0",
+                "doi": "https://doi.org/10.5281/zenodo.25402553",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",

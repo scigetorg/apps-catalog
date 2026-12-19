@@ -983,6 +983,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2022a",
+                "doi": "https://doi.org/10.5281/zenodo.25402224",
                 "license": [
                     "MATLAB"
                 ],
@@ -1111,6 +1112,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2026b",
+                "doi": "https://doi.org/10.5281/zenodo.25402534",
                 "license": [
                     "MATLAB"
                 ],
@@ -1148,6 +1150,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.8",
+                "doi": "https://doi.org/10.5281/zenodo.25402625",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1177,6 +1180,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.8",
+                "doi": "https://doi.org/10.5281/zenodo.25402472",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1214,6 +1218,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_18.7.0",
+                "doi": "https://doi.org/10.5281/zenodo.25402585",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later",
@@ -1236,6 +1241,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_arm64_18.7.0",
+                "doi": "https://doi.org/10.5281/zenodo.25402529",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later",
@@ -1268,6 +1274,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_1.76.1",
+                "doi": "https://doi.org/10.5281/zenodo.25402620",
                 "license": [
                     "MIT"
                 ]
@@ -1296,6 +1303,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_arm64_1.76.1",
+                "doi": "https://doi.org/10.5281/zenodo.25402464",
                 "license": [
                     "MIT"
                 ]
