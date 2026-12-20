@@ -163,19 +163,6 @@
       ],
       "eessi_stacks": [
         "2025.06"
-      ],
-      "title": "omopdesktop",
-      "description": "OMOP Common Data Model and OHDSI research: source profiling, vocabulary mapping, ETL, data quality, cohort design, and HADES analytics",
-      "registry": "ghcr.io/scigetorg/omopdesktop",
-      "defaultVersion": "latest",
-      "containerName": "omopdesktop",
-      "volumeMount": "omopdesktop-home",
-      "defaultStorageMount": "omopdesktop-storage",
-      "appJsonUrl": "https://apps-catalog.scigetorg.workers.dev/omop/apps.json",
-      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/omop/eessi.json",
-      "downloadUrls": [
-        "https://object-store.rc.nectar.org.au/v1/AUTH_dead991e1fa847e3afcca2d3a7041f5d/neurodesk/{file}",
-        "https://neurocontainers.s3.us-east-2.amazonaws.com/{file}"
       ]
     }
   }
