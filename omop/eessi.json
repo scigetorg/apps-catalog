@@ -1,0 +1,378 @@
+{
+    "schemaVersion": 1,
+    "backend": "eessi",
+    "explicitSelectionRequired": true,
+    "cvmfsRepo": "software.eessi.io",
+    "stacks": [
+        "2025.06"
+    ],
+    "tools": {
+        "arrow": {
+            "package": "Arrow",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Apache Arrow (incl. PyArrow Python bindings), a cross-language development platform for in-memory data.",
+            "homepage": "https://arrow.apache.org",
+            "apps": {
+                "Apache Arrow 22.0.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Arrow/22.0.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "22.0.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "arrow-r": {
+            "package": "arrow-R",
+            "categories": [
+                "data management",
+                "statistics"
+            ],
+            "description": "R interface to the Apache Arrow C++ library",
+            "homepage": "https://cran.r-project.org/web/packages/arrow",
+            "apps": {
+                "Apache Arrow for R 22.0.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "arrow-R/22.0.0-foss-2025b-R-4.5.2",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "22.0.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "bokeh": {
+            "package": "bokeh",
+            "categories": [
+                "visualization"
+            ],
+            "description": "Statistical and novel interactive HTML plots for Python",
+            "homepage": "https://github.com/bokeh/bokeh",
+            "apps": {
+                "Bokeh 3.7.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "bokeh/3.7.3-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.7.3",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dask": {
+            "package": "dask",
+            "categories": [
+                "data management",
+                "programming",
+                "workflows"
+            ],
+            "description": "Dask natively scales Python. Dask provides advanced parallelism for analytics, enabling performance at scale for the tools you love.",
+            "homepage": "https://dask.org/",
+            "apps": {
+                "Dask 2025.9.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "dask/2025.9.1-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.9.1",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "optuna": {
+            "package": "Optuna",
+            "categories": [
+                "machine learning",
+                "programming"
+            ],
+            "description": "Optuna is an automatic hyperparameter optimization software framework, particularly designed for machine learning. It features an imperative, define-by-run style user API. Thanks to our define-by-run API, the code written with Optuna enjoys high modularity, and the user of Optuna can dynamically construct the search spaces for the hyperparameters.",
+            "homepage": "https://optuna.org/",
+            "apps": {
+                "Optuna 4.6.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Optuna/4.6.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.6.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "plotly": {
+            "package": "plotly.py",
+            "categories": [
+                "visualization"
+            ],
+            "description": "An open-source, interactive graphing library for Python",
+            "homepage": "https://plot.ly/python",
+            "apps": {
+                "Plotly 6.5.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "plotly.py/6.5.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.5.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "r": {
+            "package": "R",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "R is a free software environment for statistical computing and graphics.",
+            "homepage": "https://www.r-project.org/",
+            "apps": {
+                "R 4.5.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "R/4.5.2-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.5.2",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "r-bundle-cran": {
+            "package": "R-bundle-CRAN",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "Bundle of R packages from CRAN",
+            "homepage": "https://www.r-project.org/",
+            "apps": {
+                "R + CRAN 2025.11 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "R-bundle-CRAN/2025.11-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.11",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "rstudio-server": {
+            "package": "RStudio-Server",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "This is the RStudio Server version. RStudio is a set of integrated tools designed to help you be more productive with R. The server can be started with: rserver --server-daemonize=0 --www-port=8787 If you need a database config one can be created with: MYTMP=`mktemp -d` && echo -e \"provider=sqlite\\ndirectory=${MYTMP}/sqlite\" > \"${MYTMP}/db.conf\" and then used with: rserver ... --database-config-file=\"${MYTMP}/db.conf\"",
+            "homepage": "https://www.rstudio.com/",
+            "apps": {
+                "RStudio Server 2026.01.2+418 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "RStudio-Server/2026.01.2+418-foss-2025b-R-4.5.2",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2026.01.2+418",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "rserver"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scikit-learn": {
+            "package": "scikit-learn",
+            "categories": [
+                "machine learning",
+                "programming"
+            ],
+            "description": "Scikit-learn integrates machine learning algorithms in the tightly-knit scientific Python world, building upon numpy, scipy, and matplotlib. As a machine-learning module, it provides versatile tools for data mining and analysis in any field of science and engineering. It strives to be simple and efficient, accessible to everybody, and reusable in various contexts.",
+            "homepage": "https://scikit-learn.org/stable/index.html",
+            "apps": {
+                "scikit-learn 1.7.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "scikit-learn/1.7.1-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.7.1",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "seaborn": {
+            "package": "Seaborn",
+            "categories": [
+                "visualization",
+                "statistics"
+            ],
+            "description": "Seaborn is a Python visualization library based on matplotlib. It provides a high-level interface for drawing attractive statistical graphics.",
+            "homepage": "https://seaborn.pydata.org/",
+            "apps": {
+                "Seaborn 0.13.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Seaborn/0.13.2-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.13.2",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "statsmodels": {
+            "package": "statsmodels",
+            "categories": [
+                "statistics",
+                "programming"
+            ],
+            "description": "Statsmodels is a Python module that allows users to explore data, estimate statistical models, and perform statistical tests.",
+            "homepage": "https://www.statsmodels.org/",
+            "apps": {
+                "statsmodels 0.14.6 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "statsmodels/0.14.6-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.14.6",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        }
+    }
+}

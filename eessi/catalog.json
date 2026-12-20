@@ -25,6 +25,9 @@
         "neuroimaging": [
             "2025.06"
         ],
+        "omop": [
+            "2025.06"
+        ],
         "preclinical": [
             "2025.06"
         ]
