@@ -1,9 +1,15 @@
 {
-    "entries": 75,
+    "entries": 80,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "49596a04cb295332eef4743b8a42424fedd2fbe6"
+        "NeuroDesk/neurocontainers": "19fd49b88938b1537b089317582025fe9141e7f0"
     },
     "app_sources": {
+        "carrottransform": {
+            "carrottransform 0.9.0": "NeuroDesk/neurocontainers"
+        },
+        "carrottransform_arm64": {
+            "carrottransform_arm64 0.9.0": "NeuroDesk/neurocontainers"
+        },
         "datalad": {
             "datalad 1.1.5": "NeuroDesk/neurocontainers",
             "datalad 1.3.1 arm64": "NeuroDesk/neurocontainers",
@@ -36,6 +42,9 @@
         "dbt_arm64": {
             "dbt_arm64 1.12.8": "NeuroDesk/neurocontainers"
         },
+        "deepplp": {
+            "deepplp 2.4.0": "NeuroDesk/neurocontainers"
+        },
         "globus": {
             "globusGUI-globus 3.2.2": "NeuroDesk/neurocontainers",
             "globus 3.2.2": "NeuroDesk/neurocontainers",
@@ -51,6 +60,12 @@
             "globusGUI-globus_arm64 3.3.1": "NeuroDesk/neurocontainers",
             "globus_arm64 3.3.2": "NeuroDesk/neurocontainers",
             "globusGUI-globus_arm64 3.3.2": "NeuroDesk/neurocontainers"
+        },
+        "groundworkers": {
+            "groundworkers 0.19.1": "NeuroDesk/neurocontainers"
+        },
+        "groundworkers_arm64": {
+            "groundworkers_arm64 0.19.1": "NeuroDesk/neurocontainers"
         },
         "irkernel": {
             "irkernel 4.4.3 arm64": "NeuroDesk/neurocontainers"
