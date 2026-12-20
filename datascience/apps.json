@@ -239,6 +239,46 @@
         "description": "DataLad is a data management and distribution platform providing access to a wide range of data resources. Git for data using git-annex as backend.",
         "citation": "Halchenko YO, Meyer K, Poldrack B, et al. DataLad: distributed system for joint management of code, data, and their relationship. J Open Source Softw. 2021;6(63):3262. doi:10.21105/joss.03262"
     },
+    "dbt": {
+        "apps": {
+            "dbt 1.12.8": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dbt_1.12.8",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation",
+            "workflows",
+            "quality control"
+        ],
+        "description": "Data Build Tool (`dbt-core`) with PostgreSQL (`dbt-postgres`) and DuckDB (`dbt-duckdb`) adapters plus `sqlfluff` for SQL linting and modular OMOP CDM ETL development (including `OHDSI/dbt-synthea` and `dqdbt` workflows)."
+    },
+    "dbt_arm64": {
+        "apps": {
+            "dbt_arm64 1.12.8": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dbt_arm64_1.12.8",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation",
+            "workflows",
+            "quality control"
+        ],
+        "description": "Data Build Tool (`dbt-core`) with PostgreSQL (`dbt-postgres`) and DuckDB (`dbt-duckdb`) adapters plus `sqlfluff` for SQL linting and modular OMOP CDM ETL development (including `OHDSI/dbt-synthea` and `dqdbt` workflows)."
+    },
     "globus": {
         "apps": {
             "globusGUI-globus 3.2.2": {
@@ -1193,6 +1233,26 @@
         "citation": "Di Tommaso, P., Chatzou, M., Floden, E. W., Barja, P. P., Palumbo, E., &\nNotredame, C. (2017). Nextflow enables reproducible computational workflows.\nNature Biotechnology, 35(4), 316-319. https://doi.org/10.1038/nbt.3820",
         "description": "Nextflow is a workflow management system for scalable and reproducible scientific data analysis pipelines across local, HPC, and cloud environments. This container bundles the self-contained Nextflow distribution with OpenJDK 21."
     },
+    "ohdsihades": {
+        "apps": {
+            "ohdsihades 1.23.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "ohdsihades_1.23.0",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-2.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "statistics",
+            "quality control",
+            "workflows"
+        ],
+        "description": "OHDSI HADES (1.23.0) and DARWIN EU R analytics, data quality, and OMOP CDM toolkit container. Includes: - **CDM & test data**: `CommonDataModel` (with CDM v5.5 DDL support), `Eunomia` (with pre-extracted `GiBleed_5.5.sqlite` and `CDMConnector` `GiBleed_5.3` DuckDB cached at `/opt/ohdsi/eunomia`; pass `overwrite = FALSE` to `Eunomia::getDatabaseFile()`, or point `EUNOMIA_DATA_FOLDER` to a writable directory to download additional datasets), `ETLSyntheaBuilder` (`OHDSI/ETL-Synthea`), `DatabaseConnector` (with bundled PostgreSQL, SQL Server, Oracle, and Redshift JDBC drivers at `/opt/ohdsi/jdbc_drivers`), `SqlRender`, `Andromeda`, `duckdb`, `RPostgres`, `RSQLite`. - **Data quality & Ares indexing**: `Achilles`, `DataQualityDashboard`, `AresIndexer`. - **HADES analytics & study execution**: `CohortGenerator`, `FeatureExtraction`, `Cyclops`, `CohortMethod`, `SelfControlledCaseSeries`, `PatientLevelPrediction`, `Characterization`, `CohortIncidence`, `CohortDiagnostics`, `EmpiricalCalibration`, `EvidenceSynthesis`, `Strategus`, `Capr`, `CirceR`, `ROhdsiWebApi`, `ResultModelManager`, `OhdsiReportGenerator`, `OhdsiShinyAppBuilder`, `OhdsiShinyModules`. - **DARWIN EU packages**: `omopgenerics`, `CDMConnector`, `PatientProfiles`, `CohortCharacteristics`, `IncidencePrevalence`, `DrugUtilisation`, `DrugExposureDiagnostics`, `CodelistGenerator`, `CohortSurvival`. CRAN packages are installed from the pinned Posit Package Manager snapshot `2026-12-19`, alongside pinned OHDSI GitHub releases tracked in `auto_update`."
+    },
     "openrefine": {
         "apps": {
             "openrefine 3.10.1": {
@@ -1543,5 +1603,165 @@
             "statistics"
         ],
         "description": "RStudio is an integrated development environment (IDE) for R. It includes a console, syntax-highlighting editor that supports direct code execution, as well as tools for plotting, history, debugging and workspace management. This container includes both RStudio Desktop (GUI) and RStudio Server (web-based)."
+    },
+    "synthea": {
+        "apps": {
+            "synthea 4.0.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "synthea_4.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation",
+            "workflows"
+        ],
+        "description": "Synthea synthetic patient population simulator for generating realistic electronic health record datasets (CSV, FHIR, CCDA) for OMOP CDM ETL development, testing, and training."
+    },
+    "synthea_arm64": {
+        "apps": {
+            "synthea_arm64 4.0.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "synthea_arm64_4.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation",
+            "workflows"
+        ],
+        "description": "Synthea synthetic patient population simulator for generating realistic electronic health record datasets (CSV, FHIR, CCDA) for OMOP CDM ETL development, testing, and training."
+    },
+    "usagi": {
+        "apps": {
+            "usagi 1.4.3": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "usagi_1.4.3",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "Usagi-usagi 1.4.3": {
+                "version": "20261220",
+                "exec": "usagi",
+                "apptainer_args": [],
+                "image": "usagi_1.4.3",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OHDSI Usagi for mapping local clinical source codes and free-text terms to OMOP Standardised Vocabulary concepts using Lucene term similarity and interactive human review."
+    },
+    "usagi_arm64": {
+        "apps": {
+            "usagi_arm64 1.4.3": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "usagi_arm64_1.4.3",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "Usagi-usagi_arm64 1.4.3": {
+                "version": "20261220",
+                "exec": "usagi",
+                "apptainer_args": [],
+                "image": "usagi_arm64_1.4.3",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OHDSI Usagi for mapping local clinical source codes and free-text terms to OMOP Standardised Vocabulary concepts using Lucene term similarity and interactive human review."
+    },
+    "whiterabbit": {
+        "apps": {
+            "whiterabbit 1.0.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "whiterabbit_1.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "WhiteRabbit-whiterabbit 1.0.0": {
+                "version": "20261220",
+                "exec": "whiteRabbit",
+                "apptainer_args": [],
+                "image": "whiterabbit_1.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "Rabbit-in-a-Hat-whiterabbit 1.0.0": {
+                "version": "20261220",
+                "exec": "rabbitInAHat",
+                "apptainer_args": [],
+                "image": "whiterabbit_1.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation",
+            "quality control"
+        ],
+        "description": "OHDSI WhiteRabbit and Rabbit-in-a-Hat for OMOP CDM source data profiling and interactive ETL specification design. - `whiteRabbit` profiles CSV files, SAS files, and relational databases (PostgreSQL, MySQL, Oracle, SQL Server, Redshift, Snowflake, MS Access) into a `ScanReport.xlsx` workbook. Supports both GUI and headless CLI execution (`whiteRabbit -ini scan.ini`). - `rabbitInAHat` opens a `ScanReport.xlsx` interactively to design ETL mappings to OMOP CDM tables and export Word/Markdown documentation."
+    },
+    "whiterabbit_arm64": {
+        "apps": {
+            "whiterabbit_arm64 1.0.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "whiterabbit_arm64_1.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "WhiteRabbit-whiterabbit_arm64 1.0.0": {
+                "version": "20261220",
+                "exec": "whiteRabbit",
+                "apptainer_args": [],
+                "image": "whiterabbit_arm64_1.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "Rabbit-in-a-Hat-whiterabbit_arm64 1.0.0": {
+                "version": "20261220",
+                "exec": "rabbitInAHat",
+                "apptainer_args": [],
+                "image": "whiterabbit_arm64_1.0.0",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation",
+            "quality control"
+        ],
+        "description": "OHDSI WhiteRabbit and Rabbit-in-a-Hat for OMOP CDM source data profiling and interactive ETL specification design. - `whiteRabbit` profiles CSV files, SAS files, and relational databases (PostgreSQL, MySQL, Oracle, SQL Server, Redshift, Snowflake, MS Access) into a `ScanReport.xlsx` workbook. Supports both GUI and headless CLI execution (`whiteRabbit -ini scan.ini`). - `rabbitInAHat` opens a `ScanReport.xlsx` interactively to design ETL mappings to OMOP CDM tables and export Word/Markdown documentation."
     }
 }

@@ -1,7 +1,7 @@
 {
-    "entries": 66,
+    "entries": 75,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "7296d72d66d6be196c1f3aa0d7257712c9643930"
+        "NeuroDesk/neurocontainers": "49596a04cb295332eef4743b8a42424fedd2fbe6"
     },
     "app_sources": {
         "datalad": {
@@ -29,6 +29,12 @@
             "datalad_arm64 1.7.2": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.7.3": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers"
+        },
+        "dbt": {
+            "dbt 1.12.8": "NeuroDesk/neurocontainers"
+        },
+        "dbt_arm64": {
+            "dbt_arm64 1.12.8": "NeuroDesk/neurocontainers"
         },
         "globus": {
             "globusGUI-globus 3.2.2": "NeuroDesk/neurocontainers",
@@ -119,6 +125,9 @@
             "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers",
             "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers"
         },
+        "ohdsihades": {
+            "ohdsihades 1.23.0": "NeuroDesk/neurocontainers"
+        },
         "openrefine": {
             "openrefine 3.10.1": "NeuroDesk/neurocontainers"
         },
@@ -162,6 +171,30 @@
             "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers"
+        },
+        "synthea": {
+            "synthea 4.0.0": "NeuroDesk/neurocontainers"
+        },
+        "synthea_arm64": {
+            "synthea_arm64 4.0.0": "NeuroDesk/neurocontainers"
+        },
+        "usagi": {
+            "usagi 1.4.3": "NeuroDesk/neurocontainers",
+            "Usagi-usagi 1.4.3": "NeuroDesk/neurocontainers"
+        },
+        "usagi_arm64": {
+            "usagi_arm64 1.4.3": "NeuroDesk/neurocontainers",
+            "Usagi-usagi_arm64 1.4.3": "NeuroDesk/neurocontainers"
+        },
+        "whiterabbit": {
+            "whiterabbit 1.0.0": "NeuroDesk/neurocontainers",
+            "WhiteRabbit-whiterabbit 1.0.0": "NeuroDesk/neurocontainers",
+            "Rabbit-in-a-Hat-whiterabbit 1.0.0": "NeuroDesk/neurocontainers"
+        },
+        "whiterabbit_arm64": {
+            "whiterabbit_arm64 1.0.0": "NeuroDesk/neurocontainers",
+            "WhiteRabbit-whiterabbit_arm64 1.0.0": "NeuroDesk/neurocontainers",
+            "Rabbit-in-a-Hat-whiterabbit_arm64 1.0.0": "NeuroDesk/neurocontainers"
         }
     }
 }
