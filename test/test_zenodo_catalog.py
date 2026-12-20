@@ -986,5 +986,47 @@ class ZenodoCatalogTests(unittest.TestCase):
             self.publish(session)
         session.delete.assert_called_once()
 
+    def test_publish_batch_trips_circuit_breaker_on_consecutive_server_errors(self) -> None:
+        from scripts.zenodo_catalog import publish_batch
+
+        titles = [f"demo_{i}.0_20260101" for i in range(1, 6)]
+        artifacts = {
+            t: {
+                "doi": "",
+                "license": "MIT",
+                "source_repositories": ["NeuroDesk/neurocontainers"],
+            }
+            for t in titles
+        }
+        recipes = MagicMock()
+        recipes.license.return_value = {
+            "version": "1.0",
+            "revision": "a" * 40,
+            "recipe": "demo",
+            "source_repository": "NeuroDesk/neurocontainers",
+            "rights": [{"id": "mit"}],
+        }
+        resp_500 = MagicMock(status_code=500)
+        err_500 = requests.HTTPError("500 Server Error", response=resp_500)
+        with (
+            patch("scripts.zenodo_catalog.user_records", return_value={}),
+            patch("scripts.zenodo_catalog.rights_from_catalog", return_value=[{"id": "mit"}]),
+            patch("scripts.zenodo_catalog.publish_deposition", side_effect=err_500) as pub,
+        ):
+            with self.assertRaisesRegex(RuntimeError, "failed to publish 3 artifact"):
+                publish_batch(artifacts, titles, MagicMock(), {}, recipes)
+        self.assertEqual(pub.call_count, 3)
+
+        # Non-5xx errors and successes reset the consecutive server-error counter.
+        side_effects = [err_500, err_500, "10.5281/zenodo.99", err_500, err_500]
+        with (
+            patch("scripts.zenodo_catalog.user_records", return_value={}),
+            patch("scripts.zenodo_catalog.rights_from_catalog", return_value=[{"id": "mit"}]),
+            patch("scripts.zenodo_catalog.publish_deposition", side_effect=side_effects) as pub2,
+        ):
+            with self.assertRaisesRegex(RuntimeError, "Published 1; failed to publish 4"):
+                publish_batch(artifacts, titles, MagicMock(), {}, recipes)
+        self.assertEqual(pub2.call_count, 5)
+
 if __name__ == "__main__":
     unittest.main()
