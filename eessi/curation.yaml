@@ -64,6 +64,7 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - omop
     categories:
       - programming
       - statistics
@@ -117,6 +118,7 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - omop
     categories:
       - programming
       - statistics
@@ -154,6 +156,7 @@ packages:
     domains:
       - datascience
       - genomics
+      - omop
     categories:
       - programming
       - statistics
@@ -307,6 +310,7 @@ packages:
       - preclinical
       - molecular-imaging
       - dermatology
+      - omop
     categories:
       - machine learning
       - programming
@@ -341,6 +345,7 @@ packages:
       - datascience
       - preclinical
       - dermatology
+      - omop
     categories:
       - data management
       - programming
@@ -392,6 +397,7 @@ packages:
     id: arrow
     domains:
       - datascience
+      - omop
     categories:
       - data management
       - programming
@@ -406,6 +412,7 @@ packages:
     id: arrow-r
     domains:
       - datascience
+      - omop
     categories:
       - data management
       - statistics
@@ -420,6 +427,7 @@ packages:
     id: statsmodels
     domains:
       - datascience
+      - omop
     categories:
       - statistics
       - programming
@@ -434,6 +442,7 @@ packages:
     id: optuna
     domains:
       - datascience
+      - omop
     categories:
       - machine learning
       - programming
@@ -449,6 +458,7 @@ packages:
     domains:
       - datascience
       - dermatology
+      - omop
     categories:
       - visualization
       - statistics
@@ -464,6 +474,7 @@ packages:
     domains:
       - datascience
       - dermatology
+      - omop
     categories:
       - visualization
     launchers:
@@ -477,6 +488,7 @@ packages:
     id: bokeh
     domains:
       - datascience
+      - omop
     categories:
       - visualization
     launchers:
