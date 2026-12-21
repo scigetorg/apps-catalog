@@ -3847,6 +3847,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3857,6 +3858,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3867,6 +3869,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3877,6 +3880,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -4030,6 +4034,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -4040,6 +4045,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -4050,6 +4056,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -4060,6 +4067,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -4243,6 +4251,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niftyreg_2.1.4",
+                "doi": "https://doi.org/10.5281/zenodo.25468087",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -4280,6 +4289,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niftyreg_arm64_2.1.4",
+                "doi": "https://doi.org/10.5281/zenodo.25468091",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -4500,6 +4510,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nnunetv2_2.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.25470344",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -4568,6 +4579,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nnunetv2_arm64_2.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468183",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",

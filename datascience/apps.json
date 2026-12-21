@@ -24,6 +24,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "carrottransform_arm64_0.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468075",
                 "license": [
                     "MIT"
                 ]
@@ -282,6 +283,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dbt_1.12.8",
+                "doi": "https://doi.org/10.5281/zenodo.25468077",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -302,6 +304,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dbt_arm64_1.12.8",
+                "doi": "https://doi.org/10.5281/zenodo.25468079",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -322,6 +325,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deepplp_2.4.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468081",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -555,6 +559,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "groundworkers_0.19.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468083",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1704,6 +1709,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "synthea_4.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468094",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1722,6 +1728,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "synthea_arm64_4.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25470858",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1740,6 +1747,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "usagi_1.4.3",
+                "doi": "https://doi.org/10.5281/zenodo.25468361",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1749,6 +1757,7 @@
                 "exec": "usagi",
                 "apptainer_args": [],
                 "image": "usagi_1.4.3",
+                "doi": "https://doi.org/10.5281/zenodo.25468361",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1792,6 +1801,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whiterabbit_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1801,6 +1811,7 @@
                 "exec": "whiteRabbit",
                 "apptainer_args": [],
                 "image": "whiterabbit_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1810,6 +1821,7 @@
                 "exec": "rabbitInAHat",
                 "apptainer_args": [],
                 "image": "whiterabbit_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1828,6 +1840,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whiterabbit_arm64_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1837,6 +1850,7 @@
                 "exec": "whiteRabbit",
                 "apptainer_args": [],
                 "image": "whiterabbit_arm64_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1846,6 +1860,7 @@
                 "exec": "rabbitInAHat",
                 "apptainer_args": [],
                 "image": "whiterabbit_arm64_1.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
                 ]

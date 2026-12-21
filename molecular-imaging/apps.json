@@ -2448,6 +2448,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2458,6 +2459,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2468,6 +2470,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2478,6 +2481,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468119",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2631,6 +2635,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2641,6 +2646,7 @@
                 "exec": "napari",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2651,6 +2657,7 @@
                 "exec": "napari-voxtell",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2661,6 +2668,7 @@
                 "exec": "napari-nninteractive",
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25468236",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -2755,6 +2763,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niftyreg_2.1.4",
+                "doi": "https://doi.org/10.5281/zenodo.25468087",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -2792,6 +2801,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niftyreg_arm64_2.1.4",
+                "doi": "https://doi.org/10.5281/zenodo.25468091",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -2962,11 +2972,21 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "petprep 0.1.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "petprep_0.1.0",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
             "quantitative imaging",
-            "structural imaging"
+            "structural imaging",
+            "molecular imaging"
         ],
         "description": "PETPrep is a positron emission tomography (PET) data preprocessing pipeline that is designed to provide an easily accessible, state-of-the-art interface that is robust to variations in scan acquisition protocols and that requires minimal user input, while providing easily interpretable and comprehensive error and output reporting. It performs comprehensive processing steps—such as motion correction, segmentation, registration, partial volume correction, and extraction of time activity curves, providing outputs that can be easily submitted to a variety of group level analyses, pharmacokinetic modelling, graph theory measures, and surface or volume-based statistics.",
         "citation": "Nørgaard M, Esteban O, Matheson GJ, et al. PETPrep: a robust preprocessing pipeline for positron emission tomography (PET) neuroimaging. 15th International Symposium on Functional Neuroreceptor Mapping of the Living Brain (NRM), Uppsala. 2026. https://github.com/nipreps/petprep/blob/main/CITATION.cff"
