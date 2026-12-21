@@ -3494,6 +3494,46 @@
                     "BSD-3-Clause"
                 ]
             },
+            "napari 0.10.1": {
+                "version": "20261219",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "napari_0.10.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
+            "napari GUI-napari 0.10.1": {
+                "version": "20261219",
+                "exec": "napari",
+                "apptainer_args": [],
+                "image": "napari_0.10.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
+            "VoxTell-napari 0.10.1": {
+                "version": "20261219",
+                "exec": "napari-voxtell",
+                "apptainer_args": [],
+                "image": "napari_0.10.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
+            "nnInteractive-napari 0.10.1": {
+                "version": "20261219",
+                "exec": "napari-nninteractive",
+                "apptainer_args": [],
+                "image": "napari_0.10.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
             "napari 0.8.0": {
                 "version": "20260814",
                 "exec": "",
@@ -3632,6 +3672,46 @@
                 "apptainer_args": [],
                 "image": "napari_arm64_0.10.0",
                 "doi": "https://doi.org/10.5281/zenodo.24768635",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
+            "napari_arm64 0.10.1": {
+                "version": "20261219",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "napari_arm64_0.10.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
+            "napari GUI-napari_arm64 0.10.1": {
+                "version": "20261219",
+                "exec": "napari",
+                "apptainer_args": [],
+                "image": "napari_arm64_0.10.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
+            "VoxTell-napari_arm64 0.10.1": {
+                "version": "20261219",
+                "exec": "napari-voxtell",
+                "apptainer_args": [],
+                "image": "napari_arm64_0.10.1",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause"
+                ]
+            },
+            "nnInteractive-napari_arm64 0.10.1": {
+                "version": "20261219",
+                "exec": "napari-nninteractive",
+                "apptainer_args": [],
+                "image": "napari_arm64_0.10.1",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause"
@@ -3780,6 +3860,15 @@
                 "license": [
                     "BSD-3-Clause"
                 ]
+            },
+            "niftyreg 2.1.4": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_2.1.4",
+                "license": [
+                    "BSD-3-Clause"
+                ]
             }
         },
         "categories": [
@@ -3805,6 +3894,15 @@
                 "apptainer_args": [],
                 "image": "niftyreg_arm64_2.1.3",
                 "doi": "https://doi.org/10.5281/zenodo.25402574",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "niftyreg_arm64 2.1.4": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niftyreg_arm64_2.1.4",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -3845,6 +3943,34 @@
                         "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
                     }
                 ]
+            },
+            "nnunetv2 2.9.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nnunetv2_2.9.0",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "nnU-Net v2 license",
+                        "url": "https://github.com/MIC-DKFZ/nnUNet/blob/v2.9.0/LICENSE"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "PyTorch license",
+                        "url": "https://github.com/pytorch/pytorch/blob/v2.16.0/LICENSE"
+                    },
+                    {
+                        "license": "LGPL-3.0-or-later",
+                        "name": "connected-components-3d license",
+                        "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
+                    }
+                ]
             }
         },
         "categories": [
@@ -3853,7 +3979,7 @@
             "digital pathology",
             "optical imaging"
         ],
-        "description": "nnU-Net v2 (CPU PyTorch 2.15.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology."
+        "description": "nnU-Net v2 (CPU PyTorch 2.16.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology."
     },
     "nnunetv2_arm64": {
         "apps": {
@@ -3885,6 +4011,34 @@
                         "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
                     }
                 ]
+            },
+            "nnunetv2_arm64 2.9.0": {
+                "version": "20261220",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nnunetv2_arm64_2.9.0",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "nnU-Net v2 license",
+                        "url": "https://github.com/MIC-DKFZ/nnUNet/blob/v2.9.0/LICENSE"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "PyTorch license",
+                        "url": "https://github.com/pytorch/pytorch/blob/v2.16.0/LICENSE"
+                    },
+                    {
+                        "license": "LGPL-3.0-or-later",
+                        "name": "connected-components-3d license",
+                        "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
+                    }
+                ]
             }
         },
         "categories": [
@@ -3893,7 +4047,7 @@
             "digital pathology",
             "optical imaging"
         ],
-        "description": "nnU-Net v2 (CPU PyTorch 2.15.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology."
+        "description": "nnU-Net v2 (CPU PyTorch 2.16.0 build, code-only — no model weights baked) is a self-configuring deep-learning segmentation framework for 2D and 3D biomedical images including dermoscopy, OCT, HFUS, and histopathology."
     },
     "octproz": {
         "apps": {
