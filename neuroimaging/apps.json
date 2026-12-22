@@ -538,6 +538,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "afni_26.3.18",
+                "doi": "https://doi.org/10.5281/zenodo.25509465",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -554,6 +555,7 @@
                 "exec": "suma",
                 "apptainer_args": [],
                 "image": "afni_26.3.18",
+                "doi": "https://doi.org/10.5281/zenodo.25509465",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -8585,11 +8587,31 @@
     "kinfitr": {
         "apps": {
             "kinfitr 0.9.3": {
-                "version": "20261124",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "kinfitr_0.9.3",
-                "doi": "https://doi.org/10.5281/zenodo.24487686",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "molecular imaging",
+            "preclinical imaging",
+            "quantitative imaging",
+            "statistics"
+        ],
+        "description": "kinfitr is an R package for reproducible pharmacokinetic modeling of Positron Emission Tomography (PET) time-activity curves (TACs). It implements compartmental models (1TCM, 2TCM), graphical analyses (Logan, Patlak, MA1), and reference tissue models (SRTM, SRTM2, MRTM1, MRTM2, refLogan, refPatlak) along with arterial blood data processing utilities.",
+        "citation": "Matheson, G. J. (2019). Kinfitr: Reproducible PET Pharmacokinetic Modelling in R. bioRxiv: 755751. https://doi.org/10.1101/755751\n\nTjerkaski, J., Cervenka, S., Farde, L., & Matheson, G. J. (2020). Kinfitr - an open source tool for reproducible PET modelling: Validation and evaluation of test-retest reliability. EJNMMI Research 10, 77. https://doi.org/10.1186/s13550-020-00664-8"
+    },
+    "kinfitr_arm64": {
+        "apps": {
+            "kinfitr_arm64 0.9.3": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "kinfitr_arm64_0.9.3",
                 "license": [
                     "MIT"
                 ]
@@ -10575,6 +10597,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25509471",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -11005,11 +11028,31 @@
                 ]
             },
             "mriqc 26.1.1": {
-                "version": "20261202",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mriqc_26.1.1",
-                "doi": "https://doi.org/10.5281/zenodo.24781286",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation",
+            "functional imaging",
+            "quality control",
+            "workflows"
+        ],
+        "description": "MRIQC extracts no-reference IQMs (image quality metrics) from structural (T1w and T2w) and functional MRI (magnetic resonance imaging) data. Bundled TemplateFlow templates are available at `/opt/templateflow`, independent of the runtime home directory.",
+        "citation": "Esteban O, Birman D, Schaer M, Koyejo OO, Poldrack RA, Gorgolewski KJ. MRIQC: Advancing the automatic prediction of image quality in MRI from unseen sites. PLoS One. 2017;12(9):e0184661. doi:10.1371/journal.pone.0184661"
+    },
+    "mriqc_arm64": {
+        "apps": {
+            "mriqc_arm64 26.1.1": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mriqc_arm64_26.1.1",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -11416,11 +11459,10 @@
                 ]
             },
             "musclemap 1.4.0": {
-                "version": "20261217",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "musclemap_1.4.0",
-                "doi": "https://doi.org/10.5281/zenodo.25402269",
                 "license": [
                     "CC-BY-4.0",
                     "LGPL-3.0",
@@ -11878,13 +11920,12 @@
                 ]
             },
             "neurodesktop-lite 20260428.1.0": {
-                "version": "20261020",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "neurodesktop-lite_20260428.1.0",
                 "show_in_menu": false,
                 "show_in_applist": false,
-                "doi": "https://doi.org/10.5281/zenodo.23630056",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -11908,18 +11949,18 @@
             "programming",
             "visualization",
             "data organisation"
-        ]
+        ],
+        "description": "Neurodesktop provides a native LXDE desktop for cc Glass with on-demand JupyterLab, CVMFS-backed NeuroDesk tooling, and workflow utilities. Snakemake runs in `/opt/snakemake` to keep its dependencies separate from Conda and Jupyter. Use `snakemake` for workflows and `/opt/snakemake/bin/python` for its Python API. JupyterLab starts only when its desktop icon is clicked. The launcher shows startup progress and opens the forwarded port in the host browser once JupyterLab is ready. The command-line launcher is:"
     },
     "neurodesktop-lite_arm64": {
         "apps": {
             "neurodesktop-lite_arm64 20260428.1.0": {
-                "version": "20261020",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "neurodesktop-lite_arm64_20260428.1.0",
                 "show_in_menu": false,
                 "show_in_applist": false,
-                "doi": "https://doi.org/10.5281/zenodo.23630233",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -11943,7 +11984,8 @@
             "programming",
             "visualization",
             "data organisation"
-        ]
+        ],
+        "description": "Neurodesktop provides a native LXDE desktop for cc Glass with on-demand JupyterLab, CVMFS-backed NeuroDesk tooling, and workflow utilities. Snakemake runs in `/opt/snakemake` to keep its dependencies separate from Conda and Jupyter. Use `snakemake` for workflows and `/opt/snakemake/bin/python` for its Python API. JupyterLab starts only when its desktop icon is clicked. The launcher shows startup progress and opens the forwarded port in the host browser once JupyterLab is ready. The command-line launcher is:"
     },
     "neurodock": {
         "apps": {
@@ -12001,6 +12043,17 @@
                 "apptainer_args": [],
                 "image": "neurovue_0.2.16",
                 "doi": "https://doi.org/10.5281/zenodo.25468113",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "BSD-3-Clause"
+                ]
+            },
+            "neurovue 0.2.17": {
+                "version": "20261221",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "neurovue_0.2.17",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -13133,6 +13186,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "petprep_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25509463",
                 "license": [
                     "Apache-2.0"
                 ]

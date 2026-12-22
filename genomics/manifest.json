@@ -1,7 +1,7 @@
 {
     "entries": 54,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "abd74c6320964ba250eeac4738e043399bd31164"
+        "NeuroDesk/neurocontainers": "d79411842807bec20519e43ef82df7fe4864c575"
     },
     "app_sources": {
         "datalad": {

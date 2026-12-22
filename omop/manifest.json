@@ -1,7 +1,7 @@
 {
-    "entries": 31,
+    "entries": 33,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "abd74c6320964ba250eeac4738e043399bd31164"
+        "NeuroDesk/neurocontainers": "d79411842807bec20519e43ef82df7fe4864c575"
     },
     "app_sources": {
         "carrottransform": {
@@ -18,6 +18,9 @@
         },
         "deepplp": {
             "deepplp 2.4.0": "NeuroDesk/neurocontainers"
+        },
+        "deepplp_arm64": {
+            "deepplp_arm64 2.4.0": "NeuroDesk/neurocontainers"
         },
         "groundworkers": {
             "groundworkers 0.19.1": "NeuroDesk/neurocontainers"
@@ -71,6 +74,9 @@
         },
         "ohdsihades": {
             "ohdsihades 1.23.0": "NeuroDesk/neurocontainers"
+        },
+        "ohdsihades_arm64": {
+            "ohdsihades_arm64 1.23.0": "NeuroDesk/neurocontainers"
         },
         "openrefine": {
             "openrefine 3.10.1": "NeuroDesk/neurocontainers"

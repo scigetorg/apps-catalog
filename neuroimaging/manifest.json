@@ -1,7 +1,7 @@
 {
-    "entries": 913,
+    "entries": 916,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "abd74c6320964ba250eeac4738e043399bd31164"
+        "NeuroDesk/neurocontainers": "d79411842807bec20519e43ef82df7fe4864c575"
     },
     "app_sources": {
         "afni": {
@@ -934,6 +934,9 @@
         "kinfitr": {
             "kinfitr 0.9.3": "NeuroDesk/neurocontainers"
         },
+        "kinfitr_arm64": {
+            "kinfitr_arm64 0.9.3": "NeuroDesk/neurocontainers"
+        },
         "kspacefilter": {
             "kspacefilter 0.1.0": "NeuroDesk/neurocontainers"
         },
@@ -1204,6 +1207,9 @@
             "mriqc 26.1.0": "NeuroDesk/neurocontainers",
             "mriqc 26.1.1": "NeuroDesk/neurocontainers"
         },
+        "mriqc_arm64": {
+            "mriqc_arm64 26.1.1": "NeuroDesk/neurocontainers"
+        },
         "mritools": {
             "mritools 3.3.0": "NeuroDesk/neurocontainers",
             "mritools 4.10.0": "NeuroDesk/neurocontainers",
@@ -1312,7 +1318,8 @@
         "neurovue": {
             "neurovue 0.2.14": "NeuroDesk/neurocontainers",
             "neurovue 0.2.15": "NeuroDesk/neurocontainers",
-            "neurovue 0.2.16": "NeuroDesk/neurocontainers"
+            "neurovue 0.2.16": "NeuroDesk/neurocontainers",
+            "neurovue 0.2.17": "NeuroDesk/neurocontainers"
         },
         "nextflow": {
             "nextflow 26.10.7": "NeuroDesk/neurocontainers",

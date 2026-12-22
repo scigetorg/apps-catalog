@@ -2109,11 +2109,31 @@
     "kinfitr": {
         "apps": {
             "kinfitr 0.9.3": {
-                "version": "20261124",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "kinfitr_0.9.3",
-                "doi": "https://doi.org/10.5281/zenodo.24487686",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "molecular imaging",
+            "preclinical imaging",
+            "quantitative imaging",
+            "statistics"
+        ],
+        "description": "kinfitr is an R package for reproducible pharmacokinetic modeling of Positron Emission Tomography (PET) time-activity curves (TACs). It implements compartmental models (1TCM, 2TCM), graphical analyses (Logan, Patlak, MA1), and reference tissue models (SRTM, SRTM2, MRTM1, MRTM2, refLogan, refPatlak) along with arterial blood data processing utilities.",
+        "citation": "Matheson, G. J. (2019). Kinfitr: Reproducible PET Pharmacokinetic Modelling in R. bioRxiv: 755751. https://doi.org/10.1101/755751\n\nTjerkaski, J., Cervenka, S., Farde, L., & Matheson, G. J. (2020). Kinfitr - an open source tool for reproducible PET modelling: Validation and evaluation of test-retest reliability. EJNMMI Research 10, 77. https://doi.org/10.1186/s13550-020-00664-8"
+    },
+    "kinfitr_arm64": {
+        "apps": {
+            "kinfitr_arm64 0.9.3": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "kinfitr_arm64_0.9.3",
                 "license": [
                     "MIT"
                 ]
@@ -3297,6 +3317,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "petprep_0.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25509463",
                 "license": [
                     "Apache-2.0"
                 ]

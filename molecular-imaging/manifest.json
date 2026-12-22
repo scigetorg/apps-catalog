@@ -1,7 +1,7 @@
 {
-    "entries": 172,
+    "entries": 173,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "abd74c6320964ba250eeac4738e043399bd31164"
+        "NeuroDesk/neurocontainers": "d79411842807bec20519e43ef82df7fe4864c575"
     },
     "app_sources": {
         "amide": {
@@ -175,6 +175,9 @@
         },
         "kinfitr": {
             "kinfitr 0.9.3": "NeuroDesk/neurocontainers"
+        },
+        "kinfitr_arm64": {
+            "kinfitr_arm64 0.9.3": "NeuroDesk/neurocontainers"
         },
         "libreoffice": {
             "libreoffice 26.2.4": "NeuroDesk/neurocontainers",
