@@ -1,7 +1,7 @@
 {
-    "entries": 921,
+    "entries": 923,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "49e843b5f036359d800257c17188315c7e09ed66"
+        "NeuroDesk/neurocontainers": "d2e2d761bbbedcaee40330806a996f190f17c993"
     },
     "app_sources": {
         "afni": {
@@ -49,6 +49,10 @@
             "sumaGUI-afni 26.3.17": "NeuroDesk/neurocontainers",
             "afni 26.3.18": "NeuroDesk/neurocontainers",
             "sumaGUI-afni 26.3.18": "NeuroDesk/neurocontainers"
+        },
+        "afni_arm64": {
+            "afni_arm64 26.3.18": "NeuroDesk/neurocontainers",
+            "sumaGUI-afni_arm64 26.3.18": "NeuroDesk/neurocontainers"
         },
         "aidamri": {
             "aidamri 1.1": "NeuroDesk/neurocontainers",
@@ -1249,6 +1253,10 @@
             "mrviewGUI-mrtrix3 3.0.7": "NeuroDesk/neurocontainers",
             "mrtrix3 3.0.8": "NeuroDesk/neurocontainers",
             "mrviewGUI-mrtrix3 3.0.8": "NeuroDesk/neurocontainers"
+        },
+        "mrtrix3_arm64": {
+            "mrtrix3_arm64 3.0.8": "NeuroDesk/neurocontainers",
+            "mrviewGUI-mrtrix3_arm64 3.0.8": "NeuroDesk/neurocontainers"
         },
         "mrtrix3src": {
             "mrtrix3src latest": "NeuroDesk/neurocontainers"

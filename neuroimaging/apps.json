@@ -534,11 +534,10 @@
                 ]
             },
             "afni 26.3.18": {
-                "version": "20261219",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "afni_26.3.18",
-                "doi": "https://doi.org/10.5281/zenodo.25509465",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -551,11 +550,51 @@
                 ]
             },
             "sumaGUI-afni 26.3.18": {
-                "version": "20261219",
+                "version": "20261222",
                 "exec": "suma",
                 "apptainer_args": [],
                 "image": "afni_26.3.18",
-                "doi": "https://doi.org/10.5281/zenodo.25509465",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "functional imaging"
+        ],
+        "description": "AFNI (Analysis of Functional NeuroImages) is a leading software suite of C, Python, R programs and shell scripts primarily developed for the analysis and display of anatomical and functional MRI (FMRI) data. It is freely available (both in source code and in precompiled binaries) for research purposes. The software is made to run on virtually any Unix system with X11 and Motif displays. Binary Packages are provided for MacOS and Linux systems including Fedora, Ubuntu (including Ubuntu under the Windows Subsystem for Linux)",
+        "citation": "Cox RW (1996). AFNI: software for analysis and visualization of functional magnetic resonance neuroimages. Comput Biomed Res 29(3):162-173. doi:10.1006/cbmr.1996.0014 https://pubmed.ncbi.nlm.nih.gov/8812068/ RW Cox, JS Hyde (1997). Software tools for analysis and visualization of FMRI Data. NMR in Biomedicine, 10: 171-178. https://pubmed.ncbi.nlm.nih.gov/9430344/"
+    },
+    "afni_arm64": {
+        "apps": {
+            "afni_arm64 26.3.18": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "afni_arm64_26.3.18",
+                "license": [
+                    "AFNI public domain core and restricted third-party components"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "AFNI public domain core and restricted third-party components",
+                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
+                    }
+                ]
+            },
+            "sumaGUI-afni_arm64 26.3.18": {
+                "version": "20261222",
+                "exec": "suma",
+                "apptainer_args": [],
+                "image": "afni_arm64_26.3.18",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -11390,21 +11429,46 @@
                 ]
             },
             "mrtrix3 3.0.8": {
-                "version": "20260107",
+                "version": "20261222",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3_3.0.8",
-                "doi": "https://doi.org/10.5281/zenodo.18931453",
                 "license": [
                     "MPL-2.0"
                 ]
             },
             "mrviewGUI-mrtrix3 3.0.8": {
-                "version": "20260107",
+                "version": "20261222",
                 "exec": "mrview",
                 "apptainer_args": [],
                 "image": "mrtrix3_3.0.8",
-                "doi": "https://doi.org/10.5281/zenodo.18931453",
+                "license": [
+                    "MPL-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "diffusion imaging"
+        ],
+        "description": "MRtrix3 provides a set of tools to perform various types of diffusion MRI analyses, from various forms of tractography through to next-generation group-level analyses. It is designed with consistency, performance, and stability in mind, and is freely available under an open-source license. This container also includes dependencies needed for mrtrix: FSL and ANTs (plus FreeSurfer and acpcdetect on x86_64, as upstream does not publish Linux aarch64 binaries for them).",
+        "citation": "J.-D. Tournier, R. E. Smith, D. Raffelt, R. Tabbara, T. Dhollander, M. Pietsch, D. Christiaens, B. Jeurissen, C.-H. Yeh, and A. Connelly. MRtrix3: A fast, flexible and open software framework for medical image processing and visualisation. NeuroImage, 202 (2019), pp. 116\\u201337."
+    },
+    "mrtrix3_arm64": {
+        "apps": {
+            "mrtrix3_arm64 3.0.8": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mrtrix3_arm64_3.0.8",
+                "license": [
+                    "MPL-2.0"
+                ]
+            },
+            "mrviewGUI-mrtrix3_arm64 3.0.8": {
+                "version": "20261222",
+                "exec": "mrview",
+                "apptainer_args": [],
+                "image": "mrtrix3_arm64_3.0.8",
                 "license": [
                     "MPL-2.0"
                 ]
