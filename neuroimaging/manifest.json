@@ -1,7 +1,7 @@
 {
-    "entries": 916,
+    "entries": 921,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "d79411842807bec20519e43ef82df7fe4864c575"
+        "NeuroDesk/neurocontainers": "49e843b5f036359d800257c17188315c7e09ed66"
     },
     "app_sources": {
         "afni": {
@@ -422,6 +422,9 @@
         "connectomeworkbench": {
             "connectomeworkbench 1.5.0": "NeuroDesk/neurocontainers",
             "connectomeworkbench 2.1.0": "NeuroDesk/neurocontainers"
+        },
+        "connectomeworkbench_arm64": {
+            "connectomeworkbench_arm64 2.1.0": "NeuroDesk/neurocontainers"
         },
         "convert3d": {
             "convert3d 1.0.0": "NeuroDesk/neurocontainers",
@@ -1251,7 +1254,11 @@
             "mrtrix3src latest": "NeuroDesk/neurocontainers"
         },
         "mrtrix3tissue": {
-            "mrtrix3tissue 5.2.8": "NeuroDesk/neurocontainers"
+            "mrtrix3tissue 5.2.8": "NeuroDesk/neurocontainers",
+            "mrtrix3tissue 5.2.9": "NeuroDesk/neurocontainers"
+        },
+        "mrtrix3tissue_arm64": {
+            "mrtrix3tissue_arm64 5.2.9": "NeuroDesk/neurocontainers"
         },
         "musclemap": {
             "musclemap 1.2.8": "NeuroDesk/neurocontainers",
@@ -1768,6 +1775,12 @@
             "spinalcordtoolbox 7.3.0": "NeuroDesk/neurocontainers",
             "spinalcordtoolbox 7.3.3": "NeuroDesk/neurocontainers",
             "spinalcordtoolbox 7.3.4": "NeuroDesk/neurocontainers"
+        },
+        "spinalcordtoolbox_arm64": {
+            "spinalcordtoolbox_arm64 7.3.0": "NeuroDesk/neurocontainers"
+        },
+        "spinalcordtoolbox_lite": {
+            "spinalcordtoolbox_lite 7.3.0": "NeuroDesk/neurocontainers"
         },
         "spm12": {
             "spm12 r7771": "NeuroDesk/neurocontainers",
