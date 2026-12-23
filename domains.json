@@ -208,6 +208,16 @@
         "2026.06"
       ],
       "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/astronomy/eessi.json"
+    },
+    "ecology": {
+      "source_repositories": [
+        "NeuroDesk/neurocontainers"
+      ],
+      "eessi_stacks": [
+        "2025.06",
+        "2026.06"
+      ],
+      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/ecology/eessi.json"
     }
   }
 }
