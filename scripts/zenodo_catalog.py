@@ -24,7 +24,7 @@ from urllib3.exceptions import MaxRetryError, ReadTimeoutError
 from urllib3.response import HTTPResponse
 from urllib3.util.retry import Retry
 
-from .doi_license import fetch_catalogue, rights_from_catalog, same_rights
+from .doi_license import USER_AGENT, fetch_catalogue, rights_from_catalog, same_rights
 from .doi_metadata import build_metadata
 from .recipe_history import SourceRecipes, source_roots
 
@@ -111,7 +111,7 @@ def build_session(token: str) -> requests.Session:
         respect_retry_after_header=True,
     )
     session = requests.Session()
-    session.headers.update({"Authorization": f"Bearer {token}"})
+    session.headers.update({"Authorization": f"Bearer {token}", "User-Agent": USER_AGENT})
     session.mount("https://", HTTPAdapter(max_retries=retry))
     return session
 

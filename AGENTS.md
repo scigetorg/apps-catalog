@@ -190,6 +190,8 @@ domain's `title` and `appJsonUrl`.
   A Cloudflare deploy replaces every asset, so `catalogAssets` always ships
   this file with the catalogs; never publish it on its own.
 - Zenodo is used through its records API (InvenioRDM). Always send
+  `User-Agent: doi_license.USER_AGENT` (from some networks, GitHub's AWS
+  `us-west-2` runners among them, Zenodo answers 403 to library defaults) and
   `Accept: application/vnd.inveniordm.v1+json` (otherwise `/api/user/records`
   answers in the legacy format with one license and no `pids`), write `rights`
   in bare form (`{id}` or `{title, link}`; Zenodo rejects its own expanded
