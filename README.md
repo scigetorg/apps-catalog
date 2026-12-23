@@ -1,8 +1,8 @@
 # Neurodesk apps catalog
 
 This directory is the root of the future public `Neurodesk/apps.json` GitHub
-repository. The active domains are `neuroimaging`, `microscopy`, `datascience`,
-`dermatology`, `preclinical`, `molecular-imaging`, `genomics`, and `omop`, sourced from `Neurodesk/neurocontainers`.
+repository. The container-backed domains are `neuroimaging`, `microscopy`, `datascience`,
+`dermatology`, `preclinical`, `molecular-imaging`, `genomics`, and `omop` (sourced from `Neurodesk/neurocontainers`), alongside EESSI-only domains `molecular-modelling`, `engineering`, and `astronomy`.
 Catalogs are generated from configured source repositories; edit their recipe
 metadata and release files, not generated `apps.json` files.
 
@@ -109,6 +109,9 @@ genomics/apps.json              # generated catalog
 genomics/manifest.json          # generated image count and source commits
 omop/apps.json                  # generated catalog
 omop/manifest.json              # generated image count and source commits
+molecular-modelling/eessi.json  # generated EESSI-only catalog (+ empty apps.json/manifest.json)
+engineering/eessi.json          # generated EESSI-only catalog (+ empty apps.json/manifest.json)
+astronomy/eessi.json            # generated EESSI-only catalog (+ empty apps.json/manifest.json)
 ```
 
 To add a domain, merge its entry in `domains.json` first. Wait for the catalog

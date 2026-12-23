@@ -1,0 +1,1961 @@
+{
+    "schemaVersion": 1,
+    "backend": "eessi",
+    "explicitSelectionRequired": true,
+    "cvmfsRepo": "software.eessi.io",
+    "stacks": [
+        "2025.06",
+        "2026.06"
+    ],
+    "tools": {
+        "abinit": {
+            "package": "ABINIT",
+            "categories": [
+                "quantum chemistry",
+                "materials science"
+            ],
+            "description": "ABINIT is a package whose main program allows one to find the total energy, charge density and electronic structure of systems made of electrons and nuclei (molecules and periodic solids) within Density Functional Theory (DFT), using pseudopotentials and a planewave or wavelet basis.",
+            "homepage": "https://www.abinit.org/",
+            "apps": {
+                "ABINIT 10.4.7 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ABINIT/10.4.7-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "10.4.7",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "abinit"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "aiida-core": {
+            "package": "aiida-core",
+            "categories": [
+                "materials science",
+                "workflows"
+            ],
+            "description": "Bundle of Python packages required to run AiiDA. An open-source Python infrastructure to help researchers with automating, managing, persisting, sharing and reproducing the complex workflows associated with modern computational science and all associated data.",
+            "homepage": "https://www.aiida.net/",
+            "apps": {
+                "AiiDA 2.9.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "aiida-core/2.9.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.9.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "verdi"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ambertools": {
+            "package": "AmberTools",
+            "categories": [
+                "molecular modelling"
+            ],
+            "description": "AmberTools consists of several independently developed packages that work well by themselves, and with Amber itself. The suite can also be used to carry out complete molecular dynamics simulations, with either explicit water or generalized Born solvent models.",
+            "homepage": "https://ambermd.org/",
+            "apps": {
+                "AmberTools 25.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "AmberTools/25.2-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "25.2",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ase": {
+            "package": "ASE",
+            "categories": [
+                "materials science",
+                "programming"
+            ],
+            "description": "ASE is a python package providing an open source Atomic Simulation Environment in the Python scripting language. From version 3.20.1 we also include the ase-ext package, it contains optional reimplementations in C of functions in ASE. ASE uses it automatically when installed.",
+            "homepage": "https://ase-lib.org",
+            "apps": {
+                "ASE 3.26.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ASE/3.26.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.26.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ase"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "ASE 3.28.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "ASE/3.28.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.28.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ase"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "bagel": {
+            "package": "BAGEL",
+            "categories": [
+                "quantum chemistry"
+            ],
+            "description": "BAGEL (Brilliantly Advanced General Electronic-structure Library) is a parallel electronic-structure program.",
+            "homepage": "http://www.nubakery.org",
+            "apps": {
+                "BAGEL 1.2.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "BAGEL/1.2.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.2.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "BAGEL"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "cwltool": {
+            "package": "cwltool",
+            "categories": [
+                "workflows"
+            ],
+            "description": "This is the reference implementation of the Common Workflow Language open standards. It is intended to be feature complete and provide comprehensive validation of CWL files as well as provide other tools related to working with CWL.",
+            "homepage": "https://cwltool.readthedocs.io/",
+            "apps": {
+                "cwltool 3.3.20261106131234 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "cwltool/3.3.20261106131234-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.3.20261106131234",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cwltool"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "cwltool 3.3.20261106131234 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "cwltool/3.3.20261106131234-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.3.20261106131234",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cwltool"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dalton": {
+            "package": "Dalton",
+            "categories": [
+                "quantum chemistry"
+            ],
+            "description": "The Dalton code is a powerful tool for a wide range of molecular properties at different levels of theory. Any published work arising from use of one of the Dalton2016 programs must acknowledge that by a proper reference, https://www.daltonprogram.org/www/citation.html.",
+            "homepage": "https://daltonprogram.org/",
+            "apps": {
+                "Dalton 2026 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Dalton/2026-foss-2025a-parallel",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2026",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "dalton"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dask": {
+            "package": "dask",
+            "categories": [
+                "data management",
+                "programming",
+                "workflows"
+            ],
+            "description": "Dask natively scales Python. Dask provides advanced parallelism for analytics, enabling performance at scale for the tools you love.",
+            "homepage": "https://dask.org/",
+            "apps": {
+                "Dask 2025.9.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "dask/2025.9.1-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.9.1",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Dask 2026.7.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "dask/2026.7.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.7.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dirac": {
+            "package": "DIRAC",
+            "categories": [
+                "quantum chemistry"
+            ],
+            "description": "DIRAC: Program for Atomic and Molecular Direct Iterative Relativistic All-electron Calculations",
+            "homepage": "http://www.diracprogram.org",
+            "apps": {
+                "DIRAC 26.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "DIRAC/26.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "26.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pam-dirac"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "espresso": {
+            "package": "ESPResSo",
+            "categories": [
+                "molecular modelling",
+                "programming"
+            ],
+            "description": "A software package for Molecular Dynamics and Monte Carlo simulations of bead-spring models, with electrostatics, magnetostatics, hydrodynamics and reaction-diffusion-advection solvers.",
+            "homepage": "https://espressomd.org/wordpress",
+            "apps": {
+                "ESPResSo 4.2.2 (EESSI/2025.06, GPU)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ESPResSo/4.2.2-foss-2024a-CUDA-12.6.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.2.2",
+                    "toolchain": "foss/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": true,
+                    "gpu_targets": [
+                        "nvidia/cc100",
+                        "nvidia/cc120",
+                        "nvidia/cc70",
+                        "nvidia/cc80",
+                        "nvidia/cc90"
+                    ],
+                    "exec": [
+                        "pypresso"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "ESPResSo 5.0.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ESPResSo/5.0.1-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.0.1",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pypresso"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "gnuplot": {
+            "package": "gnuplot",
+            "categories": [
+                "visualization"
+            ],
+            "description": "Portable interactive, function plotting utility",
+            "homepage": "http://gnuplot.sourceforge.net",
+            "apps": {
+                "gnuplot 6.0.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "gnuplot/6.0.3-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.0.3",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gnuplot"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "gnuplot 6.0.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "gnuplot/6.0.5-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "6.0.5",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gnuplot"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "gromacs": {
+            "package": "GROMACS",
+            "categories": [
+                "molecular modelling",
+                "molecular biology"
+            ],
+            "description": "GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the Newtonian equations of motion for systems with hundreds to millions of particles. This is a CPU only build, containing both MPI and threadMPI binaries for both single and double precision. It also contains the gmxapi extension for the single precision MPI build.",
+            "homepage": "https://www.gromacs.org",
+            "apps": {
+                "GROMACS 2026.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "GROMACS/2026.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2026.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gmx"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "GROMACS 2026.2 (EESSI/2025.06, GPU)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "GROMACS/2026.2-foss-2025b-CUDA-12.9.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2026.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": true,
+                    "gpu_targets": [
+                        "nvidia/cc100",
+                        "nvidia/cc120",
+                        "nvidia/cc70",
+                        "nvidia/cc80",
+                        "nvidia/cc90"
+                    ],
+                    "exec": [
+                        "gmx"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "GROMACS 2026.3 (EESSI/2026.06, GPU)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "GROMACS/2026.3-foss-2026.1-CUDA-13.3.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.3",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": true,
+                    "gpu_targets": [
+                        "nvidia/cc100",
+                        "nvidia/cc120",
+                        "nvidia/cc75",
+                        "nvidia/cc80",
+                        "nvidia/cc90"
+                    ],
+                    "exec": [
+                        "gmx"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "h5py": {
+            "package": "h5py",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "HDF5 for Python (h5py) is a general-purpose Python interface to the Hierarchical Data Format library, version 5. HDF5 is a versatile, mature scientific software library designed for the fast, flexible storage of enormous amounts of data.",
+            "homepage": "https://www.h5py.org/",
+            "apps": {
+                "h5py 3.14.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "h5py/3.14.0-lfoss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.14.0",
+                    "toolchain": "lfoss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "h5py 3.16.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "h5py/3.16.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.16.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "hoomd-blue": {
+            "package": "HOOMD-blue",
+            "categories": [
+                "molecular modelling",
+                "programming"
+            ],
+            "description": "HOOMD-blue is a general-purpose particle simulation toolkit, implementing molecular dynamics and hard particle Monte Carlo optimized for fast execution on both GPUs and CPUs. This version contains the LLVM environment.",
+            "homepage": "https://bitbucket.org/glotzer/hoomd-blue",
+            "apps": {
+                "HOOMD-blue 7.0.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "HOOMD-blue/7.0.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "7.0.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ipython": {
+            "package": "IPython",
+            "categories": [
+                "programming"
+            ],
+            "description": "IPython provides a rich architecture for interactive computing with: Powerful interactive shells (terminal and Qt-based). A browser-based notebook with support for code, text, mathematical expressions, inline plots and other rich media. Support for interactive data visualization and use of GUI toolkits. Flexible, embeddable interpreters to load into your own projects. Easy to use, high performance tools for parallel computing.",
+            "homepage": "https://ipython.org/index.html",
+            "apps": {
+                "IPython 9.14.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "IPython/9.14.0-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "9.14.0",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ipython"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "IPython 9.4.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "IPython/9.4.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.4.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ipython"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jmol": {
+            "package": "Jmol",
+            "categories": [
+                "molecular modelling",
+                "visualization"
+            ],
+            "description": "Jmol: an open-source Java viewer for chemical structures in 3D",
+            "homepage": "http://jmol.sourceforge.net/",
+            "apps": {
+                "Jmol 16.5.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Jmol/16.5.3-Java-21",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "16.5.3",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jmol"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "julia": {
+            "package": "Julia",
+            "categories": [
+                "programming"
+            ],
+            "description": "Julia is a high-level, high-performance dynamic programming language for numerical computing",
+            "homepage": "https://julialang.org",
+            "apps": {
+                "Julia 1.12.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Julia/1.12.2",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.12.2",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "julia"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jupyterlab": {
+            "package": "JupyterLab",
+            "categories": [
+                "programming",
+                "workflows"
+            ],
+            "description": "JupyterLab is the next-generation user interface for Project Jupyter offering all the familiar building blocks of the classic Jupyter Notebook (notebook, terminal, text editor, file browser, rich outputs, etc.) in a flexible and powerful user interface. JupyterLab will eventually replace the classic Jupyter Notebook.",
+            "homepage": "https://jupyter.org/",
+            "apps": {
+                "JupyterLab 4.4.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "JupyterLab/4.4.9-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.4.9",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "JupyterLab 4.5.8 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "JupyterLab/4.5.8-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.5.8",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "lammps": {
+            "package": "LAMMPS",
+            "categories": [
+                "molecular modelling",
+                "molecular biology"
+            ],
+            "description": "LAMMPS is a classical molecular dynamics code, and an acronym for Large-scale Atomic/Molecular Massively Parallel Simulator. LAMMPS has potentials for solid-state materials (metals, semiconductors) and soft matter (biomolecules, polymers) and coarse-grained or mesoscopic systems. It can be used to model atoms or, more generically, as a parallel particle simulator at the atomic, meso, or continuum scale. LAMMPS runs on single processors or in parallel using message-passing techniques and a spatial-decomposition of the simulation domain. The code is designed to be easy to modify or extend with new functionality.",
+            "homepage": "https://www.lammps.org",
+            "apps": {
+                "LAMMPS 22Jul2025_update4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "LAMMPS/22Jul2025_update4-foss-2025b-kokkos",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "22Jul2025_update4",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "lmp"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "matplotlib": {
+            "package": "matplotlib",
+            "categories": [
+                "visualization",
+                "programming"
+            ],
+            "description": "matplotlib is a python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms. matplotlib can be used in python scripts, the python and ipython shell, web application servers, and six graphical user interface toolkits.",
+            "homepage": "https://matplotlib.org",
+            "apps": {
+                "Matplotlib 3.10.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "matplotlib/3.10.5-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.10.5",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Matplotlib 3.10.9 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "matplotlib/3.10.9-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.9",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mdanalysis": {
+            "package": "MDAnalysis",
+            "categories": [
+                "molecular modelling",
+                "programming"
+            ],
+            "description": "MDAnalysis is an object-oriented Python library to analyze trajectories from molecular dynamics (MD) simulations in many popular formats.",
+            "homepage": "https://www.mdanalysis.org/",
+            "apps": {
+                "MDAnalysis 2.9.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MDAnalysis/2.9.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.9.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mdtraj": {
+            "package": "MDTraj",
+            "categories": [
+                "molecular modelling",
+                "programming"
+            ],
+            "description": "Read, write and analyze MD trajectories with only a few lines of Python code.",
+            "homepage": "https://mdtraj.org",
+            "apps": {
+                "MDTraj 1.11.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MDTraj/1.11.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.11.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "mdconvert"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mopac": {
+            "package": "MOPAC",
+            "categories": [
+                "quantum chemistry"
+            ],
+            "description": "MOPAC is a general-purpose semiempirical molecular orbital package for the study of solid state and molecular structures and reactions.",
+            "homepage": "https://github.com/openmopac/mopac",
+            "apps": {
+                "MOPAC 23.2.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MOPAC/23.2.2-gfbf-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "23.2.2",
+                    "toolchain": "gfbf/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "mopac"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "nglview": {
+            "package": "nglview",
+            "categories": [
+                "molecular modelling",
+                "visualization"
+            ],
+            "description": "IPython widget to interactively view molecular structures and trajectories.",
+            "homepage": "https://github.com/arose/nglview",
+            "apps": {
+                "NGLview 3.1.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "nglview/3.1.4-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.4",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "octave": {
+            "package": "Octave",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "GNU Octave is a high-level interpreted language, primarily intended for numerical computations.",
+            "homepage": "https://www.gnu.org/software/octave/",
+            "apps": {
+                "GNU Octave 11.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Octave/11.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "11.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "octave",
+                        "--gui"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "openmm": {
+            "package": "OpenMM",
+            "categories": [
+                "molecular modelling",
+                "programming"
+            ],
+            "description": "OpenMM is a toolkit for molecular simulation.",
+            "homepage": "https://openmm.org",
+            "apps": {
+                "OpenMM 8.5.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "OpenMM/8.5.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "8.5.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "OpenMM 8.5.2 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "OpenMM/8.5.2-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "8.5.2",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "paraview": {
+            "package": "ParaView",
+            "categories": [
+                "visualization"
+            ],
+            "description": "ParaView is a scientific parallel visualizer.",
+            "homepage": "https://www.paraview.org",
+            "apps": {
+                "ParaView 6.0.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ParaView/6.0.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.0.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "paraview"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "phonopy": {
+            "package": "phonopy",
+            "categories": [
+                "materials science",
+                "quantum chemistry"
+            ],
+            "description": "Phonopy is an open source package of phonon calculations based on the supercell approach.",
+            "homepage": "https://phonopy.github.io/phonopy/",
+            "apps": {
+                "Phonopy 2.43.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "phonopy/2.43.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.43.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "phonopy"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "plotly": {
+            "package": "plotly.py",
+            "categories": [
+                "visualization"
+            ],
+            "description": "An open-source, interactive graphing library for Python",
+            "homepage": "https://plot.ly/python",
+            "apps": {
+                "Plotly 6.5.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "plotly.py/6.5.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.5.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "plumed": {
+            "package": "PLUMED",
+            "categories": [
+                "molecular modelling"
+            ],
+            "description": "PLUMED is an open source library for free energy calculations in molecular systems which works together with some of the most popular molecular dynamics engines. Free energy calculations can be performed as a function of many order parameters with a particular focus on biological problems, using state of the art methods such as metadynamics, umbrella sampling and Jarzynski-equation based steered MD. The software, written in C++, can be easily interfaced with both fortran and C/C++ codes.",
+            "homepage": "https://www.plumed.org",
+            "apps": {
+                "PLUMED 2.10.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "PLUMED/2.10.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.10.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "plumed"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "PLUMED 2.9.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PLUMED/2.9.4-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.9.4",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "plumed"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "py3dmol": {
+            "package": "py3Dmol",
+            "categories": [
+                "molecular modelling",
+                "visualization"
+            ],
+            "description": "A simple IPython/Jupyter widget to embed an interactive 3Dmol.js viewer in a notebook.",
+            "homepage": "https://github.com/3dmol/3Dmol.js/tree/master/py3Dmol",
+            "apps": {
+                "py3Dmol 2.5.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "py3Dmol/2.5.3-GCCcore-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.5.3",
+                    "toolchain": "GCCcore/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pymatgen": {
+            "package": "pymatgen",
+            "categories": [
+                "materials science",
+                "programming"
+            ],
+            "description": "Python Materials Genomics is a robust materials analysis code that defines core object representations for structures and molecules with support for many electronic structure codes.",
+            "homepage": "https://pymatgen.org/",
+            "apps": {
+                "pymatgen 2025.10.7 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "pymatgen/2025.10.7-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.10.7",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pmg"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "quantum-espresso": {
+            "package": "QuantumESPRESSO",
+            "categories": [
+                "quantum chemistry",
+                "materials science"
+            ],
+            "description": "Quantum ESPRESSO is an integrated suite of computer codes for electronic-structure calculations and materials modeling at the nanoscale. It is based on density-functional theory, plane waves, and pseudopotentials (both norm-conserving and ultrasoft).",
+            "homepage": "https://www.quantum-espresso.org",
+            "apps": {
+                "Quantum ESPRESSO 7.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "QuantumESPRESSO/7.5-lfoss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "7.5",
+                    "toolchain": "lfoss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pw.x"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "r": {
+            "package": "R",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "R is a free software environment for statistical computing and graphics.",
+            "homepage": "https://www.r-project.org/",
+            "apps": {
+                "R 4.5.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "R/4.5.2-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.5.2",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                },
+                "R 4.6.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R/4.6.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.6.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "raspa2": {
+            "package": "RASPA2",
+            "categories": [
+                "molecular modelling",
+                "materials science"
+            ],
+            "description": "RASPA is a software package for simulating adsorption and diffusion of molecules in flexible nanoporous materials.",
+            "homepage": "https://iraspa.org/raspa/",
+            "apps": {
+                "RASPA2 2.0.47 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "RASPA2/2.0.47-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.0.47",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "simulate"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "rclone": {
+            "package": "rclone",
+            "categories": [
+                "data management"
+            ],
+            "description": "Rclone is a command line program to sync files and directories to and from a variety of online storage services",
+            "homepage": "https://rclone.org",
+            "apps": {
+                "rclone 1.75.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "rclone/1.75.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.75.1",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "rclone"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "rdkit": {
+            "package": "RDKit",
+            "categories": [
+                "molecular modelling",
+                "molecular biology"
+            ],
+            "description": "RDKit is a collection of cheminformatics and machine-learning software written in C++ and Python.",
+            "homepage": "https://www.rdkit.org",
+            "apps": {
+                "RDKit 2026.03.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "RDKit/2026.03.4-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2026.03.4",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scipy-bundle": {
+            "package": "SciPy-bundle",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "Bundle of Python packages for scientific software",
+            "homepage": "https://python.org/",
+            "apps": {
+                "SciPy Bundle 2025.07 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SciPy-bundle/2025.07-lfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.07",
+                    "toolchain": "lfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SciPy Bundle 2026.05 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SciPy-bundle/2026.05-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.05",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "seaborn": {
+            "package": "Seaborn",
+            "categories": [
+                "visualization",
+                "statistics"
+            ],
+            "description": "Seaborn is a Python visualization library based on matplotlib. It provides a high-level interface for drawing attractive statistical graphics.",
+            "homepage": "https://seaborn.pydata.org/",
+            "apps": {
+                "Seaborn 0.13.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Seaborn/0.13.2-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.13.2",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "siesta": {
+            "package": "Siesta",
+            "categories": [
+                "quantum chemistry",
+                "materials science"
+            ],
+            "description": "SIESTA is both a method and its computer program implementation, to perform efficient electronic structure calculations and ab initio molecular dynamics simulations of molecules and solids.",
+            "homepage": "https://siesta-project.org/siesta/About/overview.html",
+            "apps": {
+                "SIESTA 5.4.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Siesta/5.4.2-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.4.2",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "siesta"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SIESTA 5.4.2 (EESSI/2025.06, GPU)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Siesta/5.4.2-foss-2024a-CUDA-12.6.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.4.2",
+                    "toolchain": "foss/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": true,
+                    "gpu_targets": [
+                        "nvidia/cc100",
+                        "nvidia/cc120",
+                        "nvidia/cc70",
+                        "nvidia/cc80",
+                        "nvidia/cc90"
+                    ],
+                    "exec": [
+                        "siesta"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "snakemake": {
+            "package": "snakemake",
+            "categories": [
+                "workflows"
+            ],
+            "description": "The Snakemake workflow management system is a tool to create reproducible and scalable data analyses.",
+            "homepage": "https://snakemake.readthedocs.io",
+            "apps": {
+                "Snakemake 9.22.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "snakemake/9.22.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.22.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "snakemake"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "tdep": {
+            "package": "TDEP",
+            "categories": [
+                "materials science",
+                "quantum chemistry"
+            ],
+            "description": "Briefly summarized, the package provides all the tools you need to build accurate model Hamiltonians for finite temperature lattice dynamics from first principles.",
+            "homepage": "https://tdep-developers.github.io/tdep/",
+            "apps": {
+                "TDEP 25.03 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "TDEP/25.03-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "25.03",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "extract_forceconstants"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "tinker": {
+            "package": "TINKER",
+            "categories": [
+                "molecular modelling"
+            ],
+            "description": "The Tinker molecular modeling software is a complete and general package for molecular mechanics and dynamics, with some special features for biopolymers.",
+            "homepage": "https://dasher.wustl.edu/tinker",
+            "apps": {
+                "TINKER 26.1.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "TINKER/26.1.2-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "26.1.2",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "dynamic"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "veloxchem": {
+            "package": "VeloxChem",
+            "categories": [
+                "quantum chemistry",
+                "programming"
+            ],
+            "description": "VeloxChem [RLV+20] is a Python-based open source quantum chemistry software for contemporary and future hardware architectures. It features interactive program access through Jupyter notebooks as well as massively parallel calculations in high-performance computing (HPC) environments.",
+            "homepage": "https://veloxchem.org/docs/intro.html",
+            "apps": {
+                "VeloxChem 1.0-rc4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "VeloxChem/1.0-rc4-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.0-rc4",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "vlx"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "vitables": {
+            "package": "ViTables",
+            "categories": [
+                "data management",
+                "visualization"
+            ],
+            "description": "ViTables is a component of the PyTables family. It is a GUI for browsing and editing files in both PyTables and HDF5 formats.",
+            "homepage": "https://vitables.org",
+            "apps": {
+                "ViTables 3.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ViTables/3.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "vitables"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "wannier90": {
+            "package": "Wannier90",
+            "categories": [
+                "quantum chemistry",
+                "materials science"
+            ],
+            "description": "A tool for obtaining maximally-localised Wannier functions",
+            "homepage": "http://www.wannier.org",
+            "apps": {
+                "Wannier90 3.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Wannier90/3.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "wannier90.x"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "xarray": {
+            "package": "xarray",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "xarray (formerly xray) is an open source project and Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.",
+            "homepage": "https://github.com/pydata/xarray",
+            "apps": {
+                "xarray 2025.10.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "xarray/2025.10.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.10.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "xarray 2026.4.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "xarray/2026.4.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.4.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "xcrysden": {
+            "package": "XCrySDen",
+            "categories": [
+                "materials science",
+                "visualization"
+            ],
+            "description": "XCrySDen is a crystalline and molecular structure visualisation program aiming at display of isosurfaces and contours, which can be superimposed on crystalline structures and interactively rotated and manipulated. It also possesses some tools for analysis of properties in reciprocal space such as interactive selection of k-paths in the Brillouin zone for the band-structure plots, and visualisation of Fermi surfaces.",
+            "homepage": "http://www.xcrysden.org/",
+            "apps": {
+                "XCrySDen 1.6.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "XCrySDen/1.6.2-foss-2024a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.6.2",
+                    "toolchain": "foss/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "xcrysden"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "xtb": {
+            "package": "xtb",
+            "categories": [
+                "quantum chemistry"
+            ],
+            "description": "xtb - An extended tight-binding semi-empirical program package.",
+            "homepage": "https://xtb-docs.readthedocs.io",
+            "apps": {
+                "xtb 6.7.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "xtb/6.7.1-gfbf-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.7.1",
+                    "toolchain": "gfbf/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "xtb"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "zarr": {
+            "package": "zarr",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Zarr is a Python package providing an implementation of compressed, chunked, N-dimensional arrays, designed for use in parallel computing.",
+            "homepage": "https://zarr.readthedocs.io/en/stable/",
+            "apps": {
+                "Zarr 3.1.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "zarr/3.1.5-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.5",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        }
+    }
+}

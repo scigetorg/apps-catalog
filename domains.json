@@ -185,6 +185,29 @@
         "https://object-store.rc.nectar.org.au/v1/AUTH_dead991e1fa847e3afcca2d3a7041f5d/neurodesk/{file}",
         "https://neurocontainers.s3.us-east-2.amazonaws.com/{file}"
       ]
+    },
+    "molecular-modelling": {
+      "source_repositories": [],
+      "eessi_stacks": [
+        "2025.06",
+        "2026.06"
+      ],
+      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/molecular-modelling/eessi.json"
+    },
+    "engineering": {
+      "source_repositories": [],
+      "eessi_stacks": [
+        "2025.06",
+        "2026.06"
+      ],
+      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/engineering/eessi.json"
+    },
+    "astronomy": {
+      "source_repositories": [],
+      "eessi_stacks": [
+        "2026.06"
+      ],
+      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/astronomy/eessi.json"
     }
   }
 }

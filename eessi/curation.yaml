@@ -25,6 +25,8 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - molecular-modelling
+      - engineering
     categories:
       - visualization
     launchers:
@@ -44,6 +46,8 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - molecular-modelling
+      - engineering
     categories:
       - programming
       - statistics
@@ -65,6 +69,8 @@ packages:
       - molecular-imaging
       - genomics
       - omop
+      - molecular-modelling
+      - astronomy
     categories:
       - programming
       - statistics
@@ -86,6 +92,8 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - molecular-modelling
+      - engineering
     categories:
       - programming
     launchers:
@@ -173,6 +181,9 @@ packages:
       - datascience
       - genomics
       - omop
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - programming
       - workflows
@@ -189,6 +200,9 @@ packages:
       - datascience
       - neuroimaging
       - genomics
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - programming
     launchers:
@@ -248,6 +262,8 @@ packages:
       - microscopy
       - datascience
       - preclinical
+      - molecular-modelling
+      - engineering
     categories:
       - data management
       - visualization
@@ -266,6 +282,7 @@ packages:
       - dermatology
       - preclinical
       - molecular-imaging
+      - engineering
     categories:
       - visualization
     launchers:
@@ -283,6 +300,7 @@ packages:
       - dermatology
       - preclinical
       - molecular-imaging
+      - engineering
     categories:
       - visualization
       - shape analysis
@@ -302,6 +320,9 @@ packages:
       - preclinical
       - molecular-imaging
       - dermatology
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - visualization
     launchers:
@@ -343,6 +364,7 @@ packages:
     id: gromacs
     domains:
       - molecular-imaging
+      - molecular-modelling
     categories:
       - molecular modelling
       - molecular biology
@@ -358,6 +380,7 @@ packages:
     id: lammps
     domains:
       - molecular-imaging
+      - molecular-modelling
     categories:
       - molecular modelling
       - molecular biology
@@ -373,6 +396,7 @@ packages:
     domains:
       - molecular-imaging
       - preclinical
+      - molecular-modelling
     categories:
       - molecular modelling
       - molecular biology
@@ -394,6 +418,9 @@ packages:
       - molecular-imaging
       - genomics
       - omop
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - programming
       - statistics
@@ -415,6 +442,9 @@ packages:
       - molecular-imaging
       - genomics
       - omop
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - visualization
       - programming
@@ -434,6 +464,8 @@ packages:
       - preclinical
       - molecular-imaging
       - genomics
+      - molecular-modelling
+      - engineering
     categories:
       - data management
       - programming
@@ -545,6 +577,9 @@ packages:
       - molecular-imaging
       - genomics
       - omop
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - data management
       - programming
@@ -566,6 +601,9 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - data management
       - programming
@@ -586,6 +624,7 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - molecular-modelling
     categories:
       - data management
       - programming
@@ -751,6 +790,8 @@ packages:
       - genomics
       - neuroimaging
       - microscopy
+      - molecular-modelling
+      - astronomy
     categories:
       - data management
     launchers:
@@ -831,6 +872,7 @@ packages:
     id: sympy
     domains:
       - datascience
+      - engineering
     categories:
       - programming
       - statistics
@@ -957,6 +999,7 @@ packages:
       - molecular-imaging
       - genomics
       - omop
+      - molecular-modelling
     categories:
       - visualization
       - statistics
@@ -978,6 +1021,7 @@ packages:
       - molecular-imaging
       - genomics
       - omop
+      - molecular-modelling
     categories:
       - visualization
     launchers:
@@ -1006,6 +1050,8 @@ packages:
     domains:
       - datascience
       - genomics
+      - molecular-modelling
+      - engineering
     categories:
       - workflows
     launchers:
@@ -1020,6 +1066,9 @@ packages:
     domains:
       - datascience
       - genomics
+      - molecular-modelling
+      - engineering
+      - astronomy
     categories:
       - workflows
     launchers:
@@ -1130,6 +1179,7 @@ packages:
     domains:
       - microscopy
       - dermatology
+      - astronomy
     categories:
       - image processing
     launchers:
@@ -1144,6 +1194,7 @@ packages:
     domains:
       - microscopy
       - dermatology
+      - astronomy
     categories:
       - image processing
       - visualization
@@ -1173,6 +1224,7 @@ packages:
     domains:
       - dermatology
       - preclinical
+      - engineering
     categories:
       - shape analysis
       - data management
@@ -2158,6 +2210,813 @@ packages:
       - programming
     launchers:
       - name: COBRApy
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  QuantumESPRESSO:
+    id: quantum-espresso
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+      - materials science
+    launchers:
+      - name: Quantum ESPRESSO
+        exec: [pw.x]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ABINIT:
+    id: abinit
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+      - materials science
+    launchers:
+      - name: ABINIT
+        exec: [abinit]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Siesta:
+    id: siesta
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+      - materials science
+    gpu: optional
+    launchers:
+      - name: SIESTA
+        exec: [siesta]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  DIRAC:
+    id: dirac
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+    launchers:
+      - name: DIRAC
+        exec: [pam-dirac]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Dalton:
+    id: dalton
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+    launchers:
+      - name: Dalton
+        exec: [dalton]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  BAGEL:
+    id: bagel
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+    launchers:
+      - name: BAGEL
+        exec: [BAGEL]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  VeloxChem:
+    id: veloxchem
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+      - programming
+    launchers:
+      - name: VeloxChem
+        exec: [vlx]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MOPAC:
+    id: mopac
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+    launchers:
+      - name: MOPAC
+        exec: [mopac]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  xtb:
+    id: xtb
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+    launchers:
+      - name: xtb
+        exec: [xtb]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Wannier90:
+    id: wannier90
+    domains:
+      - molecular-modelling
+    categories:
+      - quantum chemistry
+      - materials science
+    launchers:
+      - name: Wannier90
+        exec: [wannier90.x]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  phonopy:
+    id: phonopy
+    domains:
+      - molecular-modelling
+    categories:
+      - materials science
+      - quantum chemistry
+    launchers:
+      - name: Phonopy
+        exec: [phonopy]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  TDEP:
+    id: tdep
+    domains:
+      - molecular-modelling
+    categories:
+      - materials science
+      - quantum chemistry
+    launchers:
+      - name: TDEP
+        exec: [extract_forceconstants]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ASE:
+    id: ase
+    domains:
+      - molecular-modelling
+    categories:
+      - materials science
+      - programming
+    launchers:
+      - name: ASE
+        exec: [ase]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  pymatgen:
+    id: pymatgen
+    domains:
+      - molecular-modelling
+    categories:
+      - materials science
+      - programming
+    launchers:
+      - name: pymatgen
+        exec: [pmg]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  aiida-core:
+    id: aiida-core
+    domains:
+      - molecular-modelling
+    categories:
+      - materials science
+      - workflows
+    launchers:
+      - name: AiiDA
+        exec: [verdi]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  AmberTools:
+    id: ambertools
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+    launchers:
+      - name: AmberTools
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  OpenMM:
+    id: openmm
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - programming
+    launchers:
+      - name: OpenMM
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  HOOMD-blue:
+    id: hoomd-blue
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - programming
+    launchers:
+      - name: HOOMD-blue
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ESPResSo:
+    id: espresso
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - programming
+    gpu: optional
+    launchers:
+      - name: ESPResSo
+        exec: [pypresso]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  TINKER:
+    id: tinker
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+    launchers:
+      - name: TINKER
+        exec: [dynamic]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  RASPA2:
+    id: raspa2
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - materials science
+    launchers:
+      - name: RASPA2
+        exec: [simulate]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PLUMED:
+    id: plumed
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+    launchers:
+      - name: PLUMED
+        exec: [plumed]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MDAnalysis:
+    id: mdanalysis
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - programming
+    launchers:
+      - name: MDAnalysis
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MDTraj:
+    id: mdtraj
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - programming
+    launchers:
+      - name: MDTraj
+        exec: [mdconvert]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  nglview:
+    id: nglview
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - visualization
+    launchers:
+      - name: NGLview
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  py3Dmol:
+    id: py3dmol
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - visualization
+    launchers:
+      - name: py3Dmol
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Jmol:
+    id: jmol
+    domains:
+      - molecular-modelling
+    categories:
+      - molecular modelling
+      - visualization
+    launchers:
+      - name: Jmol
+        exec: [jmol]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  XCrySDen:
+    id: xcrysden
+    domains:
+      - molecular-modelling
+    categories:
+      - materials science
+      - visualization
+    launchers:
+      - name: XCrySDen
+        exec: [xcrysden]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  OpenFOAM:
+    id: openfoam
+    domains:
+      - engineering
+    categories:
+      - fluid dynamics
+      - simulation
+    # EESSI ships both OpenFOAM Foundation (13) and ESI OpenCFD (v2506/v2512); track the ESI `v*` line.
+    version_pattern: "^v"
+    launchers:
+      - name: OpenFOAM
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  gmsh:
+    id: gmsh
+    domains:
+      - engineering
+    categories:
+      - finite elements
+      - visualization
+    launchers:
+      - name: Gmsh
+        exec: [gmsh]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  Visit:
+    id: visit
+    domains:
+      - engineering
+    categories:
+      - visualization
+    launchers:
+      - name: VisIt
+        exec: [visit]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  FEniCS-DOLFINx-Python:
+    id: fenics-dolfinx
+    domains:
+      - engineering
+    categories:
+      - finite elements
+      - programming
+    launchers:
+      - name: FEniCS DOLFINx
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Firedrake:
+    id: firedrake
+    domains:
+      - engineering
+    categories:
+      - finite elements
+      - programming
+    launchers:
+      - name: Firedrake
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  waLBerla:
+    id: walberla
+    domains:
+      - engineering
+    categories:
+      - fluid dynamics
+      - simulation
+    launchers:
+      - name: waLBerla
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  neko:
+    id: neko
+    domains:
+      - engineering
+    categories:
+      - fluid dynamics
+      - simulation
+    launchers:
+      - name: Neko
+        exec: [neko]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  STREAmS:
+    id: streams
+    domains:
+      - engineering
+    categories:
+      - fluid dynamics
+      - simulation
+    launchers:
+      - name: STREAmS
+        exec: [streams_2.exe]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  REEF3D:
+    id: reef3d
+    domains:
+      - engineering
+    categories:
+      - fluid dynamics
+      - simulation
+    launchers:
+      - name: REEF3D
+        exec: [REEF3D]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  OpenFAST:
+    id: openfast
+    domains:
+      - engineering
+    categories:
+      - fluid dynamics
+      - simulation
+    launchers:
+      - name: OpenFAST
+        exec: [openfast]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  OpenMC:
+    id: openmc
+    domains:
+      - engineering
+    categories:
+      - simulation
+    launchers:
+      - name: OpenMC
+        exec: [openmc]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  SUMO:
+    id: sumo
+    domains:
+      - engineering
+    categories:
+      - simulation
+      - visualization
+    launchers:
+      - name: SUMO
+        exec: [sumo-gui]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  SPH-EXA:
+    id: sph-exa
+    domains:
+      - engineering
+    categories:
+      - fluid dynamics
+      - simulation
+    gpu: only
+    launchers:
+      - name: SPH-EXA
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  astropy:
+    id: astropy
+    domains:
+      - astronomy
+    categories:
+      - astronomy
+      - programming
+    launchers:
+      - name: Astropy
+        exec: [fitsinfo]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  WSClean:
+    id: wsclean
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - astronomy
+    launchers:
+      - name: WSClean
+        exec: [wsclean]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  DP3:
+    id: dp3
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+    launchers:
+      - name: DP3
+        exec: [DP3]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  AOFlagger:
+    id: aoflagger
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - visualization
+    launchers:
+      - name: AOFlagger
+        exec: [aoflagger]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+      - name: RFI GUI
+        exec: [rfigui]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  casacore:
+    id: casacore
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - data management
+    launchers:
+      - name: casacore
+        exec: [taql]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  python-casacore:
+    id: python-casacore
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - programming
+    launchers:
+      - name: python-casacore
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  EveryBeam:
+    id: everybeam
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+    launchers:
+      - name: EveryBeam
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  IDG:
+    id: idg
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+    launchers:
+      - name: IDG
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  LINC:
+    id: linc
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - workflows
+    launchers:
+      - name: LINC
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  LSMTool:
+    id: lsmtool
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+    launchers:
+      - name: LSMTool
+        exec: [lsmtool]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  LoSoTo:
+    id: losoto
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - visualization
+    launchers:
+      - name: LoSoTo
+        exec: [losoto]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  LofarStMan:
+    id: lofarstman
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - data management
+    launchers:
+      - name: LofarStMan
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PyBDSF:
+    id: pybdsf
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - astronomy
+    launchers:
+      - name: PyBDSF
+        exec: [pybdsf]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PyVO:
+    id: pyvo
+    domains:
+      - astronomy
+    categories:
+      - astronomy
+      - data management
+    launchers:
+      - name: PyVO
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  SAGECal:
+    id: sagecal
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+    launchers:
+      - name: SAGECal
+        exec: [sagecal]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  mocpy:
+    id: mocpy
+    domains:
+      - astronomy
+    categories:
+      - astronomy
+      - programming
+    launchers:
+      - name: MOCPy
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  spinifex:
+    id: spinifex
+    domains:
+      - astronomy
+    categories:
+      - radio astronomy
+      - programming
+    launchers:
+      - name: spinifex
         exec: []
         gui: false
         show_in_menu: false
