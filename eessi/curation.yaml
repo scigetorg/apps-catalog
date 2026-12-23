@@ -27,6 +27,7 @@ packages:
       - genomics
       - molecular-modelling
       - engineering
+      - ecology
     categories:
       - visualization
     launchers:
@@ -48,6 +49,7 @@ packages:
       - genomics
       - molecular-modelling
       - engineering
+      - ecology
     categories:
       - programming
       - statistics
@@ -71,6 +73,7 @@ packages:
       - omop
       - molecular-modelling
       - astronomy
+      - ecology
     categories:
       - programming
       - statistics
@@ -94,6 +97,7 @@ packages:
       - genomics
       - molecular-modelling
       - engineering
+      - ecology
     categories:
       - programming
     launchers:
@@ -127,6 +131,7 @@ packages:
       - dermatology
       - genomics
       - omop
+      - ecology
     categories:
       - programming
       - statistics
@@ -148,6 +153,7 @@ packages:
       - molecular-imaging
       - dermatology
       - genomics
+      - ecology
     categories:
       - molecular biology
       - statistics
@@ -165,6 +171,7 @@ packages:
       - datascience
       - genomics
       - omop
+      - ecology
     categories:
       - programming
       - statistics
@@ -184,6 +191,7 @@ packages:
       - molecular-modelling
       - engineering
       - astronomy
+      - ecology
     categories:
       - programming
       - workflows
@@ -203,6 +211,7 @@ packages:
       - molecular-modelling
       - engineering
       - astronomy
+      - ecology
     categories:
       - programming
     launchers:
@@ -323,6 +332,7 @@ packages:
       - molecular-modelling
       - engineering
       - astronomy
+      - ecology
     categories:
       - visualization
     launchers:
@@ -421,6 +431,7 @@ packages:
       - molecular-modelling
       - engineering
       - astronomy
+      - ecology
     categories:
       - programming
       - statistics
@@ -445,6 +456,7 @@ packages:
       - molecular-modelling
       - engineering
       - astronomy
+      - ecology
     categories:
       - visualization
       - programming
@@ -466,6 +478,7 @@ packages:
       - genomics
       - molecular-modelling
       - engineering
+      - ecology
     categories:
       - data management
       - programming
@@ -523,6 +536,7 @@ packages:
       - molecular-imaging
       - dermatology
       - omop
+      - ecology
     categories:
       - machine learning
       - programming
@@ -580,6 +594,7 @@ packages:
       - molecular-modelling
       - engineering
       - astronomy
+      - ecology
     categories:
       - data management
       - programming
@@ -604,6 +619,7 @@ packages:
       - molecular-modelling
       - engineering
       - astronomy
+      - ecology
     categories:
       - data management
       - programming
@@ -625,6 +641,7 @@ packages:
       - dermatology
       - genomics
       - molecular-modelling
+      - ecology
     categories:
       - data management
       - programming
@@ -728,6 +745,7 @@ packages:
     domains:
       - datascience
       - omop
+      - ecology
     categories:
       - data management
     launchers:
@@ -792,6 +810,7 @@ packages:
       - microscopy
       - molecular-modelling
       - astronomy
+      - ecology
     categories:
       - data management
     launchers:
@@ -826,6 +845,7 @@ packages:
       - molecular-imaging
       - genomics
       - omop
+      - ecology
     categories:
       - statistics
       - programming
@@ -843,6 +863,7 @@ packages:
       - molecular-imaging
       - preclinical
       - omop
+      - ecology
     categories:
       - statistics
     launchers:
@@ -888,6 +909,7 @@ packages:
     domains:
       - datascience
       - omop
+      - ecology
     categories:
       - programming
       - statistics
@@ -904,6 +926,7 @@ packages:
       - neuroimaging
       - datascience
       - genomics
+      - ecology
     categories:
       - statistics
       - visualization
@@ -1000,6 +1023,7 @@ packages:
       - genomics
       - omop
       - molecular-modelling
+      - ecology
     categories:
       - visualization
       - statistics
@@ -1022,6 +1046,7 @@ packages:
       - genomics
       - omop
       - molecular-modelling
+      - ecology
     categories:
       - visualization
     launchers:
@@ -1052,6 +1077,7 @@ packages:
       - genomics
       - molecular-modelling
       - engineering
+      - ecology
     categories:
       - workflows
     launchers:
@@ -1082,6 +1108,7 @@ packages:
     id: nextflow
     domains:
       - genomics
+      - ecology
     categories:
       - workflows
     launchers:
@@ -1180,6 +1207,7 @@ packages:
       - microscopy
       - dermatology
       - astronomy
+      - ecology
     categories:
       - image processing
     launchers:
@@ -1195,6 +1223,7 @@ packages:
       - microscopy
       - dermatology
       - astronomy
+      - ecology
     categories:
       - image processing
       - visualization
@@ -1209,6 +1238,7 @@ packages:
     id: pdal
     domains:
       - dermatology
+      - ecology
     categories:
       - shape analysis
       - data management
@@ -1304,6 +1334,7 @@ packages:
     id: blast-plus
     domains:
       - genomics
+      - ecology
     categories:
       - sequence analysis
     launchers:
@@ -1382,6 +1413,7 @@ packages:
     id: mafft
     domains:
       - genomics
+      - ecology
     categories:
       - sequence analysis
     launchers:
@@ -1981,6 +2013,7 @@ packages:
     id: iq-tree
     domains:
       - genomics
+      - ecology
     categories:
       - phylogenetics
       - sequence analysis
@@ -1998,6 +2031,7 @@ packages:
     id: fasttree
     domains:
       - genomics
+      - ecology
     categories:
       - phylogenetics
     launchers:
@@ -2011,6 +2045,7 @@ packages:
     id: mrbayes
     domains:
       - genomics
+      - ecology
     categories:
       - phylogenetics
     launchers:
@@ -2038,6 +2073,7 @@ packages:
     id: dendropy
     domains:
       - genomics
+      - ecology
     categories:
       - phylogenetics
       - programming
@@ -2093,6 +2129,7 @@ packages:
     id: scikit-bio
     domains:
       - genomics
+      - ecology
     categories:
       - metagenomics
       - programming
@@ -2107,6 +2144,7 @@ packages:
     id: biom-format
     domains:
       - genomics
+      - ecology
     categories:
       - metagenomics
       - data management
@@ -3018,6 +3056,187 @@ packages:
     launchers:
       - name: spinifex
         exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  GDAL:
+    id: gdal
+    domains:
+      - ecology
+    categories:
+      - geospatial
+      - data management
+    launchers:
+      - name: GDAL
+        exec: [gdalinfo]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PROJ:
+    id: proj
+    domains:
+      - ecology
+    categories:
+      - geospatial
+    launchers:
+      - name: PROJ
+        exec: [proj]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  NCO:
+    id: nco
+    domains:
+      - ecology
+    categories:
+      - climate data
+      - data management
+    launchers:
+      - name: NCO
+        exec: [ncks]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  netCDF:
+    id: netcdf
+    domains:
+      - ecology
+    categories:
+      - climate data
+      - data management
+    launchers:
+      - name: netCDF tools
+        exec: [ncdump]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  netcdf4-python:
+    id: netcdf4-python
+    domains:
+      - ecology
+    categories:
+      - climate data
+      - programming
+    launchers:
+      - name: netCDF4 for Python
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ecCodes:
+    id: eccodes
+    domains:
+      - ecology
+    categories:
+      - climate data
+      - data management
+    launchers:
+      - name: ecCodes
+        exec: [codes_info]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  cfchecker:
+    id: cfchecker
+    domains:
+      - ecology
+    categories:
+      - climate data
+      - quality control
+    launchers:
+      - name: CF Checker
+        exec: [cfchecks]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  climate-indices:
+    id: climate-indices
+    domains:
+      - ecology
+    categories:
+      - climate data
+      - statistics
+    launchers:
+      - name: Climate Indices
+        exec: [climate_indices]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Cartopy:
+    id: cartopy
+    domains:
+      - ecology
+    categories:
+      - geospatial
+      - visualization
+    launchers:
+      - name: Cartopy
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Fiona:
+    id: fiona
+    domains:
+      - ecology
+    categories:
+      - geospatial
+      - programming
+    launchers:
+      - name: Fiona
+        exec: [fio]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Shapely:
+    id: shapely
+    domains:
+      - ecology
+    categories:
+      - geospatial
+      - programming
+    launchers:
+      - name: Shapely
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  pyproj:
+    id: pyproj
+    domains:
+      - ecology
+    categories:
+      - geospatial
+      - programming
+    launchers:
+      - name: pyproj
+        exec: [pyproj]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  OBITools4:
+    id: obitools4
+    domains:
+      - ecology
+    categories:
+      - metagenomics
+      - sequence analysis
+    launchers:
+      - name: OBITools4
+        exec: [obisummary]
         gui: false
         show_in_menu: false
         show_in_applist: true

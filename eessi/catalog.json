@@ -19,6 +19,10 @@
             "2025.06",
             "2026.06"
         ],
+        "ecology": [
+            "2025.06",
+            "2026.06"
+        ],
         "engineering": [
             "2025.06",
             "2026.06"
@@ -1146,6 +1150,56 @@
                 }
             }
         },
+        "cartopy": {
+            "package": "Cartopy",
+            "categories": [
+                "geospatial",
+                "visualization"
+            ],
+            "description": "Cartopy is a Python package designed to make drawing maps for data analysis and visualisation easy.",
+            "homepage": "https://scitools.org.uk/cartopy/docs/latest/",
+            "apps": {
+                "Cartopy 0.25.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Cartopy/0.25.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.25.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Cartopy 0.25.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "Cartopy/0.25.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "0.25.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "casacore": {
             "package": "casacore",
             "categories": [
@@ -1203,6 +1257,70 @@
                     "gpu": false,
                     "exec": [
                         "cd-hit"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "cfchecker": {
+            "package": "cfchecker",
+            "categories": [
+                "climate data",
+                "quality control"
+            ],
+            "description": "The CF Checker is a utility that checks the contents of a NetCDF file complies with the Climate and Forecasts (CF) Metadata Convention.",
+            "homepage": "https://github.com/cedadev/cf-checker",
+            "apps": {
+                "CF Checker 4.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "cfchecker/4.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cfchecks"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "climate-indices": {
+            "package": "climate-indices",
+            "categories": [
+                "climate data",
+                "statistics"
+            ],
+            "description": "Climate-indices contains Python implementations of various climate index algorithms which provide a geographical and temporal picture of the severity and duration of precipitation and temperature anomalies useful for climate monitoring and research. The following indices are provided: - SPI, Standardized Precipitation Index, utilizing both gamma and Pearson Type III distributions - SPEI, Standardized Precipitation Evapotranspiration Index, utilizing both gamma and Pearson Type III distributions - PET, Potential Evapotranspiration, utilizing either Thornthwaite or Hargreaves equations - PNP, Percentage of Normal Precipitation - PCI, Precipitation Concentration Index",
+            "homepage": "https://monocongo.github.io/climate_indices/",
+            "apps": {
+                "Climate Indices 2.4.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "climate-indices/2.4.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.4.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "climate_indices"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -1717,6 +1835,38 @@
                 }
             }
         },
+        "eccodes": {
+            "package": "ecCodes",
+            "categories": [
+                "climate data",
+                "data management"
+            ],
+            "description": "ecCodes is a package developed by ECMWF which provides an application programming interface and a set of tools for decoding and encoding messages in the following formats: WMO FM-92 GRIB edition 1 and edition 2, WMO FM-94 BUFR edition 3 and edition 4, WMO GTS abbreviated header (only decoding).",
+            "homepage": "https://software.ecmwf.int/wiki/display/ECC/ecCodes+Home",
+            "apps": {
+                "ecCodes 2.43.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ecCodes/2.43.0-gompi-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.43.0",
+                    "toolchain": "gompi/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "codes_info"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "elephant": {
             "package": "Elephant",
             "categories": [
@@ -2045,6 +2195,60 @@
                 }
             }
         },
+        "fiona": {
+            "package": "Fiona",
+            "categories": [
+                "geospatial",
+                "programming"
+            ],
+            "description": "Fiona is designed to be simple and dependable. It focuses on reading and writing data in standard Python IO style and relies upon familiar Python types and protocols such as files, dictionaries, mappings, and iterators instead of classes specific to OGR. Fiona can read and write real-world data using multi-layered GIS formats and zipped virtual file systems and integrates readily with other Python GIS packages such as pyproj, Rtree, and Shapely.",
+            "homepage": "https://github.com/Toblerity/Fiona",
+            "apps": {
+                "Fiona 1.10.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Fiona/1.10.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.10.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "fio"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Fiona 1.10.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "Fiona/1.10.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.10.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "fio"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "firedrake": {
             "package": "Firedrake",
             "categories": [
@@ -2183,6 +2387,60 @@
                     "gpu": false,
                     "exec": [
                         "gatk"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "gdal": {
+            "package": "GDAL",
+            "categories": [
+                "geospatial",
+                "data management"
+            ],
+            "description": "GDAL is a translator library for raster geospatial data formats that is released under an X/MIT style Open Source license by the Open Source Geospatial Foundation. As a library, it presents a single abstract data model to the calling application for all supported formats. It also comes with a variety of useful commandline utilities for data translation and processing.",
+            "homepage": "https://www.gdal.org",
+            "apps": {
+                "GDAL 3.11.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "GDAL/3.11.3-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.11.3",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gdalinfo"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "GDAL 3.13.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "GDAL/3.13.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.13.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gdalinfo"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -4010,6 +4268,38 @@
                 }
             }
         },
+        "nco": {
+            "package": "NCO",
+            "categories": [
+                "climate data",
+                "data management"
+            ],
+            "description": "The NCO toolkit manipulates and analyzes data stored in netCDF-accessible formats, including DAP, HDF4, and HDF5.",
+            "homepage": "https://github.com/nco/nco",
+            "apps": {
+                "NCO 5.3.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "NCO/5.3.9-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.3.9",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ncks"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "neko": {
             "package": "neko",
             "categories": [
@@ -4062,6 +4352,110 @@
                     "toolchain": "foss/2025b",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "netcdf": {
+            "package": "netCDF",
+            "categories": [
+                "climate data",
+                "data management"
+            ],
+            "description": "NetCDF (network Common Data Form) is a set of software libraries and machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.",
+            "homepage": "https://www.unidata.ucar.edu/software/netcdf/",
+            "apps": {
+                "netCDF tools 4.10.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "netCDF/4.10.0-gompi-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.10.0",
+                    "toolchain": "gompi/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ncdump"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "netCDF tools 4.9.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "netCDF/4.9.3-lompi-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.9.3",
+                    "toolchain": "lompi/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ncdump"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "netcdf4-python": {
+            "package": "netcdf4-python",
+            "categories": [
+                "climate data",
+                "programming"
+            ],
+            "description": "Python/numpy interface to netCDF.",
+            "homepage": "https://unidata.github.io/netcdf4-python/",
+            "apps": {
+                "netCDF4 for Python 1.7.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "netcdf4-python/1.7.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.7.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "netCDF4 for Python 1.7.4 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "netcdf4-python/1.7.4-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.7.4",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
@@ -4207,6 +4601,38 @@
                     ],
                     "gpu": false,
                     "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "obitools4": {
+            "package": "OBITools4",
+            "categories": [
+                "metagenomics",
+                "sequence analysis"
+            ],
+            "description": "A package for the management of analyses and data in DNA metabarcoding.",
+            "homepage": "https://obitools4.metabarcoding.org/docs",
+            "apps": {
+                "OBITools4 4.5.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "OBITools4/4.5.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.5.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "obisummary"
+                    ],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
@@ -4802,6 +5228,59 @@
                 }
             }
         },
+        "proj": {
+            "package": "PROJ",
+            "categories": [
+                "geospatial"
+            ],
+            "description": "Program proj is a standard Unix filter function which converts geographic longitude and latitude coordinates into cartesian coordinates",
+            "homepage": "https://proj.org",
+            "apps": {
+                "PROJ 9.6.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PROJ/9.6.2-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.6.2",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "proj"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "PROJ 9.8.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "PROJ/9.8.1-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "9.8.1",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "proj"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "psycopg": {
             "package": "psycopg",
             "categories": [
@@ -5092,6 +5571,60 @@
                     "gpu": false,
                     "exec": [
                         "pmg"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyproj": {
+            "package": "pyproj",
+            "categories": [
+                "geospatial",
+                "programming"
+            ],
+            "description": "Python interface to PROJ4 library for cartographic transformations",
+            "homepage": "https://pyproj4.github.io/pyproj",
+            "apps": {
+                "pyproj 3.7.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "pyproj/3.7.1-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.7.1",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pyproj"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "pyproj 3.7.2 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "pyproj/3.7.2-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.7.2",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pyproj"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -6109,6 +6642,56 @@
                     "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "shapely": {
+            "package": "Shapely",
+            "categories": [
+                "geospatial",
+                "programming"
+            ],
+            "description": "Shapely is a BSD-licensed Python package for manipulation and analysis of planar geometric objects. It is based on the widely deployed GEOS (the engine of PostGIS) and JTS (from which GEOS is ported) libraries.",
+            "homepage": "https://github.com/Toblerity/Shapely",
+            "apps": {
+                "Shapely 2.1.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Shapely/2.1.1-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.1.1",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Shapely 2.1.2 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "Shapely/2.1.2-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.1.2",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
