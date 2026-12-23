@@ -89,6 +89,60 @@
         ],
         "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
     },
+    "nodeodm": {
+        "apps": {
+            "nodeodm 3.6.2": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nodeodm_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "NodeODM-nodeodm 3.6.2": {
+                "version": "20261223",
+                "exec": "nodeodm",
+                "apptainer_args": [],
+                "image": "nodeodm_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "image reconstruction",
+            "image registration"
+        ],
+        "description": "OpenDroneMap (ODM) turns overlapping drone photos into orthophotos, elevation models, point clouds and textured 3D models. This container has the ODM command line and NodeODM, its web interface. It runs on the CPU. No GPU is needed. Start the web interface and open it in a browser:"
+    },
+    "nodeodm_arm64": {
+        "apps": {
+            "nodeodm_arm64 3.6.2": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nodeodm_arm64_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "NodeODM-nodeodm_arm64 3.6.2": {
+                "version": "20261223",
+                "exec": "nodeodm",
+                "apptainer_args": [],
+                "image": "nodeodm_arm64_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "image reconstruction",
+            "image registration"
+        ],
+        "description": "OpenDroneMap (ODM) turns overlapping drone photos into orthophotos, elevation models, point clouds and textured 3D models. This container has the ODM command line and NodeODM, its web interface. It runs on the CPU. No GPU is needed. Start the web interface and open it in a browser:"
+    },
     "openrefine": {
         "apps": {
             "openrefine 3.10.1": {

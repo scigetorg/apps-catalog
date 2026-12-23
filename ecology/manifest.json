@@ -1,7 +1,7 @@
 {
-    "entries": 17,
+    "entries": 19,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "a791a199a830a57688e7166886fa2da7a9df994f"
+        "NeuroDesk/neurocontainers": "81bab5003e2ad741636896dfc309c97f67ee3975"
     },
     "app_sources": {
         "cloudcompare": {
@@ -11,6 +11,14 @@
         "cloudcompare_arm64": {
             "cloudcompare_arm64 2.13.2": "NeuroDesk/neurocontainers",
             "CloudCompare-cloudcompare_arm64 2.13.2": "NeuroDesk/neurocontainers"
+        },
+        "nodeodm": {
+            "nodeodm 3.6.2": "NeuroDesk/neurocontainers",
+            "NodeODM-nodeodm 3.6.2": "NeuroDesk/neurocontainers"
+        },
+        "nodeodm_arm64": {
+            "nodeodm_arm64 3.6.2": "NeuroDesk/neurocontainers",
+            "NodeODM-nodeodm_arm64 3.6.2": "NeuroDesk/neurocontainers"
         },
         "openrefine": {
             "openrefine 3.10.1": "NeuroDesk/neurocontainers",
