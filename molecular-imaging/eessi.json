@@ -4,40 +4,10 @@
     "explicitSelectionRequired": true,
     "cvmfsRepo": "software.eessi.io",
     "stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
     ],
     "tools": {
-        "bcftools": {
-            "package": "BCFtools",
-            "categories": [
-                "molecular biology"
-            ],
-            "description": "Samtools is a suite of programs for interacting with high-throughput sequencing data. BCFtools - Reading/writing BCF2/VCF/gVCF files and calling/filtering/summarising SNP and short indel sequence variants",
-            "homepage": "https://www.htslib.org/",
-            "apps": {
-                "BCFtools 1.22 (EESSI/2025.06)": {
-                    "backend": "eessi",
-                    "stack": "2025.06",
-                    "module": "BCFtools/1.22-GCC-14.3.0",
-                    "required_modules": [
-                        "EESSI/2025.06"
-                    ],
-                    "software_version": "1.22",
-                    "toolchain": "GCC/14.3.0",
-                    "arch": [
-                        "aarch64",
-                        "x86_64"
-                    ],
-                    "gpu": false,
-                    "exec": [
-                        "bcftools"
-                    ],
-                    "gui": false,
-                    "show_in_menu": false,
-                    "show_in_applist": true
-                }
-            }
-        },
         "biopython": {
             "package": "Biopython",
             "categories": [
@@ -65,65 +35,74 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
-                }
-            }
-        },
-        "blast-plus": {
-            "package": "BLAST+",
-            "categories": [
-                "molecular biology"
-            ],
-            "description": "Basic Local Alignment Search Tool, or BLAST, is an algorithm for comparing primary biological sequence information, such as the amino-acid sequences of different proteins or the nucleotides of DNA sequences.",
-            "homepage": "https://blast.ncbi.nlm.nih.gov/",
-            "apps": {
-                "BLAST+ 2.17.0 (EESSI/2025.06)": {
+                },
+                "Biopython 1.87 (EESSI/2026.06)": {
                     "backend": "eessi",
-                    "stack": "2025.06",
-                    "module": "BLAST+/2.17.0-gompi-2025b",
+                    "stack": "2026.06",
+                    "module": "Biopython/1.87-gfbf-2026.1",
                     "required_modules": [
-                        "EESSI/2025.06"
+                        "EESSI/2026.06"
                     ],
-                    "software_version": "2.17.0",
-                    "toolchain": "gompi/2025b",
+                    "software_version": "1.87",
+                    "toolchain": "gfbf/2026.1",
                     "arch": [
                         "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
-                    "exec": [
-                        "blastn"
-                    ],
+                    "exec": [],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
                 }
             }
         },
-        "bowtie2": {
-            "package": "Bowtie2",
+        "dask": {
+            "package": "dask",
             "categories": [
-                "molecular biology"
+                "data management",
+                "programming",
+                "workflows"
             ],
-            "description": "Bowtie 2 is an ultrafast and memory-efficient tool for aligning sequencing reads to long reference sequences. It is particularly good at aligning reads of about 50 up to 100s or 1,000s of characters, and particularly good at aligning to relatively long (e.g. mammalian) genomes. Bowtie 2 indexes the genome with an FM Index to keep its memory footprint small: for the human genome, its memory footprint is typically around 3.2 GB. Bowtie 2 supports gapped, local, and paired-end alignment modes.",
-            "homepage": "https://github.com/BenLangmead/bowtie2",
+            "description": "Dask natively scales Python. Dask provides advanced parallelism for analytics, enabling performance at scale for the tools you love.",
+            "homepage": "https://dask.org/",
             "apps": {
-                "Bowtie2 2.5.4 (EESSI/2025.06)": {
+                "Dask 2025.9.1 (EESSI/2025.06)": {
                     "backend": "eessi",
                     "stack": "2025.06",
-                    "module": "Bowtie2/2.5.4-GCC-14.3.0",
+                    "module": "dask/2025.9.1-gfbf-2025b",
                     "required_modules": [
                         "EESSI/2025.06"
                     ],
-                    "software_version": "2.5.4",
-                    "toolchain": "GCC/14.3.0",
+                    "software_version": "2025.9.1",
+                    "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
                         "x86_64"
                     ],
                     "gpu": false,
-                    "exec": [
-                        "bowtie2"
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Dask 2026.7.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "dask/2026.7.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
                     ],
+                    "software_version": "2026.7.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
@@ -159,14 +138,36 @@
                     "terminal": true,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "gnuplot 6.0.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "gnuplot/6.0.5-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "6.0.5",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gnuplot"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
         "gromacs": {
             "package": "GROMACS",
             "categories": [
-                "molecular biology",
-                "molecular imaging"
+                "molecular modelling",
+                "molecular biology"
             ],
             "description": "GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the Newtonian equations of motion for systems with hundreds to millions of particles. This is a CPU only build, containing both MPI and threadMPI binaries for both single and double precision. It also contains the gmxapi extension for the single precision MPI build.",
             "homepage": "https://www.gromacs.org",
@@ -219,33 +220,30 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
-                }
-            }
-        },
-        "hmmer": {
-            "package": "HMMER",
-            "categories": [
-                "molecular biology"
-            ],
-            "description": "HMMER is used for searching sequence databases for homologs of protein sequences, and for making protein sequence alignments. It implements methods using probabilistic models called profile hidden Markov models (profile HMMs). Compared to BLAST, FASTA, and other sequence alignment and database search tools based on older scoring methodology, HMMER aims to be significantly more accurate and more able to detect remote homologs because of the strength of its underlying mathematical models. In the past, this strength came at significant computational expense, but in the new HMMER3 project, HMMER is now essentially as fast as BLAST. Patched according to https://github.com/google-deepmind/alphafold3/issues/525",
-            "homepage": "http://hmmer.org/",
-            "apps": {
-                "HMMER 3.4 (EESSI/2025.06)": {
+                },
+                "GROMACS 2026.3 (EESSI/2026.06, GPU)": {
                     "backend": "eessi",
-                    "stack": "2025.06",
-                    "module": "HMMER/3.4-gompi-2025b",
+                    "stack": "2026.06",
+                    "module": "GROMACS/2026.3-foss-2026.1-CUDA-13.3.0",
                     "required_modules": [
-                        "EESSI/2025.06"
+                        "EESSI/2026.06"
                     ],
-                    "software_version": "3.4",
-                    "toolchain": "gompi/2025b",
+                    "software_version": "2026.3",
+                    "toolchain": "foss/2026.1",
                     "arch": [
                         "aarch64",
                         "x86_64"
                     ],
-                    "gpu": false,
+                    "gpu": true,
+                    "gpu_targets": [
+                        "nvidia/cc100",
+                        "nvidia/cc120",
+                        "nvidia/cc75",
+                        "nvidia/cc80",
+                        "nvidia/cc90"
+                    ],
                     "exec": [
-                        "hmmsearch"
+                        "gmx"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -253,32 +251,113 @@
                 }
             }
         },
-        "iq-tree": {
-            "package": "IQ-TREE",
+        "h5py": {
+            "package": "h5py",
             "categories": [
-                "molecular biology"
+                "data management",
+                "programming"
             ],
-            "description": "Efficient phylogenomic software by maximum likelihood",
-            "homepage": "http://www.iqtree.org/",
+            "description": "HDF5 for Python (h5py) is a general-purpose Python interface to the Hierarchical Data Format library, version 5. HDF5 is a versatile, mature scientific software library designed for the fast, flexible storage of enormous amounts of data.",
+            "homepage": "https://www.h5py.org/",
             "apps": {
-                "IQ-TREE 3.1.2 (EESSI/2025.06)": {
+                "h5py 3.14.0 (EESSI/2025.06)": {
                     "backend": "eessi",
                     "stack": "2025.06",
-                    "module": "IQ-TREE/3.1.2-gompi-2025a",
+                    "module": "h5py/3.14.0-lfoss-2025b",
                     "required_modules": [
                         "EESSI/2025.06"
                     ],
-                    "software_version": "3.1.2",
-                    "toolchain": "gompi/2025a",
+                    "software_version": "3.14.0",
+                    "toolchain": "lfoss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "h5py 3.16.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "h5py/3.16.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.16.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "imageio": {
+            "package": "imageio",
+            "categories": [
+                "quantitative imaging",
+                "programming"
+            ],
+            "description": "Imageio is a Python library that provides an easy interface to read and write a wide range of image data, including animated images, video, volumetric data, and scientific formats.",
+            "homepage": "https://imageio.github.io",
+            "apps": {
+                "imageio 2.37.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "imageio/2.37.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.37.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jags": {
+            "package": "JAGS",
+            "categories": [
+                "statistics"
+            ],
+            "description": "JAGS is Just Another Gibbs Sampler. It is a program for analysis of Bayesian hierarchical models using Markov Chain Monte Carlo (MCMC) simulation",
+            "homepage": "http://mcmc-jags.sourceforge.net/",
+            "apps": {
+                "JAGS 4.3.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "JAGS/4.3.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.3.2",
+                    "toolchain": "foss/2025b",
                     "arch": [
                         "aarch64",
                         "x86_64"
                     ],
                     "gpu": false,
                     "exec": [
-                        "iqtree3"
+                        "jags"
                     ],
                     "gui": false,
+                    "terminal": true,
                     "show_in_menu": false,
                     "show_in_applist": true
                 }
@@ -319,8 +398,8 @@
         "lammps": {
             "package": "LAMMPS",
             "categories": [
-                "molecular biology",
-                "molecular imaging"
+                "molecular modelling",
+                "molecular biology"
             ],
             "description": "LAMMPS is a classical molecular dynamics code, and an acronym for Large-scale Atomic/Molecular Massively Parallel Simulator. LAMMPS has potentials for solid-state materials (metals, semiconductors) and soft matter (biomolecules, polymers) and coarse-grained or mesoscopic systems. It can be used to model atoms or, more generically, as a parallel particle simulator at the atomic, meso, or continuum scale. LAMMPS runs on single processors or in parallel using message-passing techniques and a spatial-decomposition of the simulation domain. The code is designed to be easy to modify or extend with new functionality.",
             "homepage": "https://www.lammps.org",
@@ -342,6 +421,56 @@
                     "exec": [
                         "lmp"
                     ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "matplotlib": {
+            "package": "matplotlib",
+            "categories": [
+                "visualization",
+                "programming"
+            ],
+            "description": "matplotlib is a python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms. matplotlib can be used in python scripts, the python and ipython shell, web application servers, and six graphical user interface toolkits.",
+            "homepage": "https://matplotlib.org",
+            "apps": {
+                "Matplotlib 3.10.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "matplotlib/3.10.5-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.10.5",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Matplotlib 3.10.9 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "matplotlib/3.10.9-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.9",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
@@ -444,6 +573,95 @@
                 }
             }
         },
+        "plotly": {
+            "package": "plotly.py",
+            "categories": [
+                "visualization"
+            ],
+            "description": "An open-source, interactive graphing library for Python",
+            "homepage": "https://plot.ly/python",
+            "apps": {
+                "Plotly 6.5.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "plotly.py/6.5.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.5.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyvista": {
+            "package": "PyVista",
+            "categories": [
+                "visualization",
+                "shape analysis"
+            ],
+            "description": "3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK)",
+            "homepage": "https://docs.pyvista.org/",
+            "apps": {
+                "PyVista 0.48.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PyVista/0.48.4-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.48.4",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pywavelets": {
+            "package": "PyWavelets",
+            "categories": [
+                "image processing",
+                "quantitative imaging"
+            ],
+            "description": "PyWavelets is open source wavelet transform software for Python.",
+            "homepage": "https://pywavelets.readthedocs.io",
+            "apps": {
+                "PyWavelets 1.9.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PyWavelets/1.9.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.9.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "r": {
             "package": "R",
             "categories": [
@@ -464,6 +682,29 @@
                     "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                },
+                "R 4.6.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R/4.6.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.6.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
@@ -507,6 +748,29 @@
                     "terminal": true,
                     "show_in_menu": true,
                     "show_in_applist": true
+                },
+                "R + Bioconductor 3.23 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R-bundle-Bioconductor/3.23-foss-2026.1-R-4.6.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.23",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
                 }
             }
         },
@@ -540,14 +804,37 @@
                     "terminal": true,
                     "show_in_menu": true,
                     "show_in_applist": true
+                },
+                "R + CRAN 2026.07 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R-bundle-CRAN/2026.07-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.07",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
                 }
             }
         },
         "rdkit": {
             "package": "RDKit",
             "categories": [
-                "molecular biology",
-                "molecular imaging"
+                "molecular modelling",
+                "molecular biology"
             ],
             "description": "RDKit is a collection of cheminformatics and machine-learning software written in C++ and Python.",
             "homepage": "https://www.rdkit.org",
@@ -567,37 +854,6 @@
                     ],
                     "gpu": false,
                     "exec": [],
-                    "gui": false,
-                    "show_in_menu": false,
-                    "show_in_applist": true
-                }
-            }
-        },
-        "samtools": {
-            "package": "SAMtools",
-            "categories": [
-                "molecular biology"
-            ],
-            "description": "SAM Tools provide various utilities for manipulating alignments in the SAM format, including sorting, merging, indexing and generating alignments in a per-position format.",
-            "homepage": "https://www.htslib.org/",
-            "apps": {
-                "SAMtools 1.22.1 (EESSI/2025.06)": {
-                    "backend": "eessi",
-                    "stack": "2025.06",
-                    "module": "SAMtools/1.22.1-GCC-14.3.0",
-                    "required_modules": [
-                        "EESSI/2025.06"
-                    ],
-                    "software_version": "1.22.1",
-                    "toolchain": "GCC/14.3.0",
-                    "arch": [
-                        "aarch64",
-                        "x86_64"
-                    ],
-                    "gpu": false,
-                    "exec": [
-                        "samtools"
-                    ],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
@@ -662,6 +918,136 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "scikit-learn 1.8.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "scikit-learn/1.8.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.8.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scipy-bundle": {
+            "package": "SciPy-bundle",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "Bundle of Python packages for scientific software",
+            "homepage": "https://python.org/",
+            "apps": {
+                "SciPy Bundle 2025.07 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SciPy-bundle/2025.07-lfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.07",
+                    "toolchain": "lfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SciPy Bundle 2026.05 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SciPy-bundle/2026.05-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.05",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "seaborn": {
+            "package": "Seaborn",
+            "categories": [
+                "visualization",
+                "statistics"
+            ],
+            "description": "Seaborn is a Python visualization library based on matplotlib. It provides a high-level interface for drawing attractive statistical graphics.",
+            "homepage": "https://seaborn.pydata.org/",
+            "apps": {
+                "Seaborn 0.13.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Seaborn/0.13.2-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.13.2",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "statsmodels": {
+            "package": "statsmodels",
+            "categories": [
+                "statistics",
+                "programming"
+            ],
+            "description": "Statsmodels is a Python module that allows users to explore data, estimate statistical models, and perform statistical tests.",
+            "homepage": "https://www.statsmodels.org/",
+            "apps": {
+                "statsmodels 0.14.6 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "statsmodels/0.14.6-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.14.6",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
@@ -682,6 +1068,86 @@
                     ],
                     "software_version": "9.5.2",
                     "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "xarray": {
+            "package": "xarray",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "xarray (formerly xray) is an open source project and Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.",
+            "homepage": "https://github.com/pydata/xarray",
+            "apps": {
+                "xarray 2025.10.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "xarray/2025.10.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.10.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "xarray 2026.4.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "xarray/2026.4.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.4.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "zarr": {
+            "package": "zarr",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Zarr is a Python package providing an implementation of compressed, chunked, N-dimensional arrays, designed for use in parallel computing.",
+            "homepage": "https://zarr.readthedocs.io/en/stable/",
+            "apps": {
+                "Zarr 3.1.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "zarr/3.1.5-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.5",
+                    "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
                         "x86_64"

@@ -4,39 +4,142 @@
     "explicitSelectionRequired": true,
     "cvmfsRepo": "software.eessi.io",
     "stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
     ],
     "domain_stacks": {
         "datascience": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ],
         "dermatology": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ],
         "genomics": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ],
         "microscopy": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ],
         "molecular-imaging": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ],
         "neuroimaging": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ],
         "omop": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ],
         "preclinical": [
-            "2025.06"
+            "2025.06",
+            "2026.06"
         ]
     },
     "tools": {
+        "abyss": {
+            "package": "ABySS",
+            "categories": [
+                "genome assembly"
+            ],
+            "description": "Assembly By Short Sequences - a de novo, parallel, paired-end sequence assembler",
+            "homepage": "https://www.bcgsc.ca/platform/bioinfo/software/abyss",
+            "apps": {
+                "ABySS 2.3.10 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ABySS/2.3.10-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.3.10",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "abyss-pe"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "alfred": {
+            "package": "Alfred",
+            "categories": [
+                "quality control",
+                "sequence analysis"
+            ],
+            "description": "Alfred is an efficient and versatile command-line application that computes multi-sample quality control metrics in a read-group aware manner. Alfred supports read counting, feature annotation and haplotype-resolved consensus computation using multiple sequence alignments.",
+            "homepage": "https://www.gear-genomics.com/alfred/",
+            "apps": {
+                "Alfred 0.6.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Alfred/0.6.2-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.6.2",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "alfred"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "angsd": {
+            "package": "angsd",
+            "categories": [
+                "variant analysis"
+            ],
+            "description": "Program for analysing NGS data.",
+            "homepage": "http://www.popgen.dk/angsd",
+            "apps": {
+                "ANGSD 0.940 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "angsd/0.940-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.940",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "angsd"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "anndata": {
             "package": "anndata",
             "categories": [
-                "molecular biology",
+                "functional genomics",
                 "programming"
             ],
             "description": "anndata is a Python package for handling annotated data matrices in memory and on disk, positioned between pandas and xarray",
@@ -90,6 +193,26 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "Apache Arrow 24.0.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "Arrow/24.0.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "24.0.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
@@ -123,10 +246,250 @@
                 }
             }
         },
+        "augustus": {
+            "package": "AUGUSTUS",
+            "categories": [
+                "genome assembly"
+            ],
+            "description": "AUGUSTUS is a program that predicts genes in eukaryotic genomic sequences",
+            "homepage": "https://bioinf.uni-greifswald.de/augustus/",
+            "apps": {
+                "AUGUSTUS 3.5.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "AUGUSTUS/3.5.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.5.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "augustus"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "awscli": {
+            "package": "awscli",
+            "categories": [
+                "data management"
+            ],
+            "description": "Universal Command Line Environment for AWS",
+            "homepage": "https://github.com/aws/aws-cli/",
+            "apps": {
+                "AWS CLI 2.35.11 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "awscli/2.35.11-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.35.11",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "aws"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "bakta": {
+            "package": "bakta",
+            "categories": [
+                "genome assembly"
+            ],
+            "description": "Bakta is a tool for the rapid & standardized annotation of bacterial genomes and plasmids from both isolates and MAGs. It provides dbxref-rich, sORF-including and taxon-independent annotations in machine-readable JSON & bioinformatics standard file formats for automated downstream analysis.",
+            "homepage": "https://github.com/oschwengers/bakta",
+            "apps": {
+                "Bakta 1.12.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "bakta/1.12.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.12.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bakta"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "bam-readcount": {
+            "package": "bam-readcount",
+            "categories": [
+                "variant analysis"
+            ],
+            "description": "Count DNA sequence reads in BAM files",
+            "homepage": "https://github.com/genome/bam-readcount",
+            "apps": {
+                "bam-readcount 1.0.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "bam-readcount/1.0.1-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.0.1",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bam-readcount"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "bamtools": {
+            "package": "BamTools",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "BamTools provides both a programmer's API and an end-user's toolkit for handling BAM files.",
+            "homepage": "https://github.com/pezmaster31/bamtools",
+            "apps": {
+                "BamTools 2.5.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "BamTools/2.5.3-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.5.3",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bamtools"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "BamTools 2.5.3 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "BamTools/2.5.3-GCC-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.5.3",
+                    "toolchain": "GCC/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bamtools"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "bandage": {
+            "package": "Bandage",
+            "categories": [
+                "genome assembly",
+                "visualization"
+            ],
+            "description": "Bandage is a program for visualising de novo assembly graphs",
+            "homepage": "http://rrwick.github.io/Bandage",
+            "apps": {
+                "Bandage 0.9.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Bandage/0.9.0-GCCcore-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.9.0",
+                    "toolchain": "GCCcore/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "Bandage"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "banksy": {
+            "package": "Banksy",
+            "categories": [
+                "functional genomics",
+                "statistics"
+            ],
+            "description": "Banksy is an R package that incorporates spatial information to cluster cells in a feature space (e.g. gene expression).",
+            "homepage": "https://www.bioconductor.org/packages/3.22/bioc/html/Banksy.html",
+            "apps": {
+                "BANKSY 1.6.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Banksy/1.6.0-foss-2025b-R-4.5.2",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.6.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "bcftools": {
             "package": "BCFtools",
             "categories": [
-                "molecular biology"
+                "variant analysis"
             ],
             "description": "Samtools is a suite of programs for interacting with high-throughput sequencing data. BCFtools - Reading/writing BCF2/VCF/gVCF files and calling/filtering/summarising SNP and short indel sequence variants",
             "homepage": "https://www.htslib.org/",
@@ -151,13 +514,66 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "BCFtools 1.23.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "BCFtools/1.23.1-GCC-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.23.1",
+                    "toolchain": "GCC/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bcftools"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "bedops": {
+            "package": "BEDOPS",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "BEDOPS is an open-source command-line toolkit that performs highly efficient and scalable Boolean and other set operations, statistical calculations, archiving, conversion and other management of genomic data of arbitrary scale. Tasks can be easily split by chromosome for distributing whole-genome analyses across a computational cluster.",
+            "homepage": "https://bedops.readthedocs.io/en/latest/index.html",
+            "apps": {
+                "BEDOPS 2.4.42 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "BEDOPS/2.4.42-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.4.42",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bedops"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
         "bedtools": {
             "package": "BEDTools",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "BEDTools: a powerful toolset for genome arithmetic. The BEDTools utilities allow one to address common genomics tasks such as finding feature overlaps and computing coverage. The utilities are largely based on four widely-used file formats: BED, GFF/GTF, VCF, and SAM/BAM.",
             "homepage": "https://bedtools.readthedocs.io/",
@@ -178,6 +594,60 @@
                     "gpu": false,
                     "exec": [
                         "bedtools"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "BEDTools 2.31.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "BEDTools/2.31.1-GCC-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.31.1",
+                    "toolchain": "GCC/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bedtools"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "biom-format": {
+            "package": "biom-format",
+            "categories": [
+                "metagenomics",
+                "data management"
+            ],
+            "description": "The BIOM file format (canonically pronounced biome) is designed to be a general-use format for representing biological sample by observation contingency tables. BIOM is a recognized standard for the Earth Microbiome Project and is a Genomics Standards Consortium supported project.",
+            "homepage": "https://biom-format.org",
+            "apps": {
+                "BIOM Format 2.1.17 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "biom-format/2.1.17-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.1.17",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "biom"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -212,13 +682,33 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "Biopython 1.87 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "Biopython/1.87-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.87",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
         "blast-plus": {
             "package": "BLAST+",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "Basic Local Alignment Search Tool, or BLAST, is an algorithm for comparing primary biological sequence information, such as the amino-acid sequences of different proteins or the nucleotides of DNA sequences.",
             "homepage": "https://blast.ncbi.nlm.nih.gov/",
@@ -254,6 +744,26 @@
             "description": "Statistical and novel interactive HTML plots for Python",
             "homepage": "https://github.com/bokeh/bokeh",
             "apps": {
+                "Bokeh 3.10.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "bokeh/3.10.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
                 "Bokeh 3.7.3 (EESSI/2025.06)": {
                     "backend": "eessi",
                     "stack": "2025.06",
@@ -278,7 +788,7 @@
         "bowtie2": {
             "package": "Bowtie2",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "Bowtie 2 is an ultrafast and memory-efficient tool for aligning sequencing reads to long reference sequences. It is particularly good at aligning reads of about 50 up to 100s or 1,000s of characters, and particularly good at aligning to relatively long (e.g. mammalian) genomes. Bowtie 2 indexes the genome with an FM Index to keep its memory footprint small: for the human genome, its memory footprint is typically around 3.2 GB. Bowtie 2 supports gapped, local, and paired-end alignment modes.",
             "homepage": "https://github.com/BenLangmead/bowtie2",
@@ -309,7 +819,7 @@
         "bwa": {
             "package": "BWA",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "Burrows-Wheeler Aligner (BWA) is an efficient program that aligns relatively short nucleotide sequences against a long reference sequence such as the human genome.",
             "homepage": "https://bio-bwa.sourceforge.net/",
@@ -330,6 +840,236 @@
                     "gpu": false,
                     "exec": [
                         "bwa"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "BWA 0.7.19 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "BWA/0.7.19-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "0.7.19",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bwa"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "cd-hit": {
+            "package": "CD-HIT",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "CD-HIT is a very widely used program for clustering and comparing protein or nucleotide sequences.",
+            "homepage": "https://github.com/weizhongli/cdhit",
+            "apps": {
+                "CD-HIT 4.8.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "CD-HIT/4.8.1-GCC-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.8.1",
+                    "toolchain": "GCC/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cd-hit"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "cobrapy": {
+            "package": "COBRApy",
+            "categories": [
+                "molecular biology",
+                "programming"
+            ],
+            "description": "COBRApy is a package for constraint-based modeling of metabolic networks",
+            "homepage": "https://opencobra.github.io/cobrapy/",
+            "apps": {
+                "COBRApy 0.30.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "COBRApy/0.30.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.30.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "code-server": {
+            "package": "code-server",
+            "categories": [
+                "programming"
+            ],
+            "description": "Run VS Code on any machine anywhere and access it in the browser.",
+            "homepage": "https://github.com/coder/code-server",
+            "apps": {
+                "VS Code (code-server) 4.143.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "code-server/4.143.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.143.1",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "code-server"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ctffind": {
+            "package": "ctffind",
+            "categories": [
+                "cryo EM"
+            ],
+            "description": "Program for finding CTFs of electron micrographs.",
+            "homepage": "https://grigoriefflab.umassmed.edu/ctffind4",
+            "apps": {
+                "CTFFIND 4.1.14 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ctffind/4.1.14-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.1.14",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ctffind"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "cutadapt": {
+            "package": "cutadapt",
+            "categories": [
+                "quality control",
+                "sequence analysis"
+            ],
+            "description": "Cutadapt finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from your high-throughput sequencing reads.",
+            "homepage": "https://cutadapt.readthedocs.io/",
+            "apps": {
+                "cutadapt 5.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "cutadapt/5.2-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.2",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cutadapt"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "cwltool": {
+            "package": "cwltool",
+            "categories": [
+                "workflows"
+            ],
+            "description": "This is the reference implementation of the Common Workflow Language open standards. It is intended to be feature complete and provide comprehensive validation of CWL files as well as provide other tools related to working with CWL.",
+            "homepage": "https://cwltool.readthedocs.io/",
+            "apps": {
+                "cwltool 3.3.20261106131234 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "cwltool/3.3.20261106131234-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.3.20261106131234",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cwltool"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "cwltool 3.3.20261106131234 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "cwltool/3.3.20261106131234-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.3.20261106131234",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cwltool"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -365,13 +1105,157 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "Dask 2026.7.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "dask/2026.7.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.7.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "deeptools": {
+            "package": "deepTools",
+            "categories": [
+                "functional genomics",
+                "visualization"
+            ],
+            "description": "deepTools is a suite of python tools particularly developed for the efficient analysis of high-throughput sequencing data, such as ChIP-seq, RNA-seq or MNase-seq.",
+            "homepage": "https://deeptools.readthedocs.io/",
+            "apps": {
+                "deepTools 3.5.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "deepTools/3.5.5-gfbf-2024a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.5.5",
+                    "toolchain": "gfbf/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bamCoverage"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "delly": {
+            "package": "Delly",
+            "categories": [
+                "variant analysis"
+            ],
+            "description": "Delly is an integrated structural variant (SV) and copy-number variant (CNV) prediction method that can discover, genotype and visualize deletions, insertions, tandem duplications, inversions and translocations at single-nucleotide resolution in short-read and long-read whole-genome sequencing data. It uses paired-ends, split-reads and read-depth to discover and genotype SVs in the genome.",
+            "homepage": "https://github.com/dellytools/delly/",
+            "apps": {
+                "Delly 2.8.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Delly/2.8.2-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.8.2",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "delly"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "deltalake": {
+            "package": "DeltaLake",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Native Delta Lake Python binding based on delta-rs with Pandas integration. The Delta Lake project aims to unlock the power of Deltalake for as many users and projects as possible by providing native low-level APIs aimed at developers and integrators, as well as a high-level operations API that lets you query, inspect, and operate your Delta Lake with ease.",
+            "homepage": "https://delta-io.github.io/delta-rs/",
+            "apps": {
+                "Delta Lake 1.6.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "DeltaLake/1.6.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.6.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dendropy": {
+            "package": "DendroPy",
+            "categories": [
+                "phylogenetics",
+                "programming"
+            ],
+            "description": "A Python library for phylogenetics and phylogenetic computing: reading, writing, simulation, processing and manipulation of phylogenetic trees (phylogenies) and characters.",
+            "homepage": "https://jeetsukumaran.github.io/DendroPy/",
+            "apps": {
+                "DendroPy 5.0.8 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "DendroPy/5.0.8-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.0.8",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
         "diamond": {
             "package": "DIAMOND",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "Accelerated BLAST compatible local sequence aligner",
             "homepage": "https://github.com/bbuchfink/diamond",
@@ -399,10 +1283,100 @@
                 }
             }
         },
+        "diffbind": {
+            "package": "DiffBind",
+            "categories": [
+                "functional genomics",
+                "statistics"
+            ],
+            "description": "Compute differentially bound sites from multiple ChIP-seq experiments using affinity (quantitative) data. Also enables occupancy (overlap) analysis and plotting functions.",
+            "homepage": "https://bioconductor.org/packages/release/bioc/html/DiffBind.html",
+            "apps": {
+                "DiffBind 3.20.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "DiffBind/3.20.0-foss-2025a-R-4.5.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.20.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "elephant": {
+            "package": "Elephant",
+            "categories": [
+                "electrophysiology",
+                "programming"
+            ],
+            "description": "Elephant (Electrophysiology Analysis Toolkit) is an open-source, community centered library for the analysis of electrophysiological data in the Python programming language. The focus of Elephant is on generic analysis functions for spike train data and time series recordings from electrodes, such as the local field potentials (LFP) or intracellular voltages.",
+            "homepage": "https://neuralensemble.org/elephant/",
+            "apps": {
+                "Elephant 1.2.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Elephant/1.2.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.2.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "emboss": {
+            "package": "EMBOSS",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "EMBOSS is 'The European Molecular Biology Open Software Suite' . EMBOSS is a free Open Source software analysis package specially developed for the needs of the molecular biology (e.g. EMBnet) user community.",
+            "homepage": "https://emboss.sourceforge.net/",
+            "apps": {
+                "EMBOSS 6.6.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "EMBOSS/6.6.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.6.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "fastp": {
             "package": "fastp",
             "categories": [
-                "molecular biology"
+                "quality control",
+                "sequence analysis"
             ],
             "description": "A tool designed to provide fast all-in-one preprocessing for FastQ files. This tool is developed in C++ with multithreading supported to afford high performance.",
             "homepage": "https://github.com/OpenGene/fastp",
@@ -433,7 +1407,7 @@
         "fastqc": {
             "package": "FastQC",
             "categories": [
-                "molecular biology",
+                "quality control",
                 "visualization"
             ],
             "description": "FastQC is a quality control application for high throughput sequence data. It reads in sequence data in a variety of formats and can either provide an interactive application to review the results of several different QC checks, or create an HTML based report which can be integrated into a pipeline.",
@@ -462,10 +1436,126 @@
                 }
             }
         },
+        "fasttree": {
+            "package": "FastTree",
+            "categories": [
+                "phylogenetics"
+            ],
+            "description": "FastTree infers approximately-maximum-likelihood phylogenetic trees from alignments of nucleotide or protein sequences. FastTree can handle alignments with up to a million of sequences in a reasonable amount of time and memory.",
+            "homepage": "https://morgannprice.github.io/fasttree/",
+            "apps": {
+                "FastTree 2.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "FastTree/2.2-GCCcore-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.2",
+                    "toolchain": "GCCcore/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "FastTree"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ffmpeg": {
+            "package": "FFmpeg",
+            "categories": [
+                "image processing",
+                "visualization"
+            ],
+            "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
+            "homepage": "https://www.ffmpeg.org/",
+            "apps": {
+                "FFmpeg 7.1.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "FFmpeg/7.1.2-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "7.1.2",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ffmpeg"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "FFmpeg 8.1.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "FFmpeg/8.1.1-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "8.1.1",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ffmpeg"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "flair": {
+            "package": "FLAIR",
+            "categories": [
+                "functional genomics"
+            ],
+            "description": "FLAIR (Full-Length Alternative Isoform analysis of RNA) for the correction, isoform definition, and alternative splicing analysis of noisy reads. FLAIR has primarily been used for nanopore cDNA, native RNA, and PacBio sequencing reads.",
+            "homepage": "https://github.com/BrooksLabUCSC/flair",
+            "apps": {
+                "FLAIR 3.0.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "FLAIR/3.0.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.0.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "flair"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "flye": {
             "package": "Flye",
             "categories": [
-                "molecular biology"
+                "genome assembly"
             ],
             "description": "Flye is a de novo assembler for long and noisy reads, such as those produced by PacBio and Oxford Nanopore Technologies.",
             "homepage": "https://github.com/fenderglass/Flye",
@@ -496,7 +1586,7 @@
         "gatk": {
             "package": "GATK",
             "categories": [
-                "molecular biology"
+                "variant analysis"
             ],
             "description": "The Genome Analysis Toolkit or GATK is a software package developed at the Broad Institute to analyse next-generation resequencing data. The toolkit offers a wide variety of tools, with a primary focus on variant discovery and genotyping as well as strong emphasis on data quality assurance. Its robust architecture, powerful processing engine and high-performance computing features make it capable of taking on projects of any size.",
             "homepage": "https://www.broadinstitute.org/gatk/",
@@ -517,6 +1607,59 @@
                     "gpu": false,
                     "exec": [
                         "gatk"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "GATK 4.6.2.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "GATK/4.6.2.0-GCCcore-15.2.0-Java-25",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.6.2.0",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gatk"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "genometools": {
+            "package": "GenomeTools",
+            "categories": [
+                "genome assembly"
+            ],
+            "description": "A comprehensive software library for efficient processing of structured genome annotations.",
+            "homepage": "http://genometools.org",
+            "apps": {
+                "GenomeTools 1.6.6 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "GenomeTools/1.6.6-GCC-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.6.6",
+                    "toolchain": "GCC/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gt"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -553,14 +1696,89 @@
                     "terminal": true,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "gnuplot 6.0.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "gnuplot/6.0.5-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "6.0.5",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gnuplot"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "graphviz": {
+            "package": "Graphviz",
+            "categories": [
+                "visualization"
+            ],
+            "description": "Graphviz is open source graph visualization software. Graph visualization is a way of representing structural information as diagrams of abstract graphs and networks. It has important applications in networking, bioinformatics, software engineering, database and web design, machine learning, and in visual interfaces for other technical domains.",
+            "homepage": "https://www.graphviz.org/",
+            "apps": {
+                "Graphviz 13.1.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Graphviz/13.1.2-GCCcore-14.3.0-minimal",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "13.1.2",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "dot"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Graphviz 15.1.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "Graphviz/15.1.0-GCCcore-15.2.0-minimal",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "15.1.0",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "dot"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
         "gromacs": {
             "package": "GROMACS",
             "categories": [
-                "molecular biology",
-                "molecular imaging"
+                "molecular modelling",
+                "molecular biology"
             ],
             "description": "GROMACS is a versatile package to perform molecular dynamics, i.e. simulate the Newtonian equations of motion for systems with hundreds to millions of particles. This is a CPU only build, containing both MPI and threadMPI binaries for both single and double precision. It also contains the gmxapi extension for the single precision MPI build.",
             "homepage": "https://www.gromacs.org",
@@ -613,13 +1831,122 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "GROMACS 2026.3 (EESSI/2026.06, GPU)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "GROMACS/2026.3-foss-2026.1-CUDA-13.3.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.3",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": true,
+                    "gpu_targets": [
+                        "nvidia/cc100",
+                        "nvidia/cc120",
+                        "nvidia/cc75",
+                        "nvidia/cc80",
+                        "nvidia/cc90"
+                    ],
+                    "exec": [
+                        "gmx"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "h5py": {
+            "package": "h5py",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "HDF5 for Python (h5py) is a general-purpose Python interface to the Hierarchical Data Format library, version 5. HDF5 is a versatile, mature scientific software library designed for the fast, flexible storage of enormous amounts of data.",
+            "homepage": "https://www.h5py.org/",
+            "apps": {
+                "h5py 3.14.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "h5py/3.14.0-lfoss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.14.0",
+                    "toolchain": "lfoss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "h5py 3.16.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "h5py/3.16.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.16.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "hh-suite": {
+            "package": "HH-suite",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "The HH-suite is an open-source software package for sensitive protein sequence searching based on the pairwise alignment of hidden Markov models (HMMs).",
+            "homepage": "https://github.com/soedinglab/hh-suite",
+            "apps": {
+                "HH-suite 3.3.0-20250812 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "HH-suite/3.3.0-20250812-gompi-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.3.0-20250812",
+                    "toolchain": "gompi/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "hhblits"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
         "hmmer": {
             "package": "HMMER",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "HMMER is used for searching sequence databases for homologs of protein sequences, and for making protein sequence alignments. It implements methods using probabilistic models called profile hidden Markov models (profile HMMs). Compared to BLAST, FASTA, and other sequence alignment and database search tools based on older scoring methodology, HMMER aims to be significantly more accurate and more able to detect remote homologs because of the strength of its underlying mathematical models. In the past, this strength came at significant computational expense, but in the new HMMER3 project, HMMER is now essentially as fast as BLAST. Patched according to https://github.com/google-deepmind/alphafold3/issues/525",
             "homepage": "http://hmmer.org/",
@@ -647,10 +1974,41 @@
                 }
             }
         },
+        "homer": {
+            "package": "HOMER",
+            "categories": [
+                "functional genomics"
+            ],
+            "description": "HOMER (Hypergeometric Optimization of Motif EnRichment) is a suite of tools for Motif Discovery and next-gen sequencing analysis. It is a collection of command line programs for unix-style operating systems written in Perl and C++. HOMER was primarily written as a de novo motif discovery algorithm and is well suited for finding 8-20 bp motifs in large scale genomics data. HOMER contains many useful tools for analyzing ChIP-Seq, GRO-Seq, RNA-Seq, DNase-Seq, Hi-C and numerous other types of functional genomics sequencing data sets.",
+            "homepage": "http://homer.ucsd.edu/homer/",
+            "apps": {
+                "HOMER 5.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "HOMER/5.1-foss-2025a-R-4.5.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.1",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "findMotifsGenome.pl"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "htslib": {
             "package": "HTSlib",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "A C library for reading/writing high-throughput sequencing data. This package includes the utilities bgzip and tabix",
             "homepage": "https://www.htslib.org/",
@@ -666,6 +2024,28 @@
                     "toolchain": "GCC/14.3.0",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "bgzip"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "HTSlib 1.23.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "HTSlib/1.23.1-GCC-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.23.1",
+                    "toolchain": "GCC/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
@@ -737,10 +2117,150 @@
                 }
             }
         },
+        "imagemagick": {
+            "package": "ImageMagick",
+            "categories": [
+                "image processing"
+            ],
+            "description": "ImageMagick is a software suite to create, edit, compose, or convert bitmap images",
+            "homepage": "https://www.imagemagick.org/",
+            "apps": {
+                "ImageMagick 7.1.2-26 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "ImageMagick/7.1.2-26-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "7.1.2-26",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "magick"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "ImageMagick 7.1.2-7 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ImageMagick/7.1.2-7-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "7.1.2-7",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "magick"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "infernal": {
+            "package": "Infernal",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "Infernal (\"INFERence of RNA ALignment\") is for searching DNA sequence databases for RNA structure and sequence similarities.",
+            "homepage": "http://eddylab.org/infernal/",
+            "apps": {
+                "Infernal 1.1.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Infernal/1.1.5-gompi-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.1.5",
+                    "toolchain": "gompi/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cmsearch"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ipython": {
+            "package": "IPython",
+            "categories": [
+                "programming"
+            ],
+            "description": "IPython provides a rich architecture for interactive computing with: Powerful interactive shells (terminal and Qt-based). A browser-based notebook with support for code, text, mathematical expressions, inline plots and other rich media. Support for interactive data visualization and use of GUI toolkits. Flexible, embeddable interpreters to load into your own projects. Easy to use, high performance tools for parallel computing.",
+            "homepage": "https://ipython.org/index.html",
+            "apps": {
+                "IPython 9.14.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "IPython/9.14.0-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "9.14.0",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ipython"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "IPython 9.4.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "IPython/9.4.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.4.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ipython"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "iq-tree": {
             "package": "IQ-TREE",
             "categories": [
-                "molecular biology"
+                "phylogenetics",
+                "sequence analysis"
             ],
             "description": "Efficient phylogenomic software by maximum likelihood",
             "homepage": "http://www.iqtree.org/",
@@ -761,6 +2281,69 @@
                     "gpu": false,
                     "exec": [
                         "iqtree3"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jags": {
+            "package": "JAGS",
+            "categories": [
+                "statistics"
+            ],
+            "description": "JAGS is Just Another Gibbs Sampler. It is a program for analysis of Bayesian hierarchical models using Markov Chain Monte Carlo (MCMC) simulation",
+            "homepage": "http://mcmc-jags.sourceforge.net/",
+            "apps": {
+                "JAGS 4.3.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "JAGS/4.3.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.3.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jags"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jellyfish": {
+            "package": "Jellyfish",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "Jellyfish is a tool for fast, memory-efficient counting of k-mers in DNA.",
+            "homepage": "http://www.genome.umd.edu/jellyfish.html",
+            "apps": {
+                "Jellyfish 2.3.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Jellyfish/2.3.1-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.3.1",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jellyfish"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -800,10 +2383,65 @@
                 }
             }
         },
+        "jupyterlab": {
+            "package": "JupyterLab",
+            "categories": [
+                "programming",
+                "workflows"
+            ],
+            "description": "JupyterLab is the next-generation user interface for Project Jupyter offering all the familiar building blocks of the classic Jupyter Notebook (notebook, terminal, text editor, file browser, rich outputs, etc.) in a flexible and powerful user interface. JupyterLab will eventually replace the classic Jupyter Notebook.",
+            "homepage": "https://jupyter.org/",
+            "apps": {
+                "JupyterLab 4.4.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "JupyterLab/4.4.9-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.4.9",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "JupyterLab 4.5.8 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "JupyterLab/4.5.8-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.5.8",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "kraken2": {
             "package": "Kraken2",
             "categories": [
-                "molecular biology"
+                "metagenomics",
+                "sequence analysis"
             ],
             "description": "Kraken is a system for assigning taxonomic labels to short DNA sequences, usually obtained through metagenomic studies. Previous attempts by other bioinformatics software to accomplish this task have often used sequence alignment or machine learning techniques that were quite slow, leading to the development of less sensitive but much faster abundance estimation programs. Kraken aims to achieve high sensitivity and high speed by utilizing exact alignments of k-mers and a novel classification algorithm.",
             "homepage": "https://github.com/DerrickWood/kraken2/wiki",
@@ -831,11 +2469,43 @@
                 }
             }
         },
+        "krakenuniq": {
+            "package": "KrakenUniq",
+            "categories": [
+                "metagenomics",
+                "sequence analysis"
+            ],
+            "description": "KrakenUniq: confident and fast metagenomics classification using unique k-mer counts",
+            "homepage": "https://github.com/fbreitwieser/krakenuniq/",
+            "apps": {
+                "KrakenUniq 1.0.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "KrakenUniq/1.0.4-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.0.4",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "krakenuniq"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "lammps": {
             "package": "LAMMPS",
             "categories": [
-                "molecular biology",
-                "molecular imaging"
+                "molecular modelling",
+                "molecular biology"
             ],
             "description": "LAMMPS is a classical molecular dynamics code, and an acronym for Large-scale Atomic/Molecular Massively Parallel Simulator. LAMMPS has potentials for solid-state materials (metals, semiconductors) and soft matter (biomolecules, polymers) and coarse-grained or mesoscopic systems. It can be used to model atoms or, more generically, as a parallel particle simulator at the atomic, meso, or continuum scale. LAMMPS runs on single processors or in parallel using message-passing techniques and a spatial-decomposition of the simulation domain. The code is designed to be easy to modify or extend with new functionality.",
             "homepage": "https://www.lammps.org",
@@ -863,10 +2533,246 @@
                 }
             }
         },
+        "macs3": {
+            "package": "MACS3",
+            "categories": [
+                "functional genomics"
+            ],
+            "description": "Model Based Analysis for ChIP-Seq data",
+            "homepage": "https://macs3-project.github.io/MACS/",
+            "apps": {
+                "MACS3 3.0.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MACS3/3.0.3-gfbf-2024a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.0.3",
+                    "toolchain": "gfbf/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "macs3"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mafft": {
+            "package": "MAFFT",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "MAFFT is a multiple sequence alignment program for unix-like operating systems. It offers a range of multiple alignment methods, L-INS-i (accurate; for alignment of <∼200 sequences), FFT-NS-2 (fast; for alignment of <∼30,000 sequences), etc.",
+            "homepage": "https://mafft.cbrc.jp/alignment/software/source.html",
+            "apps": {
+                "MAFFT 7.526 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MAFFT/7.526-GCC-14.2.0-with-extensions",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "7.526",
+                    "toolchain": "GCC/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "mafft"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "matplotlib": {
+            "package": "matplotlib",
+            "categories": [
+                "visualization",
+                "programming"
+            ],
+            "description": "matplotlib is a python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms. matplotlib can be used in python scripts, the python and ipython shell, web application servers, and six graphical user interface toolkits.",
+            "homepage": "https://matplotlib.org",
+            "apps": {
+                "Matplotlib 3.10.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "matplotlib/3.10.5-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.10.5",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Matplotlib 3.10.9 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "matplotlib/3.10.9-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.9",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "meme": {
+            "package": "MEME",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "The MEME Suite allows you to: * discover motifs using MEME, DREME (DNA only) or GLAM2 on groups of related DNA or protein sequences, * search sequence databases with motifs using MAST, FIMO, MCAST or GLAM2SCAN, * compare a motif to all motifs in a database of motifs, * associate motifs with Gene Ontology terms via their putative target genes, and * analyse motif enrichment using SpaMo or CentriMo.",
+            "homepage": "https://meme-suite.org/meme/index.html",
+            "apps": {
+                "MEME Suite 5.5.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MEME/5.5.9-gompi-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.5.9",
+                    "toolchain": "gompi/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "meme"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "meringue": {
+            "package": "MERINGUE",
+            "categories": [
+                "functional genomics",
+                "statistics"
+            ],
+            "description": "R package to characterizing spatial gene expression heterogeneity in spatially resolved single-cell transcriptomics data with nonuniform cellular densities.",
+            "homepage": "https://github.com/JEFworks-Lab/MERINGUE",
+            "apps": {
+                "MERINGUE 1.0-2022-06-07 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MERINGUE/1.0-2022-06-07-foss-2025a-R-4.5.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.0-2022-06-07",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "meshio": {
+            "package": "meshio",
+            "categories": [
+                "shape analysis",
+                "data management"
+            ],
+            "description": "meshio is a tool for reading/writing various mesh formats representing unstructured meshes",
+            "homepage": "https://github.com/nschloe/meshio",
+            "apps": {
+                "meshio 5.3.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "meshio/5.3.5-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.3.5",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "meshio"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "metabat": {
+            "package": "MetaBAT",
+            "categories": [
+                "metagenomics"
+            ],
+            "description": "MetaBAT: A robust statistical framework for reconstructing genomes from metagenomic data",
+            "homepage": "https://bitbucket.org/berkeleylab/metabat",
+            "apps": {
+                "MetaBAT 2 2.17 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MetaBAT/2.17-GCC-13.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.17",
+                    "toolchain": "GCC/13.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "metabat2"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "minimap2": {
             "package": "minimap2",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "Minimap2 is a fast sequence mapping and alignment program that can find overlaps between long noisy reads, or map long reads or their assemblies to a reference genome optionally with detailed alignment (i.e. CIGAR). At present, it works efficiently with query sequences from a few kilobases to ~100 megabases in length at an error rate ~15%. Minimap2 outputs in the PAF or the SAM format. On limited test data sets, minimap2 is over 20 times faster than most other long-read aligners. It will replace BWA-MEM for long reads and contig alignment.",
             "homepage": "https://github.com/lh3/minimap2",
@@ -894,10 +2800,42 @@
                 }
             }
         },
+        "mlflow": {
+            "package": "MLflow",
+            "categories": [
+                "machine learning",
+                "workflows"
+            ],
+            "description": "MLflow is a platform to streamline machine learning development, including tracking experiments, packaging code into reproducible runs, and sharing and deploying models.",
+            "homepage": "https://mlflow.org",
+            "apps": {
+                "MLflow 2.22.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MLflow/2.22.4-gfbf-2024a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.22.4",
+                    "toolchain": "gfbf/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "mlflow"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "mmseqs2": {
             "package": "MMseqs2",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "MMseqs2: ultra fast and sensitive search and clustering suite",
             "homepage": "https://mmseqs.com",
@@ -925,10 +2863,101 @@
                 }
             }
         },
+        "modin": {
+            "package": "modin",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Modin uses Ray, Dask or Unidist to provide an effortless way to speed up your pandas notebooks, scripts, and libraries.",
+            "homepage": "https://github.com/modin-project/modin",
+            "apps": {
+                "Modin 0.37.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "modin/0.37.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.37.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mrbayes": {
+            "package": "MrBayes",
+            "categories": [
+                "phylogenetics"
+            ],
+            "description": "MrBayes is a program for Bayesian inference and model choice across a wide range of phylogenetic and evolutionary models.",
+            "homepage": "https://nbisweden.github.io/MrBayes/",
+            "apps": {
+                "MrBayes 3.2.7 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MrBayes/3.2.7-gompi-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.2.7",
+                    "toolchain": "gompi/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "mb"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mrcfile": {
+            "package": "mrcfile",
+            "categories": [
+                "cryo EM",
+                "data management"
+            ],
+            "description": "mrcfile is a Python implementation of the MRC2014 file format, which is used in structural biology to store image and volume data. It allows MRC files to be created and opened easily using a very simple API, which exposes the file’s header and data as numpy arrays. The code runs in Python 2 and 3 and is fully unit-tested. This library aims to allow users and developers to read and write standard- compliant MRC files in Python as easily as possible, and with no dependencies on any compiled libraries except numpy. You can use it interactively to inspect files, correct headers and so on, or in scripts and larger software packages to provide basic MRC file I/O functions.",
+            "homepage": "https://github.com/ccpem/mrcfile",
+            "apps": {
+                "mrcfile 1.5.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "mrcfile/1.5.4-gfbf-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.5.4",
+                    "toolchain": "gfbf/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "multiqc": {
             "package": "MultiQC",
             "categories": [
-                "molecular biology",
+                "quality control",
                 "visualization"
             ],
             "description": "Aggregate results from bioinformatics analyses across many samples into a single report. MultiQC searches a given directory for analysis logs and compiles an HTML report. It's a general use tool, perfect for summarising the output from numerous bioinformatics tools.",
@@ -960,7 +2989,7 @@
         "mummer": {
             "package": "MUMmer",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "MUMmer is a system for rapidly aligning entire genomes, whether in complete or draft form. AMOS makes use of it.",
             "homepage": "https://mummer.sourceforge.net/",
@@ -981,6 +3010,38 @@
                     "gpu": false,
                     "exec": [
                         "nucmer"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "nanoplot": {
+            "package": "NanoPlot",
+            "categories": [
+                "quality control",
+                "visualization"
+            ],
+            "description": "Plotting suite for long read sequencing data and alignments",
+            "homepage": "https://github.com/wdecoster/NanoPlot",
+            "apps": {
+                "NanoPlot 1.44.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "NanoPlot/1.44.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.44.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "NanoPlot"
                     ],
                     "gui": false,
                     "show_in_menu": false,
@@ -1020,6 +3081,147 @@
                 }
             }
         },
+        "neo": {
+            "package": "neo",
+            "categories": [
+                "electrophysiology",
+                "data management"
+            ],
+            "description": "Neo is a Python package for working with electrophysiology data in Python, together with support for reading a wide range of neurophysiology file formats, including Spike2, NeuroExplorer, AlphaOmega, Axon, Blackrock, Plexon, Tdt, and support for writing to a subset of these formats plus non-proprietary formats including HDF5.",
+            "homepage": "https://github.com/NeuralEnsemble/python-neo",
+            "apps": {
+                "Neo 0.14.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "neo/0.14.5-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.14.5",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "networkx": {
+            "package": "networkx",
+            "categories": [
+                "statistics",
+                "visualization"
+            ],
+            "description": "NetworkX is a Python package for the creation, manipulation, and study of the structure, dynamics, and functions of complex networks.",
+            "homepage": "https://pypi.python.org/pypi/networkx",
+            "apps": {
+                "NetworkX 3.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "networkx/3.5-lfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.5",
+                    "toolchain": "lfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "NetworkX 3.6.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "networkx/3.6.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.6.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "nextflow": {
+            "package": "Nextflow",
+            "categories": [
+                "workflows"
+            ],
+            "description": "Nextflow is a reactive workflow framework and a programming DSL that eases writing computational pipelines with complex data",
+            "homepage": "https://www.nextflow.io/",
+            "apps": {
+                "Nextflow 26.04.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Nextflow/26.04.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "26.04.0",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "nextflow"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "nltk": {
+            "package": "NLTK",
+            "categories": [
+                "machine learning",
+                "programming"
+            ],
+            "description": "NLTK is a leading platform for building Python programs to work with human language data.",
+            "homepage": "https://www.nltk.org/",
+            "apps": {
+                "NLTK 3.10.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "NLTK/3.10.3-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.10.3",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "octave": {
             "package": "Octave",
             "categories": [
@@ -1053,6 +3255,56 @@
                 }
             }
         },
+        "openpyxl": {
+            "package": "openpyxl",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "A Python library to read/write Excel 2010 xlsx/xlsm files",
+            "homepage": "https://openpyxl.readthedocs.io",
+            "apps": {
+                "openpyxl 3.1.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "openpyxl/3.1.5-GCCcore-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.5",
+                    "toolchain": "GCCcore/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "openpyxl 3.1.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "openpyxl/3.1.5-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.1.5",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "optuna": {
             "package": "Optuna",
             "categories": [
@@ -1077,6 +3329,69 @@
                     ],
                     "gpu": false,
                     "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "orthofinder": {
+            "package": "OrthoFinder",
+            "categories": [
+                "phylogenetics",
+                "molecular biology"
+            ],
+            "description": "OrthoFinder is a fast, accurate and comprehensive platform for comparative genomics",
+            "homepage": "https://github.com/OrthoFinder/OrthoFinder",
+            "apps": {
+                "OrthoFinder 3.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "OrthoFinder/3.1.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "orthofinder"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pandoc": {
+            "package": "Pandoc",
+            "categories": [
+                "data organisation"
+            ],
+            "description": "If you need to convert files from one markup format into another, pandoc is your swiss-army knife",
+            "homepage": "https://pandoc.org",
+            "apps": {
+                "Pandoc 3.8.2.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Pandoc/3.8.2.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.8.2.1",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pandoc"
+                    ],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
@@ -1114,6 +3429,69 @@
                 }
             }
         },
+        "pcangsd": {
+            "package": "PCAngsd",
+            "categories": [
+                "variant analysis"
+            ],
+            "description": "Framework for analyzing low depth NGS data in heterogeneous populations using PCA.",
+            "homepage": "https://www.popgen.dk/software/index.php/PCAngsd",
+            "apps": {
+                "PCAngsd 1.36.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PCAngsd/1.36.4-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.36.4",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pcangsd"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pdal": {
+            "package": "PDAL",
+            "categories": [
+                "shape analysis",
+                "data management"
+            ],
+            "description": "PDAL is Point Data Abstraction Library. It is a C/C++ open source library and applications for translating and processing point cloud data. It is not limited to LiDAR data, although the focus and impetus for many of the tools in the library have their origins in LiDAR.",
+            "homepage": "https://pdal.io/",
+            "apps": {
+                "PDAL 2.9.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PDAL/2.9.3-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.9.3",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pdal"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "plotly": {
             "package": "plotly.py",
             "categories": [
@@ -1143,10 +3521,274 @@
                 }
             }
         },
+        "polars": {
+            "package": "polars",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Polars is a blazingly fast DataFrame library for manipulating structured data. The core is written in Rust and this module provides its interface for Python.",
+            "homepage": "https://pola.rs/",
+            "apps": {
+                "Polars 1.41.2 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "polars/1.41.2-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.41.2",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "prodigal": {
+            "package": "prodigal",
+            "categories": [
+                "genome assembly"
+            ],
+            "description": "Prodigal (Prokaryotic Dynamic Programming Genefinding Algorithm) is a microbial (bacterial and archaeal) gene finding program developed at Oak Ridge National Laboratory and the University of Tennessee.",
+            "homepage": "https://github.com/hyattpd/Prodigal/",
+            "apps": {
+                "Prodigal 2.6.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "prodigal/2.6.3-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.6.3",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "prodigal"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "psycopg": {
+            "package": "psycopg",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Psycopg is the most popular PostgreSQL adapter for the Python programming language.",
+            "homepage": "https://psycopg.org/",
+            "apps": {
+                "psycopg 3.2.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "psycopg/3.2.9-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.2.9",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "psycopg 3.3.4 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "psycopg/3.3.4-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.3.4",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pybedtools": {
+            "package": "pybedtools",
+            "categories": [
+                "sequence analysis",
+                "programming"
+            ],
+            "description": "pybedtools wraps and extends BEDTools and offers feature-level manipulations from within Python.",
+            "homepage": "https://daler.github.io/pybedtools",
+            "apps": {
+                "pybedtools 0.12.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "pybedtools/0.12.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.12.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pybigwig": {
+            "package": "pyBigWig",
+            "categories": [
+                "functional genomics",
+                "programming"
+            ],
+            "description": "A python extension, written in C, for quick access to bigBed files and access to and creation of bigWig files.",
+            "homepage": "https://github.com/deeptools/pyBigWig",
+            "apps": {
+                "pyBigWig 0.3.24 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "pyBigWig/0.3.24-gfbf-2024a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.3.24",
+                    "toolchain": "gfbf/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyedflib": {
+            "package": "pyEDFlib",
+            "categories": [
+                "electrophysiology",
+                "programming"
+            ],
+            "description": "pyEDFlib is a python library to read/write EDF+/BDF+ files based on EDFlib.",
+            "homepage": "https://pyedflib.readthedocs.io/",
+            "apps": {
+                "pyEDFlib 0.1.42 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "pyEDFlib/0.1.42-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.1.42",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyfaidx": {
+            "package": "pyfaidx",
+            "categories": [
+                "sequence analysis",
+                "programming"
+            ],
+            "description": "pyfaidx: efficient pythonic random access to fasta subsequences",
+            "homepage": "https://pypi.python.org/pypi/pyfaidx",
+            "apps": {
+                "pyfaidx 0.9.0.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "pyfaidx/0.9.0.3-GCCcore-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.9.0.3",
+                    "toolchain": "GCCcore/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "faidx"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyhmmer": {
+            "package": "PyHMMER",
+            "categories": [
+                "sequence analysis",
+                "programming"
+            ],
+            "description": "HMMER is a biological sequence analysis tool that uses profile hidden Markov models to search for sequence homologs. HMMER3 is developed and maintained by the Eddy/Rivas Laboratory at Harvard University. pyhmmer is a Python package, implemented using the Cython language, that provides bindings to HMMER3. It directly interacts with the HMMER internals, which has the following advantages over CLI wrappers (like hmmer-py)",
+            "homepage": "https://github.com/althonos/pyhmmer",
+            "apps": {
+                "PyHMMER 0.12.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PyHMMER/0.12.0-gompi-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.12.0",
+                    "toolchain": "gompi/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "pysam": {
             "package": "Pysam",
             "categories": [
-                "molecular biology",
+                "sequence analysis",
                 "programming"
             ],
             "description": "Pysam is a python module for reading and manipulating Samfiles. It's a lightweight wrapper of the samtools C-API. Pysam also includes an interface for tabix.",
@@ -1173,6 +3815,177 @@
                 }
             }
         },
+        "pytables": {
+            "package": "PyTables",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "PyTables is a package for managing hierarchical datasets and designed to efficiently and easily cope with extremely large amounts of data. PyTables is built on top of the HDF5 library, using the Python language and the NumPy package. It features an object-oriented interface that, combined with C extensions for the performance-critical parts of the code (generated using Cython), makes it a fast, yet extremely easy to use tool for interactively browsing, processing and searching very large amounts of data. One important feature of PyTables is that it optimizes memory and disk resources so that data takes much less space (specially if on-flight compression is used) than other solutions such as relational or object oriented databases.",
+            "homepage": "https://www.pytables.org",
+            "apps": {
+                "PyTables 3.10.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PyTables/3.10.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.10.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "PyTables 3.11.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "PyTables/3.11.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.11.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "python-igraph": {
+            "package": "python-igraph",
+            "categories": [
+                "molecular biology",
+                "programming"
+            ],
+            "description": "Python interface to the igraph high performance graph library, primarily aimed at complex network research and analysis.",
+            "homepage": "https://igraph.org/python",
+            "apps": {
+                "python-igraph 0.11.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "python-igraph/0.11.9-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.11.9",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyvista": {
+            "package": "PyVista",
+            "categories": [
+                "visualization",
+                "shape analysis"
+            ],
+            "description": "3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK)",
+            "homepage": "https://docs.pyvista.org/",
+            "apps": {
+                "PyVista 0.48.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PyVista/0.48.4-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.48.4",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pywavelets": {
+            "package": "PyWavelets",
+            "categories": [
+                "image processing",
+                "quantitative imaging"
+            ],
+            "description": "PyWavelets is open source wavelet transform software for Python.",
+            "homepage": "https://pywavelets.readthedocs.io",
+            "apps": {
+                "PyWavelets 1.9.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PyWavelets/1.9.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.9.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "qtconsole": {
+            "package": "Qtconsole",
+            "categories": [
+                "programming"
+            ],
+            "description": "A rich Qt-based console for working with Jupyter kernels, supporting rich media output, session export, and more. The Qtconsole is a very lightweight application that largely feels like a terminal, but provides a number of enhancements only possible in a GUI, such as inline figures, proper multiline editing with syntax highlighting, graphical calltips, and more.",
+            "homepage": "https://jupyter.org/",
+            "apps": {
+                "Jupyter QtConsole 5.7.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Qtconsole/5.7.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.7.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-qtconsole"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
         "r": {
             "package": "R",
             "categories": [
@@ -1193,6 +4006,29 @@
                     "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                },
+                "R 4.6.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R/4.6.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.6.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
@@ -1236,6 +4072,29 @@
                     "terminal": true,
                     "show_in_menu": true,
                     "show_in_applist": true
+                },
+                "R + Bioconductor 3.23 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R-bundle-Bioconductor/3.23-foss-2026.1-R-4.6.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.23",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
                 }
             }
         },
@@ -1269,14 +4128,131 @@
                     "terminal": true,
                     "show_in_menu": true,
                     "show_in_applist": true
+                },
+                "R + CRAN 2026.07 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R-bundle-CRAN/2026.07-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.07",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "r-inla": {
+            "package": "R-INLA",
+            "categories": [
+                "statistics",
+                "programming"
+            ],
+            "description": "R-INLA is a package in R that do approximate Bayesian inference for Latent Gaussian Models.",
+            "homepage": "https://www.r-inla.org",
+            "apps": {
+                "R-INLA 25.06.22 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "R-INLA/25.06.22-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "25.06.22",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ray": {
+            "package": "Ray-project",
+            "categories": [
+                "machine learning",
+                "workflows"
+            ],
+            "description": "Ray is a fast and simple framework for building and running distributed applications.",
+            "homepage": "https://docs.ray.io/en/latest/",
+            "apps": {
+                "Ray 2.47.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Ray-project/2.47.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.47.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ray"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "rclone": {
+            "package": "rclone",
+            "categories": [
+                "data management"
+            ],
+            "description": "Rclone is a command line program to sync files and directories to and from a variety of online storage services",
+            "homepage": "https://rclone.org",
+            "apps": {
+                "rclone 1.75.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "rclone/1.75.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.75.1",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "rclone"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
         "rdkit": {
             "package": "RDKit",
             "categories": [
-                "molecular biology",
-                "molecular imaging"
+                "molecular modelling",
+                "molecular biology"
             ],
             "description": "RDKit is a collection of cheminformatics and machine-learning software written in C++ and Python.",
             "homepage": "https://www.rdkit.org",
@@ -1290,6 +4266,36 @@
                     ],
                     "software_version": "2026.03.4",
                     "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "rpy2": {
+            "package": "rpy2",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "rpy2 is an interface to R running embedded in a Python process.",
+            "homepage": "https://rpy2.github.io",
+            "apps": {
+                "rpy2 3.6.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "rpy2/3.6.4-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.6.4",
+                    "toolchain": "foss/2025a",
                     "arch": [
                         "aarch64",
                         "x86_64"
@@ -1337,7 +4343,7 @@
         "salmon": {
             "package": "Salmon",
             "categories": [
-                "molecular biology"
+                "functional genomics"
             ],
             "description": "Salmon is a wicked-fast program to produce a highly-accurate, transcript-level quantification estimate from RNA-seq data.",
             "homepage": "https://github.com/COMBINE-lab/salmon",
@@ -1368,7 +4374,7 @@
         "samtools": {
             "package": "SAMtools",
             "categories": [
-                "molecular biology"
+                "sequence analysis"
             ],
             "description": "SAM Tools provide various utilities for manipulating alignments in the SAM format, including sorting, merging, indexing and generating alignments in a per-position format.",
             "homepage": "https://www.htslib.org/",
@@ -1390,6 +4396,58 @@
                     "exec": [
                         "samtools"
                     ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SAMtools 1.23.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SAMtools/1.23.1-GCC-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.23.1",
+                    "toolchain": "GCC/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "samtools"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scikit-bio": {
+            "package": "scikit-bio",
+            "categories": [
+                "metagenomics",
+                "programming"
+            ],
+            "description": "scikit-bio is an open-source, BSD-licensed Python 3 package providing data structures, algorithms and educational resources for bioinformatics.",
+            "homepage": "http://scikit-bio.org",
+            "apps": {
+                "scikit-bio 0.7.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "scikit-bio/0.7.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.7.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
@@ -1454,6 +4512,76 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "scikit-learn 1.8.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "scikit-learn/1.8.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.8.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scipy-bundle": {
+            "package": "SciPy-bundle",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "Bundle of Python packages for scientific software",
+            "homepage": "https://python.org/",
+            "apps": {
+                "SciPy Bundle 2025.07 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SciPy-bundle/2025.07-lfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.07",
+                    "toolchain": "lfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SciPy Bundle 2026.05 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SciPy-bundle/2026.05-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.05",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
@@ -1487,10 +4615,177 @@
                 }
             }
         },
+        "smcpp": {
+            "package": "SMC++",
+            "categories": [
+                "variant analysis"
+            ],
+            "description": "SMC++ is a program for estimating the size history of populations from whole genome sequence data.",
+            "homepage": "https://github.com/popgenmethods/smcpp",
+            "apps": {
+                "SMC++ 1.15.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SMC++/1.15.4-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.15.4",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "smc++"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "snakemake": {
+            "package": "snakemake",
+            "categories": [
+                "workflows"
+            ],
+            "description": "The Snakemake workflow management system is a tool to create reproducible and scalable data analyses.",
+            "homepage": "https://snakemake.readthedocs.io",
+            "apps": {
+                "Snakemake 9.22.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "snakemake/9.22.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.22.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "snakemake"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sqlalchemy": {
+            "package": "SQLAlchemy",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "SQLAlchemy is the Python SQL toolkit and Object Relational Mapper that gives application developers the full power and flexibility of SQL. SQLAlchemy provides a full suite of well known enterprise-level persistence patterns, designed for efficient and high-performing database access, adapted into a simple and Pythonic domain language.",
+            "homepage": "https://www.sqlalchemy.org/",
+            "apps": {
+                "SQLAlchemy 2.0.41 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SQLAlchemy/2.0.41-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.0.41",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SQLAlchemy 2.0.51 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SQLAlchemy/2.0.51-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.0.51",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sqlite": {
+            "package": "SQLite",
+            "categories": [
+                "data management"
+            ],
+            "description": "SQLite: SQL Database Engine in a C Library",
+            "homepage": "https://www.sqlite.org/",
+            "apps": {
+                "SQLite 3.50.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SQLite/3.50.1-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.50.1",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "sqlite3"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SQLite 3.51.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SQLite/3.51.1-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.51.1",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "sqlite3"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "star": {
             "package": "STAR",
             "categories": [
-                "molecular biology"
+                "functional genomics"
             ],
             "description": "STAR aligns RNA-seq reads to a reference genome using uncompressed suffix arrays.",
             "homepage": "https://github.com/alexdobin/STAR",
@@ -1548,10 +4843,156 @@
                 }
             }
         },
+        "sympy": {
+            "package": "sympy",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "SymPy is a Python library for symbolic mathematics. It aims to become a full-featured computer algebra system (CAS) while keeping the code as simple as possible in order to be comprehensible and easily extensible. SymPy is written entirely in Python and does not require any external libraries.",
+            "homepage": "https://sympy.org/",
+            "apps": {
+                "SymPy 1.14.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "sympy/1.14.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.14.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SymPy 1.14.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "sympy/1.14.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.14.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "tensorboard": {
+            "package": "tensorboard",
+            "categories": [
+                "machine learning",
+                "visualization"
+            ],
+            "description": "TensorBoard is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs.",
+            "homepage": "https://github.com/tensorflow/tensorboard",
+            "apps": {
+                "TensorBoard 2.20.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "tensorboard/2.20.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.20.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "tensorboard"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "toil": {
+            "package": "toil",
+            "categories": [
+                "workflows"
+            ],
+            "description": "A scalable, efficient, cross-platform (Linux/macOS) and easy-to-use workflow engine in pure Python. This installation contains toil, with the cwl extras.",
+            "homepage": "https://github.com/DataBiosphere/toil",
+            "apps": {
+                "Toil 9.6.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "toil/9.6.0-foss-2026.1-cwl",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "9.6.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "toil-cwl-runner"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "tracy": {
+            "package": "tracy",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "Tracy is a command-line application for basecalling, alignment, assembly and deconvolution of Sanger chromatogram trace files.",
+            "homepage": "https://github.com/gear-genomics/tracy",
+            "apps": {
+                "tracy 0.9.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "tracy/0.9.1-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.9.1",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "tracy"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "trimmomatic": {
             "package": "Trimmomatic",
             "categories": [
-                "molecular biology"
+                "quality control",
+                "sequence analysis"
             ],
             "description": "Trimmomatic performs a variety of useful trimming tasks for illumina paired-end and single ended data.The selection of trimming steps and their associated parameters are supplied on the command line.",
             "homepage": "http://www.usadellab.org/cms/?page=trimmomatic",
@@ -1577,10 +5018,41 @@
                 }
             }
         },
+        "trnascan-se": {
+            "package": "tRNAscan-SE",
+            "categories": [
+                "genome assembly"
+            ],
+            "description": "tRNAscan-SE is the most widely employed tool for identifying and annotating tRNA genes in genomes.",
+            "homepage": "http://trna.ucsc.edu/tRNAscan-SE/",
+            "apps": {
+                "tRNAscan-SE 2.0.12 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "tRNAscan-SE/2.0.12-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.0.12",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "tRNAscan-SE"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "vcftools": {
             "package": "VCFtools",
             "categories": [
-                "molecular biology"
+                "variant analysis"
             ],
             "description": "The aim of VCFtools is to provide easily accessible methods for working with complex genetic variation data in the form of VCF files.",
             "homepage": "https://vcftools.github.io",
@@ -1604,6 +5076,69 @@
                     ],
                     "gui": false,
                     "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "viennarna": {
+            "package": "ViennaRNA",
+            "categories": [
+                "sequence analysis"
+            ],
+            "description": "The Vienna RNA Package consists of a C code library and several stand-alone programs for the prediction and comparison of RNA secondary structures.",
+            "homepage": "https://www.tbi.univie.ac.at/RNA/",
+            "apps": {
+                "ViennaRNA 2.7.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ViennaRNA/2.7.2-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.7.2",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "RNAfold"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "vitables": {
+            "package": "ViTables",
+            "categories": [
+                "data management",
+                "visualization"
+            ],
+            "description": "ViTables is a component of the PyTables family. It is a GUI for browsing and editing files in both PyTables and HDF5 formats.",
+            "homepage": "https://vitables.org",
+            "apps": {
+                "ViTables 3.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ViTables/3.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "vitables"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
                     "show_in_applist": true
                 }
             }
@@ -1637,6 +5172,38 @@
                 }
             }
         },
+        "wally": {
+            "package": "wally",
+            "categories": [
+                "sequence analysis",
+                "visualization"
+            ],
+            "description": "Wally is a command-line application for plotting aligned sequencing reads in BAM/CRAM format and for the visualization of genomic variants.",
+            "homepage": "https://github.com/tobiasrausch/wally",
+            "apps": {
+                "wally 0.9.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "wally/0.9.2-GCC-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.9.2",
+                    "toolchain": "GCC/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "wally"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "xarray": {
             "package": "xarray",
             "categories": [
@@ -1657,6 +5224,26 @@
                     "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "xarray 2026.4.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "xarray/2026.4.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.4.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,

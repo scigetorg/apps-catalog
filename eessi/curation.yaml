@@ -60,9 +60,9 @@ packages:
       - neuroimaging
       - microscopy
       - datascience
+      - dermatology
       - preclinical
       - molecular-imaging
-      - dermatology
       - genomics
       - omop
     categories:
@@ -167,6 +167,64 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
+  JupyterLab:
+    id: jupyterlab
+    domains:
+      - datascience
+      - genomics
+      - omop
+    categories:
+      - programming
+      - workflows
+    launchers:
+      - name: JupyterLab
+        exec: [jupyter-lab]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  IPython:
+    id: ipython
+    domains:
+      - datascience
+      - neuroimaging
+      - genomics
+    categories:
+      - programming
+    launchers:
+      - name: IPython
+        exec: [ipython]
+        gui: false
+        terminal: true
+        show_in_menu: false
+        show_in_applist: true
+
+  Qtconsole:
+    id: qtconsole
+    domains:
+      - datascience
+    categories:
+      - programming
+    launchers:
+      - name: Jupyter QtConsole
+        exec: [jupyter-qtconsole]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  code-server:
+    id: code-server
+    domains:
+      - datascience
+    categories:
+      - programming
+    launchers:
+      - name: VS Code (code-server)
+        exec: [code-server]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
   napari:
     id: napari
     domains:
@@ -184,18 +242,52 @@ packages:
         show_in_menu: true
         show_in_applist: true
 
+  ViTables:
+    id: vitables
+    domains:
+      - microscopy
+      - datascience
+      - preclinical
+    categories:
+      - data management
+      - visualization
+    launchers:
+      - name: ViTables
+        exec: [vitables]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
   VTK:
     id: vtk
     domains:
       - neuroimaging
       - microscopy
+      - dermatology
       - preclinical
       - molecular-imaging
-      - dermatology
     categories:
       - visualization
     launchers:
       - name: VTK
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PyVista:
+    id: pyvista
+    domains:
+      - neuroimaging
+      - microscopy
+      - dermatology
+      - preclinical
+      - molecular-imaging
+    categories:
+      - visualization
+      - shape analysis
+    launchers:
+      - name: PyVista
         exec: []
         gui: false
         show_in_menu: false
@@ -220,13 +312,40 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
+  Graphviz:
+    id: graphviz
+    domains:
+      - datascience
+    categories:
+      - visualization
+    launchers:
+      - name: Graphviz
+        exec: [dot]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Pandoc:
+    id: pandoc
+    domains:
+      - datascience
+      - omop
+    categories:
+      - data organisation
+    launchers:
+      - name: Pandoc
+        exec: [pandoc]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
   GROMACS:
     id: gromacs
     domains:
       - molecular-imaging
     categories:
+      - molecular modelling
       - molecular biology
-      - molecular imaging
     gpu: optional
     launchers:
       - name: GROMACS
@@ -240,8 +359,8 @@ packages:
     domains:
       - molecular-imaging
     categories:
+      - molecular modelling
       - molecular biology
-      - molecular imaging
     launchers:
       - name: LAMMPS
         exec: [lmp]
@@ -255,10 +374,71 @@ packages:
       - molecular-imaging
       - preclinical
     categories:
+      - molecular modelling
       - molecular biology
-      - molecular imaging
     launchers:
       - name: RDKit
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  SciPy-bundle:
+    id: scipy-bundle
+    domains:
+      - neuroimaging
+      - microscopy
+      - datascience
+      - dermatology
+      - preclinical
+      - molecular-imaging
+      - genomics
+      - omop
+    categories:
+      - programming
+      - statistics
+    launchers:
+      - name: SciPy Bundle
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  matplotlib:
+    id: matplotlib
+    domains:
+      - neuroimaging
+      - microscopy
+      - datascience
+      - dermatology
+      - preclinical
+      - molecular-imaging
+      - genomics
+      - omop
+    categories:
+      - visualization
+      - programming
+    launchers:
+      - name: Matplotlib
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  h5py:
+    id: h5py
+    domains:
+      - neuroimaging
+      - microscopy
+      - datascience
+      - preclinical
+      - molecular-imaging
+      - genomics
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: h5py
         exec: []
         gui: false
         show_in_menu: false
@@ -287,9 +467,9 @@ packages:
     domains:
       - neuroimaging
       - microscopy
+      - dermatology
       - preclinical
       - molecular-imaging
-      - dermatology
     categories:
       - image segmentation
       - quantitative imaging
@@ -326,6 +506,7 @@ packages:
     domains:
       - microscopy
       - preclinical
+      - molecular-imaging
       - dermatology
     categories:
       - quantitative imaging
@@ -337,14 +518,32 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
+  PyWavelets:
+    id: pywavelets
+    domains:
+      - neuroimaging
+      - preclinical
+      - molecular-imaging
+    categories:
+      - image processing
+      - quantitative imaging
+    launchers:
+      - name: PyWavelets
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
   dask:
     id: dask
     domains:
       - neuroimaging
       - microscopy
       - datascience
-      - preclinical
       - dermatology
+      - preclinical
+      - molecular-imaging
+      - genomics
       - omop
     categories:
       - data management
@@ -364,7 +563,9 @@ packages:
       - microscopy
       - datascience
       - preclinical
+      - molecular-imaging
       - dermatology
+      - genomics
     categories:
       - data management
       - programming
@@ -382,7 +583,9 @@ packages:
       - microscopy
       - datascience
       - preclinical
+      - molecular-imaging
       - dermatology
+      - genomics
     categories:
       - data management
       - programming
@@ -423,10 +626,164 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
+  polars:
+    id: polars
+    domains:
+      - datascience
+      - omop
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: Polars
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  DeltaLake:
+    id: deltalake
+    domains:
+      - datascience
+      - omop
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: Delta Lake
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PyTables:
+    id: pytables
+    domains:
+      - datascience
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: PyTables
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  modin:
+    id: modin
+    domains:
+      - datascience
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: Modin
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  SQLite:
+    id: sqlite
+    domains:
+      - datascience
+      - omop
+    categories:
+      - data management
+    launchers:
+      - name: SQLite
+        exec: [sqlite3]
+        gui: false
+        terminal: true
+        show_in_menu: false
+        show_in_applist: true
+
+  SQLAlchemy:
+    id: sqlalchemy
+    domains:
+      - datascience
+      - omop
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: SQLAlchemy
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  psycopg:
+    id: psycopg
+    domains:
+      - datascience
+      - omop
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: psycopg
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  openpyxl:
+    id: openpyxl
+    domains:
+      - datascience
+      - omop
+    categories:
+      - data management
+      - programming
+    launchers:
+      - name: openpyxl
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  rclone:
+    id: rclone
+    domains:
+      - datascience
+      - genomics
+      - neuroimaging
+      - microscopy
+    categories:
+      - data management
+    launchers:
+      - name: rclone
+        exec: [rclone]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  awscli:
+    id: awscli
+    domains:
+      - datascience
+      - genomics
+    categories:
+      - data management
+    launchers:
+      - name: AWS CLI
+        exec: [aws]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
   statsmodels:
     id: statsmodels
     domains:
+      - neuroimaging
+      - microscopy
       - datascience
+      - dermatology
+      - preclinical
+      - molecular-imaging
+      - genomics
       - omop
     categories:
       - statistics
@@ -438,10 +795,89 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
+  JAGS:
+    id: jags
+    domains:
+      - datascience
+      - molecular-imaging
+      - preclinical
+      - omop
+    categories:
+      - statistics
+    launchers:
+      - name: JAGS
+        exec: [jags]
+        gui: false
+        terminal: true
+        show_in_menu: false
+        show_in_applist: true
+
+  R-INLA:
+    id: r-inla
+    domains:
+      - datascience
+      - omop
+    categories:
+      - statistics
+      - programming
+    launchers:
+      - name: R-INLA
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  sympy:
+    id: sympy
+    domains:
+      - datascience
+    categories:
+      - programming
+      - statistics
+    launchers:
+      - name: SymPy
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  rpy2:
+    id: rpy2
+    domains:
+      - datascience
+      - omop
+    categories:
+      - programming
+      - statistics
+    launchers:
+      - name: rpy2
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  networkx:
+    id: networkx
+    domains:
+      - neuroimaging
+      - datascience
+      - genomics
+    categories:
+      - statistics
+      - visualization
+    launchers:
+      - name: NetworkX
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
   Optuna:
     id: optuna
     domains:
       - datascience
+      - dermatology
+      - neuroimaging
       - omop
     categories:
       - machine learning
@@ -453,11 +889,73 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
+  MLflow:
+    id: mlflow
+    domains:
+      - datascience
+      - omop
+    categories:
+      - machine learning
+      - workflows
+    launchers:
+      - name: MLflow
+        exec: [mlflow]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  tensorboard:
+    id: tensorboard
+    domains:
+      - datascience
+    categories:
+      - machine learning
+      - visualization
+    launchers:
+      - name: TensorBoard
+        exec: [tensorboard]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  NLTK:
+    id: nltk
+    domains:
+      - datascience
+    categories:
+      - machine learning
+      - programming
+    launchers:
+      - name: NLTK
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Ray-project:
+    id: ray
+    domains:
+      - datascience
+    categories:
+      - machine learning
+      - workflows
+    launchers:
+      - name: Ray
+        exec: [ray]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
   Seaborn:
     id: seaborn
     domains:
+      - neuroimaging
+      - microscopy
       - datascience
       - dermatology
+      - preclinical
+      - molecular-imaging
+      - genomics
       - omop
     categories:
       - visualization
@@ -472,8 +970,13 @@ packages:
   plotly.py:
     id: plotly
     domains:
+      - neuroimaging
+      - microscopy
       - datascience
       - dermatology
+      - preclinical
+      - molecular-imaging
+      - genomics
       - omop
     categories:
       - visualization
@@ -498,116 +1001,197 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
+  snakemake:
+    id: snakemake
+    domains:
+      - datascience
+      - genomics
+    categories:
+      - workflows
+    launchers:
+      - name: Snakemake
+        exec: [snakemake]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  cwltool:
+    id: cwltool
+    domains:
+      - datascience
+      - genomics
+    categories:
+      - workflows
+    launchers:
+      - name: cwltool
+        exec: [cwltool]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Nextflow:
+    id: nextflow
+    domains:
+      - genomics
+    categories:
+      - workflows
+    launchers:
+      - name: Nextflow
+        exec: [nextflow]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  toil:
+    id: toil
+    domains:
+      - genomics
+      - datascience
+    categories:
+      - workflows
+    launchers:
+      - name: Toil
+        exec: [toil-cwl-runner]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Elephant:
+    id: elephant
+    domains:
+      - neuroimaging
+    categories:
+      - electrophysiology
+      - programming
+    launchers:
+      - name: Elephant
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  neo:
+    id: neo
+    domains:
+      - neuroimaging
+    categories:
+      - electrophysiology
+      - data management
+    launchers:
+      - name: Neo
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  pyEDFlib:
+    id: pyedflib
+    domains:
+      - neuroimaging
+    categories:
+      - electrophysiology
+      - programming
+    launchers:
+      - name: pyEDFlib
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  mrcfile:
+    id: mrcfile
+    domains:
+      - microscopy
+    categories:
+      - cryo EM
+      - data management
+    launchers:
+      - name: mrcfile
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ctffind:
+    id: ctffind
+    domains:
+      - microscopy
+    categories:
+      - cryo EM
+    launchers:
+      - name: CTFFIND
+        exec: [ctffind]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ImageMagick:
+    id: imagemagick
+    domains:
+      - microscopy
+      - dermatology
+    categories:
+      - image processing
+    launchers:
+      - name: ImageMagick
+        exec: [magick]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  FFmpeg:
+    id: ffmpeg
+    domains:
+      - microscopy
+      - dermatology
+    categories:
+      - image processing
+      - visualization
+    launchers:
+      - name: FFmpeg
+        exec: [ffmpeg]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PDAL:
+    id: pdal
+    domains:
+      - dermatology
+    categories:
+      - shape analysis
+      - data management
+    launchers:
+      - name: PDAL
+        exec: [pdal]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  meshio:
+    id: meshio
+    domains:
+      - dermatology
+      - preclinical
+    categories:
+      - shape analysis
+      - data management
+    launchers:
+      - name: meshio
+        exec: [meshio]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
   SAMtools:
     id: samtools
     domains:
-      - molecular-imaging
       - genomics
     categories:
-      - molecular biology
+      - sequence analysis
     launchers:
       - name: SAMtools
         exec: [samtools]
-        gui: false
-        show_in_menu: false
-        show_in_applist: true
-
-  BCFtools:
-    id: bcftools
-    domains:
-      - molecular-imaging
-      - genomics
-    categories:
-      - molecular biology
-    launchers:
-      - name: BCFtools
-        exec: [bcftools]
-        gui: false
-        show_in_menu: false
-        show_in_applist: true
-
-  BLAST+:
-    id: blast-plus
-    domains:
-      - molecular-imaging
-      - genomics
-    categories:
-      - molecular biology
-    launchers:
-      - name: BLAST+
-        exec: [blastn]
-        gui: false
-        show_in_menu: false
-        show_in_applist: true
-
-  Bowtie2:
-    id: bowtie2
-    domains:
-      - molecular-imaging
-      - genomics
-    categories:
-      - molecular biology
-    launchers:
-      - name: Bowtie2
-        exec: [bowtie2]
-        gui: false
-        show_in_menu: false
-        show_in_applist: true
-
-  HMMER:
-    id: hmmer
-    domains:
-      - molecular-imaging
-      - genomics
-    categories:
-      - molecular biology
-    launchers:
-      - name: HMMER
-        exec: [hmmsearch]
-        gui: false
-        show_in_menu: false
-        show_in_applist: true
-
-  IQ-TREE:
-    id: iq-tree
-    domains:
-      - molecular-imaging
-      - genomics
-    categories:
-      - molecular biology
-    # EESSI 2023.06 ships IQ-TREE 2.x (binary `iqtree2`); restrict this `iqtree3`
-    # launcher to IQ-TREE 3.x builds.
-    version_pattern: "^3\\."
-    launchers:
-      - name: IQ-TREE
-        exec: [iqtree3]
-        gui: false
-        show_in_menu: false
-        show_in_applist: true
-
-  FastQC:
-    id: fastqc
-    domains:
-      - genomics
-    categories:
-      - molecular biology
-      - visualization
-    launchers:
-      - name: FastQC
-        exec: [fastqc]
-        gui: true
-        show_in_menu: true
-        show_in_applist: true
-
-  BEDTools:
-    id: bedtools
-    domains:
-      - genomics
-    categories:
-      - molecular biology
-    launchers:
-      - name: BEDTools
-        exec: [bedtools]
         gui: false
         show_in_menu: false
         show_in_applist: true
@@ -617,7 +1201,7 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - sequence analysis
     launchers:
       - name: HTSlib
         exec: [bgzip]
@@ -630,10 +1214,23 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - sequence analysis
     launchers:
       - name: BWA
         exec: [bwa]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Bowtie2:
+    id: bowtie2
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: Bowtie2
+        exec: [bowtie2]
         gui: false
         show_in_menu: false
         show_in_applist: true
@@ -643,7 +1240,7 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - sequence analysis
     launchers:
       - name: minimap2
         exec: [minimap2]
@@ -651,30 +1248,253 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
-  STAR:
-    id: star
+  BLAST+:
+    id: blast-plus
     domains:
       - genomics
     categories:
-      - molecular biology
+      - sequence analysis
     launchers:
-      - name: STAR
-        exec: [STAR]
+      - name: BLAST+
+        exec: [blastn]
         gui: false
         show_in_menu: false
         show_in_applist: true
 
-  Salmon:
-    id: salmon
+  HMMER:
+    id: hmmer
     domains:
       - genomics
     categories:
-      - molecular biology
+      - sequence analysis
     launchers:
-      - name: Salmon
-        exec: [salmon]
+      - name: HMMER
+        exec: [hmmsearch]
         gui: false
         show_in_menu: false
+        show_in_applist: true
+
+  DIAMOND:
+    id: diamond
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: DIAMOND
+        exec: [diamond]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MMseqs2:
+    id: mmseqs2
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: MMseqs2
+        exec: [mmseqs]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MUMmer:
+    id: mummer
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: MUMmer
+        exec: [nucmer]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  BEDTools:
+    id: bedtools
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: BEDTools
+        exec: [bedtools]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MAFFT:
+    id: mafft
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: MAFFT
+        exec: [mafft]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  EMBOSS:
+    id: emboss
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: EMBOSS
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  HH-suite:
+    id: hh-suite
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: HH-suite
+        exec: [hhblits]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  CD-HIT:
+    id: cd-hit
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: CD-HIT
+        exec: [cd-hit]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Infernal:
+    id: infernal
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: Infernal
+        exec: [cmsearch]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ViennaRNA:
+    id: viennarna
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: ViennaRNA
+        exec: [RNAfold]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MEME:
+    id: meme
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: MEME Suite
+        exec: [meme]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Jellyfish:
+    id: jellyfish
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: Jellyfish
+        exec: [jellyfish]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  BEDOPS:
+    id: bedops
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: BEDOPS
+        exec: [bedops]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  BamTools:
+    id: bamtools
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: BamTools
+        exec: [bamtools]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  tracy:
+    id: tracy
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+    launchers:
+      - name: tracy
+        exec: [tracy]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  wally:
+    id: wally
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+      - visualization
+    launchers:
+      - name: wally
+        exec: [wally]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  FastQC:
+    id: fastqc
+    domains:
+      - genomics
+    categories:
+      - quality control
+      - visualization
+    launchers:
+      - name: FastQC
+        exec: [fastqc]
+        gui: true
+        show_in_menu: true
         show_in_applist: true
 
   MultiQC:
@@ -682,7 +1502,7 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - quality control
       - visualization
     launchers:
       - name: MultiQC
@@ -696,7 +1516,8 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - quality control
+      - sequence analysis
     launchers:
       - name: fastp
         exec: [fastp]
@@ -709,10 +1530,171 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - quality control
+      - sequence analysis
     launchers:
       - name: Trimmomatic
         exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  cutadapt:
+    id: cutadapt
+    domains:
+      - genomics
+    categories:
+      - quality control
+      - sequence analysis
+    launchers:
+      - name: cutadapt
+        exec: [cutadapt]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  NanoPlot:
+    id: nanoplot
+    domains:
+      - genomics
+    categories:
+      - quality control
+      - visualization
+    launchers:
+      - name: NanoPlot
+        exec: [NanoPlot]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Alfred:
+    id: alfred
+    domains:
+      - genomics
+    categories:
+      - quality control
+      - sequence analysis
+    launchers:
+      - name: Alfred
+        exec: [alfred]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Flye:
+    id: flye
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+    launchers:
+      - name: Flye
+        exec: [flye]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  ABySS:
+    id: abyss
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+    launchers:
+      - name: ABySS
+        exec: [abyss-pe]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Bandage:
+    id: bandage
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+      - visualization
+    launchers:
+      - name: Bandage
+        exec: [Bandage]
+        gui: true
+        show_in_menu: true
+        show_in_applist: true
+
+  AUGUSTUS:
+    id: augustus
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+    launchers:
+      - name: AUGUSTUS
+        exec: [augustus]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  bakta:
+    id: bakta
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+    launchers:
+      - name: Bakta
+        exec: [bakta]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  prodigal:
+    id: prodigal
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+    launchers:
+      - name: Prodigal
+        exec: [prodigal]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  tRNAscan-SE:
+    id: trnascan-se
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+    launchers:
+      - name: tRNAscan-SE
+        exec: [tRNAscan-SE]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  GenomeTools:
+    id: genometools
+    domains:
+      - genomics
+    categories:
+      - genome assembly
+    launchers:
+      - name: GenomeTools
+        exec: [gt]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  BCFtools:
+    id: bcftools
+    domains:
+      - genomics
+    categories:
+      - variant analysis
+    launchers:
+      - name: BCFtools
+        exec: [bcftools]
         gui: false
         show_in_menu: false
         show_in_applist: true
@@ -722,7 +1704,7 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - variant analysis
     launchers:
       - name: GATK
         exec: [gatk]
@@ -735,7 +1717,7 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - variant analysis
     launchers:
       - name: VCFtools
         exec: [vcftools]
@@ -743,81 +1725,93 @@ packages:
         show_in_menu: false
         show_in_applist: true
 
-  DIAMOND:
-    id: diamond
+  Delly:
+    id: delly
     domains:
       - genomics
     categories:
-      - molecular biology
+      - variant analysis
     launchers:
-      - name: DIAMOND
-        exec: [diamond]
+      - name: Delly
+        exec: [delly]
         gui: false
         show_in_menu: false
         show_in_applist: true
 
-  MMseqs2:
-    id: mmseqs2
+  angsd:
+    id: angsd
     domains:
       - genomics
     categories:
-      - molecular biology
+      - variant analysis
     launchers:
-      - name: MMseqs2
-        exec: [mmseqs]
+      - name: ANGSD
+        exec: [angsd]
         gui: false
         show_in_menu: false
         show_in_applist: true
 
-  MUMmer:
-    id: mummer
+  PCAngsd:
+    id: pcangsd
     domains:
       - genomics
     categories:
-      - molecular biology
+      - variant analysis
     launchers:
-      - name: MUMmer
-        exec: [nucmer]
+      - name: PCAngsd
+        exec: [pcangsd]
         gui: false
         show_in_menu: false
         show_in_applist: true
 
-  Flye:
-    id: flye
+  SMC++:
+    id: smcpp
     domains:
       - genomics
     categories:
-      - molecular biology
+      - variant analysis
     launchers:
-      - name: Flye
-        exec: [flye]
+      - name: SMC++
+        exec: [smc++]
         gui: false
         show_in_menu: false
         show_in_applist: true
 
-  Kraken2:
-    id: kraken2
+  bam-readcount:
+    id: bam-readcount
     domains:
       - genomics
     categories:
-      - molecular biology
+      - variant analysis
     launchers:
-      - name: Kraken2
-        exec: [kraken2]
+      - name: bam-readcount
+        exec: [bam-readcount]
         gui: false
         show_in_menu: false
         show_in_applist: true
 
-  Pysam:
-    id: pysam
+  STAR:
+    id: star
     domains:
       - genomics
     categories:
-      - molecular biology
-      - programming
+      - functional genomics
     launchers:
-      - name: Pysam
-        exec: []
+      - name: STAR
+        exec: [STAR]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Salmon:
+    id: salmon
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+    launchers:
+      - name: Salmon
+        exec: [salmon]
         gui: false
         show_in_menu: false
         show_in_applist: true
@@ -827,10 +1821,343 @@ packages:
     domains:
       - genomics
     categories:
-      - molecular biology
+      - functional genomics
       - programming
     launchers:
       - name: AnnData
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MACS3:
+    id: macs3
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+    launchers:
+      - name: MACS3
+        exec: [macs3]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  deepTools:
+    id: deeptools
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+      - visualization
+    launchers:
+      - name: deepTools
+        exec: [bamCoverage]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  HOMER:
+    id: homer
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+    launchers:
+      - name: HOMER
+        exec: [findMotifsGenome.pl]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  FLAIR:
+    id: flair
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+    launchers:
+      - name: FLAIR
+        exec: [flair]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  DiffBind:
+    id: diffbind
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+      - statistics
+    launchers:
+      - name: DiffBind
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Banksy:
+    id: banksy
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+      - statistics
+    launchers:
+      - name: BANKSY
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MERINGUE:
+    id: meringue
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+      - statistics
+    launchers:
+      - name: MERINGUE
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  IQ-TREE:
+    id: iq-tree
+    domains:
+      - genomics
+    categories:
+      - phylogenetics
+      - sequence analysis
+    # EESSI 2023.06 ships IQ-TREE 2.x (binary `iqtree2`); restrict this `iqtree3`
+    # launcher to IQ-TREE 3.x builds.
+    version_pattern: "^3\\."
+    launchers:
+      - name: IQ-TREE
+        exec: [iqtree3]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  FastTree:
+    id: fasttree
+    domains:
+      - genomics
+    categories:
+      - phylogenetics
+    launchers:
+      - name: FastTree
+        exec: [FastTree]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MrBayes:
+    id: mrbayes
+    domains:
+      - genomics
+    categories:
+      - phylogenetics
+    launchers:
+      - name: MrBayes
+        exec: [mb]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  OrthoFinder:
+    id: orthofinder
+    domains:
+      - genomics
+    categories:
+      - phylogenetics
+      - molecular biology
+    launchers:
+      - name: OrthoFinder
+        exec: [orthofinder]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  DendroPy:
+    id: dendropy
+    domains:
+      - genomics
+    categories:
+      - phylogenetics
+      - programming
+    launchers:
+      - name: DendroPy
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Kraken2:
+    id: kraken2
+    domains:
+      - genomics
+    categories:
+      - metagenomics
+      - sequence analysis
+    launchers:
+      - name: Kraken2
+        exec: [kraken2]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  KrakenUniq:
+    id: krakenuniq
+    domains:
+      - genomics
+    categories:
+      - metagenomics
+      - sequence analysis
+    launchers:
+      - name: KrakenUniq
+        exec: [krakenuniq]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  MetaBAT:
+    id: metabat
+    domains:
+      - genomics
+    categories:
+      - metagenomics
+    launchers:
+      - name: MetaBAT 2
+        exec: [metabat2]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  scikit-bio:
+    id: scikit-bio
+    domains:
+      - genomics
+    categories:
+      - metagenomics
+      - programming
+    launchers:
+      - name: scikit-bio
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  biom-format:
+    id: biom-format
+    domains:
+      - genomics
+    categories:
+      - metagenomics
+      - data management
+    launchers:
+      - name: BIOM Format
+        exec: [biom]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  Pysam:
+    id: pysam
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+      - programming
+    launchers:
+      - name: Pysam
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  pybedtools:
+    id: pybedtools
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+      - programming
+    launchers:
+      - name: pybedtools
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  pyfaidx:
+    id: pyfaidx
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+      - programming
+    launchers:
+      - name: pyfaidx
+        exec: [faidx]
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  pyBigWig:
+    id: pybigwig
+    domains:
+      - genomics
+    categories:
+      - functional genomics
+      - programming
+    launchers:
+      - name: pyBigWig
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  PyHMMER:
+    id: pyhmmer
+    domains:
+      - genomics
+    categories:
+      - sequence analysis
+      - programming
+    launchers:
+      - name: PyHMMER
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  python-igraph:
+    id: python-igraph
+    domains:
+      - genomics
+    categories:
+      - molecular biology
+      - programming
+    launchers:
+      - name: python-igraph
+        exec: []
+        gui: false
+        show_in_menu: false
+        show_in_applist: true
+
+  COBRApy:
+    id: cobrapy
+    domains:
+      - genomics
+    categories:
+      - molecular biology
+      - programming
+    launchers:
+      - name: COBRApy
         exec: []
         gui: false
         show_in_menu: false

@@ -6,7 +6,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "neurodesk",
       "description": "Neuroimaging tools and resources for neuroimaging research and analysis.",
@@ -33,7 +34,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "microscopy",
       "description": "Image processing, segmentation, and quantitative analysis",
@@ -57,7 +59,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "datadesktop",
       "description": "General-purpose data science: tabular analytics, SQL, statistics, and machine learning",
@@ -78,7 +81,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "dermdesktop",
       "description": "Dermatology research: dermoscopy, dermatopathology whole-slide imaging, 3D surface imaging, and clinical image analysis",
@@ -99,7 +103,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "preclinicaldesktop",
       "description": "Preclinical imaging research: small-animal MRI, CT, PET/SPECT, registration, segmentation, and quantitative analysis",
@@ -120,7 +125,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "moleculardesktop",
       "description": "Molecular imaging research: PET, SPECT, kinetic modelling, radiomics, multimodal registration, and quantitative analysis",
@@ -141,7 +147,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "genomicsdesktop",
       "description": "Genomics and single-cell bioinformatics: Viash Hub, OpenPipelines, Nextflow, EESSI genomics tools, and single-cell analysis",
@@ -162,7 +169,8 @@
         "NeuroDesk/neurocontainers"
       ],
       "eessi_stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
       ],
       "title": "omopdesktop",
       "description": "OMOP Virtual Research Environment: source profiling, vocabulary mapping, ETL, data quality, and OHDSI HADES analytics",
