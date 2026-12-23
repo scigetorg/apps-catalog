@@ -1,0 +1,1210 @@
+{
+    "schemaVersion": 1,
+    "backend": "eessi",
+    "explicitSelectionRequired": true,
+    "cvmfsRepo": "software.eessi.io",
+    "stacks": [
+        "2025.06",
+        "2026.06"
+    ],
+    "tools": {
+        "cwltool": {
+            "package": "cwltool",
+            "categories": [
+                "workflows"
+            ],
+            "description": "This is the reference implementation of the Common Workflow Language open standards. It is intended to be feature complete and provide comprehensive validation of CWL files as well as provide other tools related to working with CWL.",
+            "homepage": "https://cwltool.readthedocs.io/",
+            "apps": {
+                "cwltool 3.3.20261106131234 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "cwltool/3.3.20261106131234-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.3.20261106131234",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cwltool"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "cwltool 3.3.20261106131234 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "cwltool/3.3.20261106131234-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.3.20261106131234",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cwltool"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dask": {
+            "package": "dask",
+            "categories": [
+                "data management",
+                "programming",
+                "workflows"
+            ],
+            "description": "Dask natively scales Python. Dask provides advanced parallelism for analytics, enabling performance at scale for the tools you love.",
+            "homepage": "https://dask.org/",
+            "apps": {
+                "Dask 2025.9.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "dask/2025.9.1-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.9.1",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Dask 2026.7.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "dask/2026.7.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.7.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "fenics-dolfinx": {
+            "package": "FEniCS-DOLFINx-Python",
+            "categories": [
+                "finite elements",
+                "programming"
+            ],
+            "description": "DOLFINx is the next generation problem solving interface of the FEniCS Project - Python binding.",
+            "homepage": "https://docs.fenicsproject.org/dolfinx/main/python/",
+            "apps": {
+                "FEniCS DOLFINx 0.10.0.post5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "FEniCS-DOLFINx-Python/0.10.0.post5-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.10.0.post5",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "firedrake": {
+            "package": "Firedrake",
+            "categories": [
+                "finite elements",
+                "programming"
+            ],
+            "description": "Firedrake is an automated system for the solution of partial differential equations using the finite element method (FEM). Firedrake uses sophisticated code generation to provide mathematicians, scientists, and engineers with a very high productivity way to create sophisticated high performance simulations.",
+            "homepage": "https://www.firedrakeproject.org",
+            "apps": {
+                "Firedrake 2025.10.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Firedrake/2025.10.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.10.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "gmsh": {
+            "package": "gmsh",
+            "categories": [
+                "finite elements",
+                "visualization"
+            ],
+            "description": "Gmsh is a 3D finite element grid generator with a build-in CAD engine and post-processor.",
+            "homepage": "https://gmsh.info/",
+            "apps": {
+                "Gmsh 4.15.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "gmsh/4.15.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.15.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gmsh"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "gnuplot": {
+            "package": "gnuplot",
+            "categories": [
+                "visualization"
+            ],
+            "description": "Portable interactive, function plotting utility",
+            "homepage": "http://gnuplot.sourceforge.net",
+            "apps": {
+                "gnuplot 6.0.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "gnuplot/6.0.3-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.0.3",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gnuplot"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "gnuplot 6.0.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "gnuplot/6.0.5-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "6.0.5",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gnuplot"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "h5py": {
+            "package": "h5py",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "HDF5 for Python (h5py) is a general-purpose Python interface to the Hierarchical Data Format library, version 5. HDF5 is a versatile, mature scientific software library designed for the fast, flexible storage of enormous amounts of data.",
+            "homepage": "https://www.h5py.org/",
+            "apps": {
+                "h5py 3.14.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "h5py/3.14.0-lfoss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.14.0",
+                    "toolchain": "lfoss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "h5py 3.16.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "h5py/3.16.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.16.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ipython": {
+            "package": "IPython",
+            "categories": [
+                "programming"
+            ],
+            "description": "IPython provides a rich architecture for interactive computing with: Powerful interactive shells (terminal and Qt-based). A browser-based notebook with support for code, text, mathematical expressions, inline plots and other rich media. Support for interactive data visualization and use of GUI toolkits. Flexible, embeddable interpreters to load into your own projects. Easy to use, high performance tools for parallel computing.",
+            "homepage": "https://ipython.org/index.html",
+            "apps": {
+                "IPython 9.14.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "IPython/9.14.0-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "9.14.0",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ipython"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "IPython 9.4.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "IPython/9.4.0-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.4.0",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ipython"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "julia": {
+            "package": "Julia",
+            "categories": [
+                "programming"
+            ],
+            "description": "Julia is a high-level, high-performance dynamic programming language for numerical computing",
+            "homepage": "https://julialang.org",
+            "apps": {
+                "Julia 1.12.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Julia/1.12.2",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.12.2",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "julia"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jupyterlab": {
+            "package": "JupyterLab",
+            "categories": [
+                "programming",
+                "workflows"
+            ],
+            "description": "JupyterLab is the next-generation user interface for Project Jupyter offering all the familiar building blocks of the classic Jupyter Notebook (notebook, terminal, text editor, file browser, rich outputs, etc.) in a flexible and powerful user interface. JupyterLab will eventually replace the classic Jupyter Notebook.",
+            "homepage": "https://jupyter.org/",
+            "apps": {
+                "JupyterLab 4.4.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "JupyterLab/4.4.9-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.4.9",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "JupyterLab 4.5.8 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "JupyterLab/4.5.8-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.5.8",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "matplotlib": {
+            "package": "matplotlib",
+            "categories": [
+                "visualization",
+                "programming"
+            ],
+            "description": "matplotlib is a python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms. matplotlib can be used in python scripts, the python and ipython shell, web application servers, and six graphical user interface toolkits.",
+            "homepage": "https://matplotlib.org",
+            "apps": {
+                "Matplotlib 3.10.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "matplotlib/3.10.5-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.10.5",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Matplotlib 3.10.9 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "matplotlib/3.10.9-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.9",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "meshio": {
+            "package": "meshio",
+            "categories": [
+                "shape analysis",
+                "data management"
+            ],
+            "description": "meshio is a tool for reading/writing various mesh formats representing unstructured meshes",
+            "homepage": "https://github.com/nschloe/meshio",
+            "apps": {
+                "meshio 5.3.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "meshio/5.3.5-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.3.5",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "meshio"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "neko": {
+            "package": "neko",
+            "categories": [
+                "fluid dynamics",
+                "simulation"
+            ],
+            "description": "Neko is a portable framework for high-order spectral element flow simulations.",
+            "homepage": "https://neko.cfd/",
+            "apps": {
+                "Neko 0.9.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "neko/0.9.1-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.9.1",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "neko"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "octave": {
+            "package": "Octave",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "GNU Octave is a high-level interpreted language, primarily intended for numerical computations.",
+            "homepage": "https://www.gnu.org/software/octave/",
+            "apps": {
+                "GNU Octave 11.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Octave/11.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "11.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "octave",
+                        "--gui"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "openfast": {
+            "package": "OpenFAST",
+            "categories": [
+                "fluid dynamics",
+                "simulation"
+            ],
+            "description": "OpenFAST is a wind turbine simulation tool which builds on FAST v8. FAST.Farm extends the capability of OpenFAST to simulate multi-turbine wind farms",
+            "homepage": "http://openfast.readthedocs.io/",
+            "apps": {
+                "OpenFAST 5.0.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "OpenFAST/5.0.0-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "5.0.0",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "openfast"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "openfoam": {
+            "package": "OpenFOAM",
+            "categories": [
+                "fluid dynamics",
+                "simulation"
+            ],
+            "description": "OpenFOAM is a free, open source CFD software package. OpenFOAM has an extensive range of features to solve anything from complex fluid flows involving chemical reactions, turbulence and heat transfer, to solid dynamics and electromagnetics.",
+            "homepage": "https://www.openfoam.com/",
+            "apps": {
+                "OpenFOAM v2512 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "OpenFOAM/v2512-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "v2512",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "openmc": {
+            "package": "OpenMC",
+            "categories": [
+                "simulation"
+            ],
+            "description": "OpenMC is a community-developed Monte Carlo neutron and photon transport simulation code. It is capable of performing fixed source, k-eigenvalue, and subcritical multiplication calculations on models built using either a constructive solid geometry or CAD representation. OpenMC supports both continuous-energy and multigroup transport.",
+            "homepage": "https://openmc.org",
+            "apps": {
+                "OpenMC 0.15.3 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "OpenMC/0.15.3-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.15.3",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "openmc"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "paraview": {
+            "package": "ParaView",
+            "categories": [
+                "visualization"
+            ],
+            "description": "ParaView is a scientific parallel visualizer.",
+            "homepage": "https://www.paraview.org",
+            "apps": {
+                "ParaView 6.0.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ParaView/6.0.1-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "6.0.1",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "paraview"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyvista": {
+            "package": "PyVista",
+            "categories": [
+                "visualization",
+                "shape analysis"
+            ],
+            "description": "3D plotting and mesh analysis through a streamlined interface for the Visualization Toolkit (VTK)",
+            "homepage": "https://docs.pyvista.org/",
+            "apps": {
+                "PyVista 0.48.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "PyVista/0.48.4-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.48.4",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "reef3d": {
+            "package": "REEF3D",
+            "categories": [
+                "fluid dynamics",
+                "simulation"
+            ],
+            "description": "REEF3D and its dependency DIVEMesh are hydrodynamics frameworks that offers open-source CFD and wave models. The software is efficiently parallelized, designed to run on a large number of processors. High-order spatial and temporal discretization schemes result in accurate and stable numerical behavior. The modular programming approach allows the framework to incorporate a range of different flow solvers which together represent all relevant length scales. With a focus on coastal, marine and hydraulic engineering flows, tailor-made multiphysics solvers are available for a range of relevant problems (e.g. sediment transport or floating body dynamics).",
+            "homepage": "https://reef3d.wordpress.com/",
+            "apps": {
+                "REEF3D 26.05 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "REEF3D/26.05-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "26.05",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "REEF3D"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scipy-bundle": {
+            "package": "SciPy-bundle",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "Bundle of Python packages for scientific software",
+            "homepage": "https://python.org/",
+            "apps": {
+                "SciPy Bundle 2025.07 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SciPy-bundle/2025.07-lfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.07",
+                    "toolchain": "lfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SciPy Bundle 2026.05 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SciPy-bundle/2026.05-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.05",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "snakemake": {
+            "package": "snakemake",
+            "categories": [
+                "workflows"
+            ],
+            "description": "The Snakemake workflow management system is a tool to create reproducible and scalable data analyses.",
+            "homepage": "https://snakemake.readthedocs.io",
+            "apps": {
+                "Snakemake 9.22.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "snakemake/9.22.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.22.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "snakemake"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sph-exa": {
+            "package": "SPH-EXA",
+            "categories": [
+                "fluid dynamics",
+                "simulation"
+            ],
+            "description": "SPH-EXA is a C++20 simulation code for hydrodynamics simulations (with gravity and other physics), parallelized with MPI, OpenMP, CUDA, and HIP.",
+            "homepage": "https://github.com/sphexa-org/sphexa",
+            "apps": {
+                "SPH-EXA 0.96.2 (EESSI/2025.06, GPU)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SPH-EXA/0.96.2-foss-2025b-CUDA-12.9.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "0.96.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": true,
+                    "gpu_targets": [
+                        "nvidia/cc100",
+                        "nvidia/cc120",
+                        "nvidia/cc70",
+                        "nvidia/cc80",
+                        "nvidia/cc90"
+                    ],
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "streams": {
+            "package": "STREAmS",
+            "categories": [
+                "fluid dynamics",
+                "simulation"
+            ],
+            "description": "High-order solver for compressible turbulent flows",
+            "homepage": "https://github.com/STREAmS-CFD/STREAmS-2",
+            "apps": {
+                "STREAmS 2.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "STREAmS/2.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "streams_2.exe"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sumo": {
+            "package": "SUMO",
+            "categories": [
+                "simulation",
+                "visualization"
+            ],
+            "description": "Simulation of Urban MObility\" (SUMO) is an open source, highly portable, microscopic and continuous traffic simulation package designed to handle large networks. It allows for intermodal simulation including pedestrians and comes with a large set of tools for scenario creation.",
+            "homepage": "https://www.eclipse.org/sumo/",
+            "apps": {
+                "SUMO 1.27.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SUMO/1.27.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.27.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "sumo-gui"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sympy": {
+            "package": "sympy",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "SymPy is a Python library for symbolic mathematics. It aims to become a full-featured computer algebra system (CAS) while keeping the code as simple as possible in order to be comprehensible and easily extensible. SymPy is written entirely in Python and does not require any external libraries.",
+            "homepage": "https://sympy.org/",
+            "apps": {
+                "SymPy 1.14.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "sympy/1.14.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "1.14.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SymPy 1.14.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "sympy/1.14.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.14.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "visit": {
+            "package": "Visit",
+            "categories": [
+                "visualization"
+            ],
+            "description": "VisIt is an Open Source, interactive, scalable, visualization, animation and analysis tool. From Unix, Windows or Mac workstations, users can interactively visualize and analyze data ranging in scale from small (<10 core) desktop-sized projects to large (>10^5 core) leadership-class computing facility simulation campaigns. Users can quickly generate visualizations, animate them through time, manipulate them with a variety of operators and mathematical expressions, and save the resulting images and animations for presentations. VisIt contains a rich set of visualization features to enable users to view a wide variety of data including scalar and vector fields defined on two- and three-dimensional (2D and 3D) structured, adaptive and unstructured meshes. Owing to its customizable plugin design, VisIt is capable of visualizing data from over 120 different scientific data formats.",
+            "homepage": "https://github.com/visit-dav/visit",
+            "apps": {
+                "VisIt 3.4.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Visit/3.4.2-foss-2024a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.4.2",
+                    "toolchain": "foss/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "visit"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "vitables": {
+            "package": "ViTables",
+            "categories": [
+                "data management",
+                "visualization"
+            ],
+            "description": "ViTables is a component of the PyTables family. It is a GUI for browsing and editing files in both PyTables and HDF5 formats.",
+            "homepage": "https://vitables.org",
+            "apps": {
+                "ViTables 3.1.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "ViTables/3.1.0-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.0",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "vitables"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "vtk": {
+            "package": "VTK",
+            "categories": [
+                "visualization"
+            ],
+            "description": "The Visualization Toolkit (VTK) is an open-source, freely available software system for 3D computer graphics, image processing and visualization. VTK consists of a C++ class library and several interpreted interface layers including Tcl/Tk, Java, and Python. VTK supports a wide variety of visualization algorithms including: scalar, vector, tensor, texture, and volumetric methods; and advanced modeling techniques such as: implicit modeling, polygon reduction, mesh smoothing, cutting, contouring, and Delaunay triangulation.",
+            "homepage": "https://www.vtk.org",
+            "apps": {
+                "VTK 9.5.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "VTK/9.5.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "9.5.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "walberla": {
+            "package": "waLBerla",
+            "categories": [
+                "fluid dynamics",
+                "simulation"
+            ],
+            "description": "Widely applicable Lattics-Boltzmann from Erlangen is a block-structured high-performance framework for multiphysics simulations",
+            "homepage": "https://walberla.net/index.html",
+            "apps": {
+                "waLBerla 7.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "waLBerla/7.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "7.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "waLBerla 7.4 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "waLBerla/7.4-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "7.4",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "xarray": {
+            "package": "xarray",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "xarray (formerly xray) is an open source project and Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.",
+            "homepage": "https://github.com/pydata/xarray",
+            "apps": {
+                "xarray 2025.10.0 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "xarray/2025.10.0-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.10.0",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "xarray 2026.4.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "xarray/2026.4.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.4.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,959 @@
+{
+    "schemaVersion": 1,
+    "backend": "eessi",
+    "explicitSelectionRequired": true,
+    "cvmfsRepo": "software.eessi.io",
+    "stacks": [
+        "2026.06"
+    ],
+    "tools": {
+        "aoflagger": {
+            "package": "AOFlagger",
+            "categories": [
+                "radio astronomy",
+                "visualization"
+            ],
+            "description": "The AOFlagger is a tool that can find and remove radio-frequency interference (RFI) in radio astronomical observations. It can make use of Lua scripts to make flagging strategies flexible, and the tools are applicable to a wide set of telescopes.",
+            "homepage": "https://aoflagger.readthedocs.io/",
+            "apps": {
+                "AOFlagger 3.5.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "AOFlagger/3.5.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.5.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "aoflagger"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "RFI GUI 3.5.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "AOFlagger/3.5.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.5.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "rfigui"
+                    ],
+                    "gui": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "astropy": {
+            "package": "astropy",
+            "categories": [
+                "astronomy",
+                "programming"
+            ],
+            "description": "The Astropy Project is a community effort to develop a common core package for Astronomy in Python and foster an ecosystem of interoperable astronomy packages. The Astropy community is committed to supporting diversity and inclusion.",
+            "homepage": "https://www.astropy.org/",
+            "apps": {
+                "Astropy 8.0.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "astropy/8.0.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "8.0.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "fitsinfo"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "casacore": {
+            "package": "casacore",
+            "categories": [
+                "radio astronomy",
+                "data management"
+            ],
+            "description": "A suite of C++ libraries for radio astronomy data processing.",
+            "homepage": "https://github.com/casacore/casacore",
+            "apps": {
+                "casacore 3.8.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "casacore/3.8.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.8.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "taql"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "cwltool": {
+            "package": "cwltool",
+            "categories": [
+                "workflows"
+            ],
+            "description": "This is the reference implementation of the Common Workflow Language open standards. It is intended to be feature complete and provide comprehensive validation of CWL files as well as provide other tools related to working with CWL.",
+            "homepage": "https://cwltool.readthedocs.io/",
+            "apps": {
+                "cwltool 3.3.20261106131234 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "cwltool/3.3.20261106131234-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.3.20261106131234",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "cwltool"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dask": {
+            "package": "dask",
+            "categories": [
+                "data management",
+                "programming",
+                "workflows"
+            ],
+            "description": "Dask natively scales Python. Dask provides advanced parallelism for analytics, enabling performance at scale for the tools you love.",
+            "homepage": "https://dask.org/",
+            "apps": {
+                "Dask 2026.7.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "dask/2026.7.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.7.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "dp3": {
+            "package": "DP3",
+            "categories": [
+                "radio astronomy"
+            ],
+            "description": "DP3: streaming processing pipeline for radio interferometric data.",
+            "homepage": "https://dp3.readthedocs.io/",
+            "apps": {
+                "DP3 6.6 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "DP3/6.6-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "6.6",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "DP3"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "everybeam": {
+            "package": "EveryBeam",
+            "categories": [
+                "radio astronomy"
+            ],
+            "description": "Library that provides the antenna response pattern for several instruments, such as LOFAR (and LOBES), SKA (OSKAR), MWA, JVLA, etc.",
+            "homepage": "https://everybeam.readthedocs.io/",
+            "apps": {
+                "EveryBeam 0.8.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "EveryBeam/0.8.5-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "0.8.5",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ffmpeg": {
+            "package": "FFmpeg",
+            "categories": [
+                "image processing",
+                "visualization"
+            ],
+            "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
+            "homepage": "https://www.ffmpeg.org/",
+            "apps": {
+                "FFmpeg 8.1.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "FFmpeg/8.1.1-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "8.1.1",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ffmpeg"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "gnuplot": {
+            "package": "gnuplot",
+            "categories": [
+                "visualization"
+            ],
+            "description": "Portable interactive, function plotting utility",
+            "homepage": "http://gnuplot.sourceforge.net",
+            "apps": {
+                "gnuplot 6.0.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "gnuplot/6.0.5-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "6.0.5",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "gnuplot"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "idg": {
+            "package": "IDG",
+            "categories": [
+                "radio astronomy"
+            ],
+            "description": "Image Domain Gridding (IDG) is a fast method for convolutional resampling (gridding/degridding) of radio astronomical data (visibilities). Direction dependent effects (DDEs) or A-tems can be applied in the gridding process. The algorithm is described in \"Image Domain Gridding: a fast method for convolutional resampling of visibilities\", Van der Tol (2018). The implementation is described in \"Radio-astronomical imaging on graphics processors\", Veenboer (2020). Please cite these papers in publications using IDG.",
+            "homepage": "https://idg.readthedocs.io/",
+            "apps": {
+                "IDG 1.3.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "IDG/1.3.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.3.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "imagemagick": {
+            "package": "ImageMagick",
+            "categories": [
+                "image processing"
+            ],
+            "description": "ImageMagick is a software suite to create, edit, compose, or convert bitmap images",
+            "homepage": "https://www.imagemagick.org/",
+            "apps": {
+                "ImageMagick 7.1.2-26 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "ImageMagick/7.1.2-26-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "7.1.2-26",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "magick"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "ipython": {
+            "package": "IPython",
+            "categories": [
+                "programming"
+            ],
+            "description": "IPython provides a rich architecture for interactive computing with: Powerful interactive shells (terminal and Qt-based). A browser-based notebook with support for code, text, mathematical expressions, inline plots and other rich media. Support for interactive data visualization and use of GUI toolkits. Flexible, embeddable interpreters to load into your own projects. Easy to use, high performance tools for parallel computing.",
+            "homepage": "https://ipython.org/index.html",
+            "apps": {
+                "IPython 9.14.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "IPython/9.14.0-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "9.14.0",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "ipython"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jupyterlab": {
+            "package": "JupyterLab",
+            "categories": [
+                "programming",
+                "workflows"
+            ],
+            "description": "JupyterLab is the next-generation user interface for Project Jupyter offering all the familiar building blocks of the classic Jupyter Notebook (notebook, terminal, text editor, file browser, rich outputs, etc.) in a flexible and powerful user interface. JupyterLab will eventually replace the classic Jupyter Notebook.",
+            "homepage": "https://jupyter.org/",
+            "apps": {
+                "JupyterLab 4.5.8 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "JupyterLab/4.5.8-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.5.8",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "linc": {
+            "package": "LINC",
+            "categories": [
+                "radio astronomy",
+                "workflows"
+            ],
+            "description": "LINC is a pipeline to correct for various instrumental and ionospheric effects in both LOFAR HBA and LOFAR LBA observations.",
+            "homepage": "https://linc.readthedocs.io/en/latest/",
+            "apps": {
+                "LINC 5.2.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "LINC/5.2.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "5.2.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "lofarstman": {
+            "package": "LofarStMan",
+            "categories": [
+                "radio astronomy",
+                "data management"
+            ],
+            "description": "This package provides a casacore storage manager to read raw correlator output of the LOFAR telescope.",
+            "homepage": "https://github.com/lofar-astron/LofarStMan",
+            "apps": {
+                "LofarStMan 1.0.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "LofarStMan/1.0.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.0.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "losoto": {
+            "package": "LoSoTo",
+            "categories": [
+                "radio astronomy",
+                "visualization"
+            ],
+            "description": "LoSoTo: LOFAR solutions tool",
+            "homepage": "https://revoltek.github.io/losoto/",
+            "apps": {
+                "LoSoTo 2.7.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "LoSoTo/2.7.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.7.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "losoto"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "lsmtool": {
+            "package": "LSMTool",
+            "categories": [
+                "radio astronomy"
+            ],
+            "description": "LSMTool is a Python package which allows for the manipulation of LOFAR sky models in the makesourcedb format.",
+            "homepage": "https://lsmtool.readthedocs.io/en/latest/",
+            "apps": {
+                "LSMTool 1.9.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "LSMTool/1.9.0-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.9.0",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "lsmtool"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "matplotlib": {
+            "package": "matplotlib",
+            "categories": [
+                "visualization",
+                "programming"
+            ],
+            "description": "matplotlib is a python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms. matplotlib can be used in python scripts, the python and ipython shell, web application servers, and six graphical user interface toolkits.",
+            "homepage": "https://matplotlib.org",
+            "apps": {
+                "Matplotlib 3.10.9 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "matplotlib/3.10.9-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.9",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mocpy": {
+            "package": "mocpy",
+            "categories": [
+                "astronomy",
+                "programming"
+            ],
+            "description": "MOCPy is a Python library allowing easy creation, parsing and manipulation of Multi-Order Coverage maps (MOCs), as defined by the IVOA MOC standard.",
+            "homepage": "https://cds-astro.github.io/mocpy/",
+            "apps": {
+                "MOCPy 0.20.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "mocpy/0.20.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "0.20.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pybdsf": {
+            "package": "PyBDSF",
+            "categories": [
+                "radio astronomy",
+                "astronomy"
+            ],
+            "description": "PyBDSF (Blob Detector and Source Finder) decomposes radio interferometry images into sources.",
+            "homepage": "https://pybdsf.readthedocs.io/",
+            "apps": {
+                "PyBDSF 1.14.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "PyBDSF/1.14.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.14.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pybdsf"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "python-casacore": {
+            "package": "python-casacore",
+            "categories": [
+                "radio astronomy",
+                "programming"
+            ],
+            "description": "Python-casacore is a set of Python bindings for casacore, a c++ library used in radio astronomy. Python-casacore replaces the old pyrap.",
+            "homepage": "https://casacore.github.io/python-casacore/#",
+            "apps": {
+                "python-casacore 3.8.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "python-casacore/3.8.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.8.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pyvo": {
+            "package": "PyVO",
+            "categories": [
+                "astronomy",
+                "data management"
+            ],
+            "description": "PyVO lets you find and retrieve astronomical data available from archives that support standard IVOA virtual observatory service protocols.",
+            "homepage": "https://pyvo.readthedocs.io/",
+            "apps": {
+                "PyVO 1.9.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "PyVO/1.9.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.9.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "r": {
+            "package": "R",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "R is a free software environment for statistical computing and graphics.",
+            "homepage": "https://www.r-project.org/",
+            "apps": {
+                "R 4.6.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R/4.6.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.6.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "rclone": {
+            "package": "rclone",
+            "categories": [
+                "data management"
+            ],
+            "description": "Rclone is a command line program to sync files and directories to and from a variety of online storage services",
+            "homepage": "https://rclone.org",
+            "apps": {
+                "rclone 1.75.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "rclone/1.75.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.75.1",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "rclone"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sagecal": {
+            "package": "SAGECal",
+            "categories": [
+                "radio astronomy"
+            ],
+            "description": "SAGECal is a fast, distributed and GPU accelerated radio astronomial calibration package. The many optimization algorithms in SAGECal are implemented in a computationally efficient way and can be used in many other applications.",
+            "homepage": "https://sagecal.sourceforge.net/",
+            "apps": {
+                "SAGECal 0.8.9 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SAGECal/0.8.9-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "0.8.9",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "sagecal"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scipy-bundle": {
+            "package": "SciPy-bundle",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "Bundle of Python packages for scientific software",
+            "homepage": "https://python.org/",
+            "apps": {
+                "SciPy Bundle 2026.05 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SciPy-bundle/2026.05-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.05",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "spinifex": {
+            "package": "spinifex",
+            "categories": [
+                "radio astronomy",
+                "programming"
+            ],
+            "description": "Spinifex provides tools to calculate ionospheric Faraday rotation and TEC from GNSS (IONEX) data and models, for use in radio astronomy. This is used by LINC to correct for ionospheric effects. Note that LINC requires spinifex 1.x (<2.0).",
+            "homepage": "https://git.astron.nl/RD/spinifex",
+            "apps": {
+                "spinifex 1.4.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "spinifex/1.4.1-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.4.1",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "wsclean": {
+            "package": "WSClean",
+            "categories": [
+                "radio astronomy",
+                "astronomy"
+            ],
+            "description": "WSClean (w-stacking clean) is a fast generic widefield imager. It implements several gridding algorithms and offers fully-automated multi-scale multi-frequency deconvolution.",
+            "homepage": "https://wsclean.readthedocs.io/",
+            "apps": {
+                "WSClean 3.7 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "WSClean/3.7-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.7",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "wsclean"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "xarray": {
+            "package": "xarray",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "xarray (formerly xray) is an open source project and Python package that aims to bring the labeled data power of pandas to the physical sciences, by providing N-dimensional variants of the core pandas data structures.",
+            "homepage": "https://github.com/pydata/xarray",
+            "apps": {
+                "xarray 2026.4.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "xarray/2026.4.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.4.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        }
+    }
+}

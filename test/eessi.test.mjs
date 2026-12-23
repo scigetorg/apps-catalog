@@ -985,9 +985,10 @@ test("the repository's eessi/catalog.json gives a module catalog for every stack
   const launchers = moduleCatalog(global, "2025.06").apps.filter((a) => a.launchers)
     .map((a) => `${a.name} ${a.launchers.map((l) => `${l.label}=${l.exec}`).join(",")}`);
   assert.deepEqual(launchers, [
-    "bandage Bandage=Bandage", "fastqc FastQC=fastqc", "napari napari=napari",
-    "octave GNU Octave=octave --gui", "paraview ParaView=paraview",
-    "qtconsole Jupyter QtConsole=jupyter-qtconsole", "vitables ViTables=vitables",
+    "bandage Bandage=Bandage", "fastqc FastQC=fastqc", "gmsh Gmsh=gmsh", "jmol Jmol=jmol",
+    "napari napari=napari", "octave GNU Octave=octave --gui", "paraview ParaView=paraview",
+    "qtconsole Jupyter QtConsole=jupyter-qtconsole", "sumo SUMO=sumo-gui", "visit VisIt=visit",
+    "vitables ViTables=vitables", "xcrysden XCrySDen=xcrysden",
   ]);
 });
 
