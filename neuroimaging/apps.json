@@ -16140,6 +16140,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_7.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25577891",
                 "license": [
                     "LGPL-3.0"
                 ]
