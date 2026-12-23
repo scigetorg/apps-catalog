@@ -310,7 +310,7 @@
     "qgis": {
         "apps": {
             "qgis 3.44.17": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
@@ -319,8 +319,17 @@
                 ]
             },
             "qgisGUI-qgis 3.44.17": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "qgis",
+                "apptainer_args": [],
+                "image": "qgis_3.44.17",
+                "license": [
+                    "GPL-2.0-or-later"
+                ]
+            },
+            "grassGUI-qgis 3.44.17": {
+                "version": "20261224",
+                "exec": "grass --gui",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
                 "license": [

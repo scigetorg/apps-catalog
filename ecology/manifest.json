@@ -1,7 +1,7 @@
 {
     "entries": 21,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "da784271c28351818e7151d8555affeec2997c70"
+        "NeuroDesk/neurocontainers": "be69d7f4a7d33ba9ccd1453d2f407443b8b75d5f"
     },
     "app_sources": {
         "biodiverse": {
@@ -46,7 +46,8 @@
         },
         "qgis": {
             "qgis 3.44.17": "NeuroDesk/neurocontainers",
-            "qgisGUI-qgis 3.44.17": "NeuroDesk/neurocontainers"
+            "qgisGUI-qgis 3.44.17": "NeuroDesk/neurocontainers",
+            "grassGUI-qgis 3.44.17": "NeuroDesk/neurocontainers"
         },
         "rstudio": {
             "rstudio 1.4.1106": "NeuroDesk/neurocontainers",
