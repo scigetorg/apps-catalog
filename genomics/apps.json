@@ -953,6 +953,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25575435",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -992,6 +993,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25565319",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1007,11 +1009,49 @@
     "openrefine": {
         "apps": {
             "openrefine 3.10.1": {
-                "version": "20260601",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.20685649",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "OpenRefine-openrefine 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
+                "apptainer_args": [],
+                "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    },
+    "openrefine_arm64": {
+        "apps": {
+            "openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "OpenRefine-openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1303,19 +1343,21 @@
                 ]
             },
             "rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
             },
             "rstudioGUI-rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]

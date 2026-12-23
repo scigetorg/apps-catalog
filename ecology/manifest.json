@@ -1,7 +1,75 @@
 {
-    "entries": 0,
+    "entries": 21,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "0d6ada0ce8e88397d803f1548f1da25669b546fd"
+        "NeuroDesk/neurocontainers": "3e656f38d5486a815f10a079fceab80d56233f84"
     },
-    "app_sources": {}
+    "app_sources": {
+        "biodiverse": {
+            "biodiverse 6.0.0": "NeuroDesk/neurocontainers",
+            "Biodiverse-biodiverse 6.0.0": "NeuroDesk/neurocontainers"
+        },
+        "biodiverse_arm64": {
+            "biodiverse_arm64 6.0.0": "NeuroDesk/neurocontainers",
+            "Biodiverse-biodiverse_arm64 6.0.0": "NeuroDesk/neurocontainers"
+        },
+        "cloudcompare": {
+            "cloudcompare 2.13.2": "NeuroDesk/neurocontainers",
+            "CloudCompare-cloudcompare 2.13.2": "NeuroDesk/neurocontainers"
+        },
+        "cloudcompare_arm64": {
+            "cloudcompare_arm64 2.13.2": "NeuroDesk/neurocontainers",
+            "CloudCompare-cloudcompare_arm64 2.13.2": "NeuroDesk/neurocontainers"
+        },
+        "nodeodm": {
+            "nodeodm 3.6.2": "NeuroDesk/neurocontainers",
+            "NodeODM-nodeodm 3.6.2": "NeuroDesk/neurocontainers"
+        },
+        "nodeodm_arm64": {
+            "nodeodm_arm64 3.6.2": "NeuroDesk/neurocontainers",
+            "NodeODM-nodeodm_arm64 3.6.2": "NeuroDesk/neurocontainers"
+        },
+        "openrefine": {
+            "openrefine 3.10.1": "NeuroDesk/neurocontainers",
+            "OpenRefine-openrefine 3.10.1": "NeuroDesk/neurocontainers"
+        },
+        "openrefine_arm64": {
+            "openrefine_arm64 3.10.1": "NeuroDesk/neurocontainers",
+            "OpenRefine-openrefine_arm64 3.10.1": "NeuroDesk/neurocontainers"
+        },
+        "pyfluxpro": {
+            "pyfluxpro 3.4.24": "NeuroDesk/neurocontainers",
+            "PyFluxPro-pyfluxpro 3.4.24": "NeuroDesk/neurocontainers"
+        },
+        "pyfluxpro_arm64": {
+            "pyfluxpro_arm64 3.4.24": "NeuroDesk/neurocontainers",
+            "PyFluxPro-pyfluxpro_arm64 3.4.24": "NeuroDesk/neurocontainers"
+        },
+        "qgis": {
+            "qgis 3.44.17": "NeuroDesk/neurocontainers",
+            "qgisGUI-qgis 3.44.17": "NeuroDesk/neurocontainers",
+            "grassGUI-qgis 3.44.17": "NeuroDesk/neurocontainers"
+        },
+        "rstudio": {
+            "rstudio 1.4.1106": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 1.4.1106": "NeuroDesk/neurocontainers",
+            "rstudio 2022.07.2": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2022.07.2": "NeuroDesk/neurocontainers",
+            "rstudio 2023.09.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2023.09.1": "NeuroDesk/neurocontainers",
+            "rstudio 2023.12.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2023.12.1": "NeuroDesk/neurocontainers",
+            "rstudio 2026.09.0": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.09.0": "NeuroDesk/neurocontainers",
+            "rstudio 2026.10.0": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.10.0": "NeuroDesk/neurocontainers",
+            "rstudio 2026.10.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.10.1": "NeuroDesk/neurocontainers",
+            "rstudio 2026.11.0": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
+            "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers",
+            "rstudio 2026.12.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.12.1": "NeuroDesk/neurocontainers"
+        }
+    }
 }

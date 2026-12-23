@@ -3888,6 +3888,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "connectomeworkbench_2.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25566088",
                 "license": [
                     "GPL-2.0"
                 ]
@@ -8653,6 +8654,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "kinfitr_0.9.3",
+                "doi": "https://doi.org/10.5281/zenodo.25575387",
                 "license": [
                     "MIT"
                 ]
@@ -10053,6 +10055,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meica-rs_0.1.20261021",
+                "doi": "https://doi.org/10.5281/zenodo.25565060",
                 "license": [
                     "LGPL-2.1-only"
                 ]
@@ -10073,6 +10076,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meica-rs_arm64_0.1.20261021",
+                "doi": "https://doi.org/10.5281/zenodo.25575375",
                 "license": [
                     "LGPL-2.1-only"
                 ]
@@ -11527,6 +11531,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3tissue_5.2.9",
+                "doi": "https://doi.org/10.5281/zenodo.25575422",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11545,6 +11550,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3tissue_arm64_5.2.9",
+                "doi": "https://doi.org/10.5281/zenodo.25565092",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -12048,6 +12054,7 @@
                 "image": "neurodesktop-lite_20260428.1.0",
                 "show_in_menu": false,
                 "show_in_applist": false,
+                "doi": "https://doi.org/10.5281/zenodo.25575418",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -12083,6 +12090,7 @@
                 "image": "neurodesktop-lite_arm64_20260428.1.0",
                 "show_in_menu": false,
                 "show_in_applist": false,
+                "doi": "https://doi.org/10.5281/zenodo.25566008",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -12216,6 +12224,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25575435",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -12255,6 +12264,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25565319",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -12972,11 +12982,49 @@
     "openrefine": {
         "apps": {
             "openrefine 3.10.1": {
-                "version": "20260601",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.20685649",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "OpenRefine-openrefine 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
+                "apptainer_args": [],
+                "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    },
+    "openrefine_arm64": {
+        "apps": {
+            "openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "OpenRefine-openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -13554,6 +13602,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.25572824",
                 "license": [
                     "MIT"
                 ]
@@ -13581,6 +13630,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_arm64_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.25571946",
                 "license": [
                     "MIT"
                 ]
@@ -15279,19 +15329,21 @@
                 ]
             },
             "rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
             },
             "rstudioGUI-rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -16084,11 +16136,10 @@
                 ]
             },
             "spinalcordtoolbox 7.3.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_7.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.25548604",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -16124,7 +16175,7 @@
     "spinalcordtoolbox_arm64": {
         "apps": {
             "spinalcordtoolbox_arm64 7.3.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_arm64_7.3.0",
@@ -16143,11 +16194,11 @@
     "spinalcordtoolbox_lite": {
         "apps": {
             "spinalcordtoolbox_lite 7.3.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_lite_7.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.25548967",
+                "doi": "https://doi.org/10.5281/zenodo.25577906",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -17678,6 +17729,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whitematterlesions_0.7.20261219",
+                "doi": "https://doi.org/10.5281/zenodo.25575858",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",

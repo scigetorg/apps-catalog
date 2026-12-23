@@ -1,1 +1,550 @@
-{}
+{
+    "biodiverse": {
+        "apps": {
+            "biodiverse 6.0.0": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "biodiverse_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            },
+            "Biodiverse-biodiverse 6.0.0": {
+                "version": "20261223",
+                "exec": "biodiverse",
+                "apptainer_args": [],
+                "image": "biodiverse_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "geospatial",
+            "statistics",
+            "visualization"
+        ],
+        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices. Start the graphical interface:"
+    },
+    "biodiverse_arm64": {
+        "apps": {
+            "biodiverse_arm64 6.0.0": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "biodiverse_arm64_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            },
+            "Biodiverse-biodiverse_arm64 6.0.0": {
+                "version": "20261223",
+                "exec": "biodiverse",
+                "apptainer_args": [],
+                "image": "biodiverse_arm64_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "geospatial",
+            "statistics",
+            "visualization"
+        ],
+        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices. Start the graphical interface:"
+    },
+    "cloudcompare": {
+        "apps": {
+            "cloudcompare 2.13.2": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cloudcompare_2.13.2",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            },
+            "CloudCompare-cloudcompare 2.13.2": {
+                "version": "20261223",
+                "exec": "CloudCompare",
+                "apptainer_args": [],
+                "image": "cloudcompare_2.13.2",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "visualization",
+            "image registration",
+            "shape analysis",
+            "body"
+        ],
+        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+    },
+    "cloudcompare_arm64": {
+        "apps": {
+            "cloudcompare_arm64 2.13.2": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cloudcompare_arm64_2.13.2",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            },
+            "CloudCompare-cloudcompare_arm64 2.13.2": {
+                "version": "20261223",
+                "exec": "CloudCompare",
+                "apptainer_args": [],
+                "image": "cloudcompare_arm64_2.13.2",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "visualization",
+            "image registration",
+            "shape analysis",
+            "body"
+        ],
+        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+    },
+    "nodeodm": {
+        "apps": {
+            "nodeodm 3.6.2": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nodeodm_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "NodeODM-nodeodm 3.6.2": {
+                "version": "20261223",
+                "exec": "nodeodm",
+                "apptainer_args": [],
+                "image": "nodeodm_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "image reconstruction",
+            "image registration"
+        ],
+        "description": "OpenDroneMap (ODM) turns overlapping drone photos into orthophotos, elevation models, point clouds and textured 3D models. This container has the ODM command line and NodeODM, its web interface. It runs on the CPU. No GPU is needed. Start the web interface and open it in a browser:"
+    },
+    "nodeodm_arm64": {
+        "apps": {
+            "nodeodm_arm64 3.6.2": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nodeodm_arm64_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "NodeODM-nodeodm_arm64 3.6.2": {
+                "version": "20261223",
+                "exec": "nodeodm",
+                "apptainer_args": [],
+                "image": "nodeodm_arm64_3.6.2",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "image reconstruction",
+            "image registration"
+        ],
+        "description": "OpenDroneMap (ODM) turns overlapping drone photos into orthophotos, elevation models, point clouds and textured 3D models. This container has the ODM command line and NodeODM, its web interface. It runs on the CPU. No GPU is needed. Start the web interface and open it in a browser:"
+    },
+    "openrefine": {
+        "apps": {
+            "openrefine 3.10.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "OpenRefine-openrefine 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
+                "apptainer_args": [],
+                "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    },
+    "openrefine_arm64": {
+        "apps": {
+            "openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "OpenRefine-openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    },
+    "pyfluxpro": {
+        "apps": {
+            "pyfluxpro 3.4.24": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "pyfluxpro_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            },
+            "PyFluxPro-pyfluxpro 3.4.24": {
+                "version": "20261224",
+                "exec": "pyfluxpro",
+                "apptainer_args": [],
+                "image": "pyfluxpro_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "climate data",
+            "statistics",
+            "quality control"
+        ],
+        "description": "PyFluxPro quality controls, gap fills and partitions data from eddy covariance flux towers. It was developed by the OzFlux community. This container includes the compiled SOLO neural network, the MPT u* threshold detection and the MDS gap filling programs.",
+        "citation": "Isaac P., Cleverly J., McHugh I., et al. (2017) OzFlux data: network\nintegration from collection to curation. Biogeosciences 14, 2903-2928.\nhttps://doi.org/10.5194/bg-14-2903-2017"
+    },
+    "pyfluxpro_arm64": {
+        "apps": {
+            "pyfluxpro_arm64 3.4.24": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "pyfluxpro_arm64_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            },
+            "PyFluxPro-pyfluxpro_arm64 3.4.24": {
+                "version": "20261224",
+                "exec": "pyfluxpro",
+                "apptainer_args": [],
+                "image": "pyfluxpro_arm64_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "climate data",
+            "statistics",
+            "quality control"
+        ],
+        "description": "PyFluxPro quality controls, gap fills and partitions data from eddy covariance flux towers. It was developed by the OzFlux community. This container includes the compiled SOLO neural network, the MPT u* threshold detection and the MDS gap filling programs.",
+        "citation": "Isaac P., Cleverly J., McHugh I., et al. (2017) OzFlux data: network\nintegration from collection to curation. Biogeosciences 14, 2903-2928.\nhttps://doi.org/10.5194/bg-14-2903-2017"
+    },
+    "qgis": {
+        "apps": {
+            "qgis 3.44.17": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qgis_3.44.17",
+                "license": [
+                    "GPL-2.0-or-later"
+                ]
+            },
+            "qgisGUI-qgis 3.44.17": {
+                "version": "20261224",
+                "exec": "qgis",
+                "apptainer_args": [],
+                "image": "qgis_3.44.17",
+                "license": [
+                    "GPL-2.0-or-later"
+                ]
+            },
+            "grassGUI-qgis 3.44.17": {
+                "version": "20261224",
+                "exec": "grass --gui",
+                "apptainer_args": [],
+                "image": "qgis_3.44.17",
+                "license": [
+                    "GPL-2.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "geospatial",
+            "visualization"
+        ],
+        "description": "QGIS is a desktop geographic information system for viewing, editing, analysing and mapping raster and vector data. This container has the QGIS Long Term Release with the GRASS GIS plugin and processing provider."
+    },
+    "rstudio": {
+        "apps": {
+            "rstudio 1.4.1106": {
+                "version": "20211014",
+                "exec": "",
+                "image": "rstudio_1.4.1106",
+                "doi": "https://doi.org/10.5281/zenodo.18932040",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 1.4.1106": {
+                "version": "20211014",
+                "exec": "rstudio",
+                "image": "rstudio_1.4.1106",
+                "doi": "https://doi.org/10.5281/zenodo.18932040",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2022.07.2": {
+                "version": "20221129",
+                "exec": "",
+                "image": "rstudio_2022.07.2",
+                "doi": "https://doi.org/10.5281/zenodo.18931532",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2022.07.2": {
+                "version": "20221129",
+                "exec": "rstudio",
+                "image": "rstudio_2022.07.2",
+                "doi": "https://doi.org/10.5281/zenodo.18931532",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2023.09.1": {
+                "version": "20231207",
+                "exec": "",
+                "image": "rstudio_2023.09.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931380",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2023.09.1": {
+                "version": "20231207",
+                "exec": "rstudio",
+                "image": "rstudio_2023.09.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931380",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2023.12.1": {
+                "version": "20260211",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2023.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931290",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2023.12.1": {
+                "version": "20260211",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2023.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931290",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2026.09.0": {
+                "version": "20261009",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.09.0",
+                "doi": "https://doi.org/10.5281/zenodo.23629873",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.09.0": {
+                "version": "20261009",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.09.0",
+                "doi": "https://doi.org/10.5281/zenodo.23629873",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2026.10.0": {
+                "version": "20261015",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.23850221",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.10.0": {
+                "version": "20261015",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.23850221",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2026.10.1": {
+                "version": "20261101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.23933850",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.10.1": {
+                "version": "20261101",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.23933850",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.11.0": {
+                "version": "20261116",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.24296641",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.11.0": {
+                "version": "20261116",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.24296641",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.11.1": {
+                "version": "20261125",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24530734",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.11.1": {
+                "version": "20261125",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24530734",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.12.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.12.1": {
+                "version": "20261223",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "statistics"
+        ],
+        "description": "RStudio is an integrated development environment (IDE) for R. It includes a console, syntax-highlighting editor that supports direct code execution, as well as tools for plotting, history, debugging and workspace management. This container includes both RStudio Desktop (GUI) and RStudio Server (web-based)."
+    }
+}
