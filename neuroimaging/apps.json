@@ -8654,6 +8654,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "kinfitr_0.9.3",
+                "doi": "https://doi.org/10.5281/zenodo.25575387",
                 "license": [
                     "MIT"
                 ]
@@ -10075,6 +10076,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meica-rs_arm64_0.1.20261021",
+                "doi": "https://doi.org/10.5281/zenodo.25575375",
                 "license": [
                     "LGPL-2.1-only"
                 ]
@@ -11529,6 +11531,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3tissue_5.2.9",
+                "doi": "https://doi.org/10.5281/zenodo.25575422",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -12086,6 +12089,7 @@
                 "image": "neurodesktop-lite_arm64_20260428.1.0",
                 "show_in_menu": false,
                 "show_in_applist": false,
+                "doi": "https://doi.org/10.5281/zenodo.25566008",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -12219,6 +12223,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25575435",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -12980,6 +12985,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -12989,6 +12995,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -13006,6 +13013,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -13015,6 +13023,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -13592,6 +13601,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.25572824",
                 "license": [
                     "MIT"
                 ]
@@ -13619,6 +13629,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_arm64_0.2.0",
+                "doi": "https://doi.org/10.5281/zenodo.25571946",
                 "license": [
                     "MIT"
                 ]

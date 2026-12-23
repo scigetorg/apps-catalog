@@ -346,6 +346,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cellpose_4.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25565082",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -355,6 +356,7 @@
                 "exec": "cellpose",
                 "apptainer_args": [],
                 "image": "cellpose_4.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25565082",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -364,6 +366,7 @@
                 "exec": "cellpose-3d",
                 "apptainer_args": [],
                 "image": "cellpose_4.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25565082",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -544,11 +547,10 @@
     "cloudcompare": {
         "apps": {
             "cloudcompare 2.13.2": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24526826",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -561,11 +563,10 @@
                 ]
             },
             "CloudCompare-cloudcompare 2.13.2": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24526826",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -589,11 +590,10 @@
     "cloudcompare_arm64": {
         "apps": {
             "cloudcompare_arm64 2.13.2": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24526824",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -606,11 +606,10 @@
                 ]
             },
             "CloudCompare-cloudcompare_arm64 2.13.2": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
-                "doi": "https://doi.org/10.5281/zenodo.24526824",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -4206,6 +4205,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25575435",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -4875,6 +4875,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -4884,6 +4885,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -4901,6 +4903,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -4910,6 +4913,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]

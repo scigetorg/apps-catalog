@@ -2113,6 +2113,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "kinfitr_0.9.3",
+                "doi": "https://doi.org/10.5281/zenodo.25575387",
                 "license": [
                     "MIT"
                 ]
