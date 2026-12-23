@@ -292,8 +292,8 @@ export function buildCatalog(releases, previous, previousByIdentity = new Map())
       }
       // Every launcher carries its exact SIF image, including GUI-only releases.
       combined.image = imageKey(tool, release, app);
-      const architecture = app.architecture ?? data.architecture ??
-        architectureOf(tool, name, combined.image);
+      const architecture = [app.architecture, data.architecture]
+        .find((value) => value !== undefined) ?? architectureOf(tool, name, combined.image);
       if (typeof architecture !== "string" || !ARCHITECTURE.test(architecture))
         throw new Error(`Invalid architecture for ${name} in ${path}`);
       combined.architecture = architecture;
