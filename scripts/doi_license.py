@@ -16,7 +16,8 @@ from .license_terms import OTHER_IDS, declares_no_license, is_custom_term, is_no
 CATALOGUE_URL = "https://zenodo.org/api/licenses/"
 # Zenodo answers 403 ("unusual traffic from your network") to library-default
 # User-Agents from some networks, including GitHub's AWS us-west-2 runners.
-USER_AGENT = "zenodo-doi-publisher/1.0"
+# Its docs ask for a name with a contact URL.
+USER_AGENT = "zenodo-doi-publisher/1.0 (+https://sciget.org)"
 # The "Other" categories offered when a recipe license needs review.
 SUGGESTED_OTHER_IDS = frozenset({"other-open", "other-closed"})
 # Deprecated SPDX IDs that Zenodo's legacy deposit API accepted, mapped to the
