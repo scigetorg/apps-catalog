@@ -1,4 +1,60 @@
 {
+    "biodiverse": {
+        "apps": {
+            "biodiverse 6.0.0": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "biodiverse_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            },
+            "Biodiverse-biodiverse 6.0.0": {
+                "version": "20261223",
+                "exec": "biodiverse",
+                "apptainer_args": [],
+                "image": "biodiverse_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "geospatial",
+            "statistics",
+            "visualization"
+        ],
+        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices. Start the graphical interface:"
+    },
+    "biodiverse_arm64": {
+        "apps": {
+            "biodiverse_arm64 6.0.0": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "biodiverse_arm64_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            },
+            "Biodiverse-biodiverse_arm64 6.0.0": {
+                "version": "20261223",
+                "exec": "biodiverse",
+                "apptainer_args": [],
+                "image": "biodiverse_arm64_6.0.0",
+                "license": [
+                    "GPL-3.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "geospatial",
+            "statistics",
+            "visualization"
+        ],
+        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices. Start the graphical interface:"
+    },
     "cloudcompare": {
         "apps": {
             "cloudcompare 2.13.2": {
