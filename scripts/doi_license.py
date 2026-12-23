@@ -14,6 +14,9 @@ from .license_terms import OTHER_IDS, declares_no_license, is_custom_term, is_no
 
 
 CATALOGUE_URL = "https://zenodo.org/api/licenses/"
+# Zenodo answers 403 ("unusual traffic from your network") to library-default
+# User-Agents from some networks, including GitHub's AWS us-west-2 runners.
+USER_AGENT = "zenodo-doi-publisher/1.0"
 # The "Other" categories offered when a recipe license needs review.
 SUGGESTED_OTHER_IDS = frozenset({"other-open", "other-closed"})
 # Deprecated SPDX IDs that Zenodo's legacy deposit API accepted, mapped to the
@@ -63,7 +66,8 @@ class CatalogueError(RuntimeError):
 def _get_with_retry(url, **kwargs):
     for attempt in range(3):
         try:
-            response = requests.get(url, timeout=(15, 60), **kwargs)
+            response = requests.get(
+                url, headers={"User-Agent": USER_AGENT}, timeout=(15, 60), **kwargs)
         except requests.RequestException as exc:
             if attempt == 2:
                 raise CatalogueError(f"Zenodo license catalogue unavailable: {exc}") from exc
