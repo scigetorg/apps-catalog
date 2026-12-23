@@ -123,6 +123,62 @@
         ],
         "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
     },
+    "pyfluxpro": {
+        "apps": {
+            "pyfluxpro 3.4.24": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "pyfluxpro_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            },
+            "PyFluxPro-pyfluxpro 3.4.24": {
+                "version": "20261223",
+                "exec": "pyfluxpro",
+                "apptainer_args": [],
+                "image": "pyfluxpro_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "statistics",
+            "quality control"
+        ],
+        "description": "PyFluxPro quality controls, gap fills and partitions data from eddy covariance flux towers. It was developed by the OzFlux community. This container includes the compiled SOLO neural network, the MPT u* threshold detection and the MDS gap filling programs.",
+        "citation": "Isaac P., Cleverly J., McHugh I., et al. (2017) OzFlux data: network\nintegration from collection to curation. Biogeosciences 14, 2903-2928.\nhttps://doi.org/10.5194/bg-14-2903-2017"
+    },
+    "pyfluxpro_arm64": {
+        "apps": {
+            "pyfluxpro_arm64 3.4.24": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "pyfluxpro_arm64_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            },
+            "PyFluxPro-pyfluxpro_arm64 3.4.24": {
+                "version": "20261223",
+                "exec": "pyfluxpro",
+                "apptainer_args": [],
+                "image": "pyfluxpro_arm64_3.4.24",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "statistics",
+            "quality control"
+        ],
+        "description": "PyFluxPro quality controls, gap fills and partitions data from eddy covariance flux towers. It was developed by the OzFlux community. This container includes the compiled SOLO neural network, the MPT u* threshold detection and the MDS gap filling programs.",
+        "citation": "Isaac P., Cleverly J., McHugh I., et al. (2017) OzFlux data: network\nintegration from collection to curation. Biogeosciences 14, 2903-2928.\nhttps://doi.org/10.5194/bg-14-2903-2017"
+    },
     "qgis": {
         "apps": {
             "qgis 3.44.17": {
