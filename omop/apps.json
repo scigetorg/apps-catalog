@@ -6,6 +6,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "carrottransform_0.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.25548532",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -25,6 +26,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "carrottransform_arm64_0.9.0",
+                "doi": "https://doi.org/10.5281/zenodo.25548536",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -86,6 +88,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deepplp_2.4.0",
+                "doi": "https://doi.org/10.5281/zenodo.25549586",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -107,6 +110,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deepplp_arm64_2.4.0",
+                "doi": "https://doi.org/10.5281/zenodo.25548600",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -128,6 +132,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "groundworkers_0.19.1",
+                "doi": "https://doi.org/10.5281/zenodo.25548548",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -146,6 +151,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "groundworkers_arm64_0.19.1",
+                "doi": "https://doi.org/10.5281/zenodo.25548546",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -620,6 +626,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "ohdsihades_1.23.0",
+                "doi": "https://doi.org/10.5281/zenodo.25549200",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later"
@@ -889,6 +896,24 @@
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.1",
                 "doi": "https://doi.org/10.5281/zenodo.24530734",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.12.1": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.12.1": {
+                "version": "20261222",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
                 "license": [
                     "AGPL-3.0-only"
                 ]

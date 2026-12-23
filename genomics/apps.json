@@ -947,6 +947,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "nextflow 26.10.9": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_26.10.9",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -974,6 +983,15 @@
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.8",
                 "doi": "https://doi.org/10.5281/zenodo.25402472",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "nextflow_arm64 26.10.9": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_arm64_26.10.9",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1280,6 +1298,24 @@
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.1",
                 "doi": "https://doi.org/10.5281/zenodo.24530734",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.12.1": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.12.1": {
+                "version": "20261222",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
                 "license": [
                     "AGPL-3.0-only"
                 ]

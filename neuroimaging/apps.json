@@ -538,6 +538,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "afni_26.3.18",
+                "doi": "https://doi.org/10.5281/zenodo.25548538",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -554,6 +555,7 @@
                 "exec": "suma",
                 "apptainer_args": [],
                 "image": "afni_26.3.18",
+                "doi": "https://doi.org/10.5281/zenodo.25548538",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -579,6 +581,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "afni_arm64_26.3.18",
+                "doi": "https://doi.org/10.5281/zenodo.25548530",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -595,6 +598,7 @@
                 "exec": "suma",
                 "apptainer_args": [],
                 "image": "afni_arm64_26.3.18",
+                "doi": "https://doi.org/10.5281/zenodo.25548530",
                 "license": [
                     "AFNI public domain core and restricted third-party components"
                 ],
@@ -3903,6 +3907,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "connectomeworkbench_arm64_2.1.0",
+                "doi": "https://doi.org/10.5281/zenodo.25548534",
                 "license": [
                     "GPL-2.0"
                 ]
@@ -8669,6 +8674,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "kinfitr_arm64_0.9.3",
+                "doi": "https://doi.org/10.5281/zenodo.25548555",
                 "license": [
                     "MIT"
                 ]
@@ -10043,11 +10049,10 @@
     "meica-rs": {
         "apps": {
             "meica-rs 0.1.20261021": {
-                "version": "20261027",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meica-rs_0.1.20261021",
-                "doi": "https://doi.org/10.5281/zenodo.23718767",
                 "license": [
                     "LGPL-2.1-only"
                 ]
@@ -10058,16 +10063,16 @@
             "quality control"
         ],
         "description": "meica is a Rust port of tedana multi-echo independent component analysis (ME-ICA) denoising for multi-echo fMRI, bundled with niimath and brainchop-mindgrab for motion correction and masking without requiring Python or MATLAB.",
+        "openrecon": true,
         "citation": "DuPre, E. M., Salo, T., Ahmed, Z., Bandettini, P. A., Bottenhorn, K. L., Caballero-Gaudes, C., Dowdle, L. T., Gonzalez-Castillo, J., Heunis, S., Kundu, P., Laird, A. R., Markello, R., Markiewicz, C. J., Moia, S., Staden, I., Teves, J. B., Urunuela, E., Vaziri-Pashkam, M., Whitaker, K., & Handwerker, D. A. (2021). TE-dependent analysis of multi-echo fMRI with tedana. Journal of Open Source Software, 6(66), 3669. https://doi.org/10.21105/joss.03669\n\nKundu, P., Inati, S. J., Evans, J. W., Luh, W. M., & Bandettini, P. A. (2012). Differentiating BOLD and non-BOLD signals in fMRI time series using multi-echo EPI. NeuroImage, 60(3), 1759-1770. https://doi.org/10.1016/j.neuroimage.2011.12.028\n\nLi, Y. O., Adali, T., & Calhoun, V. D. (2007). Estimating the number of independent components for functional magnetic resonance imaging data. Human Brain Mapping, 28(11), 1251-1266. https://doi.org/10.1002/hbm.20359"
     },
     "meica-rs_arm64": {
         "apps": {
             "meica-rs_arm64 0.1.20261021": {
-                "version": "20261027",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meica-rs_arm64_0.1.20261021",
-                "doi": "https://doi.org/10.5281/zenodo.23718787",
                 "license": [
                     "LGPL-2.1-only"
                 ]
@@ -10078,6 +10083,7 @@
             "quality control"
         ],
         "description": "meica is a Rust port of tedana multi-echo independent component analysis (ME-ICA) denoising for multi-echo fMRI, bundled with niimath and brainchop-mindgrab for motion correction and masking without requiring Python or MATLAB.",
+        "openrecon": true,
         "citation": "DuPre, E. M., Salo, T., Ahmed, Z., Bandettini, P. A., Bottenhorn, K. L., Caballero-Gaudes, C., Dowdle, L. T., Gonzalez-Castillo, J., Heunis, S., Kundu, P., Laird, A. R., Markello, R., Markiewicz, C. J., Moia, S., Staden, I., Teves, J. B., Urunuela, E., Vaziri-Pashkam, M., Whitaker, K., & Handwerker, D. A. (2021). TE-dependent analysis of multi-echo fMRI with tedana. Journal of Open Source Software, 6(66), 3669. https://doi.org/10.21105/joss.03669\n\nKundu, P., Inati, S. J., Evans, J. W., Luh, W. M., & Bandettini, P. A. (2012). Differentiating BOLD and non-BOLD signals in fMRI time series using multi-echo EPI. NeuroImage, 60(3), 1759-1770. https://doi.org/10.1016/j.neuroimage.2011.12.028\n\nLi, Y. O., Adali, T., & Calhoun, V. D. (2007). Estimating the number of independent components for functional magnetic resonance imaging data. Human Brain Mapping, 28(11), 1251-1266. https://doi.org/10.1002/hbm.20359"
     },
     "metabody": {
@@ -11089,6 +11095,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mriqc_26.1.1",
+                "doi": "https://doi.org/10.5281/zenodo.25550632",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -11110,6 +11117,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mriqc_arm64_26.1.1",
+                "doi": "https://doi.org/10.5281/zenodo.25548785",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -11433,6 +11441,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3_3.0.8",
+                "doi": "https://doi.org/10.5281/zenodo.25548553",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11442,6 +11451,7 @@
                 "exec": "mrview",
                 "apptainer_args": [],
                 "image": "mrtrix3_3.0.8",
+                "doi": "https://doi.org/10.5281/zenodo.25548553",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11460,6 +11470,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3_arm64_3.0.8",
+                "doi": "https://doi.org/10.5281/zenodo.25548577",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11469,6 +11480,7 @@
                 "exec": "mrview",
                 "apptainer_args": [],
                 "image": "mrtrix3_arm64_3.0.8",
+                "doi": "https://doi.org/10.5281/zenodo.25548577",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -11511,7 +11523,7 @@
                 ]
             },
             "mrtrix3tissue 5.2.9": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3tissue_5.2.9",
@@ -11529,7 +11541,7 @@
     "mrtrix3tissue_arm64": {
         "apps": {
             "mrtrix3tissue_arm64 5.2.9": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3tissue_arm64_5.2.9",
@@ -11572,6 +11584,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "musclemap_1.4.0",
+                "doi": "https://doi.org/10.5281/zenodo.25551010",
                 "license": [
                     "CC-BY-4.0",
                     "LGPL-3.0",
@@ -12029,7 +12042,7 @@
                 ]
             },
             "neurodesktop-lite 20260428.1.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "neurodesktop-lite_20260428.1.0",
@@ -12064,7 +12077,7 @@
     "neurodesktop-lite_arm64": {
         "apps": {
             "neurodesktop-lite_arm64 20260428.1.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "neurodesktop-lite_arm64_20260428.1.0",
@@ -12163,6 +12176,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "neurovue_0.2.17",
+                "doi": "https://doi.org/10.5281/zenodo.25549299",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -12196,6 +12210,15 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "nextflow 26.10.9": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_26.10.9",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -12223,6 +12246,15 @@
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.8",
                 "doi": "https://doi.org/10.5281/zenodo.25402472",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "nextflow_arm64 26.10.9": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nextflow_arm64_26.10.9",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -13518,11 +13550,10 @@
                 ]
             },
             "protoqc 0.2.0": {
-                "version": "20261202",
+                "version": "20261221",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_0.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24769491",
                 "license": [
                     "MIT"
                 ]
@@ -13546,11 +13577,10 @@
                 ]
             },
             "protoqc_arm64 0.2.0": {
-                "version": "20261202",
+                "version": "20261221",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "protoqc_arm64_0.2.0",
-                "doi": "https://doi.org/10.5281/zenodo.24768619",
                 "license": [
                     "MIT"
                 ]
@@ -15247,6 +15277,24 @@
                 "license": [
                     "AGPL-3.0-only"
                 ]
+            },
+            "rstudio 2026.12.1": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.12.1": {
+                "version": "20261222",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -16040,6 +16088,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_7.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25548604",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -16098,6 +16147,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_lite_7.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25548967",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -17609,6 +17659,25 @@
                 "apptainer_args": [],
                 "image": "whitematterlesions_0.6.20261218",
                 "doi": "https://doi.org/10.5281/zenodo.25402271",
+                "license": [
+                    "Apache-2.0",
+                    "CC-BY-4.0",
+                    "FreeSurfer Software License Agreement",
+                    "MIT"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "FreeSurfer Software License Agreement",
+                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
+                    }
+                ]
+            },
+            "whitematterlesions 0.7.20261219": {
+                "version": "20261222",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "whitematterlesions_0.7.20261219",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",

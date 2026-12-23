@@ -1,7 +1,7 @@
 {
-    "entries": 54,
+    "entries": 57,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "d021221ce391cac96551c0bf1cf4f86e494b53b5"
+        "NeuroDesk/neurocontainers": "4e3c065c51b743470aaf8ca30849c3f4d986cfe4"
     },
     "app_sources": {
         "datalad": {
@@ -95,11 +95,13 @@
         },
         "nextflow": {
             "nextflow 26.10.7": "NeuroDesk/neurocontainers",
-            "nextflow 26.10.8": "NeuroDesk/neurocontainers"
+            "nextflow 26.10.8": "NeuroDesk/neurocontainers",
+            "nextflow 26.10.9": "NeuroDesk/neurocontainers"
         },
         "nextflow_arm64": {
             "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers",
-            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers"
+            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers",
+            "nextflow_arm64 26.10.9": "NeuroDesk/neurocontainers"
         },
         "openrefine": {
             "openrefine 3.10.1": "NeuroDesk/neurocontainers"
@@ -136,7 +138,9 @@
             "rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers"
+            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers",
+            "rstudio 2026.12.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.12.1": "NeuroDesk/neurocontainers"
         }
     }
 }

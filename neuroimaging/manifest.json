@@ -1,7 +1,7 @@
 {
-    "entries": 923,
+    "entries": 927,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "d021221ce391cac96551c0bf1cf4f86e494b53b5"
+        "NeuroDesk/neurocontainers": "4e3c065c51b743470aaf8ca30849c3f4d986cfe4"
     },
     "app_sources": {
         "afni": {
@@ -1338,11 +1338,13 @@
         },
         "nextflow": {
             "nextflow 26.10.7": "NeuroDesk/neurocontainers",
-            "nextflow 26.10.8": "NeuroDesk/neurocontainers"
+            "nextflow 26.10.8": "NeuroDesk/neurocontainers",
+            "nextflow 26.10.9": "NeuroDesk/neurocontainers"
         },
         "nextflow_arm64": {
             "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers",
-            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers"
+            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers",
+            "nextflow_arm64 26.10.9": "NeuroDesk/neurocontainers"
         },
         "nftsim": {
             "nftsim 1.0.2": "NeuroDesk/neurocontainers"
@@ -1688,7 +1690,9 @@
             "rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers"
+            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers",
+            "rstudio 2026.12.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.12.1": "NeuroDesk/neurocontainers"
         },
         "samri": {
             "samri 0.5.4": "NeuroDesk/neurocontainers",
@@ -1950,7 +1954,8 @@
             "whitematterlesions 0.5.20261108": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.5.20261111": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.5.20261119": "NeuroDesk/neurocontainers",
-            "whitematterlesions 0.6.20261218": "NeuroDesk/neurocontainers"
+            "whitematterlesions 0.6.20261218": "NeuroDesk/neurocontainers",
+            "whitematterlesions 0.7.20261219": "NeuroDesk/neurocontainers"
         },
         "workshopdemo": {
             "workshopdemo 1.0.0": "NeuroDesk/neurocontainers"

@@ -1,7 +1,7 @@
 {
-    "entries": 33,
+    "entries": 34,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "d021221ce391cac96551c0bf1cf4f86e494b53b5"
+        "NeuroDesk/neurocontainers": "4e3c065c51b743470aaf8ca30849c3f4d986cfe4"
     },
     "app_sources": {
         "carrottransform": {
@@ -105,7 +105,9 @@
             "rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers"
+            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers",
+            "rstudio 2026.12.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.12.1": "NeuroDesk/neurocontainers"
         },
         "synthea": {
             "synthea 4.0.0": "NeuroDesk/neurocontainers"

@@ -1,7 +1,7 @@
 {
-    "entries": 264,
+    "entries": 270,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "d021221ce391cac96551c0bf1cf4f86e494b53b5"
+        "NeuroDesk/neurocontainers": "4e3c065c51b743470aaf8ca30849c3f4d986cfe4"
     },
     "app_sources": {
         "ants": {
@@ -39,12 +39,18 @@
         "cellpose": {
             "cellpose 4.2.1.1": "NeuroDesk/neurocontainers",
             "Cellpose-cellpose 4.2.1.1": "NeuroDesk/neurocontainers",
-            "Cellpose 3D-cellpose 4.2.1.1": "NeuroDesk/neurocontainers"
+            "Cellpose 3D-cellpose 4.2.1.1": "NeuroDesk/neurocontainers",
+            "cellpose 4.3.0": "NeuroDesk/neurocontainers",
+            "Cellpose-cellpose 4.3.0": "NeuroDesk/neurocontainers",
+            "Cellpose 3D-cellpose 4.3.0": "NeuroDesk/neurocontainers"
         },
         "cellpose_arm64": {
             "cellpose_arm64 4.2.1.1": "NeuroDesk/neurocontainers",
             "Cellpose-cellpose_arm64 4.2.1.1": "NeuroDesk/neurocontainers",
-            "Cellpose 3D-cellpose_arm64 4.2.1.1": "NeuroDesk/neurocontainers"
+            "Cellpose 3D-cellpose_arm64 4.2.1.1": "NeuroDesk/neurocontainers",
+            "cellpose_arm64 4.3.0": "NeuroDesk/neurocontainers",
+            "Cellpose-cellpose_arm64 4.3.0": "NeuroDesk/neurocontainers",
+            "Cellpose 3D-cellpose_arm64 4.3.0": "NeuroDesk/neurocontainers"
         },
         "cellprofiler": {
             "cellprofiler 4.2.8.1": "NeuroDesk/neurocontainers",
@@ -398,11 +404,13 @@
         },
         "nextflow": {
             "nextflow 26.10.7": "NeuroDesk/neurocontainers",
-            "nextflow 26.10.8": "NeuroDesk/neurocontainers"
+            "nextflow 26.10.8": "NeuroDesk/neurocontainers",
+            "nextflow 26.10.9": "NeuroDesk/neurocontainers"
         },
         "nextflow_arm64": {
             "nextflow_arm64 26.10.7": "NeuroDesk/neurocontainers",
-            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers"
+            "nextflow_arm64 26.10.8": "NeuroDesk/neurocontainers",
+            "nextflow_arm64 26.10.9": "NeuroDesk/neurocontainers"
         },
         "nextpyp": {
             "nextpyp 0.7.3": "NeuroDesk/neurocontainers",
@@ -491,7 +499,9 @@
             "plantseg 2.2.0": "NeuroDesk/neurocontainers",
             "PlantSeg (PanSeg)-plantseg 2.2.0": "NeuroDesk/neurocontainers",
             "plantseg 2.3.0": "NeuroDesk/neurocontainers",
-            "PlantSeg (PanSeg)-plantseg 2.3.0": "NeuroDesk/neurocontainers"
+            "PlantSeg (PanSeg)-plantseg 2.3.0": "NeuroDesk/neurocontainers",
+            "plantseg 2.4.0": "NeuroDesk/neurocontainers",
+            "PlantSeg (PanSeg)-plantseg 2.4.0": "NeuroDesk/neurocontainers"
         },
         "pyem": {
             "pyem 0.69.0": "NeuroDesk/neurocontainers"
@@ -549,7 +559,9 @@
             "rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
             "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers"
+            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers",
+            "rstudio 2026.12.1": "NeuroDesk/neurocontainers",
+            "rstudioGUI-rstudio 2026.12.1": "NeuroDesk/neurocontainers"
         },
         "scipion": {
             "scipion 3.8.3": "NeuroDesk/neurocontainers",
