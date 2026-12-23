@@ -73,8 +73,14 @@ test("every entry names the CPU its build runs on", () => {
     "stated_arm64 1.0": "x86_64",
     "variant 1.0": "aarch64",
   });
-  assert.throws(() => buildCatalog([release("bad", "1.0", { "bad 1.0": app({ architecture: "x86 64" }) })],
-    { catalog: {} }), /Invalid architecture/);
+  for (const [own, ofRelease] of [
+    [{ architecture: "x86 64" }, {}],
+    [{ architecture: null }, {}],
+    [{ architecture: null }, { architecture: "aarch64" }],
+    [{}, { architecture: null }],
+  ])
+    assert.throws(() => buildCatalog([release("bad", "1.0", { "bad 1.0": app(own) }, ofRelease)],
+      { catalog: {} }), /Invalid architecture/);
 });
 
 test("deleting one release removes its image and launchers but retains other versions", async () => {
