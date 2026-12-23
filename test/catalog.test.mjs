@@ -42,6 +42,35 @@ test("a GUI-only release remains in the catalog", async () => {
   assert.equal(Object.hasOwn(catalog.demo.apps["viewerGUI-demo 2.0"], "show_in_menu"), false);
 });
 
+test("every entry names the CPU its build runs on", () => {
+  const release = (tool, version, apps, fields = {}) => ({
+    path: `releases/${tool}/${version}.json`, data: { repository, apps, categories: ["other"], ...fields },
+  });
+  const app = (fields = {}) => ({ version: "20260921", exec: "", ...fields });
+  const catalog = buildCatalog([
+    ...rows,
+    release("demo_arm64", "1.0", { "demo_arm64 1.0": app(), "viewerGUI-demo_arm64 1.0": app() }),
+    release("other", "2.0", { "other 2.0 arm64": app({ image: "other_2.0_arm64" }) }),
+    release("swarm64", "1.0", { "swarm64 1.0": app() }),
+    release("stated_arm64", "1.0", { "stated_arm64 1.0": app({ architecture: "x86_64" }) }),
+    release("variant", "1.0", { "variant 1.0": app() }, { architecture: "aarch64" }),
+  ], { catalog: {} });
+  const found = Object.fromEntries(Object.values(catalog).flatMap(({ apps }) =>
+    Object.entries(apps).map(([name, { architecture }]) => [name, architecture])));
+  assert.deepEqual(found, {
+    "demo 1.0": "x86_64",
+    "viewerGUI-demo 1.0": "x86_64",
+    "demo_arm64 1.0": "aarch64",
+    "viewerGUI-demo_arm64 1.0": "aarch64",
+    "other 2.0 arm64": "aarch64",
+    "swarm64 1.0": "x86_64",
+    "stated_arm64 1.0": "x86_64",
+    "variant 1.0": "aarch64",
+  });
+  assert.throws(() => buildCatalog([release("bad", "1.0", { "bad 1.0": app({ architecture: "x86 64" }) })],
+    { catalog: {} }), /Invalid architecture/);
+});
+
 test("deleting one release removes its image and launchers but retains other versions", async () => {
   const newer = { path: "releases/demo/2.0.json", data: { repository,
     apps: { "demo 2.0": { version: "20260922", exec: "" } },
