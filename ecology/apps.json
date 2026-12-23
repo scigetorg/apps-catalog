@@ -99,6 +99,15 @@
                 "license": [
                     "BSD-3-Clause"
                 ]
+            },
+            "OpenRefine-openrefine 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
+                "apptainer_args": [],
+                "image": "openrefine_3.10.1",
+                "license": [
+                    "BSD-3-Clause"
+                ]
             }
         },
         "categories": [
@@ -111,6 +120,15 @@
             "openrefine_arm64 3.10.1": {
                 "version": "20261223",
                 "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "OpenRefine-openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
                 "license": [
