@@ -1,1 +1,126 @@
-{}
+{
+    "cloudcompare": {
+        "apps": {
+            "cloudcompare 2.13.2": {
+                "version": "20261125",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cloudcompare_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24526826",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            },
+            "CloudCompare-cloudcompare 2.13.2": {
+                "version": "20261125",
+                "exec": "CloudCompare",
+                "apptainer_args": [],
+                "image": "cloudcompare_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24526826",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "visualization",
+            "image registration",
+            "shape analysis",
+            "body"
+        ],
+        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+    },
+    "cloudcompare_arm64": {
+        "apps": {
+            "cloudcompare_arm64 2.13.2": {
+                "version": "20261125",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cloudcompare_arm64_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24526824",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            },
+            "CloudCompare-cloudcompare_arm64 2.13.2": {
+                "version": "20261125",
+                "exec": "CloudCompare",
+                "apptainer_args": [],
+                "image": "cloudcompare_arm64_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.24526824",
+                "license": [
+                    "GPL-2.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "visualization",
+            "image registration",
+            "shape analysis",
+            "body"
+        ],
+        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+    },
+    "openrefine": {
+        "apps": {
+            "openrefine 3.10.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_3.10.1",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    },
+    "openrefine_arm64": {
+        "apps": {
+            "openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    }
+}

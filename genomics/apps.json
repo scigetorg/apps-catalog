@@ -1007,11 +1007,27 @@
     "openrefine": {
         "apps": {
             "openrefine 3.10.1": {
-                "version": "20260601",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.20685649",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    },
+    "openrefine_arm64": {
+        "apps": {
+            "openrefine_arm64 3.10.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "openrefine_arm64_3.10.1",
                 "license": [
                     "BSD-3-Clause"
                 ]
