@@ -509,6 +509,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580668",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -525,6 +526,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580668",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -552,6 +554,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580676",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -568,6 +571,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580676",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -3423,6 +3427,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meshlab_2025.07.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580407",
                 "license": [
                     "GPL-3.0-or-later"
                 ],
@@ -3439,6 +3444,7 @@
                 "exec": "meshlab",
                 "apptainer_args": [],
                 "image": "meshlab_2025.07.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580407",
                 "license": [
                     "GPL-3.0-or-later"
                 ],
@@ -3465,6 +3471,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meshlab_arm64_2025.07.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580409",
                 "license": [
                     "GPL-3.0-or-later"
                 ],
@@ -3481,6 +3488,7 @@
                 "exec": "meshlab",
                 "apptainer_args": [],
                 "image": "meshlab_arm64_2025.07.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580409",
                 "license": [
                     "GPL-3.0-or-later"
                 ],

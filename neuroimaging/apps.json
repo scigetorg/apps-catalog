@@ -16180,6 +16180,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_arm64_7.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25579332",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -16624,6 +16625,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "synthseg_8.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25579342",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",

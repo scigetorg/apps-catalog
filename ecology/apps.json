@@ -6,6 +6,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580277",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -15,6 +16,7 @@
                 "exec": "biodiverse",
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580277",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -34,6 +36,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580671",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -43,6 +46,7 @@
                 "exec": "biodiverse",
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
+                "doi": "https://doi.org/10.5281/zenodo.25580671",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -62,6 +66,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580668",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -78,6 +83,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580668",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -105,6 +111,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580676",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -121,6 +128,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580676",
                 "license": [
                     "GPL-2.0-or-later"
                 ],
@@ -148,6 +156,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nodeodm_3.6.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580880",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -157,6 +166,7 @@
                 "exec": "nodeodm",
                 "apptainer_args": [],
                 "image": "nodeodm_3.6.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580880",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -176,6 +186,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nodeodm_arm64_3.6.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580890",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -185,6 +196,7 @@
                 "exec": "nodeodm",
                 "apptainer_args": [],
                 "image": "nodeodm_arm64_3.6.2",
+                "doi": "https://doi.org/10.5281/zenodo.25580890",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -260,6 +272,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
+                "doi": "https://doi.org/10.5281/zenodo.25580882",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -269,6 +282,7 @@
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
+                "doi": "https://doi.org/10.5281/zenodo.25580882",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -289,6 +303,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
+                "doi": "https://doi.org/10.5281/zenodo.25580884",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -298,6 +313,7 @@
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
+                "doi": "https://doi.org/10.5281/zenodo.25580884",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -318,6 +334,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
+                "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
                 ]
@@ -327,6 +344,7 @@
                 "exec": "qgis",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
+                "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
                 ]
@@ -336,6 +354,7 @@
                 "exec": "grass --gui",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
+                "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
                 ]
