@@ -3725,11 +3725,10 @@
     "meshlab": {
         "apps": {
             "meshlab 2025.07.0": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meshlab_2025.07.0",
-                "doi": "https://doi.org/10.5281/zenodo.24527191",
                 "license": [
                     "GPL-3.0-or-later"
                 ],
@@ -3742,11 +3741,10 @@
                 ]
             },
             "MeshLab-meshlab 2025.07.0": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "meshlab",
                 "apptainer_args": [],
                 "image": "meshlab_2025.07.0",
-                "doi": "https://doi.org/10.5281/zenodo.24527191",
                 "license": [
                     "GPL-3.0-or-later"
                 ],
@@ -3769,11 +3767,10 @@
     "meshlab_arm64": {
         "apps": {
             "meshlab_arm64 2025.07.0": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meshlab_arm64_2025.07.0",
-                "doi": "https://doi.org/10.5281/zenodo.24527135",
                 "license": [
                     "GPL-3.0-or-later"
                 ],
@@ -3786,11 +3783,10 @@
                 ]
             },
             "MeshLab-meshlab_arm64 2025.07.0": {
-                "version": "20261125",
+                "version": "20261223",
                 "exec": "meshlab",
                 "apptainer_args": [],
                 "image": "meshlab_arm64_2025.07.0",
-                "doi": "https://doi.org/10.5281/zenodo.24527135",
                 "license": [
                     "GPL-3.0-or-later"
                 ],
