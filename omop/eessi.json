@@ -4,7 +4,8 @@
     "explicitSelectionRequired": true,
     "cvmfsRepo": "software.eessi.io",
     "stacks": [
-        "2025.06"
+        "2025.06",
+        "2026.06"
     ],
     "tools": {
         "arrow": {
@@ -27,6 +28,26 @@
                     "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Apache Arrow 24.0.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "Arrow/24.0.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "24.0.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
@@ -75,6 +96,26 @@
             "description": "Statistical and novel interactive HTML plots for Python",
             "homepage": "https://github.com/bokeh/bokeh",
             "apps": {
+                "Bokeh 3.10.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "bokeh/3.10.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
                 "Bokeh 3.7.3 (EESSI/2025.06)": {
                     "backend": "eessi",
                     "stack": "2025.06",
@@ -124,6 +165,275 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "Dask 2026.7.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "dask/2026.7.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.7.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "deltalake": {
+            "package": "DeltaLake",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Native Delta Lake Python binding based on delta-rs with Pandas integration. The Delta Lake project aims to unlock the power of Deltalake for as many users and projects as possible by providing native low-level APIs aimed at developers and integrators, as well as a high-level operations API that lets you query, inspect, and operate your Delta Lake with ease.",
+            "homepage": "https://delta-io.github.io/delta-rs/",
+            "apps": {
+                "Delta Lake 1.6.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "DeltaLake/1.6.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.6.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jags": {
+            "package": "JAGS",
+            "categories": [
+                "statistics"
+            ],
+            "description": "JAGS is Just Another Gibbs Sampler. It is a program for analysis of Bayesian hierarchical models using Markov Chain Monte Carlo (MCMC) simulation",
+            "homepage": "http://mcmc-jags.sourceforge.net/",
+            "apps": {
+                "JAGS 4.3.2 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "JAGS/4.3.2-foss-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.3.2",
+                    "toolchain": "foss/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jags"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "jupyterlab": {
+            "package": "JupyterLab",
+            "categories": [
+                "programming",
+                "workflows"
+            ],
+            "description": "JupyterLab is the next-generation user interface for Project Jupyter offering all the familiar building blocks of the classic Jupyter Notebook (notebook, terminal, text editor, file browser, rich outputs, etc.) in a flexible and powerful user interface. JupyterLab will eventually replace the classic Jupyter Notebook.",
+            "homepage": "https://jupyter.org/",
+            "apps": {
+                "JupyterLab 4.4.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "JupyterLab/4.4.9-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "4.4.9",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "JupyterLab 4.5.8 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "JupyterLab/4.5.8-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.5.8",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "jupyter-lab"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "matplotlib": {
+            "package": "matplotlib",
+            "categories": [
+                "visualization",
+                "programming"
+            ],
+            "description": "matplotlib is a python 2D plotting library which produces publication quality figures in a variety of hardcopy formats and interactive environments across platforms. matplotlib can be used in python scripts, the python and ipython shell, web application servers, and six graphical user interface toolkits.",
+            "homepage": "https://matplotlib.org",
+            "apps": {
+                "Matplotlib 3.10.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "matplotlib/3.10.5-gfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.10.5",
+                    "toolchain": "gfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "Matplotlib 3.10.9 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "matplotlib/3.10.9-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.10.9",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "mlflow": {
+            "package": "MLflow",
+            "categories": [
+                "machine learning",
+                "workflows"
+            ],
+            "description": "MLflow is a platform to streamline machine learning development, including tracking experiments, packaging code into reproducible runs, and sharing and deploying models.",
+            "homepage": "https://mlflow.org",
+            "apps": {
+                "MLflow 2.22.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "MLflow/2.22.4-gfbf-2024a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.22.4",
+                    "toolchain": "gfbf/2024a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "mlflow"
+                    ],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "openpyxl": {
+            "package": "openpyxl",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "A Python library to read/write Excel 2010 xlsx/xlsm files",
+            "homepage": "https://openpyxl.readthedocs.io",
+            "apps": {
+                "openpyxl 3.1.5 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "openpyxl/3.1.5-GCCcore-14.2.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.1.5",
+                    "toolchain": "GCCcore/14.2.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "openpyxl 3.1.5 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "openpyxl/3.1.5-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.1.5",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
@@ -151,6 +461,37 @@
                     ],
                     "gpu": false,
                     "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "pandoc": {
+            "package": "Pandoc",
+            "categories": [
+                "data organisation"
+            ],
+            "description": "If you need to convert files from one markup format into another, pandoc is your swiss-army knife",
+            "homepage": "https://pandoc.org",
+            "apps": {
+                "Pandoc 3.8.2.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "Pandoc/3.8.2.1",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.8.2.1",
+                    "toolchain": "system",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "pandoc"
+                    ],
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
@@ -186,6 +527,87 @@
                 }
             }
         },
+        "polars": {
+            "package": "polars",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Polars is a blazingly fast DataFrame library for manipulating structured data. The core is written in Rust and this module provides its interface for Python.",
+            "homepage": "https://pola.rs/",
+            "apps": {
+                "Polars 1.41.2 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "polars/1.41.2-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.41.2",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "psycopg": {
+            "package": "psycopg",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "Psycopg is the most popular PostgreSQL adapter for the Python programming language.",
+            "homepage": "https://psycopg.org/",
+            "apps": {
+                "psycopg 3.2.9 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "psycopg/3.2.9-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.2.9",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "psycopg 3.3.4 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "psycopg/3.3.4-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.3.4",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
         "r": {
             "package": "R",
             "categories": [
@@ -206,6 +628,29 @@
                     "toolchain": "gfbf/2025b",
                     "arch": [
                         "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                },
+                "R 4.6.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R/4.6.1-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "4.6.1",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
                         "x86_64"
                     ],
                     "gpu": false,
@@ -248,6 +693,89 @@
                     "gui": false,
                     "terminal": true,
                     "show_in_menu": true,
+                    "show_in_applist": true
+                },
+                "R + CRAN 2026.07 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "R-bundle-CRAN/2026.07-foss-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.07",
+                    "toolchain": "foss/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "R"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": true,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "r-inla": {
+            "package": "R-INLA",
+            "categories": [
+                "statistics",
+                "programming"
+            ],
+            "description": "R-INLA is a package in R that do approximate Bayesian inference for Latent Gaussian Models.",
+            "homepage": "https://www.r-inla.org",
+            "apps": {
+                "R-INLA 25.06.22 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "R-INLA/25.06.22-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "25.06.22",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "rpy2": {
+            "package": "rpy2",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "rpy2 is an interface to R running embedded in a Python process.",
+            "homepage": "https://rpy2.github.io",
+            "apps": {
+                "rpy2 3.6.4 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "rpy2/3.6.4-foss-2025a",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.6.4",
+                    "toolchain": "foss/2025a",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
                     "show_in_applist": true
                 }
             }
@@ -311,6 +839,76 @@
                     "gui": false,
                     "show_in_menu": false,
                     "show_in_applist": true
+                },
+                "scikit-learn 1.8.0 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "scikit-learn/1.8.0-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "1.8.0",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "scipy-bundle": {
+            "package": "SciPy-bundle",
+            "categories": [
+                "programming",
+                "statistics"
+            ],
+            "description": "Bundle of Python packages for scientific software",
+            "homepage": "https://python.org/",
+            "apps": {
+                "SciPy Bundle 2025.07 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SciPy-bundle/2025.07-lfbf-2025b",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2025.07",
+                    "toolchain": "lfbf/2025b",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SciPy Bundle 2026.05 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SciPy-bundle/2026.05-gfbf-2026.1",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2026.05",
+                    "toolchain": "gfbf/2026.1",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
                 }
             }
         },
@@ -339,6 +937,111 @@
                     "gpu": false,
                     "exec": [],
                     "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sqlalchemy": {
+            "package": "SQLAlchemy",
+            "categories": [
+                "data management",
+                "programming"
+            ],
+            "description": "SQLAlchemy is the Python SQL toolkit and Object Relational Mapper that gives application developers the full power and flexibility of SQL. SQLAlchemy provides a full suite of well known enterprise-level persistence patterns, designed for efficient and high-performing database access, adapted into a simple and Pythonic domain language.",
+            "homepage": "https://www.sqlalchemy.org/",
+            "apps": {
+                "SQLAlchemy 2.0.41 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SQLAlchemy/2.0.41-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "2.0.41",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SQLAlchemy 2.0.51 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SQLAlchemy/2.0.51-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "2.0.51",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [],
+                    "gui": false,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                }
+            }
+        },
+        "sqlite": {
+            "package": "SQLite",
+            "categories": [
+                "data management"
+            ],
+            "description": "SQLite: SQL Database Engine in a C Library",
+            "homepage": "https://www.sqlite.org/",
+            "apps": {
+                "SQLite 3.50.1 (EESSI/2025.06)": {
+                    "backend": "eessi",
+                    "stack": "2025.06",
+                    "module": "SQLite/3.50.1-GCCcore-14.3.0",
+                    "required_modules": [
+                        "EESSI/2025.06"
+                    ],
+                    "software_version": "3.50.1",
+                    "toolchain": "GCCcore/14.3.0",
+                    "arch": [
+                        "aarch64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "sqlite3"
+                    ],
+                    "gui": false,
+                    "terminal": true,
+                    "show_in_menu": false,
+                    "show_in_applist": true
+                },
+                "SQLite 3.51.1 (EESSI/2026.06)": {
+                    "backend": "eessi",
+                    "stack": "2026.06",
+                    "module": "SQLite/3.51.1-GCCcore-15.2.0",
+                    "required_modules": [
+                        "EESSI/2026.06"
+                    ],
+                    "software_version": "3.51.1",
+                    "toolchain": "GCCcore/15.2.0",
+                    "arch": [
+                        "aarch64",
+                        "riscv64",
+                        "x86_64"
+                    ],
+                    "gpu": false,
+                    "exec": [
+                        "sqlite3"
+                    ],
+                    "gui": false,
+                    "terminal": true,
                     "show_in_menu": false,
                     "show_in_applist": true
                 }
