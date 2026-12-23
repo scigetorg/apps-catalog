@@ -217,7 +217,19 @@
         "2025.06",
         "2026.06"
       ],
-      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/ecology/eessi.json"
+      "title": "ecodesktop",
+      "description": "Ecology and environmental science: GIS and remote sensing, biodiversity and spatial analysis, climate and flux data, drone photogrammetry, and statistics in R and Python",
+      "registry": "ghcr.io/scigetorg/ecodesktop",
+      "defaultVersion": "latest",
+      "containerName": "ecodesktop",
+      "volumeMount": "ecodesktop-home",
+      "defaultStorageMount": "ecodesktop-storage",
+      "appJsonUrl": "https://apps-catalog.scigetorg.workers.dev/ecology/apps.json",
+      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/ecology/eessi.json",
+      "downloadUrls": [
+        "https://object-store.rc.nectar.org.au/v1/AUTH_dead991e1fa847e3afcca2d3a7041f5d/neurodesk/{file}",
+        "https://neurocontainers.s3.us-east-2.amazonaws.com/{file}"
+      ]
     }
   }
 }
