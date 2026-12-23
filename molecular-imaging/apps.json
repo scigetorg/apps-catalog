@@ -3380,6 +3380,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -3389,6 +3390,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]

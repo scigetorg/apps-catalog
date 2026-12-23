@@ -12054,6 +12054,7 @@
                 "image": "neurodesktop-lite_20260428.1.0",
                 "show_in_menu": false,
                 "show_in_applist": false,
+                "doi": "https://doi.org/10.5281/zenodo.25575418",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -15332,6 +15333,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -15341,6 +15343,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -16195,6 +16198,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_lite_7.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25577906",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -17725,6 +17729,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whitematterlesions_0.7.20261219",
+                "doi": "https://doi.org/10.5281/zenodo.25575858",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",

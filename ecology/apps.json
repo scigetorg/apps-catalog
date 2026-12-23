@@ -254,7 +254,7 @@
     "pyfluxpro": {
         "apps": {
             "pyfluxpro 3.4.24": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
@@ -263,7 +263,7 @@
                 ]
             },
             "PyFluxPro-pyfluxpro 3.4.24": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
@@ -273,6 +273,7 @@
             }
         },
         "categories": [
+            "climate data",
             "statistics",
             "quality control"
         ],
@@ -282,7 +283,7 @@
     "pyfluxpro_arm64": {
         "apps": {
             "pyfluxpro_arm64 3.4.24": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
@@ -291,7 +292,7 @@
                 ]
             },
             "PyFluxPro-pyfluxpro_arm64 3.4.24": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
@@ -301,6 +302,7 @@
             }
         },
         "categories": [
+            "climate data",
             "statistics",
             "quality control"
         ],
@@ -524,6 +526,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -533,6 +536,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
                 ]
