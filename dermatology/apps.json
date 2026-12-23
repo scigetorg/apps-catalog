@@ -414,6 +414,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cellpose_arm64_4.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25565069",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -423,6 +424,7 @@
                 "exec": "cellpose",
                 "apptainer_args": [],
                 "image": "cellpose_arm64_4.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25565069",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -432,6 +434,7 @@
                 "exec": "cellpose-3d",
                 "apptainer_args": [],
                 "image": "cellpose_arm64_4.3.0",
+                "doi": "https://doi.org/10.5281/zenodo.25565069",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -3898,6 +3901,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25565319",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -4872,7 +4876,7 @@
                 ]
             },
             "rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
@@ -4881,7 +4885,7 @@
                 ]
             },
             "rstudioGUI-rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",

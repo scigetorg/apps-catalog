@@ -122,5 +122,232 @@
             "data organisation"
         ],
         "description": "OpenRefine is a tool for working with messy data: cleaning it, transforming it from one format into another, and extending it with web services and external data."
+    },
+    "qgis": {
+        "apps": {
+            "qgis 3.44.17": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qgis_3.44.17",
+                "license": [
+                    "GPL-2.0-or-later"
+                ]
+            },
+            "qgisGUI-qgis 3.44.17": {
+                "version": "20261223",
+                "exec": "qgis",
+                "apptainer_args": [],
+                "image": "qgis_3.44.17",
+                "license": [
+                    "GPL-2.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "geospatial",
+            "visualization"
+        ],
+        "description": "QGIS is a desktop geographic information system for viewing, editing, analysing and mapping raster and vector data. This container has the QGIS Long Term Release with the GRASS GIS plugin and processing provider."
+    },
+    "rstudio": {
+        "apps": {
+            "rstudio 1.4.1106": {
+                "version": "20211014",
+                "exec": "",
+                "image": "rstudio_1.4.1106",
+                "doi": "https://doi.org/10.5281/zenodo.18932040",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 1.4.1106": {
+                "version": "20211014",
+                "exec": "rstudio",
+                "image": "rstudio_1.4.1106",
+                "doi": "https://doi.org/10.5281/zenodo.18932040",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2022.07.2": {
+                "version": "20221129",
+                "exec": "",
+                "image": "rstudio_2022.07.2",
+                "doi": "https://doi.org/10.5281/zenodo.18931532",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2022.07.2": {
+                "version": "20221129",
+                "exec": "rstudio",
+                "image": "rstudio_2022.07.2",
+                "doi": "https://doi.org/10.5281/zenodo.18931532",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2023.09.1": {
+                "version": "20231207",
+                "exec": "",
+                "image": "rstudio_2023.09.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931380",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2023.09.1": {
+                "version": "20231207",
+                "exec": "rstudio",
+                "image": "rstudio_2023.09.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931380",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2023.12.1": {
+                "version": "20260211",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2023.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931290",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2023.12.1": {
+                "version": "20260211",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2023.12.1",
+                "doi": "https://doi.org/10.5281/zenodo.18931290",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2026.09.0": {
+                "version": "20261009",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.09.0",
+                "doi": "https://doi.org/10.5281/zenodo.23629873",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.09.0": {
+                "version": "20261009",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.09.0",
+                "doi": "https://doi.org/10.5281/zenodo.23629873",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2026.10.0": {
+                "version": "20261015",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.23850221",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.10.0": {
+                "version": "20261015",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.0",
+                "doi": "https://doi.org/10.5281/zenodo.23850221",
+                "license": [
+                    "AGPL-3.0"
+                ]
+            },
+            "rstudio 2026.10.1": {
+                "version": "20261101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.23933850",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.10.1": {
+                "version": "20261101",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.10.1",
+                "doi": "https://doi.org/10.5281/zenodo.23933850",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.11.0": {
+                "version": "20261116",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.24296641",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.11.0": {
+                "version": "20261116",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.0",
+                "doi": "https://doi.org/10.5281/zenodo.24296641",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.11.1": {
+                "version": "20261125",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24530734",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.11.1": {
+                "version": "20261125",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.11.1",
+                "doi": "https://doi.org/10.5281/zenodo.24530734",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudio 2026.12.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            },
+            "rstudioGUI-rstudio 2026.12.1": {
+                "version": "20261223",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "rstudio_2026.12.1",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
+            }
+        },
+        "categories": [
+            "statistics"
+        ],
+        "description": "RStudio is an integrated development environment (IDE) for R. It includes a console, syntax-highlighting editor that supports direct code execution, as well as tools for plotting, history, debugging and workspace management. This container includes both RStudio Desktop (GUI) and RStudio Server (web-based)."
     }
 }

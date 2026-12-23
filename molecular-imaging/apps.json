@@ -3375,7 +3375,7 @@
                 ]
             },
             "rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
@@ -3384,7 +3384,7 @@
                 ]
             },
             "rstudioGUI-rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",

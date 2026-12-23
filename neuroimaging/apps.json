@@ -10053,6 +10053,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "meica-rs_0.1.20261021",
+                "doi": "https://doi.org/10.5281/zenodo.25565060",
                 "license": [
                     "LGPL-2.1-only"
                 ]
@@ -12256,6 +12257,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.9",
+                "doi": "https://doi.org/10.5281/zenodo.25565319",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -15296,7 +15298,7 @@
                 ]
             },
             "rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
@@ -15305,7 +15307,7 @@
                 ]
             },
             "rstudioGUI-rstudio 2026.12.1": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
@@ -16101,11 +16103,10 @@
                 ]
             },
             "spinalcordtoolbox 7.3.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_7.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.25548604",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -16141,7 +16142,7 @@
     "spinalcordtoolbox_arm64": {
         "apps": {
             "spinalcordtoolbox_arm64 7.3.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_arm64_7.3.0",
@@ -16160,11 +16161,10 @@
     "spinalcordtoolbox_lite": {
         "apps": {
             "spinalcordtoolbox_lite 7.3.0": {
-                "version": "20261222",
+                "version": "20261223",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_lite_7.3.0",
-                "doi": "https://doi.org/10.5281/zenodo.25548967",
                 "license": [
                     "LGPL-3.0"
                 ]
