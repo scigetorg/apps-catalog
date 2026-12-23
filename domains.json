@@ -220,7 +220,7 @@
       "title": "ecodesktop",
       "description": "Ecology and environmental science: GIS and remote sensing, biodiversity and spatial analysis, climate and flux data, drone photogrammetry, and statistics in R and Python",
       "registry": "ghcr.io/scigetorg/ecodesktop",
-      "defaultVersion": "latest",
+      "defaultVersion": "272b1ba",
       "containerName": "ecodesktop",
       "volumeMount": "ecodesktop-home",
       "defaultStorageMount": "ecodesktop-storage",
