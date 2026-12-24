@@ -1,7 +1,7 @@
 {
-    "entries": 271,
+    "entries": 275,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "74b0f62007103b250711f29d12ab0885f2aa914b"
+        "NeuroDesk/neurocontainers": "9a9ae532fcf2ad3d82289652e1d91056b4b81053"
     },
     "app_sources": {
         "ants": {
@@ -66,11 +66,21 @@
         },
         "cloudcompare": {
             "cloudcompare 2.13.2": "NeuroDesk/neurocontainers",
-            "CloudCompare-cloudcompare 2.13.2": "NeuroDesk/neurocontainers"
+            "CloudCompare-cloudcompare 2.13.2": "NeuroDesk/neurocontainers",
+            "cloudcompare 2.14.0": "NeuroDesk/neurocontainers",
+            "CloudCompare-cloudcompare 2.14.0": "NeuroDesk/neurocontainers"
         },
         "cloudcompare_arm64": {
             "cloudcompare_arm64 2.13.2": "NeuroDesk/neurocontainers",
-            "CloudCompare-cloudcompare_arm64 2.13.2": "NeuroDesk/neurocontainers"
+            "CloudCompare-cloudcompare_arm64 2.13.2": "NeuroDesk/neurocontainers",
+            "cloudcompare_arm64 2.14.0": "NeuroDesk/neurocontainers",
+            "CloudCompare-cloudcompare_arm64 2.14.0": "NeuroDesk/neurocontainers"
+        },
+        "clowder": {
+            "clowder 0.1.0": "NeuroDesk/neurocontainers"
+        },
+        "clowder_arm64": {
+            "clowder_arm64 0.1.0": "NeuroDesk/neurocontainers"
         },
         "cmtk": {
             "cmtk 3.4.0": "NeuroDesk/neurocontainers"

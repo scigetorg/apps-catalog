@@ -1009,21 +1009,19 @@
     "openrefine": {
         "apps": {
             "openrefine 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
             },
             "OpenRefine-openrefine 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1037,21 +1035,19 @@
     "openrefine_arm64": {
         "apps": {
             "openrefine_arm64 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
             },
             "OpenRefine-openrefine_arm64 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]

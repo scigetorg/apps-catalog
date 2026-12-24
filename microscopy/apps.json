@@ -579,6 +579,50 @@
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
                 ]
+            },
+            "cloudcompare 2.14.0": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cloudcompare_2.14.0",
+                "license": [
+                    "GPL-2.0-or-later",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.14.0/license.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "CGAL license (headers compiled into CloudCompare)",
+                        "url": "https://www.cgal.org/license.html"
+                    }
+                ]
+            },
+            "CloudCompare-cloudcompare 2.14.0": {
+                "version": "20261224",
+                "exec": "CloudCompare",
+                "apptainer_args": [],
+                "image": "cloudcompare_2.14.0",
+                "license": [
+                    "GPL-2.0-or-later",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.14.0/license.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "CGAL license (headers compiled into CloudCompare)",
+                        "url": "https://www.cgal.org/license.html"
+                    }
+                ]
             }
         },
         "categories": [
@@ -624,6 +668,50 @@
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
                 ]
+            },
+            "cloudcompare_arm64 2.14.0": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cloudcompare_arm64_2.14.0",
+                "license": [
+                    "GPL-2.0-or-later",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.14.0/license.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "CGAL license (headers compiled into CloudCompare)",
+                        "url": "https://www.cgal.org/license.html"
+                    }
+                ]
+            },
+            "CloudCompare-cloudcompare_arm64 2.14.0": {
+                "version": "20261224",
+                "exec": "CloudCompare",
+                "apptainer_args": [],
+                "image": "cloudcompare_arm64_2.14.0",
+                "license": [
+                    "GPL-2.0-or-later",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "GPL-2.0-or-later",
+                        "name": "CloudCompare license",
+                        "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.14.0/license.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "CGAL license (headers compiled into CloudCompare)",
+                        "url": "https://www.cgal.org/license.html"
+                    }
+                ]
             }
         },
         "categories": [
@@ -633,6 +721,40 @@
             "body"
         ],
         "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+    },
+    "clowder": {
+        "apps": {
+            "clowder 0.1.0": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clowder_0.1.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "Pull and push datasets with Clowder v1 and v2 servers."
+    },
+    "clowder_arm64": {
+        "apps": {
+            "clowder_arm64 0.1.0": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clowder_arm64_0.1.0",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "data organisation"
+        ],
+        "description": "Pull and push datasets with Clowder v1 and v2 servers."
     },
     "cmtk": {
         "apps": {
@@ -4879,21 +5001,19 @@
     "openrefine": {
         "apps": {
             "openrefine 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
             },
             "OpenRefine-openrefine 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575389",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -4907,21 +5027,19 @@
     "openrefine_arm64": {
         "apps": {
             "openrefine_arm64 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
             },
             "OpenRefine-openrefine_arm64 3.10.1": {
-                "version": "20261223",
+                "version": "20261224",
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
-                "doi": "https://doi.org/10.5281/zenodo.25575382",
                 "license": [
                     "BSD-3-Clause"
                 ]
