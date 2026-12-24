@@ -113,6 +113,8 @@ domain's `title` and `appJsonUrl`.
 - Each app carries the exact SIF `image` name (GUI launchers included).
   `show_in_menu` / `show_in_applist` appear only if the release JSON sets them.
   The catalog omits a `domains` field (the path implies it).
+- Each app carries `architecture`. The release's value wins. Without one, a name
+  with `arm64` or `aarch64` gives `aarch64`, and any other name gives `x86_64`.
 - Tool-level `citation` and `description` come from the source repository's
   own `tools/generate_apps_json.py`. In CI (`consolidate.yml`), that external
   script runs in an isolated, secret-free `tool-text` job (`permissions: contents: read`,

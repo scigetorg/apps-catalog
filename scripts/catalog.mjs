@@ -8,6 +8,8 @@ import { promisify } from "node:util";
 const IMAGE = /^[A-Za-z0-9][A-Za-z0-9._+-]*$/;
 const SAFE_NAME = IMAGE;
 const ARCHITECTURE = /^[a-z0-9_+-]{2,32}$/;
+// The word that marks an arm64 build in a tool, app or image name, as sciget reads it.
+const ARM64_WORD = /(?:^|[^a-z0-9])(?:arm64|aarch64)(?:$|[^a-z0-9])/i;
 const CONTROL_CHARS = /[\x00-\x1f\x7f]/;
 const RELEASE_DOI = /^https:\/\/doi\.org\/10\.\d{3,9}\/[^\s"'<>\\]+$/;
 const ALLOWED_APP_KEYS = new Set([
@@ -85,6 +87,12 @@ function imageKey(tool, release, app) {
   if (typeof image !== "string" || !IMAGE.test(image))
     throw new Error(`Invalid image: ${image}`);
   return image;
+}
+
+// Release files name the CPU of few builds, and readers show an entry without
+// one on every machine. arm64 builds carry it in a name; all others are x86_64.
+function architectureOf(tool, name, image) {
+  return [tool, name, image].some((text) => ARM64_WORD.test(text)) ? "aarch64" : "x86_64";
 }
 
 export function imageBuild(tool, release, app) {
@@ -282,13 +290,14 @@ export function buildCatalog(releases, previous, previousByIdentity = new Map())
           throw new Error(`Invalid apptainer_args for ${name} in ${path}`);
         combined.apptainer_args = [...app.apptainer_args];
       }
-      if (app.architecture !== undefined) {
-        if (typeof app.architecture !== "string" || !ARCHITECTURE.test(app.architecture))
-          throw new Error(`Invalid architecture for ${name} in ${path}`);
-        combined.architecture = app.architecture;
-      }
       // Every launcher carries its exact SIF image, including GUI-only releases.
       combined.image = imageKey(tool, release, app);
+      let architecture = app.architecture;
+      if (architecture === undefined) architecture = data.architecture;
+      if (architecture === undefined) architecture = architectureOf(tool, name, combined.image);
+      if (typeof architecture !== "string" || !ARCHITECTURE.test(architecture))
+        throw new Error(`Invalid architecture for ${name} in ${path}`);
+      combined.architecture = architecture;
       if (app.doi !== undefined) {
         if (typeof app.doi !== "string" || !RELEASE_DOI.test(app.doi))
           throw new Error(`Invalid doi for ${name} in ${path}`);
