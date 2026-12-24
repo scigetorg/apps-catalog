@@ -6,6 +6,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
+                "architecture": "x86_64",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -15,6 +16,7 @@
                 "exec": "biodiverse",
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
+                "architecture": "x86_64",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -34,6 +36,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
+                "architecture": "aarch64",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -43,6 +46,7 @@
                 "exec": "biodiverse",
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
+                "architecture": "aarch64",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -62,6 +66,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25580668",
                 "license": [
                     "GPL-2.0-or-later"
@@ -79,6 +84,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.13.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25580668",
                 "license": [
                     "GPL-2.0-or-later"
@@ -96,6 +102,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
+                "architecture": "x86_64",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -118,6 +125,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
+                "architecture": "x86_64",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -151,6 +159,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25580676",
                 "license": [
                     "GPL-2.0-or-later"
@@ -168,6 +177,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.13.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25580676",
                 "license": [
                     "GPL-2.0-or-later"
@@ -185,6 +195,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
+                "architecture": "aarch64",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -207,6 +218,7 @@
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
+                "architecture": "aarch64",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -236,21 +248,21 @@
     "nodeodm": {
         "apps": {
             "nodeodm 3.6.2": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nodeodm_3.6.2",
-                "doi": "https://doi.org/10.5281/zenodo.25580880",
+                "architecture": "x86_64",
                 "license": [
                     "AGPL-3.0-only"
                 ]
             },
             "NodeODM-nodeodm 3.6.2": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "nodeodm",
                 "apptainer_args": [],
                 "image": "nodeodm_3.6.2",
-                "doi": "https://doi.org/10.5281/zenodo.25580880",
+                "architecture": "x86_64",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -266,21 +278,21 @@
     "nodeodm_arm64": {
         "apps": {
             "nodeodm_arm64 3.6.2": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nodeodm_arm64_3.6.2",
-                "doi": "https://doi.org/10.5281/zenodo.25580890",
+                "architecture": "aarch64",
                 "license": [
                     "AGPL-3.0-only"
                 ]
             },
             "NodeODM-nodeodm_arm64 3.6.2": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "nodeodm",
                 "apptainer_args": [],
                 "image": "nodeodm_arm64_3.6.2",
-                "doi": "https://doi.org/10.5281/zenodo.25580890",
+                "architecture": "aarch64",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -300,6 +312,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "architecture": "x86_64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -309,6 +322,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "architecture": "x86_64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -326,6 +340,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "architecture": "aarch64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -335,6 +350,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "architecture": "aarch64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -348,21 +364,21 @@
     "pyfluxpro": {
         "apps": {
             "pyfluxpro 3.4.24": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
-                "doi": "https://doi.org/10.5281/zenodo.25580882",
+                "architecture": "x86_64",
                 "license": [
                     "GPL-3.0-only"
                 ]
             },
             "PyFluxPro-pyfluxpro 3.4.24": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
-                "doi": "https://doi.org/10.5281/zenodo.25580882",
+                "architecture": "x86_64",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -379,21 +395,21 @@
     "pyfluxpro_arm64": {
         "apps": {
             "pyfluxpro_arm64 3.4.24": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
-                "doi": "https://doi.org/10.5281/zenodo.25580884",
+                "architecture": "aarch64",
                 "license": [
                     "GPL-3.0-only"
                 ]
             },
             "PyFluxPro-pyfluxpro_arm64 3.4.24": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
-                "doi": "https://doi.org/10.5281/zenodo.25580884",
+                "architecture": "aarch64",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -414,6 +430,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
@@ -424,6 +441,7 @@
                 "exec": "qgis",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
@@ -434,6 +452,7 @@
                 "exec": "grass --gui",
                 "apptainer_args": [],
                 "image": "qgis_3.44.17",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
@@ -452,6 +471,7 @@
                 "version": "20211014",
                 "exec": "",
                 "image": "rstudio_1.4.1106",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
@@ -461,6 +481,7 @@
                 "version": "20211014",
                 "exec": "rstudio",
                 "image": "rstudio_1.4.1106",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
@@ -470,6 +491,7 @@
                 "version": "20221129",
                 "exec": "",
                 "image": "rstudio_2022.07.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
@@ -479,6 +501,7 @@
                 "version": "20221129",
                 "exec": "rstudio",
                 "image": "rstudio_2022.07.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
@@ -488,6 +511,7 @@
                 "version": "20231207",
                 "exec": "",
                 "image": "rstudio_2023.09.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
@@ -497,6 +521,7 @@
                 "version": "20231207",
                 "exec": "rstudio",
                 "image": "rstudio_2023.09.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
@@ -507,6 +532,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2023.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
@@ -517,6 +543,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2023.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
@@ -527,6 +554,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.09.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23629873",
                 "license": [
                     "AGPL-3.0"
@@ -537,6 +565,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.09.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23629873",
                 "license": [
                     "AGPL-3.0"
@@ -547,6 +576,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23850221",
                 "license": [
                     "AGPL-3.0"
@@ -557,6 +587,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23850221",
                 "license": [
                     "AGPL-3.0"
@@ -567,6 +598,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933850",
                 "license": [
                     "AGPL-3.0-only"
@@ -577,6 +609,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933850",
                 "license": [
                     "AGPL-3.0-only"
@@ -587,6 +620,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24296641",
                 "license": [
                     "AGPL-3.0-only"
@@ -597,6 +631,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24296641",
                 "license": [
                     "AGPL-3.0-only"
@@ -607,6 +642,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24530734",
                 "license": [
                     "AGPL-3.0-only"
@@ -617,6 +653,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24530734",
                 "license": [
                     "AGPL-3.0-only"
@@ -627,6 +664,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
@@ -637,6 +675,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"

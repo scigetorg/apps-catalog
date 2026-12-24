@@ -6,6 +6,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "carrottransform_0.9.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25548532",
                 "license": [
                     "Apache-2.0",
@@ -26,6 +27,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "carrottransform_arm64_0.9.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25548536",
                 "license": [
                     "Apache-2.0",
@@ -46,6 +48,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.1.5",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.22730963",
                 "license": [
                     "MIT"
@@ -55,8 +58,8 @@
                 "version": "20260512",
                 "exec": "",
                 "apptainer_args": [],
-                "architecture": "aarch64",
                 "image": "datalad_1.3.1_arm64",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23996074",
                 "license": [
                     "MIT"
@@ -67,6 +70,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685849",
                 "license": [
                     "MIT"
@@ -77,6 +81,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.6.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.22730991",
                 "license": [
                     "MIT"
@@ -87,6 +92,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.6.3",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.22984898",
                 "license": [
                     "MIT"
@@ -97,6 +103,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.6.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23444198",
                 "license": [
                     "MIT"
@@ -107,6 +114,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.6.5",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23129772",
                 "license": [
                     "MIT"
@@ -117,6 +125,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.7.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23629927",
                 "license": [
                     "MIT"
@@ -127,6 +136,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.7.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23444363",
                 "license": [
                     "MIT"
@@ -137,6 +147,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.7.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23937084",
                 "license": [
                     "MIT"
@@ -147,6 +158,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.7.3",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23905825",
                 "license": [
                     "MIT"
@@ -157,6 +169,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_1.8.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23995582",
                 "license": [
                     "MIT"
@@ -177,6 +190,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.1.5",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.22851276",
                 "license": [
                     "MIT"
@@ -187,6 +201,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.6.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.22851331",
                 "license": [
                     "MIT"
@@ -197,6 +212,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.6.3",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.22984900",
                 "license": [
                     "MIT"
@@ -207,6 +223,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.6.4",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.22984825",
                 "license": [
                     "MIT"
@@ -217,6 +234,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.6.5",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23130005",
                 "license": [
                     "MIT"
@@ -227,6 +245,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.7.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23630651",
                 "license": [
                     "MIT"
@@ -237,6 +256,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.7.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23290008",
                 "license": [
                     "MIT"
@@ -247,6 +267,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.7.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23937092",
                 "license": [
                     "MIT"
@@ -257,6 +278,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.7.3",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23875811",
                 "license": [
                     "MIT"
@@ -267,6 +289,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.8.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23969612",
                 "license": [
                     "MIT"
@@ -286,6 +309,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dbt_1.12.8",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25468077",
                 "license": [
                     "Apache-2.0",
@@ -307,6 +331,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dbt_arm64_1.12.8",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25468079",
                 "license": [
                     "Apache-2.0",
@@ -328,6 +353,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deepplp_2.4.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25549586",
                 "license": [
                     "Apache-2.0",
@@ -350,6 +376,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deepplp_arm64_2.4.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25548600",
                 "license": [
                     "Apache-2.0",
@@ -371,6 +398,7 @@
                 "version": "20230620",
                 "exec": "globusconnectpersonal -gui",
                 "image": "globus_3.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931916",
                 "license": [
                     "Globus Connect Personal"
@@ -387,6 +415,7 @@
                 "version": "20230620",
                 "exec": "",
                 "image": "globus_3.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931916",
                 "license": [
                     "Globus Connect Personal"
@@ -404,6 +433,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "globus_3.2.8",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20249513",
                 "license": [
                     "Globus Connect Personal"
@@ -420,6 +450,7 @@
                 "exec": "globusconnectpersonal -gui",
                 "apptainer_args": [],
                 "image": "globus_3.2.8",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20249513",
                 "license": [
                     "Globus Connect Personal"
@@ -436,6 +467,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "globus_3.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23630367",
                 "license": [
                     "Globus Connect Personal"
@@ -452,6 +484,7 @@
                 "exec": "globusconnectpersonal -gui",
                 "apptainer_args": [],
                 "image": "globus_3.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23630367",
                 "license": [
                     "Globus Connect Personal"
@@ -468,6 +501,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "globus_3.3.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23630169",
                 "license": [
                     "Globus Connect Personal"
@@ -485,6 +519,7 @@
                 "exec": "globusconnectpersonal -gui",
                 "apptainer_args": [],
                 "image": "globus_3.3.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23630169",
                 "license": [
                     "Globus Connect Personal"
@@ -510,6 +545,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "globus_arm64_3.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23444246",
                 "license": [
                     "Globus Connect Personal"
@@ -526,6 +562,7 @@
                 "exec": "globusconnectpersonal -gui",
                 "apptainer_args": [],
                 "image": "globus_arm64_3.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23444246",
                 "license": [
                     "Globus Connect Personal"
@@ -542,6 +579,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "globus_arm64_3.3.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23630426",
                 "license": [
                     "Globus Connect Personal"
@@ -559,6 +597,7 @@
                 "exec": "globusconnectpersonal -gui",
                 "apptainer_args": [],
                 "image": "globus_arm64_3.3.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23630426",
                 "license": [
                     "Globus Connect Personal"
@@ -584,6 +623,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "groundworkers_0.19.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25548548",
                 "license": [
                     "Apache-2.0"
@@ -603,6 +643,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "groundworkers_arm64_0.19.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25548546",
                 "license": [
                     "Apache-2.0"
@@ -621,8 +662,8 @@
                 "version": "20260513",
                 "exec": "",
                 "apptainer_args": [],
-                "architecture": "aarch64",
                 "image": "irkernel_4.4.3_arm64",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23997953",
                 "license": [
                     "GPL-2.0-or-later"
@@ -641,6 +682,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "jamovi_2.7.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685645",
                 "license": [
                     "AGPL-3.0-or-later",
@@ -661,6 +703,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "jidt_1.6.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23129885",
                 "license": [
                     "GPL-3.0-or-later"
@@ -671,6 +714,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "jidt_1.6",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20780351",
                 "license": [
                     "GPL-3.0-or-later"
@@ -691,6 +735,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -702,6 +747,7 @@
                 "exec": "libreoffice",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -713,6 +759,7 @@
                 "exec": "lowriter",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -724,6 +771,7 @@
                 "exec": "localc",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -735,6 +783,7 @@
                 "exec": "loimpress",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -746,6 +795,7 @@
                 "exec": "lodraw",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -757,6 +807,7 @@
                 "exec": "lobase",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -768,6 +819,7 @@
                 "exec": "lomath",
                 "apptainer_args": [],
                 "image": "libreoffice_26.2.4",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20685741",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -779,6 +831,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -790,6 +843,7 @@
                 "exec": "libreoffice",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -801,6 +855,7 @@
                 "exec": "lowriter",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -812,6 +867,7 @@
                 "exec": "localc",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -823,6 +879,7 @@
                 "exec": "loimpress",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -834,6 +891,7 @@
                 "exec": "lodraw",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -845,6 +903,7 @@
                 "exec": "lobase",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -856,6 +915,7 @@
                 "exec": "lomath",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.2.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933907",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -867,6 +927,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -878,6 +939,7 @@
                 "exec": "libreoffice",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -889,6 +951,7 @@
                 "exec": "lowriter",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -900,6 +963,7 @@
                 "exec": "localc",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -911,6 +975,7 @@
                 "exec": "loimpress",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -922,6 +987,7 @@
                 "exec": "lodraw",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -933,6 +999,7 @@
                 "exec": "lobase",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -944,6 +1011,7 @@
                 "exec": "lomath",
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.3.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24211376",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -963,6 +1031,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -974,6 +1043,7 @@
                 "exec": "libreoffice",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -985,6 +1055,7 @@
                 "exec": "lowriter",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -996,6 +1067,7 @@
                 "exec": "localc",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1007,6 +1079,7 @@
                 "exec": "loimpress",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1018,6 +1091,7 @@
                 "exec": "lodraw",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1029,6 +1103,7 @@
                 "exec": "lobase",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1040,6 +1115,7 @@
                 "exec": "lomath",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.2.2",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23933481",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1051,6 +1127,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1062,6 +1139,7 @@
                 "exec": "libreoffice",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1073,6 +1151,7 @@
                 "exec": "lowriter",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1084,6 +1163,7 @@
                 "exec": "localc",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1095,6 +1175,7 @@
                 "exec": "loimpress",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1106,6 +1187,7 @@
                 "exec": "lodraw",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1117,6 +1199,7 @@
                 "exec": "lobase",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1128,6 +1211,7 @@
                 "exec": "lomath",
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.3.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
                 "license": [
                     "LGPL-3.0-or-later",
@@ -1147,6 +1231,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2022a",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25402224",
                 "license": [
                     "MATLAB"
@@ -1163,6 +1248,7 @@
                 "version": "20250124",
                 "exec": "",
                 "image": "matlab_2022b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18932238",
                 "license": [
                     "MATLAB"
@@ -1179,6 +1265,7 @@
                 "version": "20250124",
                 "exec": "matlab",
                 "image": "matlab_2022b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18932238",
                 "license": [
                     "MATLAB"
@@ -1195,6 +1282,7 @@
                 "version": "20250121",
                 "exec": "",
                 "image": "matlab_2023b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931673",
                 "license": [
                     "MATLAB"
@@ -1211,6 +1299,7 @@
                 "version": "20250121",
                 "exec": "matlab",
                 "image": "matlab_2023b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931673",
                 "license": [
                     "MATLAB"
@@ -1227,6 +1316,7 @@
                 "version": "20250117",
                 "exec": "",
                 "image": "matlab_2024b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931880",
                 "license": [
                     "MATLAB"
@@ -1243,6 +1333,7 @@
                 "version": "20250117",
                 "exec": "matlab",
                 "image": "matlab_2024b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931880",
                 "license": [
                     "MATLAB"
@@ -1260,6 +1351,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2025b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.19522517",
                 "license": [
                     "MATLAB"
@@ -1276,6 +1368,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "matlab_2026b",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25402534",
                 "license": [
                     "MATLAB"
@@ -1304,6 +1397,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.7",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24498222",
                 "license": [
                     "Apache-2.0"
@@ -1314,6 +1408,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.8",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25402625",
                 "license": [
                     "Apache-2.0"
@@ -1324,6 +1419,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_26.10.9",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25575435",
                 "license": [
                     "Apache-2.0"
@@ -1344,6 +1440,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.7",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24493388",
                 "license": [
                     "Apache-2.0"
@@ -1354,6 +1451,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.8",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25402472",
                 "license": [
                     "Apache-2.0"
@@ -1364,6 +1462,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nextflow_arm64_26.10.9",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25565319",
                 "license": [
                     "Apache-2.0"
@@ -1384,6 +1483,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "ohdsihades_1.23.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25549200",
                 "license": [
                     "Apache-2.0",
@@ -1405,6 +1505,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "ohdsihades_arm64_1.23.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25575497",
                 "license": [
                     "Apache-2.0",
@@ -1426,6 +1527,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "architecture": "x86_64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1435,6 +1537,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
+                "architecture": "x86_64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1452,6 +1555,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "architecture": "aarch64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1461,6 +1565,7 @@
                 "exec": "openrefine-desktop",
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
+                "architecture": "aarch64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1478,6 +1583,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_18.7.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25402585",
                 "license": [
                     "Apache-2.0",
@@ -1501,6 +1607,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "postgresanalytics_arm64_18.7.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25402529",
                 "license": [
                     "Apache-2.0",
@@ -1524,6 +1631,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_1.76.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24514954",
                 "license": [
                     "MIT"
@@ -1534,6 +1642,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_1.76.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25402620",
                 "license": [
                     "MIT"
@@ -1553,6 +1662,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_arm64_1.76.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24514952",
                 "license": [
                     "MIT"
@@ -1563,6 +1673,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rclone_arm64_1.76.1",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25402464",
                 "license": [
                     "MIT"
@@ -1581,6 +1692,7 @@
                 "version": "20201104",
                 "exec": "",
                 "image": "root_6.22.02",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931779",
                 "license": [
                     "LGPL-2.1+"
@@ -1591,6 +1703,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "root_6.24.06",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23630330",
                 "license": [
                     "LGPL-2.1-or-later"
@@ -1610,6 +1723,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "root_arm64_6.24.06",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23444151",
                 "license": [
                     "LGPL-2.1-or-later"
@@ -1628,6 +1742,7 @@
                 "version": "20211014",
                 "exec": "",
                 "image": "rstudio_1.4.1106",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
@@ -1637,6 +1752,7 @@
                 "version": "20211014",
                 "exec": "rstudio",
                 "image": "rstudio_1.4.1106",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
@@ -1646,6 +1762,7 @@
                 "version": "20221129",
                 "exec": "",
                 "image": "rstudio_2022.07.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
@@ -1655,6 +1772,7 @@
                 "version": "20221129",
                 "exec": "rstudio",
                 "image": "rstudio_2022.07.2",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
@@ -1664,6 +1782,7 @@
                 "version": "20231207",
                 "exec": "",
                 "image": "rstudio_2023.09.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
@@ -1673,6 +1792,7 @@
                 "version": "20231207",
                 "exec": "rstudio",
                 "image": "rstudio_2023.09.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
@@ -1683,6 +1803,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2023.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
@@ -1693,6 +1814,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2023.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
@@ -1703,6 +1825,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.09.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23629873",
                 "license": [
                     "AGPL-3.0"
@@ -1713,6 +1836,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.09.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23629873",
                 "license": [
                     "AGPL-3.0"
@@ -1723,6 +1847,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23850221",
                 "license": [
                     "AGPL-3.0"
@@ -1733,6 +1858,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23850221",
                 "license": [
                     "AGPL-3.0"
@@ -1743,6 +1869,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933850",
                 "license": [
                     "AGPL-3.0-only"
@@ -1753,6 +1880,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.10.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23933850",
                 "license": [
                     "AGPL-3.0-only"
@@ -1763,6 +1891,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24296641",
                 "license": [
                     "AGPL-3.0-only"
@@ -1773,6 +1902,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24296641",
                 "license": [
                     "AGPL-3.0-only"
@@ -1783,6 +1913,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24530734",
                 "license": [
                     "AGPL-3.0-only"
@@ -1793,6 +1924,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.11.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24530734",
                 "license": [
                     "AGPL-3.0-only"
@@ -1803,6 +1935,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
@@ -1813,6 +1946,7 @@
                 "exec": "rstudio",
                 "apptainer_args": [],
                 "image": "rstudio_2026.12.1",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
@@ -1831,6 +1965,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "synthea_4.0.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25468094",
                 "license": [
                     "Apache-2.0"
@@ -1850,6 +1985,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "synthea_arm64_4.0.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25470858",
                 "license": [
                     "Apache-2.0"
@@ -1869,6 +2005,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "usagi_1.4.3",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25468361",
                 "license": [
                     "Apache-2.0"
@@ -1879,6 +2016,7 @@
                 "exec": "usagi",
                 "apptainer_args": [],
                 "image": "usagi_1.4.3",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25468361",
                 "license": [
                     "Apache-2.0"
@@ -1897,6 +2035,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "usagi_arm64_1.4.3",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25509461",
                 "license": [
                     "Apache-2.0"
@@ -1907,6 +2046,7 @@
                 "exec": "usagi",
                 "apptainer_args": [],
                 "image": "usagi_arm64_1.4.3",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25509461",
                 "license": [
                     "Apache-2.0"
@@ -1925,6 +2065,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whiterabbit_1.0.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
@@ -1935,6 +2076,7 @@
                 "exec": "whiteRabbit",
                 "apptainer_args": [],
                 "image": "whiterabbit_1.0.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
@@ -1945,6 +2087,7 @@
                 "exec": "rabbitInAHat",
                 "apptainer_args": [],
                 "image": "whiterabbit_1.0.0",
+                "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
@@ -1964,6 +2107,7 @@
                 "exec": "",
                 "apptainer_args": [],
                 "image": "whiterabbit_arm64_1.0.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
@@ -1974,6 +2118,7 @@
                 "exec": "whiteRabbit",
                 "apptainer_args": [],
                 "image": "whiterabbit_arm64_1.0.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
@@ -1984,6 +2129,7 @@
                 "exec": "rabbitInAHat",
                 "apptainer_args": [],
                 "image": "whiterabbit_arm64_1.0.0",
+                "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
