@@ -17474,6 +17474,42 @@
         ],
         "description": "SamsrfX standalone with Matlab Compiler Runtime"
     },
+    "sdc": {
+        "apps": {
+            "sdc 0.9.20261225": {
+                "version": "20261226",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "sdc_0.9.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "BSD-3-Clause",
+                    "CC-BY-4.0",
+                    "GPL-3.0-or-later",
+                    "MIT",
+                    "MNI152NLin2009cAsym template permission notice",
+                    "MPL-2.0"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "MNI152NLin2009cAsym template permission notice",
+                        "url": "https://huggingface.co/datasets/neurodeskorg/webapps/blob/4c6c9e8efd8a1f4d110501f6fe30a10029bec570/sdc/prior/LICENSE-MNI152NLin2009cAsym"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "diffusion imaging",
+            "functional imaging",
+            "image registration"
+        ],
+        "description": "Corrects susceptibility distortions in EPI from two images with opposite phase encoding, with the PyHySCO method. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Julian A, Ruthotto L. PyHySCO: GPU-enabled susceptibility artifact distortion correction\nin seconds. Front Neurosci 18, 1406821 (2024). https://doi.org/10.3389/fnins.2024.1406821"
+    },
     "segmentator": {
         "apps": {
             "segmentator 1.6.1": {
