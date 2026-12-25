@@ -241,6 +241,7 @@ jobs:
         if: steps.current.outputs.publish == 'true'
         with:
           node-version: '26.15.1'
+          cache: 'npm'
       - run: npm ci --ignore-scripts
         if: steps.current.outputs.publish == 'true'
       - name: Publish apps catalogs to Cloudflare
