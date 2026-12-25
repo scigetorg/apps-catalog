@@ -579,7 +579,7 @@
                 ]
             },
             "cloudcompare 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
@@ -602,7 +602,7 @@
                 ]
             },
             "CloudCompare-cloudcompare 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
@@ -631,7 +631,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+        "description": "CloudCompare shows, edits and compares 3D point clouds and triangular meshes, for example from lidar, photogrammetry or 3D body scans. It aligns scans (ICP registration), measures distances between clouds and meshes to show what changed, and runs batch jobs without a window (`-SILENT`)."
     },
     "cloudcompare_arm64": {
         "apps": {
@@ -672,7 +672,7 @@
                 ]
             },
             "cloudcompare_arm64 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
@@ -695,7 +695,7 @@
                 ]
             },
             "CloudCompare-cloudcompare_arm64 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
@@ -724,7 +724,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+        "description": "CloudCompare shows, edits and compares 3D point clouds and triangular meshes, for example from lidar, photogrammetry or 3D body scans. It aligns scans (ICP registration), measures distances between clouds and meshes to show what changed, and runs batch jobs without a window (`-SILENT`)."
     },
     "colmap": {
         "apps": {
@@ -2894,6 +2894,46 @@
                         "url": "https://github.com/openslide/openslide-python/blob/v1.4.7/COPYING.LESSER"
                     }
                 ]
+            },
+            "lazyslide 0.14.1": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "lazyslide_0.14.1",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-2.1-only",
+                    "MIT"
+                ],
+                "license_details": [
+                    {
+                        "license": "MIT",
+                        "name": "LazySlide license",
+                        "url": "https://github.com/rendeirolab/lazyslide/blob/v0.14.1/LICENSE"
+                    },
+                    {
+                        "license": "Apache-2.0",
+                        "name": "OpenCV license",
+                        "url": "https://github.com/opencv/opencv/blob/4.14.0/LICENSE"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "PyTorch license",
+                        "url": "https://github.com/pytorch/pytorch/blob/v2.16.0/LICENSE"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide binary distribution license",
+                        "url": "https://github.com/openslide/openslide-bin/blob/v4.0.1.2/COPYING.LESSER"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide Python license",
+                        "url": "https://github.com/openslide/openslide-python/blob/v1.4.7/COPYING.LESSER"
+                    }
+                ]
             }
         },
         "categories": [
@@ -2975,6 +3015,46 @@
                         "license": "BSD-3-Clause",
                         "name": "PyTorch license",
                         "url": "https://github.com/pytorch/pytorch/blob/v2.15.0/LICENSE"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide binary distribution license",
+                        "url": "https://github.com/openslide/openslide-bin/blob/v4.0.1.2/COPYING.LESSER"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide Python license",
+                        "url": "https://github.com/openslide/openslide-python/blob/v1.4.7/COPYING.LESSER"
+                    }
+                ]
+            },
+            "lazyslide_arm64 0.14.1": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "lazyslide_arm64_0.14.1",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-2.1-only",
+                    "MIT"
+                ],
+                "license_details": [
+                    {
+                        "license": "MIT",
+                        "name": "LazySlide license",
+                        "url": "https://github.com/rendeirolab/lazyslide/blob/v0.14.1/LICENSE"
+                    },
+                    {
+                        "license": "Apache-2.0",
+                        "name": "OpenCV license",
+                        "url": "https://github.com/opencv/opencv/blob/4.14.0/LICENSE"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "PyTorch license",
+                        "url": "https://github.com/pytorch/pytorch/blob/v2.16.0/LICENSE"
                     },
                     {
                         "license": "LGPL-2.1-only",
@@ -3286,6 +3366,94 @@
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
                 ]
+            },
+            "libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "libreoffice",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeWriterGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lowriter",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeCalcGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "localc",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeImpressGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "loimpress",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeDrawGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lodraw",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeBaseGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lobase",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeMathGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lomath",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
             }
         },
         "categories": [
@@ -3482,6 +3650,94 @@
                 "image": "libreoffice_arm64_26.8.3.1",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "libreoffice",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeWriterGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lowriter",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeCalcGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "localc",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeImpressGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "loimpress",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeDrawGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lodraw",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeBaseGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lobase",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeMathGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lomath",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4402,6 +4658,35 @@
                         "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
                     }
                 ]
+            },
+            "nnunetv2 2.9.2": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nnunetv2_2.9.2",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "nnU-Net v2 license",
+                        "url": "https://github.com/MIC-DKFZ/nnUNet/blob/v2.9.2/LICENSE"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "PyTorch license",
+                        "url": "https://github.com/pytorch/pytorch/blob/v2.16.0/LICENSE"
+                    },
+                    {
+                        "license": "LGPL-3.0-or-later",
+                        "name": "connected-components-3d license",
+                        "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
+                    }
+                ]
             }
         },
         "categories": [
@@ -4461,6 +4746,35 @@
                         "license": "Apache-2.0",
                         "name": "nnU-Net v2 license",
                         "url": "https://github.com/MIC-DKFZ/nnUNet/blob/v2.9.0/LICENSE"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "PyTorch license",
+                        "url": "https://github.com/pytorch/pytorch/blob/v2.16.0/LICENSE"
+                    },
+                    {
+                        "license": "LGPL-3.0-or-later",
+                        "name": "connected-components-3d license",
+                        "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
+                    }
+                ]
+            },
+            "nnunetv2_arm64 2.9.2": {
+                "version": "20261224",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "nnunetv2_arm64_2.9.2",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "nnU-Net v2 license",
+                        "url": "https://github.com/MIC-DKFZ/nnUNet/blob/v2.9.2/LICENSE"
                     },
                     {
                         "license": "BSD-3-Clause",

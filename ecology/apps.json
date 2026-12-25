@@ -2,7 +2,7 @@
     "biodiverse": {
         "apps": {
             "biodiverse 6.0.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
@@ -12,7 +12,7 @@
                 ]
             },
             "Biodiverse-biodiverse 6.0.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "biodiverse",
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
@@ -32,7 +32,7 @@
     "biodiverse_arm64": {
         "apps": {
             "biodiverse_arm64 6.0.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
@@ -42,7 +42,7 @@
                 ]
             },
             "Biodiverse-biodiverse_arm64 6.0.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "biodiverse",
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
@@ -98,7 +98,7 @@
                 ]
             },
             "cloudcompare 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
@@ -121,7 +121,7 @@
                 ]
             },
             "CloudCompare-cloudcompare 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
@@ -150,7 +150,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+        "description": "CloudCompare shows, edits and compares 3D point clouds and triangular meshes, for example from lidar, photogrammetry or 3D body scans. It aligns scans (ICP registration), measures distances between clouds and meshes to show what changed, and runs batch jobs without a window (`-SILENT`)."
     },
     "cloudcompare_arm64": {
         "apps": {
@@ -191,7 +191,7 @@
                 ]
             },
             "cloudcompare_arm64 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
@@ -214,7 +214,7 @@
                 ]
             },
             "CloudCompare-cloudcompare_arm64 2.14.0": {
-                "version": "20261224",
+                "version": "20261225",
                 "exec": "CloudCompare",
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
@@ -243,7 +243,7 @@
             "shape analysis",
             "body"
         ],
-        "description": "CloudCompare is a 3D point-cloud and triangular mesh processing suite supporting ICP registration, cloud-to-mesh distance mapping, and headless batch operations (`-SILENT`) for longitudinal 3D total-body photography (3D-TBP) and 3D wound surface tracking."
+        "description": "CloudCompare shows, edits and compares 3D point clouds and triangular meshes, for example from lidar, photogrammetry or 3D body scans. It aligns scans (ICP registration), measures distances between clouds and meshes to show what changed, and runs batch jobs without a window (`-SILENT`)."
     },
     "nodeodm": {
         "apps": {

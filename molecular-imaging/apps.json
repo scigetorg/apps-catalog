@@ -2279,6 +2279,94 @@
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
                 ]
+            },
+            "libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "libreoffice",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeWriterGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lowriter",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeCalcGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "localc",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeImpressGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "loimpress",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeDrawGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lodraw",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeBaseGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lobase",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeMathGUI-libreoffice 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lomath",
+                "apptainer_args": [],
+                "image": "libreoffice_26.8.4.1",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
             }
         },
         "categories": [
@@ -2475,6 +2563,94 @@
                 "image": "libreoffice_arm64_26.8.3.1",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24211372",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "libreoffice",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeWriterGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lowriter",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeCalcGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "localc",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeImpressGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "loimpress",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeDrawGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lodraw",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeBaseGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lobase",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0-or-later",
+                    "MPL-2.0"
+                ]
+            },
+            "libreofficeMathGUI-libreoffice_arm64 26.8.4.1": {
+                "version": "20261223",
+                "exec": "lomath",
+                "apptainer_args": [],
+                "image": "libreoffice_arm64_26.8.4.1",
+                "architecture": "aarch64",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"

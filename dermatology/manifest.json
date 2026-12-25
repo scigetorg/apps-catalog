@@ -1,7 +1,7 @@
 {
-    "entries": 210,
+    "entries": 216,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "d70fba3aea5890b7ae83d639e2359f3e15eb875b"
+        "NeuroDesk/neurocontainers": "7c23bb1210f41bc9ecb783d29b6673f8655e0daf"
     },
     "app_sources": {
         "ants": {
@@ -250,11 +250,13 @@
         },
         "lazyslide": {
             "lazyslide 0.13.0": "NeuroDesk/neurocontainers",
-            "lazyslide 0.14.0": "NeuroDesk/neurocontainers"
+            "lazyslide 0.14.0": "NeuroDesk/neurocontainers",
+            "lazyslide 0.14.1": "NeuroDesk/neurocontainers"
         },
         "lazyslide_arm64": {
             "lazyslide_arm64 0.13.0": "NeuroDesk/neurocontainers",
-            "lazyslide_arm64 0.14.0": "NeuroDesk/neurocontainers"
+            "lazyslide_arm64 0.14.0": "NeuroDesk/neurocontainers",
+            "lazyslide_arm64 0.14.1": "NeuroDesk/neurocontainers"
         },
         "libreoffice": {
             "libreoffice 26.2.4": "NeuroDesk/neurocontainers",
@@ -280,7 +282,15 @@
             "libreofficeImpressGUI-libreoffice 26.8.3.1": "NeuroDesk/neurocontainers",
             "libreofficeDrawGUI-libreoffice 26.8.3.1": "NeuroDesk/neurocontainers",
             "libreofficeBaseGUI-libreoffice 26.8.3.1": "NeuroDesk/neurocontainers",
-            "libreofficeMathGUI-libreoffice 26.8.3.1": "NeuroDesk/neurocontainers"
+            "libreofficeMathGUI-libreoffice 26.8.3.1": "NeuroDesk/neurocontainers",
+            "libreoffice 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeGUI-libreoffice 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeWriterGUI-libreoffice 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeCalcGUI-libreoffice 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeImpressGUI-libreoffice 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeDrawGUI-libreoffice 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeBaseGUI-libreoffice 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeMathGUI-libreoffice 26.8.4.1": "NeuroDesk/neurocontainers"
         },
         "libreoffice_arm64": {
             "libreoffice_arm64 26.8.2.2": "NeuroDesk/neurocontainers",
@@ -298,7 +308,15 @@
             "libreofficeImpressGUI-libreoffice_arm64 26.8.3.1": "NeuroDesk/neurocontainers",
             "libreofficeDrawGUI-libreoffice_arm64 26.8.3.1": "NeuroDesk/neurocontainers",
             "libreofficeBaseGUI-libreoffice_arm64 26.8.3.1": "NeuroDesk/neurocontainers",
-            "libreofficeMathGUI-libreoffice_arm64 26.8.3.1": "NeuroDesk/neurocontainers"
+            "libreofficeMathGUI-libreoffice_arm64 26.8.3.1": "NeuroDesk/neurocontainers",
+            "libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeWriterGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeCalcGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeImpressGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeDrawGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeBaseGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers",
+            "libreofficeMathGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers"
         },
         "matlab": {
             "matlab 2022a": "NeuroDesk/neurocontainers",
@@ -380,11 +398,13 @@
         },
         "nnunetv2": {
             "nnunetv2 2.8.1": "NeuroDesk/neurocontainers",
-            "nnunetv2 2.9.0": "NeuroDesk/neurocontainers"
+            "nnunetv2 2.9.0": "NeuroDesk/neurocontainers",
+            "nnunetv2 2.9.2": "NeuroDesk/neurocontainers"
         },
         "nnunetv2_arm64": {
             "nnunetv2_arm64 2.8.1": "NeuroDesk/neurocontainers",
-            "nnunetv2_arm64 2.9.0": "NeuroDesk/neurocontainers"
+            "nnunetv2_arm64 2.9.0": "NeuroDesk/neurocontainers",
+            "nnunetv2_arm64 2.9.2": "NeuroDesk/neurocontainers"
         },
         "octproz": {
             "octproz 1.8.0": "NeuroDesk/neurocontainers",
