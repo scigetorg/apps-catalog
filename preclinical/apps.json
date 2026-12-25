@@ -398,7 +398,7 @@
             "data organisation",
             "bids apps"
         ],
-        "description": ",-----. ,--.,------. ,---. ,--. | |) /_ | || .-. \\ ' .-' ,---. ,---. `--',--,--, | .-. \\| || | \\ :`. `-. | .--'| .-. |,--.| \\ | '--' /| || '--' /.-' |\\ `--.' '-' '| || || | `------' `--'`-------' `-----' `---' `---' `--'`--''--' Contains a GUI and CLI tools needed for DICOM to BIDS conversion, as well as MRS spectroscopy and physiological data to BIDS conversion Tools included:",
+        "description": ",-----. ,--.,------. ,---. ,--. | |) /_ | || .-. \\ ' .-' ,---. ,---. `--',--,--, | .-. \\| || | \\ :`. `-. | .--'| .-. |,--.| \\ | '--' /| || '--' /.-' |\\ `--.' '-' '| || || | `------' `--'`-------' `-----' `---' `---' `--'`--''--' Contains a GUI and CLI tools needed for DICOM to BIDS conversion, as well as MRS spectroscopy and physiological data to BIDS conversion",
         "citation": "Zwiers MP, Moia S, Oostenveld R. BIDScoin: A User-Friendly Application to Convert Source Data to Brain Imaging Data Structure. Front Neuroinform. 2022 Jan 13;15:770608. doi: 10.3389/fninf.2021.770608. PMID: 35095452; PMCID: PMC8792932."
     },
     "bidstools": {
@@ -609,7 +609,7 @@
             "molecular imaging",
             "preclinical imaging"
         ],
-        "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
+        "description": "Contains a collection of tools useful for DICOM to BIDS conversion",
         "citation": "Halchenko YO, Goncalves M, Ghosh S, et al. HeuDiConv: flexible DICOM conversion into structured directory layouts (Zenodo). 2026. doi:10.5281/zenodo.1012598\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "bidstools_arm64": {
@@ -688,7 +688,7 @@
             "molecular imaging",
             "preclinical imaging"
         ],
-        "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
+        "description": "Contains a collection of tools useful for DICOM to BIDS conversion",
         "citation": "Halchenko YO, Goncalves M, Ghosh S, et al. HeuDiConv: flexible DICOM conversion into structured directory layouts (Zenodo). 2026. doi:10.5281/zenodo.1012598\n\nLi X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "brkraw": {
@@ -1282,7 +1282,7 @@
         "categories": [
             "data organisation"
         ],
-        "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
+        "description": "Contains a collection of tools useful for DICOM to BIDS conversion",
         "citation": "Li X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "dicomtools_arm64": {
@@ -1309,7 +1309,7 @@
         "categories": [
             "data organisation"
         ],
-        "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
+        "description": "Contains a collection of tools useful for DICOM to BIDS conversion",
         "citation": "Li X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "dsistudio": {
@@ -2582,6 +2582,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2593,6 +2594,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2604,6 +2606,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2615,6 +2618,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2626,6 +2630,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2637,6 +2642,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2648,6 +2654,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2659,6 +2666,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2870,6 +2878,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2881,6 +2890,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2892,6 +2902,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2903,6 +2914,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2914,6 +2926,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2925,6 +2938,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2936,6 +2950,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -2947,6 +2962,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3568,12 +3584,11 @@
                 ]
             },
             "niimath 1.0.20261016": {
-                "version": "20261018",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niimath_1.0.20261016",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23996348",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -3582,7 +3597,8 @@
         "categories": [
             "data organisation"
         ],
-        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued. Here are some specific reasons for creating this tool:",
+        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued.",
+        "openrecon": true,
         "citation": "Rorden C, Webster M, Drake C, Jenkinson M, Clayden JD, Li N, Hanayik T (2024) niimath and fslmaths: replication as a method to enhance popular neuroimaging tools. Aperture Neuro.4. doi:10.52294/001c.94384"
     },
     "niimath_arm64": {
@@ -3610,12 +3626,11 @@
                 ]
             },
             "niimath_arm64 1.0.20261016": {
-                "version": "20261018",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niimath_arm64_1.0.20261016",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23629750",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -3624,7 +3639,8 @@
         "categories": [
             "data organisation"
         ],
-        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued. Here are some specific reasons for creating this tool:",
+        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued.",
+        "openrecon": true,
         "citation": "Rorden C, Webster M, Drake C, Jenkinson M, Clayden JD, Li N, Hanayik T (2024) niimath and fslmaths: replication as a method to enhance popular neuroimaging tools. Aperture Neuro.4. doi:10.52294/001c.94384"
     },
     "octproz": {
@@ -4567,7 +4583,7 @@
         "categories": [
             "image reconstruction"
         ],
-        "description": "Software for Tomographic Image Reconstruction provides CPU PET and SPECT reconstruction, including `OSMAPOSL`, `FBP2D`, `FBP3DRP`, and `generate_image`. This build uses the stable STIR 6.5.0 source release. Python bindings, ITK, ROOT, CUDA, NiftyPET, and parallelproj support are disabled. Interfile support and STIR's CPU ray-tracing projectors are included. The release's Python bindings are incompatible with Debian's SWIG 4.1; this container provides the reconstruction command-line utilities. To run the bundled reconstruction example in a writable directory:",
+        "description": "Software for Tomographic Image Reconstruction provides CPU PET and SPECT reconstruction, including `OSMAPOSL`, `FBP2D`, `FBP3DRP`, and `generate_image`. This build uses the stable STIR 6.5.0 source release. Python bindings, ITK, ROOT, CUDA, NiftyPET, and parallelproj support are disabled. Interfile support and STIR's CPU ray-tracing projectors are included. The release's Python bindings are incompatible with Debian's SWIG 4.1; this container provides the reconstruction command-line utilities.",
         "citation": "Thielemans K, Tsoumpas C, Mustafovic S, et al. STIR: software for tomographic image reconstruction release 2. Phys Med Biol. 2012;57(4):867-883. doi:10.1088/0031-9155/57/4/867"
     },
     "totalsegmentator": {

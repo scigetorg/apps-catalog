@@ -7,6 +7,7 @@
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617939",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -17,6 +18,7 @@
                 "apptainer_args": [],
                 "image": "biodiverse_6.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617939",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -27,7 +29,7 @@
             "statistics",
             "visualization"
         ],
-        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices. Start the graphical interface:"
+        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices."
     },
     "biodiverse_arm64": {
         "apps": {
@@ -37,6 +39,7 @@
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617941",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -47,6 +50,7 @@
                 "apptainer_args": [],
                 "image": "biodiverse_arm64_6.0.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617941",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -57,7 +61,7 @@
             "statistics",
             "visualization"
         ],
-        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices. Start the graphical interface:"
+        "description": "Biodiverse analyses the spatial patterns of biological diversity. It calculates species richness, endemism, turnover, and phylogenetic and trait diversity from occurrence records, and it shows linked maps, trees and matrices."
     },
     "cloudcompare": {
         "apps": {
@@ -103,6 +107,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617931",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -126,6 +131,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617931",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -196,6 +202,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617935",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -219,6 +226,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617935",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -253,6 +261,7 @@
                 "apptainer_args": [],
                 "image": "nodeodm_3.6.2",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617946",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -263,6 +272,7 @@
                 "apptainer_args": [],
                 "image": "nodeodm_3.6.2",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617946",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -283,6 +293,7 @@
                 "apptainer_args": [],
                 "image": "nodeodm_arm64_3.6.2",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617952",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -293,6 +304,7 @@
                 "apptainer_args": [],
                 "image": "nodeodm_arm64_3.6.2",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617952",
                 "license": [
                     "AGPL-3.0-only"
                 ]
@@ -313,6 +325,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -323,6 +336,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -341,6 +355,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -351,6 +366,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -369,6 +385,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617944",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -379,6 +396,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617944",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -400,6 +418,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617954",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -410,6 +429,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617954",
                 "license": [
                     "GPL-3.0-only"
                 ]

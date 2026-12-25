@@ -1024,6 +1024,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1035,6 +1036,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1046,6 +1048,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1057,6 +1060,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1068,6 +1072,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1079,6 +1084,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1090,6 +1096,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1101,6 +1108,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1312,6 +1320,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1323,6 +1332,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1334,6 +1344,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1345,6 +1356,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1356,6 +1368,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1367,6 +1380,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1378,6 +1392,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1389,6 +1404,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -1704,6 +1720,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1714,6 +1731,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1732,6 +1750,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1742,6 +1761,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
                 ]

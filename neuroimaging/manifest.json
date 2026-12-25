@@ -1,7 +1,7 @@
 {
-    "entries": 936,
+    "entries": 951,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "7c23bb1210f41bc9ecb783d29b6673f8655e0daf"
+        "NeuroDesk/neurocontainers": "2a6de08bddd0a97c59c7a12f8d4eed8ed271a9c0"
     },
     "app_sources": {
         "afni": {
@@ -95,6 +95,9 @@
             "ants 2.6.0": "NeuroDesk/neurocontainers",
             "ants 2.6.5": "NeuroDesk/neurocontainers"
         },
+        "ants-denoise": {
+            "ants-denoise 0.5.20261225": "NeuroDesk/neurocontainers"
+        },
         "ants_arm64": {
             "ants_arm64 2.6.5": "NeuroDesk/neurocontainers"
         },
@@ -111,6 +114,9 @@
         },
         "arfirecon": {
             "arfirecon 1.0.1": "NeuroDesk/neurocontainers"
+        },
+        "aria-report": {
+            "aria-report 0.2.20261219": "NeuroDesk/neurocontainers"
         },
         "ashs": {
             "ashs 2.0.0": "NeuroDesk/neurocontainers"
@@ -268,6 +274,9 @@
             "brainager 2.1.0": "NeuroDesk/neurocontainers",
             "brainager 2.3.0": "NeuroDesk/neurocontainers"
         },
+        "brainchomp": {
+            "brainchomp 0.3.20261219": "NeuroDesk/neurocontainers"
+        },
         "brainchop": {
             "brainchop 0.2.20261219": "NeuroDesk/neurocontainers"
         },
@@ -343,6 +352,9 @@
         "brkraw_arm64": {
             "brkraw_arm64 0.5.7": "NeuroDesk/neurocontainers",
             "brkraw_arm64 0.6.1": "NeuroDesk/neurocontainers"
+        },
+        "calmar": {
+            "calmar 0.13.20261219": "NeuroDesk/neurocontainers"
         },
         "cartool": {
             "cartool 5.06.04": "NeuroDesk/neurocontainers",
@@ -598,6 +610,15 @@
             "dsistudioGUI-dsistudio 2026.7.25": "NeuroDesk/neurocontainers",
             "dsistudio chen.2024.04.19": "NeuroDesk/neurocontainers",
             "dsistudioGUI-dsistudio chen.2024.04.19": "NeuroDesk/neurocontainers"
+        },
+        "dwi2trx": {
+            "dwi2trx 0.11.20261220": "NeuroDesk/neurocontainers"
+        },
+        "dwicorrect": {
+            "dwicorrect 0.3.20261222": "NeuroDesk/neurocontainers"
+        },
+        "dwidenoise": {
+            "dwidenoise 0.5.20261219": "NeuroDesk/neurocontainers"
         },
         "dwidenoise2": {
             "dwidenoise2 1.0.0": "NeuroDesk/neurocontainers",
@@ -867,6 +888,9 @@
             "histo2mri_arm64 0.1.0": "NeuroDesk/neurocontainers",
             "histo2mri_arm64 0.2.0": "NeuroDesk/neurocontainers"
         },
+        "hmc": {
+            "hmc 0.7.20261219": "NeuroDesk/neurocontainers"
+        },
         "hmri": {
             "hmriGUI-hmri 0.6.0": "NeuroDesk/neurocontainers",
             "hmri 0.6.0": "NeuroDesk/neurocontainers",
@@ -901,6 +925,9 @@
             "itksnapGUI-itksnap 4.4.0": "NeuroDesk/neurocontainers",
             "itksnap 4.6.0": "NeuroDesk/neurocontainers",
             "itksnapGUI-itksnap 4.6.0": "NeuroDesk/neurocontainers"
+        },
+        "ivim-dki": {
+            "ivim-dki 0.2.20261225": "NeuroDesk/neurocontainers"
         },
         "jamovi": {
             "jamovi 2.7.4": "NeuroDesk/neurocontainers"
@@ -1438,6 +1465,9 @@
             "noddi 1.0.0": "NeuroDesk/neurocontainers",
             "noddi 1.0": "NeuroDesk/neurocontainers"
         },
+        "noddi-webapp": {
+            "noddi-webapp 0.10.20261220": "NeuroDesk/neurocontainers"
+        },
         "nomis": {
             "nomis 20220225": "NeuroDesk/neurocontainers"
         },
@@ -1869,6 +1899,9 @@
             "syncro 0.1.1": "NeuroDesk/neurocontainers",
             "syncro 0.2.0": "NeuroDesk/neurocontainers"
         },
+        "syncro-webapp": {
+            "syncro-webapp 1.0.20261222": "NeuroDesk/neurocontainers"
+        },
         "syncro_arm64": {
             "syncro_arm64 0.2.0": "NeuroDesk/neurocontainers"
         },
@@ -1876,6 +1909,9 @@
             "synthseg 8.2.0": "NeuroDesk/neurocontainers",
             "synthseg 8.2.1": "NeuroDesk/neurocontainers",
             "synthseg 8.3.0": "NeuroDesk/neurocontainers"
+        },
+        "synthsr": {
+            "synthsr 0.7.20261219": "NeuroDesk/neurocontainers"
         },
         "synthstrip": {
             "synthstrip 7.4.1": "NeuroDesk/neurocontainers",
@@ -1888,6 +1924,9 @@
         },
         "synthstroke": {
             "synthstroke 0.0.0": "NeuroDesk/neurocontainers"
+        },
+        "t2-mapping": {
+            "t2-mapping 0.1.20261213": "NeuroDesk/neurocontainers"
         },
         "template": {
             "template 1.1.5": "NeuroDesk/neurocontainers"
@@ -1913,6 +1952,9 @@
             "totalsegmentator 2.18.0": "NeuroDesk/neurocontainers",
             "totalsegmentator 2.5.0": "NeuroDesk/neurocontainers"
         },
+        "totalsegmentator-mr": {
+            "totalsegmentator-mr 0.2.20261219": "NeuroDesk/neurocontainers"
+        },
         "totalsegmentator_arm64": {
             "totalsegmentator_arm64 2.18.0": "NeuroDesk/neurocontainers"
         },
@@ -1932,6 +1974,9 @@
         },
         "tractseg_arm64": {
             "tractseg_arm64 2.10.0": "NeuroDesk/neurocontainers"
+        },
+        "tumour-report": {
+            "tumour-report 0.2.20261220": "NeuroDesk/neurocontainers"
         },
         "vertexwiser": {
             "vertexwiser 1.5.1": "NeuroDesk/neurocontainers",

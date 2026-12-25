@@ -628,6 +628,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617931",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -651,6 +652,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_2.14.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617931",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -721,6 +723,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617935",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -744,6 +747,7 @@
                 "apptainer_args": [],
                 "image": "cloudcompare_arm64_2.14.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617935",
                 "license": [
                     "GPL-2.0-or-later",
                     "GPL-3.0-or-later"
@@ -778,6 +782,7 @@
                 "apptainer_args": [],
                 "image": "clowder_0.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617989",
                 "license": [
                     "MIT"
                 ]
@@ -796,6 +801,7 @@
                 "apptainer_args": [],
                 "image": "clowder_arm64_0.1.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617963",
                 "license": [
                     "MIT"
                 ]
@@ -1088,7 +1094,7 @@
         "categories": [
             "cryo EM"
         ],
-        "description": "CTFFIND estimates the defocus, astigmatism and optional phase shift of electron micrographs by fitting the contrast transfer function (CTF) to their amplitude spectra. This container builds CTFFIND 4.1.14 from the official source release with FFTW and OpenMP threading. It runs on the CPU and needs no GPU. CTFFIND 4.1.14 is the release that RELION drives through its \"Use CTFFIND-4.1?\" option. CTFFIND 5 adds an extra \"Determine sample thickness?\" prompt that RELION does not answer, so RELION jobs stop at the expert-options prompt. Run `ctffind` and answer the prompts, or script them from standard input:",
+        "description": "CTFFIND estimates the defocus, astigmatism and optional phase shift of electron micrographs by fitting the contrast transfer function (CTF) to their amplitude spectra. This container builds CTFFIND 4.1.14 from the official source release with FFTW and OpenMP threading. It runs on the CPU and needs no GPU. CTFFIND 4.1.14 is the release that RELION drives through its \"Use CTFFIND-4.1?\" option. CTFFIND 5 adds an extra \"Determine sample thickness?\" prompt that RELION does not answer, so RELION jobs stop at the expert-options prompt.",
         "citation": "Rohou A, Grigorieff N. CTFFIND4: Fast and accurate defocus\nestimation from electron micrographs. J Struct Biol. 2015;192(2):216-221.\nhttps://doi.org/10.1016/j.jsb.2015.08.008"
     },
     "datalad": {
@@ -1723,7 +1729,7 @@
         "categories": [
             "data organisation"
         ],
-        "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
+        "description": "Contains a collection of tools useful for DICOM to BIDS conversion",
         "citation": "Li X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "dicomtools_arm64": {
@@ -1750,7 +1756,7 @@
         "categories": [
             "data organisation"
         ],
-        "description": "Contains a collection of tools useful for DICOM to BIDS conversion Tools included:",
+        "description": "Contains a collection of tools useful for DICOM to BIDS conversion",
         "citation": "Li X, Morgan PS, Ashburner J, Smith J, Rorden C. The first step for neuroimaging data analysis: DICOM to NIfTI conversion. J Neurosci Methods. 2016;264:47-56. doi:10.1016/j.jneumeth.2016.03.001"
     },
     "elastix": {
@@ -1875,7 +1881,7 @@
         "categories": [
             "cryo EM"
         ],
-        "description": "EMAN2 is a scientific image processing suite for single particle cryo-EM reconstruction, subtomogram averaging and related electron microscopy workflows. Release 2.99.86 of the official `eman-dev` conda package (cryoem and conda-forge channels, Qt GUI build) is installed in /opt/eman2. All `e2*.py` programs are on the PATH. Examples:",
+        "description": "EMAN2 is a scientific image processing suite for single particle cryo-EM reconstruction, subtomogram averaging and related electron microscopy workflows. Release 2.99.86 of the official `eman-dev` conda package (cryoem and conda-forge channels, Qt GUI build) is installed in /opt/eman2. All `e2*.py` programs are on the PATH.",
         "citation": "Tang G, Peng L, Baldwin PR, Mann DS, Jiang W, Rees I, Ludtke SJ.\nEMAN2: an extensible image processing suite for electron microscopy.\nJ Struct Biol. 2007;157(1):38-46. doi:10.1016/j.jsb.2006.05.009"
     },
     "epu-group-afis": {
@@ -3262,6 +3268,7 @@
                 "apptainer_args": [],
                 "image": "lazyslide_0.14.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617933",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -3395,6 +3402,7 @@
                 "apptainer_args": [],
                 "image": "lazyslide_arm64_0.14.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617937",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -3734,6 +3742,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3745,6 +3754,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3756,6 +3766,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3767,6 +3778,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3778,6 +3790,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3789,6 +3802,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3800,6 +3814,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -3811,6 +3826,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_26.8.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618027",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4022,6 +4038,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4033,6 +4050,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4044,6 +4062,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4055,6 +4074,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4066,6 +4086,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4077,6 +4098,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4088,6 +4110,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4099,6 +4122,7 @@
                 "apptainer_args": [],
                 "image": "libreoffice_arm64_26.8.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618174",
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
@@ -4939,7 +4963,7 @@
         "categories": [
             "cryo EM"
         ],
-        "description": "nextPYP (Bartesaghi lab, Duke University) is a web application for single-particle cryo-EM and cryo-electron tomography: pre-processing, particle picking, sub-tomogram averaging, constrained refinement and classification, run as projects in a browser. https://nextpyp.app nextPYP runs as two Apptainer images. This container includes the web server image (`nextPYP.sif`) and the `nextpyp` launcher. The processing image (`pyp.sif`, about 43 GB) is too large to include, so `nextpyp install` downloads it once into a directory you choose. The web server then runs from that directory in a nested Apptainer container. ### Install once Pick a writable directory with at least 50 GB free plus room for your projects (raw movies and tilt series need several TB). Every parent directory must be group- and world-executable (`chmod go+x`), which nextPYP enforces, so use project or scratch storage rather than a private home directory.",
+        "description": "nextPYP (Bartesaghi lab, Duke University) is a web application for single-particle cryo-EM and cryo-electron tomography: pre-processing, particle picking, sub-tomogram averaging, constrained refinement and classification, run as projects in a browser. https://nextpyp.app nextPYP runs as two Apptainer images. This container includes the web server image (`nextPYP.sif`) and the `nextpyp` launcher. The processing image (`pyp.sif`, about 43 GB) is too large to include, so `nextpyp install` downloads it once into a directory you choose. The web server then runs from that directory in a nested Apptainer container.",
         "citation": "Liu, H.-F., Zhou, Y., Huang, Q., Piland, J., Jin, W., Mandel, J.,\nDu, X., Martin, J., Bartesaghi, A. nextPYP: a comprehensive and scalable\nplatform for characterizing protein variability in situ using single-particle\ncryo-electron tomography. Nat Methods 20, 1909-1919 (2023).\nhttps://doi.org/10.1038/s41592-023-02045-0"
     },
     "niftyreg": {
@@ -5162,12 +5186,11 @@
                 ]
             },
             "niimath 1.0.20261016": {
-                "version": "20261018",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niimath_1.0.20261016",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23996348",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -5176,7 +5199,8 @@
         "categories": [
             "data organisation"
         ],
-        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued. Here are some specific reasons for creating this tool:",
+        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued.",
+        "openrecon": true,
         "citation": "Rorden C, Webster M, Drake C, Jenkinson M, Clayden JD, Li N, Hanayik T (2024) niimath and fslmaths: replication as a method to enhance popular neuroimaging tools. Aperture Neuro.4. doi:10.52294/001c.94384"
     },
     "niimath_arm64": {
@@ -5204,12 +5228,11 @@
                 ]
             },
             "niimath_arm64 1.0.20261016": {
-                "version": "20261018",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "niimath_arm64_1.0.20261016",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23629750",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -5218,7 +5241,8 @@
         "categories": [
             "data organisation"
         ],
-        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued. Here are some specific reasons for creating this tool:",
+        "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued.",
+        "openrecon": true,
         "citation": "Rorden C, Webster M, Drake C, Jenkinson M, Clayden JD, Li N, Hanayik T (2024) niimath and fslmaths: replication as a method to enhance popular neuroimaging tools. Aperture Neuro.4. doi:10.52294/001c.94384"
     },
     "nnunetv2": {
@@ -5289,6 +5313,7 @@
                 "apptainer_args": [],
                 "image": "nnunetv2_2.9.2",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25618016",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -5389,6 +5414,7 @@
                 "apptainer_args": [],
                 "image": "nnunetv2_arm64_2.9.2",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25618163",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -5621,6 +5647,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -5631,6 +5658,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_3.10.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -5649,6 +5677,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -5659,6 +5688,7 @@
                 "apptainer_args": [],
                 "image": "openrefine_arm64_3.10.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -6827,7 +6857,7 @@
         "categories": [
             "cryo EM"
         ],
-        "description": "SmartScope (NIEHS and Duke University) screens cryo-EM grids automatically. It drives the microscope through SerialEM: it acquires an atlas, finds and ranks squares and holes, collects high-magnification images and reports CTF and ice-thickness estimates in a web interface. https://smartscope.org Upstream ships SmartScope as several docker-compose services. This container runs them all from one image: MariaDB, Redis, the SmartScope web application (gunicorn behind nginx) and its Celery worker. It also includes IMOD 5.1.13 (`alignframes`) and CTFFIND 5.0.2, which SmartScope uses to process high-magnification movies. ### Create an instance once An instance directory holds the database, settings, logs and screening data. Choose a writable directory that keeps the same path in later sessions. The container image itself is read-only.",
+        "description": "SmartScope (NIEHS and Duke University) screens cryo-EM grids automatically. It drives the microscope through SerialEM: it acquires an atlas, finds and ranks squares and holes, collects high-magnification images and reports CTF and ice-thickness estimates in a web interface. https://smartscope.org Upstream ships SmartScope as several docker-compose services. This container runs them all from one image: MariaDB, Redis, the SmartScope web application (gunicorn behind nginx) and its Celery worker. It also includes IMOD 5.1.13 (`alignframes`) and CTFFIND 5.0.2, which SmartScope uses to process high-magnification movies.",
         "citation": "Bouvette J, Huang Q, Riccio AA, Copeland WC, Bartesaghi A,\nBorgnia MJ. Automated systematic evaluation of cryo-EM specimens with\nSmartScope. eLife 11, e80047 (2022). https://doi.org/10.7554/eLife.80047"
     },
     "spectral": {
@@ -7341,7 +7371,7 @@
             "image segmentation",
             "machine learning"
         ],
-        "description": "Vessel segmentation with the official TOF, T2star, HiPCT, OCT, and fibers models. The container pins upstream commit 1f02f40b6d25ec062d730812073152e5f23dfc8f and packages all models under /opt/VesSynth/models. Its date-based version identifies this container bundle because upstream has no software release version. Run NIfTI inference from your working directory:",
+        "description": "Vessel segmentation with the official TOF, T2star, HiPCT, OCT, and fibers models. The container pins upstream commit 1f02f40b6d25ec062d730812073152e5f23dfc8f and packages all models under /opt/VesSynth/models. Its date-based version identifies this container bundle because upstream has no software release version.",
         "openrecon": true
     },
     "vmtk": {
