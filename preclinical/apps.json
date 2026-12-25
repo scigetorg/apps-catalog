@@ -736,6 +736,16 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "brkraw 0.6.2": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_0.6.2",
+                "architecture": "x86_64",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -765,6 +775,16 @@
                 "image": "brkraw_arm64_0.6.1",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25028904",
+                "license": [
+                    "GPL-3.0-only"
+                ]
+            },
+            "brkraw_arm64 0.6.2": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_arm64_0.6.2",
+                "architecture": "aarch64",
                 "license": [
                     "GPL-3.0-only"
                 ]

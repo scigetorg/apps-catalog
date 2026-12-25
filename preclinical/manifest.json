@@ -1,7 +1,7 @@
 {
-    "entries": 200,
+    "entries": 202,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "2a6de08bddd0a97c59c7a12f8d4eed8ed271a9c0"
+        "NeuroDesk/neurocontainers": "57eae7e2f7c2c2bdd3fd950b76bcd7b0496a5dce"
     },
     "app_sources": {
         "aidamri": {
@@ -64,11 +64,13 @@
             "brkraw 0.3.11": "NeuroDesk/neurocontainers",
             "brkrawGUI-brkraw 0.3.11": "NeuroDesk/neurocontainers",
             "brkraw 0.5.7": "NeuroDesk/neurocontainers",
-            "brkraw 0.6.1": "NeuroDesk/neurocontainers"
+            "brkraw 0.6.1": "NeuroDesk/neurocontainers",
+            "brkraw 0.6.2": "NeuroDesk/neurocontainers"
         },
         "brkraw_arm64": {
             "brkraw_arm64 0.5.7": "NeuroDesk/neurocontainers",
-            "brkraw_arm64 0.6.1": "NeuroDesk/neurocontainers"
+            "brkraw_arm64 0.6.1": "NeuroDesk/neurocontainers",
+            "brkraw_arm64 0.6.2": "NeuroDesk/neurocontainers"
         },
         "clinica": {
             "clinica 0.10.0": "NeuroDesk/neurocontainers",

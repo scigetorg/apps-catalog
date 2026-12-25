@@ -1084,6 +1084,26 @@
         "openrecon": true,
         "citation": "Manjón JV, Coupé P, Martí-Bonmatí L, Collins DL, Robles M. Adaptive non-local means denoising of MR images with spatially varying noise levels. Journal of Magnetic Resonance Imaging. 2010;31(1):192-203. doi:10.1002/jmri.22003"
     },
+    "ants-webapp": {
+        "apps": {
+            "ants-webapp 0.7.20261219": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "ants-webapp_0.7.20261219",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "image registration"
+        ],
+        "description": "Deformable image registration with ANTs 2.6.2 (affine and SyN), compiled to WebAssembly. For the native ANTs tools, use the `ants` container. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Tustison NJ, Cook PA, Holbrook AJ, et al. The ANTsX ecosystem for quantitative\nbiological and medical imaging. Scientific Reports 11, 9068 (2021).\nhttps://doi.org/10.1038/s41598-021-87564-6"
+    },
     "ants_arm64": {
         "apps": {
             "ants_arm64 2.6.5": {
@@ -1261,6 +1281,27 @@
         ],
         "description": "Automatic Segmentation of Hippocampal Subfields (ASHS) - a software for automated segmentation of hippocampal subfields in MRI.",
         "citation": "Yushkevich PA, Pluta JB, Wang H, et al. Automated volumetry and regional thickness analysis of hippocampal subfields and medial temporal cortical structures in mild cognitive impairment. Hum Brain Mapp. 2015;36(1):258-287. doi:10.1002/hbm.22627"
+    },
+    "asl-perfusion": {
+        "apps": {
+            "asl-perfusion 0.1.20261213": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "asl-perfusion_0.1.20261213",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "arterial spin labelling",
+            "quantitative imaging"
+        ],
+        "description": "Cerebral blood flow maps from single-delay pCASL MRI with the consensus model (Alsop et al., 2015), packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Alsop DC, Detre JA, Golay X, et al. Recommended implementation of arterial\nspin-labeled perfusion MRI for clinical applications. Magn Reson Med 73, 102-116\n(2015). https://doi.org/10.1002/mrm.25197"
     },
     "aslprep": {
         "apps": {
@@ -1471,6 +1512,26 @@
         "description": "ROMEO B0 and magnitude T2* mapping for multi-echo GRE MRD images and MR DICOM. b0mapromeo --dicom-dir /input/gre_pair --output-dir /output/b0 Run the ISMRMRD server with config b0mapromeo. Input echo times are in milliseconds; output field maps are in Hz and T2* maps are in ms. See /opt/b0mapromeo/OpenReconREADME.md for phase encoding, masking, scanner scaling and runtime parameters. Starting pipeline: https://github.com/tbrierre/recon_me_b0map_romeo",
         "openrecon": true,
         "citation": "Dymerska B, Eckstein K, Bachrata B, Siow B, Trattnig S, Shmueli K, et al. Phase unwrapping with a rapid opensource minimum spanning tree algorithm (ROMEO). Magn Reson Med. 2021;85(4):2294-2308. doi:10.1002/mrm.28563"
+    },
+    "b1-b0-mapping": {
+        "apps": {
+            "b1-b0-mapping 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "b1-b0-mapping_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging"
+        ],
+        "description": "Computes B0 field maps from dual-echo field-map scans, or relative transmit B1 maps from AFI or double-angle scans. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Yarnykh2007,\nauthor  = {Yarnykh, Vasily L.},\ntitle   = {Actual flip-angle imaging in the pulsed steady state: A method for rapid three-dimensional mapping of the transmitted radiofrequency field},\njournal = {Magnetic Resonance in Medicine},\nvolume  = {57},\nnumber  = {1},\npages   = {192--200},\nyear    = {2007},\ndoi     = {10.1002/mrm.21120}\n}"
     },
     "bart": {
         "apps": {
@@ -2515,6 +2576,35 @@
         ],
         "description": "BIDSvue is a cross-platform desktop UI for creating, inspecting, and modifying BIDS neuroimaging datasets."
     },
+    "bison": {
+        "apps": {
+            "bison 0.3.20261219": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "bison_0.3.20261219",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "BISON License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "BISON License",
+                        "url": "https://github.com/VANDAlab/BISON"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "image segmentation",
+            "structural imaging"
+        ],
+        "description": "Offline brain tissue segmentation from T1w, or tissue and white matter hyperintensity segmentation from T1w and FLAIR (BISON, BISON-WMH), packaged from the Neurodesk web app's portable command-line release for use as a command and as an inline Siemens OpenRecon image-to-image container.",
+        "openrecon": true,
+        "citation": "@article{Dadar2021,\nauthor = {Dadar, Mahsa and Collins, D. Louis},\ntitle = {{BISON: Brain tissue segmentation pipeline using T1-weighted magnetic resonance images and a random forest classifier}},\njournal = {Magnetic Resonance in Medicine},\nvolume = {85},\nnumber = {4},\npages = {1881--1894},\nyear = {2021}\n}"
+    },
     "blastct": {
         "apps": {
             "blastct 2.0.0": {
@@ -2941,12 +3031,11 @@
                 ]
             },
             "brainlesion 1.1.0": {
-                "version": "20261016",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brainlesion_1.1.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444206",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -3424,6 +3513,16 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "brkraw 0.6.2": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_0.6.2",
+                "architecture": "x86_64",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -3456,6 +3555,16 @@
                 "license": [
                     "GPL-3.0-only"
                 ]
+            },
+            "brkraw_arm64 0.6.2": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brkraw_arm64_0.6.2",
+                "architecture": "aarch64",
+                "license": [
+                    "GPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -3464,6 +3573,27 @@
         ],
         "description": "[![DOI](https://zenodo.org/badge/245546149.svg)](https://zenodo.org/badge/latestdoi/245546149) [![made-with-python](https://img.shields.io/badge/Made%20with-Python-1f425f.svg)](https://www.python.org/) [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/BrkRaw/tutorials/master)",
         "citation": "Lee SH, Devenyi GA, Ban W, Shih YYI. BrkRaw: A modular toolkit for Bruker MRI raw-data handling (Zenodo). 2026. doi:10.5281/zenodo.3818614"
+    },
+    "browserqc": {
+        "apps": {
+            "browserqc 1.8.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "browserqc_1.8.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-2-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "quality control",
+            "image segmentation"
+        ],
+        "description": "Computes image quality metrics, a brain mask and a tissue segmentation of a T1-weighted brain scan. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Esteban2017,\nauthor  = {Esteban, Oscar and Birman, Daniel and Schaer, Marie and Koyejo, Oluwasanmi O. and Poldrack, Russell A. and Gorgolewski, Krzysztof J.},\ntitle   = {MRIQC: Advancing the automatic prediction of image quality in MRI from unseen sites},\njournal = {PLoS ONE},\nvolume  = {12},\nnumber  = {9},\npages   = {e0184661},\nyear    = {2017},\ndoi     = {10.1371/journal.pone.0184661}\n}"
     },
     "calmar": {
         "apps": {
@@ -3487,6 +3617,48 @@
         "description": "Stroke lesion candidate segmentation on a structural T1-weighted head MRI (SynthStrip brain extraction and the SynthStroke baseline network), packaged from the Neurodesk CALMaR web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon image-to-image execution via `macros/openrecon_webapp`. The mask is a candidate: a person must review and correct it. Lesion network mapping needs that reviewed mask and does not run on the scanner.",
         "openrecon": true,
         "citation": "Hoopes A, Mora JS, Dalca AV, Fischl B, Hoffmann M. SynthStrip: skull-stripping\nfor any brain image. NeuroImage 260, 119474 (2022).\nhttps://doi.org/10.1016/j.neuroimage.2022.119474\n\nSynthStroke baseline model (Chalcroft et al.):\nhttps://huggingface.co/liamchalcroft/synthstroke-baseline"
+    },
+    "carotid-flow": {
+        "apps": {
+            "carotid-flow 0.5.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "carotid-flow_0.5.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging",
+            "image segmentation"
+        ],
+        "description": "Finds the left and right carotid artery in a 2D cine phase-contrast slice of the neck and measures their flow over the cardiac cycle. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "PCMCalculator (Vestergaard MB), test data and reference measurement:\nhttps://doi.org/10.5281/zenodo.18712355"
+    },
+    "cartilage-t1rho": {
+        "apps": {
+            "cartilage-t1rho 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cartilage-t1rho_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging",
+            "body"
+        ],
+        "description": "Computes T1rho maps of articular cartilage from spin-lock prepared images. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Li_2007, title={In vivo T1ρ and T2 mapping of articular cartilage in osteoarthritis of the knee using 3 T MRI}, volume={15}, ISSN={1063-4584}, url={http://dx.doi.org/10.1016/j.joca.2007.01.011}, DOI={10.1016/j.joca.2007.01.011}, number={7}, journal={Osteoarthritis and Cartilage}, publisher={Elsevier BV}, author={Li, X. and Benjamin Ma, C. and Link, T.M. and Castillo, D.-D. and Blumenkrantz, G. and Lozano, J. and Carballido-Gamio, J. and Ries, M. and Majumdar, S.}, year={2007}, month=July, pages={789–797} }"
     },
     "cartool": {
         "apps": {
@@ -3735,6 +3907,27 @@
             "functional imaging"
         ],
         "description": "This open recon tool will compute a b0 map based on two magnitude images and one phasediff image from a gradien echo field mapping sequence."
+    },
+    "cest-mri": {
+        "apps": {
+            "cest-mri 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cest-mri_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging",
+            "molecular imaging"
+        ],
+        "description": "Computes B0-corrected CEST asymmetry or Lorentzian pool maps from a Z-spectrum. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Zhou_2003, title={Using the amide proton signals of intracellular proteins and peptides to detect pH effects in MRI}, volume={9}, ISSN={1546-170X}, url={http://dx.doi.org/10.1038/nm907}, DOI={10.1038/nm907}, number={8}, journal={Nature Medicine}, publisher={Springer Science and Business Media LLC}, author={Zhou, Jinyuan and Payen, Jean-Francois and Wilson, David A and Traystman, Richard J and van Zijl, Peter C M}, year={2003}, month=July, pages={1085–1090} }"
     },
     "chimera-brainparcellation": {
         "apps": {
@@ -4795,6 +4988,26 @@
         "description": "DataLad is a data management and distribution platform providing access to a wide range of data resources. Git for data using git-annex as backend.",
         "citation": "Halchenko YO, Meyer K, Poldrack B, et al. DataLad: distributed system for joint management of code, data, and their relationship. J Open Source Softw. 2021;6(63):3262. doi:10.21105/joss.03262"
     },
+    "dce-mri": {
+        "apps": {
+            "dce-mri 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dce-mri_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging"
+        ],
+        "description": "Computes contrast-enhancement and permeability maps from dynamic contrast-enhanced images. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Tofts_1999, title={Estimating kinetic parameters from dynamic contrast-enhanced t1-weighted MRI of a diffusable tracer: Standardized quantities and symbols}, volume={10}, ISSN={1522-2586}, url={http://dx.doi.org/10.1002/(SICI)1522-2586(199909)10:3<223::AID-JMRI2>3.0.CO;2-S}, DOI={10.1002/(sici)1522-2586(199909)10:3<223::aid-jmri2>3.0.co;2-s}, number={3}, journal={Journal of Magnetic Resonance Imaging}, publisher={Wiley}, author={Tofts, Paul S. and Brix, Gunnar and Buckley, David L. and Evelhoch, Jeffrey L. and Henderson, Elizabeth and Knopp, Michael V. and Larsson, Henrik B.W. and Lee, Ting-Yim and Mayr, Nina A. and Parker, Geoffrey J.M. and Port, Ruediger E. and Taylor, June and Weisskoff, Robert M.}, year={1999}, month=Sept, pages={223–232} }"
+    },
     "dcm2bids": {
         "apps": {
             "dcm2bids 3.2.0": {
@@ -5714,6 +5927,48 @@
         "description": "Diffusion Toolkit is a set of command-line tools with a GUI frontend that performs data reconstruction and fiber tracking on diffusion MR images. Basically, it does the preparation work for TrackVis. Features of Diffusion Toolkit includes: - Handles Diffusion Tensor Imaging (DTI), Diffusion Spectrum Imaging (DSI), Q-Ball Imaging and High Angular Resolution Diffusion Imaging (HARDI) data. - Takes raw DICOM image as well as Nifti/Analyze image. - Streamlined workflow. Each step is executable independently. - Scriptable (for advanced users only). Because the core of the toolkit are a set of command-line programs, it allows users to write their own script to process multiple datasets automatically. Cross-platform, of course.",
         "citation": "You may use acknowledgement like \"Ruopeng Wang, Van J. Wedeen, TrackVis.org, Martinos Center for Biomedical Imaging, Massachusetts General Hospital\" or cite the related ISMRM abstract Proc. Intl. Soc. Mag. Reason. Med. 15 (2007) 3720"
     },
+    "dixon-fat": {
+        "apps": {
+            "dixon-fat 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dixon-fat_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging",
+            "body"
+        ],
+        "description": "Computes signal fat fraction, water, fat, R2* and field maps from multi-echo gradient-echo images. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Yu2008,\nauthor  = {Yu, Huanzhou and Shimakawa, Ann and McKenzie, Charles A. and Brodsky, Ethan and Brittain, Jean H. and Reeder, Scott B.},\ntitle   = {Multiecho water-fat separation and simultaneous R2* estimation with multifrequency fat spectrum modeling},\njournal = {Magnetic Resonance in Medicine},\nvolume  = {60},\nnumber  = {5},\npages   = {1122--1134},\nyear    = {2008},\ndoi     = {10.1002/mrm.21737}\n}"
+    },
+    "dsc-mri": {
+        "apps": {
+            "dsc-mri 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dsc-mri_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging",
+            "functional imaging"
+        ],
+        "description": "Computes brain perfusion maps (relative CBV, CBF, MTT, Tmax and TTP) from dynamic susceptibility contrast images. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Wu_2003, title={Tracer arrival timing‐insensitive technique for estimating flow in MR perfusion‐weighted imaging using singular value decomposition with a block‐circulant deconvolution matrix}, volume={50}, ISSN={1522-2594}, url={http://dx.doi.org/10.1002/mrm.10522}, DOI={10.1002/mrm.10522}, number={1}, journal={Magnetic Resonance in Medicine}, publisher={Wiley}, author={Wu, Ona and Østergaard, Leif and Weisskoff, Robert M. and Benner, Thomas and Rosen, Bruce R. and Sorensen, A. Gregory}, year={2003}, month=June, pages={164–174} }"
+    },
     "dsistudio": {
         "apps": {
             "dsistudio 2020.10": {
@@ -5997,6 +6252,26 @@
         "description": "OpenRecon image-to-image DWI preprocessing application and standalone NIfTI CLI. Dynamically detects magnitude-only vs magnitude+phase incoming DWI data: runs magnitude MP-PCA denoising (`dwidenoise`) when only magnitude series arrive, and automatically switches to complex MP-PCA denoising (`mrcalc -polar` -> `dwidenoise` -> `mrcalc -abs`) when complete matching phase series arrive.",
         "openrecon": true
     },
+    "edgereg": {
+        "apps": {
+            "edgereg 0.6.20261219": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "edgereg_0.6.20261219",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-2-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "image registration"
+        ],
+        "description": "Fast affine image registration with niimath's port of AFNI 3dAllineate. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Cox RW. AFNI 3dAllineate: affine image registration [Computer software].\nhttps://afni.nimh.nih.gov/pub/dist/doc/program_help/3dAllineate.html"
+    },
     "eeglab": {
         "apps": {
             "eeglab 2020.0": {
@@ -6109,6 +6384,26 @@
         ],
         "description": "a toolbox for rigid and nonrigid registration of images. elastix is open source software, based on the well-known Insight Segmentation and Registration Toolkit (ITK). The software consists of a collection of algorithms that are commonly used to perform (medical) image registration: the task of finding a spatial transformation, mapping one image (the fixed image) to another (the moving image), by optimizing relevant image similarity metrics. The modular design of elastix allows the user to quickly configure, test, and compare different registration methods for a specific application. A command-line interface enables automated processing of large numbers of data sets, by means of scripting. Nowadays elastix is accompanied by ITKElastix making it available in Python (on Pypi) and by SimpleElastix, making it available in languages like C++, Python, Java, R, Ruby, C# and Lua.",
         "citation": "S. Klein, M. Staring, K. Murphy, M.A. Viergever, J.P.W. Pluim, \"elastix: a toolbox for intensity based medical image registration,\" IEEE Transactions on Medical Imaging, vol. 29, no. 1, pp. 196 - 205, January 2010.\n\nD.P. Shamonin, E.E. Bron, B.P.F. Lelieveldt, M. Smits, S. Klein and M. Staring, \"Fast Parallel Image Registration on CPU and GPU for Diagnostic Classification of Alzheimer's Disease\", Frontiers in Neuroinformatics, vol. 7, no. 50, pp. 1-15, January 2014."
+    },
+    "elastix-webapp": {
+        "apps": {
+            "elastix-webapp 0.6.20261219": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "elastix-webapp_0.6.20261219",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "image registration"
+        ],
+        "description": "Rigid, affine and B-spline image registration with elastix, compiled to WebAssembly. For the native elastix tools, use the `elastix` container. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Klein S, Staring M, Murphy K, Viergever MA, Pluim JPW. elastix: a toolbox for\nintensity-based medical image registration. IEEE Trans Med Imaging 29, 196-205 (2010).\nhttps://doi.org/10.1109/TMI.2009.2035616"
     },
     "elastix_arm64": {
         "apps": {
@@ -8330,6 +8625,26 @@
         "description": "GOUHFI is a fully automatic, contrast- and resolution-agnostic, DL-based brain segmentation tool optimized for Ultra-High Field MRI (UHF-MRI)",
         "citation": "@article{fortin2025gouhfi,\n  title={GOUHFI: a novel contrast- and resolution-agnostic segmentation tool for Ultra-High Field MRI},\n  author={Fortin, Marc-Antoine and Kristoffersen, Anne Louise and Larsen, Michael Staff and Lamalle, Laurent and Stirnberg, Ruediger and Goa, Paal Erik},\n  journal={arXiv preprint arXiv:2505.11445},\n  year={2025},\n  doi={10.48550/arXiv.2505.11445}\n}"
     },
+    "greedy": {
+        "apps": {
+            "greedy 0.10.20261124": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "greedy_0.10.20261124",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0"
+                ]
+            }
+        },
+        "categories": [
+            "image registration"
+        ],
+        "description": "Fast affine and deformable image registration with a Rust version of Greedy. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Yushkevich PA, Pluta J, Wang H, Wisse LEM, Das S, Wolk D. Fast automatic segmentation\nof hippocampal subfields and medial temporal lobe subregions in 3 tesla and 7 tesla\nT2-weighted MRI. Alzheimers Dement 12, P126-P127 (2016).\nhttps://doi.org/10.1016/j.jalz.2016.06.205"
+    },
     "halfpipe": {
         "apps": {
             "halfpipe 1.2.3": {
@@ -8551,6 +8866,29 @@
         ],
         "description": "heudiconv is a flexible DICOM converter for organizing brain imaging data into structured directory layouts. This container bundles `dcm2niix` (v1.0.20261029) with OpenJPEG and JPEG-LS support.",
         "citation": "Halchenko, Yaroslav O., Mathias Goncalves, Satrajit Ghosh, Pablo Velasco, Matteo Visconti Di Oleggio Castello, Taylor Salo, John T. Wodder Ii, et al. \\u201CHeuDiConv \\u2014 Flexible DICOM Conversion into Structureddirectory Layouts.\\u201D Journal of Open Source Software 9, no. 99 (July 3, 2024): 5839. https://doi.org/10.21105/joss.05839."
+    },
+    "hippunfold": {
+        "apps": {
+            "hippunfold 0.2.20261219": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "hippunfold_0.2.20261219",
+                "architecture": "x86_64",
+                "license": [
+                    "CC-BY-4.0",
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "hippocampus",
+            "image segmentation",
+            "shape analysis"
+        ],
+        "description": "Offline hippocampal unfolding, surfaces, morphometry and subfield segmentation (HippUnfold v2.4.1 pipeline), packaged from the Neurodesk web app's portable command-line release for use as a command and as an inline Siemens OpenRecon image-to-image container.",
+        "openrecon": true,
+        "citation": "@article{DeKraker2022,\nauthor = {DeKraker, Jordan and Haast, Roy A. M. and Yousif, Mohamed D. and others},\ntitle = {{Automated hippocampal unfolding for morphometry and subfield segmentation with HippUnfold}},\njournal = {eLife},\nvolume = {11},\npages = {e77945},\nyear = {2022},\ndoi = {10.7554/eLife.77945}\n}"
     },
     "histo2mri": {
         "apps": {
@@ -10524,6 +10862,27 @@
         ],
         "description": "LibreOffice is a free and open-source office suite with applications for word processing, spreadsheets, presentations, vector drawing, databases, and formula editing."
     },
+    "limbstack": {
+        "apps": {
+            "limbstack 0.2.20261223": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "limbstack_0.2.20261223",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "body",
+            "image reconstruction"
+        ],
+        "description": "Joins axial MRI slabs of an arm or leg into one volume and makes a mask of the limb. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`. The web app also processes diffusion scans of the muscles.",
+        "openrecon": true,
+        "citation": "Neurodesk webapps, LimbStack: https://github.com/neurodesk/webapps"
+    },
     "linda": {
         "apps": {
             "linda 0.5.1": {
@@ -10657,6 +11016,29 @@
         ],
         "description": "R implementation of the Lesion Quantification Toolkit (LQT) for quantifying grey matter damage, white matter tract and parcel disconnection, and structural network topology changes from MNI-registered focal brain lesion maps.",
         "citation": "Please cite the original authors of the LQT package when using this container. Repository: https://github.com/jdwor/LQT"
+    },
+    "lst-ai": {
+        "apps": {
+            "lst-ai 0.3.20261219": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "lst-ai_0.3.20261219",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "image segmentation",
+            "structural imaging",
+            "machine learning"
+        ],
+        "description": "Segments multiple sclerosis lesions from a FLAIR and a T1-weighted scan with the LST-AI ensemble, and sorts them into the regions of the McDonald criteria. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`. For the original Python version, use the `lstai` container.",
+        "openrecon": true,
+        "citation": "Wiltgen T, McGinnis J, Schlaeger S, et al. LST-AI: a deep learning ensemble for accurate\nMS lesion segmentation. NeuroImage Clin 42, 103611 (2024).\nhttps://doi.org/10.1016/j.nicl.2024.103611"
     },
     "lstai": {
         "apps": {
@@ -12758,12 +13140,11 @@
     "mrtrix3src": {
         "apps": {
             "mrtrix3src latest": {
-                "version": "20261219",
+                "version": "20261225",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25468154",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -12825,6 +13206,26 @@
         "description": "MRtrix3Tissue is a fork of the MRtrix3 project. It adds capabilities for 3-Tissue CSD modelling and analysis to a complete version of MRtrix3. More information can be found on the official website at https://3Tissue.github.io.",
         "citation": "MRtrix3Tissue. https://3Tissue.github.io\n\nTournier JD, Smith R, Raffelt D, et al. MRtrix3: a fast, flexible and open software framework for medical image processing and visualisation. NeuroImage. 2019;202:116137. doi:10.1016/j.neuroimage.2019.116137"
     },
+    "mt-mri": {
+        "apps": {
+            "mt-mri 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mt-mri_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging"
+        ],
+        "description": "Magnetization transfer saturation (MTsat), T1, R1 and magnetization transfer ratio (MTR) maps from 3D spoiled gradient-echo scans. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Helms G, Dathe H, Kallenberg K, Dechent P. High-resolution maps of magnetization\ntransfer with inherent correction for RF inhomogeneity and T1 relaxation obtained\nfrom 3D FLASH MRI. Magn Reson Med 60, 1396-1407 (2008).\nhttps://doi.org/10.1002/mrm.21732"
+    },
     "musclemap": {
         "apps": {
             "musclemap 1.2.8": {
@@ -12870,6 +13271,27 @@
         "description": "An open-source quantitative MRI toolbox for muscle segmentation and analysis. This image packages MuscleMap software 2.0 from commit 35a2138a4a3a63be713bae5584632ffc6433b960, whole-body model v1.4, regional model v0.0, and the abdomen registration template. All model and template assets are available offline at runtime.",
         "openrecon": true,
         "citation": "McKay MJ, Weber KA, Wesselink EO, et al. MuscleMap: An Open-Source, Community-Supported Consortium for Whole-Body Quantitative MRI of Muscle. J Imaging. 2024;10(11):262. doi:10.3390/jimaging10110262"
+    },
+    "myelin-water": {
+        "apps": {
+            "myelin-water 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "myelin-water_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging",
+            "structural imaging"
+        ],
+        "description": "Computes myelin water fraction maps from multi-echo T2-weighted images. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Prasloski_2012, title={Rapid whole cerebrum myelin water imaging using a 3D GRASE sequence}, volume={63}, ISSN={1053-8119}, url={http://dx.doi.org/10.1016/j.neuroimage.2012.06.064}, DOI={10.1016/j.neuroimage.2012.06.064}, number={1}, journal={NeuroImage}, publisher={Elsevier BV}, author={Prasloski, Thomas and Rauscher, Alexander and MacKay, Alex L. and Hodgson, Madeleine and Vavasour, Irene M. and Laule, Corree and Mädler, Burkhard}, year={2012}, month=Oct, pages={533–539} }"
     },
     "n4": {
         "apps": {
@@ -13517,6 +13939,18 @@
                 "image": "neurovue_0.2.17",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25549299",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "BSD-3-Clause"
+                ]
+            },
+            "neurovue 0.2.19": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "neurovue_0.2.19",
+                "architecture": "x86_64",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -14657,6 +15091,26 @@
         "description": "panoptica is a Python framework for instance-wise evaluation of 3D segmentation maps (instance matching, panoptic quality, Dice, IoU, ASSD). Part of the BrainLesion Suite (BLS): https://github.com/BrainLesion This container provides both a command line tool and the Python library.",
         "citation": "https://doi.org/10.1101/2024.10.03.24314745"
     },
+    "pc-flow": {
+        "apps": {
+            "pc-flow 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "pc-flow_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging"
+        ],
+        "description": "Blood and CSF flow from 2D cine phase-contrast MRI: velocity maps, background phase correction, aliasing correction and automatic vessel detection. Packaged from the Neurodesk web app's portable command-line release for standalone NeuroDesk CLI use and inline Siemens OpenRecon execution via `macros/openrecon_webapp`.",
+        "openrecon": true,
+        "citation": "Neurodesk webapps, PC-MRI Flow: https://github.com/neurodesk/webapps"
+    },
     "pcntoolkit": {
         "apps": {
             "pcntoolkit 0.35": {
@@ -15361,6 +15815,16 @@
                 "image": "qsiprep_26.2.0",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24268535",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "qsiprep 26.3.0": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsiprep_26.3.0",
+                "architecture": "x86_64",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -16206,6 +16670,27 @@
         ],
         "description": "Quickshear uses a skull stripped version of an anatomical image as a reference to deface the unaltered anatomical image.",
         "citation": "Schimke, Nakeisha, and John Hale. \\u201CQuickshear defacing for neuroimages.\\u201D Proceedings of the 2nd USENIX conference on Health security and privacy. USENIX Association, 2011."
+    },
+    "r2star-iron": {
+        "apps": {
+            "r2star-iron 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "r2star-iron_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging",
+            "body"
+        ],
+        "description": "Computes R2* and T2* maps, and optionally liver iron concentration, from multi-echo gradient-echo images. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Hernando_2023, title={Multicenter Reproducibility of Liver Iron Quantification with 1.5-T                     and 3.0-T MRI}, volume={306}, ISSN={1527-1315}, url={http://dx.doi.org/10.1148/radiol.213256}, DOI={10.1148/radiol.213256}, number={2}, journal={Radiology}, publisher={Radiological Society of North America (RSNA)}, author={Hernando, Diego and Zhao, Ruiyang and Yuan, Qing and Aliyari Ghasabeh, Mounes and Ruschke, Stefan and Miao, Xinran and Karampinos, Dimitrios C. and Mao, Lu and Harris, David T. and Mattison, Ryan J. and Jeng, Michael R. and Pedrosa, Ivan and Kamel, Ihab R. and Vasanawala, Shreyas and Yokoo, Takeshi and Reeder, Scott B.}, year={2023}, month=Feb }"
     },
     "rabies": {
         "apps": {
@@ -18476,6 +18961,26 @@
         ],
         "description": "Implementation of \"Synthetic Data for Robust Stroke Segmentation\" (MELBA 2025). Uses synthetic data to improve stroke lesion segmentation across different imaging protocols and patient populations.\nFeatures:\n- Synthetic data generation pipeline using healthy brain MRI\n- Multi-tissue segmentation (lesions and healthy brain tissue)\n- Mixed precision training with configurable loss functions\n- Test-time augmentation (TTA) for improved inference accuracy\n- 6 pre-trained models available via Hugging Face Hub",
         "citation": "Chalcroft, L., Pappas, I., Price, C. J., & Ashburner, J. (2025). Synthetic Data for Robust Stroke Segmentation. Machine Learning for Biomedical Imaging, 3, 317-346."
+    },
+    "t1-mapping": {
+        "apps": {
+            "t1-mapping 0.2.20261225": {
+                "version": "20261225",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "t1-mapping_0.2.20261225",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "quantitative imaging"
+        ],
+        "description": "Computes T1 maps from MOLLI, inversion-recovery or variable flip angle (SPGR) images. This is the command line of the Neurodesk web app, which also runs as a Siemens OpenRecon reconstruction. For research use only.",
+        "openrecon": true,
+        "citation": "@article{Messroghli_2004, title={Modified Look‐Locker inversion recovery (MOLLI) for high‐resolution\n<i>T</i>\n<sub>1</sub>\nmapping of the heart}, volume={52}, ISSN={1522-2594}, url={http://dx.doi.org/10.1002/mrm.20110}, DOI={10.1002/mrm.20110}, number={1}, journal={Magnetic Resonance in Medicine}, publisher={Wiley}, author={Messroghli, Daniel R. and Radjenovic, Aleksandra and Kozerke, Sebastian and Higgins, David M. and Sivananthan, Mohan U. and Ridgway, John P.}, year={2004}, month=June, pages={141–146} }"
     },
     "t2-mapping": {
         "apps": {
