@@ -1,7 +1,7 @@
 {
-    "entries": 978,
+    "entries": 979,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "fdc1b0e49ce0358a2f2711c150ab37cd312f8fd4"
+        "NeuroDesk/neurocontainers": "fc3d56fb00d7f55ad2c2e5994ee6bdeb31ec9c71"
     },
     "app_sources": {
         "afni": {
@@ -592,6 +592,9 @@
         },
         "deepwmh": {
             "deepwmh 1.0.1": "NeuroDesk/neurocontainers"
+        },
+        "deface": {
+            "deface 1.7.20261224": "NeuroDesk/neurocontainers"
         },
         "degibbs": {
             "degibbs 0.5.20261219": "NeuroDesk/neurocontainers"

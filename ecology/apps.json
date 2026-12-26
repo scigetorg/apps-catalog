@@ -380,23 +380,21 @@
     "pyfluxpro": {
         "apps": {
             "pyfluxpro 3.4.24": {
-                "version": "20261225",
+                "version": "20261226",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25617944",
                 "license": [
                     "GPL-3.0-only"
                 ]
             },
             "PyFluxPro-pyfluxpro 3.4.24": {
-                "version": "20261225",
+                "version": "20261226",
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25617944",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -413,23 +411,21 @@
     "pyfluxpro_arm64": {
         "apps": {
             "pyfluxpro_arm64 3.4.24": {
-                "version": "20261225",
+                "version": "20261226",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.25617954",
                 "license": [
                     "GPL-3.0-only"
                 ]
             },
             "PyFluxPro-pyfluxpro_arm64 3.4.24": {
-                "version": "20261225",
+                "version": "20261226",
                 "exec": "pyfluxpro",
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.25617954",
                 "license": [
                     "GPL-3.0-only"
                 ]
