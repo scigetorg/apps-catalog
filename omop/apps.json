@@ -971,6 +971,7 @@
                 "apptainer_args": [],
                 "image": "postgresanalytics_18.7.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644643",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later",
@@ -994,6 +995,7 @@
                 "apptainer_args": [],
                 "image": "postgresanalytics_arm64_18.7.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25644511",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later",

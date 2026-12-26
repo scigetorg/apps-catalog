@@ -1071,6 +1071,7 @@
                 "apptainer_args": [],
                 "image": "ants-denoise_0.5.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644445",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1092,6 +1093,7 @@
                 "apptainer_args": [],
                 "image": "ants-webapp_0.7.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644443",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -1242,6 +1244,7 @@
                 "apptainer_args": [],
                 "image": "aria-report_0.2.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644456",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
@@ -1290,6 +1293,7 @@
                 "apptainer_args": [],
                 "image": "asl-perfusion_0.1.20261213",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644462",
                 "license": [
                     "MIT"
                 ]
@@ -1521,6 +1525,7 @@
                 "apptainer_args": [],
                 "image": "b1-b0-mapping_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644472",
                 "license": [
                     "MIT"
                 ]
@@ -2584,6 +2589,7 @@
                 "apptainer_args": [],
                 "image": "bison_0.3.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644464",
                 "license": [
                     "Apache-2.0",
                     "BISON License"
@@ -2869,6 +2875,7 @@
                 "apptainer_args": [],
                 "image": "brainchomp_0.3.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644460",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -3036,6 +3043,7 @@
                 "apptainer_args": [],
                 "image": "brainlesion_1.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644458",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -3520,6 +3528,7 @@
                 "apptainer_args": [],
                 "image": "brkraw_0.6.2",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644466",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -3562,6 +3571,7 @@
                 "apptainer_args": [],
                 "image": "brkraw_arm64_0.6.2",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25644474",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -3582,6 +3592,7 @@
                 "apptainer_args": [],
                 "image": "browserqc_1.8.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644489",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -3603,6 +3614,7 @@
                 "apptainer_args": [],
                 "image": "calmar_0.13.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644483",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -3626,6 +3638,7 @@
                 "apptainer_args": [],
                 "image": "carotid-flow_0.5.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644470",
                 "license": [
                     "MIT"
                 ]
@@ -3647,6 +3660,7 @@
                 "apptainer_args": [],
                 "image": "cartilage-t1rho_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644566",
                 "license": [
                     "MIT"
                 ]
@@ -3916,6 +3930,7 @@
                 "apptainer_args": [],
                 "image": "cest-mri_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644468",
                 "license": [
                     "MIT"
                 ]
@@ -4996,6 +5011,7 @@
                 "apptainer_args": [],
                 "image": "dce-mri_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644478",
                 "license": [
                     "MIT"
                 ]
@@ -5586,6 +5602,7 @@
                 "apptainer_args": [],
                 "image": "deface_1.7.20261224",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644441",
                 "license": [
                     "BSD-2-Clause",
                     "MIT",
@@ -5965,6 +5982,7 @@
                 "apptainer_args": [],
                 "image": "dixon-fat_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644498",
                 "license": [
                     "MIT"
                 ]
@@ -5986,6 +6004,7 @@
                 "apptainer_args": [],
                 "image": "dsc-mri_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644529",
                 "license": [
                     "MIT"
                 ]
@@ -6106,6 +6125,7 @@
                 "apptainer_args": [],
                 "image": "dwi2trx_0.11.20261220",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644487",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -6129,6 +6149,7 @@
                 "apptainer_args": [],
                 "image": "dwicorrect_0.3.20261222",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644578",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -6153,6 +6174,7 @@
                 "apptainer_args": [],
                 "image": "dwidenoise_0.5.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644480",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -6290,6 +6312,7 @@
                 "apptainer_args": [],
                 "image": "edgereg_0.6.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644491",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -6423,6 +6446,7 @@
                 "apptainer_args": [],
                 "image": "elastix-webapp_0.6.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644516",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -8663,6 +8687,7 @@
                 "apptainer_args": [],
                 "image": "greedy_0.10.20261124",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644559",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -8905,6 +8930,7 @@
                 "apptainer_args": [],
                 "image": "hippunfold_0.2.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644495",
                 "license": [
                     "CC-BY-4.0",
                     "MIT"
@@ -8996,6 +9022,7 @@
                 "apptainer_args": [],
                 "image": "hmc_0.7.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644592",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -9315,6 +9342,7 @@
                 "apptainer_args": [],
                 "image": "ivim-dki_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644493",
                 "license": [
                     "MIT"
                 ]
@@ -10900,6 +10928,7 @@
                 "apptainer_args": [],
                 "image": "limbstack_0.2.20261223",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644505",
                 "license": [
                     "MIT"
                 ]
@@ -11055,6 +11084,7 @@
                 "apptainer_args": [],
                 "image": "lst-ai_0.3.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644534",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -13175,6 +13205,7 @@
                 "apptainer_args": [],
                 "image": "mrtrix3src_latest",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644598",
                 "license": [
                     "MPL-2.0"
                 ]
@@ -13244,6 +13275,7 @@
                 "apptainer_args": [],
                 "image": "mt-mri_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644525",
                 "license": [
                     "MIT"
                 ]
@@ -13310,6 +13342,7 @@
                 "apptainer_args": [],
                 "image": "myelin-water_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644614",
                 "license": [
                     "MIT"
                 ]
@@ -13981,6 +14014,7 @@
                 "apptainer_args": [],
                 "image": "neurovue_0.2.19",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644503",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -14388,6 +14422,7 @@
                 "apptainer_args": [],
                 "image": "niimath_1.0.20261016",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644519",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -14430,6 +14465,7 @@
                 "apptainer_args": [],
                 "image": "niimath_arm64_1.0.20261016",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25644546",
                 "license": [
                     "BSD-2-Clause"
                 ]
@@ -14588,6 +14624,7 @@
                 "apptainer_args": [],
                 "image": "noddi-webapp_0.10.20261220",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25645057",
                 "license": [
                     "Apache-2.0",
                     "Artistic-2.0",
@@ -15129,6 +15166,7 @@
                 "apptainer_args": [],
                 "image": "pc-flow_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644538",
                 "license": [
                     "MIT"
                 ]
@@ -15855,6 +15893,7 @@
                 "apptainer_args": [],
                 "image": "qsiprep_26.3.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644532",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -16709,6 +16748,7 @@
                 "apptainer_args": [],
                 "image": "r2star-iron_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644550",
                 "license": [
                     "MIT"
                 ]
@@ -17512,6 +17552,7 @@
                 "apptainer_args": [],
                 "image": "sdc_0.9.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644450",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -18759,6 +18800,7 @@
                 "apptainer_args": [],
                 "image": "syncro-webapp_1.0.20261222",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25645074",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -18885,6 +18927,7 @@
                 "apptainer_args": [],
                 "image": "synthsr_0.7.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644552",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -19036,6 +19079,7 @@
                 "apptainer_args": [],
                 "image": "t1-mapping_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644658",
                 "license": [
                     "MIT"
                 ]
@@ -19056,6 +19100,7 @@
                 "apptainer_args": [],
                 "image": "t2-mapping_0.1.20261213",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644514",
                 "license": [
                     "MIT"
                 ]
@@ -19330,6 +19375,7 @@
                 "apptainer_args": [],
                 "image": "totalsegmentator-mr_0.2.20261219",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644714",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -19508,6 +19554,7 @@
                 "apptainer_args": [],
                 "image": "tumour-report_0.2.20261220",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644570",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause"

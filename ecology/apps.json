@@ -385,6 +385,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644447",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -395,6 +396,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_3.4.24",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25644447",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -416,6 +418,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25644454",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -426,6 +429,7 @@
                 "apptainer_args": [],
                 "image": "pyfluxpro_arm64_3.4.24",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25644454",
                 "license": [
                     "GPL-3.0-only"
                 ]
