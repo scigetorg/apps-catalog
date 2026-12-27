@@ -1268,13 +1268,7 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18932049",
                 "license": [
-                    "GNU General Public License (version unspecified)"
-                ],
-                "license_details": [
-                    {
-                        "name": "GNU General Public License (version unspecified)",
-                        "url": "https://www.nitrc.org/projects/ashs/"
-                    }
+                    "GPL-3.0-or-later"
                 ]
             }
         },
@@ -1849,8 +1843,8 @@
         "categories": [
             "bids apps"
         ],
-        "description": "This pipeline takes fMRI data and generates ROI-based & searchlight MultiVariate Pattern Analysis (MVPA) results (including visualized patterns), and also runs Representational Similarity Analysis (RSA) using functionality from PyMVPA. Before running PyMVPA BIDS-App, data needs to be pre-processed using fMRIPrep.",
-        "citation": "Torabian S, Vélez N, Sochat V, Halchenko YO, Grossman ED. The PyMVPA BIDS-App: a robust multivariate pattern analysis pipeline for fMRI data. Front Neurosci. 2023;17:1233416. doi:10.3389/fnins.2023.1233416"
+        "citation": "Torabian S, Vélez N, Sochat V, Halchenko YO, Grossman ED. The PyMVPA BIDS-App: a robust multivariate pattern analysis pipeline for fMRI data. Front Neurosci. 2023;17:1233416. doi:10.3389/fnins.2023.1233416",
+        "description": "This pipeline takes fMRI data and generates ROI-based & searchlight MultiVariate Pattern Analysis (MVPA) results (including visualized patterns), and also runs Representational Similarity Analysis (RSA) using functionality from PyMVPA. Before running PyMVPA BIDS-App, data needs to be pre-processed using fMRIPrep."
     },
     "bidsappspm": {
         "apps": {
@@ -3135,7 +3129,7 @@
             "functional imaging",
             "visualization"
         ],
-        "description": "BrainNet Viewer is a brain network visualization tool, which can help researchers to visualize structural and functional connectivity patterns from different levels in a quick, easy, and flexible way.",
+        "description": "BrainNet Viewer is a brain network visualization tool for visualizing brain surfaces, networks, volumetric maps, and atlas ROIs.",
         "citation": "Xia M, Wang J, He Y. BrainNet Viewer: a network visualization tool for human brain connectomics. PLoS One. 2013 Jul 4;8(7):e68910. doi: 10.1371/journal.pone.0068910. PMID: 23861951; PMCID: PMC3701683."
     },
     "brainqcnet": {
@@ -4282,7 +4276,7 @@
             "image registration",
             "structural imaging"
         ],
-        "description": "Computational Morphometry Toolkit provides CPU registration and image resampling. Run `cmtk registration --help`, `cmtk warp --help`, or `cmtk reformatx --help` for the affine, nonrigid, and resampling commands. Installed from the official CMTK 3.4.0 source release. This build supports NIfTI, Analyze, and NRRD images. DICOM support uses the bundled DCMTK library. Optional CUDA and Qt viewers are disabled. License texts are in `/opt/cmtk/share/licenses/cmtk`. [Upstream documentation](https://www.nitrc.org/projects/cmtk/)"
+        "description": "Computational Morphometry Toolkit provides CPU registration and image resampling. Run `cmtk registration --help`, `cmtk warp --help`, or `cmtk reformatx --help` for the affine, nonrigid, and resampling commands. Installed from the official SRI International CMTK 3.4.0 GitHub source. This build supports NIfTI, Analyze, and NRRD images. DICOM support uses the bundled DCMTK library. Optional CUDA and Qt viewers are disabled. License texts are in `/opt/cmtk/share/licenses/cmtk`. [Upstream repository](https://github.com/sibis-platform/cmtk)"
     },
     "code": {
         "apps": {
@@ -5596,12 +5590,11 @@
     "deface": {
         "apps": {
             "deface 1.7.20261224": {
-                "version": "20261226",
+                "version": "20261227",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deface_1.7.20261224",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25644441",
                 "license": [
                     "BSD-2-Clause",
                     "MIT",
@@ -5970,8 +5963,8 @@
         "categories": [
             "diffusion imaging"
         ],
-        "description": "Diffusion Toolkit is a set of command-line tools with a GUI frontend that performs data reconstruction and fiber tracking on diffusion MR images. Basically, it does the preparation work for TrackVis. Features of Diffusion Toolkit includes: - Handles Diffusion Tensor Imaging (DTI), Diffusion Spectrum Imaging (DSI), Q-Ball Imaging and High Angular Resolution Diffusion Imaging (HARDI) data. - Takes raw DICOM image as well as Nifti/Analyze image. - Streamlined workflow. Each step is executable independently. - Scriptable (for advanced users only). Because the core of the toolkit are a set of command-line programs, it allows users to write their own script to process multiple datasets automatically. Cross-platform, of course.",
-        "citation": "You may use acknowledgement like \"Ruopeng Wang, Van J. Wedeen, TrackVis.org, Martinos Center for Biomedical Imaging, Massachusetts General Hospital\" or cite the related ISMRM abstract Proc. Intl. Soc. Mag. Reason. Med. 15 (2007) 3720"
+        "citation": "You may use acknowledgement like \"Ruopeng Wang, Van J. Wedeen, TrackVis.org, Martinos Center for Biomedical Imaging, Massachusetts General Hospital\" or cite the related ISMRM abstract Proc. Intl. Soc. Mag. Reason. Med. 15 (2007) 3720",
+        "description": "Diffusion Toolkit is a set of command-line tools with a GUI frontend that performs data reconstruction and fiber tracking on diffusion MR images. Basically, it does the preparation work for TrackVis. Features of Diffusion Toolkit includes: - Handles Diffusion Tensor Imaging (DTI), Diffusion Spectrum Imaging (DSI), Q-Ball Imaging and High Angular Resolution Diffusion Imaging (HARDI) data. - Takes raw DICOM image as well as Nifti/Analyze image. - Streamlined workflow. Each step is executable independently. - Scriptable (for advanced users only). Because the core of the toolkit are a set of command-line programs, it allows users to write their own script to process multiple datasets automatically. Cross-platform, of course."
     },
     "dixon-fat": {
         "apps": {
@@ -6720,8 +6713,8 @@
         "categories": [
             "image segmentation"
         ],
-        "description": "Reconstructing cortical surfaces from structural magnetic resonance imaging (MRI) is a prerequisite for surface-based functional and anatomical image analyses. Conventional algorithms for cortical surface construction are computationally inefficient and typically take several hours for each subject, causing a bottleneck in applications when fast turnaround time is needed. To address this challenge, here we proposed a fast cortical surface reconstruction (FastCSR) pipeline based on deep machine learning.",
-        "citation": "Ren, J., Hu, Q., Wang, W. et al. Fast cortical surface reconstruction from MRI using deep learning. Brain Inf. 9, 6 (2022). https://doi.org/10.1186/s40708-022-00155-7"
+        "citation": "Ren, J., Hu, Q., Wang, W. et al. Fast cortical surface reconstruction from MRI using deep learning. Brain Inf. 9, 6 (2022). https://doi.org/10.1186/s40708-022-00155-7",
+        "description": "Reconstructing cortical surfaces from structural magnetic resonance imaging (MRI) is a prerequisite for surface-based functional and anatomical image analyses. Conventional algorithms for cortical surface construction are computationally inefficient and typically take several hours for each subject, causing a bottleneck in applications when fast turnaround time is needed. To address this challenge, here we proposed a fast cortical surface reconstruction (FastCSR) pipeline based on deep machine learning."
     },
     "fastsurfer": {
         "apps": {
@@ -9311,7 +9304,7 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
-                    "LGPL-3.0-only"
+                    "GPL-3.0-or-later"
                 ]
             },
             "itksnapGUI-itksnap 4.6.0": {
@@ -9322,7 +9315,7 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
-                    "LGPL-3.0-only"
+                    "GPL-3.0-or-later"
                 ]
             }
         },
@@ -10958,8 +10951,8 @@
         "categories": [
             "structural imaging"
         ],
-        "description": "Lesion Identification with Neighborhood Data Analysis. LINDA is an R package for automatic segmentation of chronic stroke lesions.",
-        "citation": "Pustina, D., Coslett, H. B., Turkeltaub, P. E., Tustison, N., Schwartz, M. F., & Avants, B. (2016). Automated segmentation of chronic stroke lesions using LINDA: Lesion identification with neighborhood data analysis. Hum Brain Mapp, 37(4), 1405-1421. https://doi.org/10.1002/hbm.23110"
+        "citation": "Pustina, D., Coslett, H. B., Turkeltaub, P. E., Tustison, N., Schwartz, M. F., & Avants, B. (2016). Automated segmentation of chronic stroke lesions using LINDA: Lesion identification with neighborhood data analysis. Hum Brain Mapp, 37(4), 1405-1421. https://doi.org/10.1002/hbm.23110",
+        "description": "Lesion Identification with Neighborhood Data Analysis. LINDA is an R package for automatic segmentation of chronic stroke lesions."
     },
     "lipsia": {
         "apps": {
@@ -11922,8 +11915,8 @@
         "categories": [
             "molecular biology"
         ],
-        "description": "The MGLTools software suite was developed in the Sanner lab at the Center for Computational Structural Biology (CCRB) formerly known as the Molecular Graphics Laboratory (MGL) of The Scripps Research Institute for visualization and analysis of molecular structures. MGLTools comprises: - the Python Molecular Viewer (PMV), a general purpose molecular viewer - AutoDockTools (ADT) a set of PMV commands specifically developed to support AutoDock users - Vision, a visual programming environment.",
-        "citation": "Sanner MF. Python: a programming language for software integration and development. J Mol Graph Model. 1999;17(1):57-61. https://pubmed.ncbi.nlm.nih.gov/10660911/"
+        "citation": "Sanner MF. Python: a programming language for software integration and development. J Mol Graph Model. 1999;17(1):57-61. https://pubmed.ncbi.nlm.nih.gov/10660911/",
+        "description": "The MGLTools software suite was developed in the Sanner lab at the Center for Computational Structural Biology (CCRB) formerly known as the Molecular Graphics Laboratory (MGL) of The Scripps Research Institute for visualization and analysis of molecular structures. MGLTools comprises: - the Python Molecular Viewer (PMV), a general purpose molecular viewer - AutoDockTools (ADT) a set of PMV commands specifically developed to support AutoDock users - Vision, a visual programming environment."
     },
     "micapipe": {
         "apps": {
@@ -14979,7 +14972,6 @@
         "categories": [
             "image segmentation"
         ],
-        "description": "*Version 0.4.0* OSHy-X is an atlas repository (https://osf.io/zge9t) and containerised Python script that automatically segments the hypothalamus and fornix at 3T and 7T in both T1w and T2w scans. If you intend to use OSHy-X, please cite the paper listed under Citation below. For more information, please visit https://github.com/Cadaei-Yuvxvs/OSHy-X ### Quickstart with an example image",
         "citation": "Chang J, Steyn F, Ngo S, et al. Open-Source Hypothalamic-ForniX (OSHy-X) atlases and segmentation tool for 3T and 7T. J Open Source Softw. 2022;7(76):4368. doi:10.21105/joss.04368"
     },
     "osprey": {
@@ -15218,6 +15210,7 @@
                 "apptainer_args": [],
                 "image": "pcntoolkit_1.4.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25671821",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -15259,6 +15252,7 @@
                 "apptainer_args": [],
                 "image": "pcntoolkit_arm64_1.4.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25671869",
                 "license": [
                     "GPL-3.0-only"
                 ]
@@ -17544,12 +17538,11 @@
     "sdc": {
         "apps": {
             "sdc 0.9.20261225": {
-                "version": "20261226",
+                "version": "20261227",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "sdc_0.9.20261225",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25644450",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -19177,8 +19170,8 @@
             "quantitative imaging",
             "phase processing"
         ],
-        "description": "Quantitative susceptibility mapping allows the determination magnetic susceptibility from MRI phase data. TGV QSM is a python implementation to compute this. This container also includes bet2 for brain extraction and dcm2niix to convert dicom data to NiFTI files.",
-        "citation": "Langkammer, C; Bredies, K; Poser, BA; Barth, M; Reishofer, G; Fan, AP; Bilgic, B; Fazekas, F; Mainero; C; Ropele, S\nFast Quantitative Susceptibility Mapping using 3D EPI and Total Generalized Variation.\nNeuroimage. 2015 May 1;111:622-30. doi: 10.1016/j.neuroimage.2015.02.041"
+        "citation": "Langkammer, C; Bredies, K; Poser, BA; Barth, M; Reishofer, G; Fan, AP; Bilgic, B; Fazekas, F; Mainero; C; Ropele, S\nFast Quantitative Susceptibility Mapping using 3D EPI and Total Generalized Variation.\nNeuroimage. 2015 May 1;111:622-30. doi: 10.1016/j.neuroimage.2015.02.041",
+        "description": "Quantitative susceptibility mapping allows the determination magnetic susceptibility from MRI phase data. TGV QSM is a python implementation to compute this. This container also includes bet2 for brain extraction and dcm2niix to convert dicom data to NiFTI files."
     },
     "topofit": {
         "apps": {
@@ -19490,8 +19483,8 @@
         "categories": [
             "diffusion imaging"
         ],
-        "description": "Fibre tracking toolkit. Preprocessing should be performed using Diffusion Toolkit.",
-        "citation": "You may use acknowledgement like \"Ruopeng Wang, Van J. Wedeen, TrackVis.org, Martinos Center for Biomedical Imaging, Massachusetts General Hospital\" or cite the related ISMRM abstract Proc. Intl. Soc. Mag. Reason. Med. 15 (2007) 3720"
+        "citation": "You may use acknowledgement like \"Ruopeng Wang, Van J. Wedeen, TrackVis.org, Martinos Center for Biomedical Imaging, Massachusetts General Hospital\" or cite the related ISMRM abstract Proc. Intl. Soc. Mag. Reason. Med. 15 (2007) 3720",
+        "description": "Fibre tracking toolkit. Preprocessing should be performed using Diffusion Toolkit."
     },
     "tractseg": {
         "apps": {

@@ -640,7 +640,7 @@
             "image registration",
             "structural imaging"
         ],
-        "description": "Computational Morphometry Toolkit provides CPU registration and image resampling. Run `cmtk registration --help`, `cmtk warp --help`, or `cmtk reformatx --help` for the affine, nonrigid, and resampling commands. Installed from the official CMTK 3.4.0 source release. This build supports NIfTI, Analyze, and NRRD images. DICOM support uses the bundled DCMTK library. Optional CUDA and Qt viewers are disabled. License texts are in `/opt/cmtk/share/licenses/cmtk`. [Upstream documentation](https://www.nitrc.org/projects/cmtk/)"
+        "description": "Computational Morphometry Toolkit provides CPU registration and image resampling. Run `cmtk registration --help`, `cmtk warp --help`, or `cmtk reformatx --help` for the affine, nonrigid, and resampling commands. Installed from the official SRI International CMTK 3.4.0 GitHub source. This build supports NIfTI, Analyze, and NRRD images. DICOM support uses the bundled DCMTK library. Optional CUDA and Qt viewers are disabled. License texts are in `/opt/cmtk/share/licenses/cmtk`. [Upstream repository](https://github.com/sibis-platform/cmtk)"
     },
     "convert3d": {
         "apps": {
@@ -1901,7 +1901,7 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
-                    "LGPL-3.0-only"
+                    "GPL-3.0-or-later"
                 ]
             },
             "itksnapGUI-itksnap 4.6.0": {
@@ -1912,7 +1912,7 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
-                    "LGPL-3.0-only"
+                    "GPL-3.0-or-later"
                 ]
             }
         },

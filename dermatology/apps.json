@@ -2547,7 +2547,7 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
-                    "LGPL-3.0-only"
+                    "GPL-3.0-or-later"
                 ]
             },
             "itksnapGUI-itksnap 4.6.0": {
@@ -2558,7 +2558,7 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
-                    "LGPL-3.0-only"
+                    "GPL-3.0-or-later"
                 ]
             }
         },
