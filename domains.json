@@ -192,6 +192,13 @@
         "2025.06",
         "2026.06"
       ],
+      "title": "molecularmodelingdesktop",
+      "description": "Molecular modeling and simulation: molecular dynamics, docking, cheminformatics, structure analysis and visualization",
+      "registry": "ghcr.io/scigetorg/molecularmodelingdesktop",
+      "defaultVersion": "latest",
+      "containerName": "molecularmodelingdesktop",
+      "volumeMount": "molecularmodelingdesktop-home",
+      "defaultStorageMount": "molecularmodelingdesktop-storage",
       "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/molecular-modelling/eessi.json"
     },
     "engineering": {
@@ -200,6 +207,13 @@
         "2025.06",
         "2026.06"
       ],
+      "title": "engineeringdesktop",
+      "description": "Engineering simulation: finite elements, fluid dynamics, meshing, thermodynamics and scientific visualization",
+      "registry": "ghcr.io/scigetorg/engineeringdesktop",
+      "defaultVersion": "latest",
+      "containerName": "engineeringdesktop",
+      "volumeMount": "engineeringdesktop-home",
+      "defaultStorageMount": "engineeringdesktop-storage",
       "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/engineering/eessi.json"
     },
     "astronomy": {
@@ -207,6 +221,13 @@
       "eessi_stacks": [
         "2026.06"
       ],
+      "title": "astronomydesktop",
+      "description": "Astronomy and astrophysics: FITS images and catalogs, photometry, spectroscopy, coordinates and survey data",
+      "registry": "ghcr.io/scigetorg/astronomydesktop",
+      "defaultVersion": "latest",
+      "containerName": "astronomydesktop",
+      "volumeMount": "astronomydesktop-home",
+      "defaultStorageMount": "astronomydesktop-storage",
       "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/astronomy/eessi.json"
     },
     "ecology": {
