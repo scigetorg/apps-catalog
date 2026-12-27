@@ -877,6 +877,7 @@
                 "apptainer_args": [],
                 "image": "ashs_2.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685470",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -2578,6 +2579,7 @@
                 "apptainer_args": [],
                 "image": "brainnetviewer_2.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685465",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -2588,6 +2590,7 @@
                 "apptainer_args": [],
                 "image": "brainnetviewer_2.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685465",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -3494,6 +3497,7 @@
                 "apptainer_args": [],
                 "image": "cmtk_3.4.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685482",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -4709,6 +4713,7 @@
                 "apptainer_args": [],
                 "image": "deface_1.8.20261227",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685474",
                 "license": [
                     "BSD-2-Clause",
                     "MIT",
@@ -5066,6 +5071,7 @@
                 "apptainer_args": [],
                 "image": "dsistudio_2026.7.25",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685777",
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
@@ -5077,6 +5083,7 @@
                 "apptainer_args": [],
                 "image": "dsistudio_2026.7.25",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685777",
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
@@ -6998,6 +7005,7 @@
                 "apptainer_args": [],
                 "image": "gliomoda-webapp_0.3.20261226",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685467",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
@@ -7993,6 +8001,7 @@
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -8003,6 +8012,7 @@
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
                 ]

@@ -849,6 +849,7 @@
                 "apptainer_args": [],
                 "image": "cmtk_3.4.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685482",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -1253,6 +1254,7 @@
                 "apptainer_args": [],
                 "image": "dsistudio_2026.7.25",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685777",
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
@@ -1264,6 +1266,7 @@
                 "apptainer_args": [],
                 "image": "dsistudio_2026.7.25",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685777",
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
@@ -2083,6 +2086,7 @@
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -2093,6 +2097,7 @@
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
