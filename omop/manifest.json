@@ -1,7 +1,7 @@
 {
-    "entries": 37,
+    "entries": 32,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "5ddbf39f72c465c91f2ddd2b7debbd0cd23fed3e"
+        "NeuroDesk/neurocontainers": "481ba385940d5480c03189ba93abbd2a031b8db4"
     },
     "app_sources": {
         "carrottransform": {
@@ -117,16 +117,6 @@
             "rstudioGUI-rstudio 2023.09.1": "NeuroDesk/neurocontainers",
             "rstudio 2023.12.1": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2023.12.1": "NeuroDesk/neurocontainers",
-            "rstudio 2026.09.0": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.09.0": "NeuroDesk/neurocontainers",
-            "rstudio 2026.10.0": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.10.0": "NeuroDesk/neurocontainers",
-            "rstudio 2026.10.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.10.1": "NeuroDesk/neurocontainers",
-            "rstudio 2026.11.0": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
-            "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers",
             "rstudio 2026.12.1": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2026.12.1": "NeuroDesk/neurocontainers"
         },

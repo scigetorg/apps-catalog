@@ -1,7 +1,7 @@
 {
-    "entries": 982,
+    "entries": 841,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "5ddbf39f72c465c91f2ddd2b7debbd0cd23fed3e"
+        "NeuroDesk/neurocontainers": "481ba385940d5480c03189ba93abbd2a031b8db4"
     },
     "app_sources": {
         "afni": {
@@ -23,30 +23,6 @@
             "sumaGUI-afni 26.0.07": "NeuroDesk/neurocontainers",
             "afni 26.2.0": "NeuroDesk/neurocontainers",
             "sumaGUI-afni 26.2.0": "NeuroDesk/neurocontainers",
-            "afni 26.3.02": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.02": "NeuroDesk/neurocontainers",
-            "afni 26.3.04": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.04": "NeuroDesk/neurocontainers",
-            "afni 26.3.05": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.05": "NeuroDesk/neurocontainers",
-            "afni 26.3.07": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.07": "NeuroDesk/neurocontainers",
-            "afni 26.3.09": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.09": "NeuroDesk/neurocontainers",
-            "afni 26.3.10": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.10": "NeuroDesk/neurocontainers",
-            "afni 26.3.11": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.11": "NeuroDesk/neurocontainers",
-            "afni 26.3.12": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.12": "NeuroDesk/neurocontainers",
-            "afni 26.3.13": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.13": "NeuroDesk/neurocontainers",
-            "afni 26.3.14": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.14": "NeuroDesk/neurocontainers",
-            "afni 26.3.16": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.16": "NeuroDesk/neurocontainers",
-            "afni 26.3.17": "NeuroDesk/neurocontainers",
-            "sumaGUI-afni 26.3.17": "NeuroDesk/neurocontainers",
             "afni 26.3.18": "NeuroDesk/neurocontainers",
             "sumaGUI-afni 26.3.18": "NeuroDesk/neurocontainers"
         },
@@ -132,11 +108,7 @@
             "aslprep 0.4.0": "NeuroDesk/neurocontainers",
             "aslprep 0.5.0": "NeuroDesk/neurocontainers",
             "aslprep 0.6.0": "NeuroDesk/neurocontainers",
-            "aslprep 0.7.0": "NeuroDesk/neurocontainers",
-            "aslprep 0.7.2": "NeuroDesk/neurocontainers",
             "aslprep 0.7.5": "NeuroDesk/neurocontainers",
-            "aslprep 26.0.2": "NeuroDesk/neurocontainers",
-            "aslprep 26.0.3": "NeuroDesk/neurocontainers",
             "aslprep 26.1.0": "NeuroDesk/neurocontainers"
         },
         "aurora": {
@@ -170,7 +142,6 @@
             "batchheudiconv_arm64 1.0.0": "NeuroDesk/neurocontainers"
         },
         "bcbtoolkit": {
-            "bcbtoolkit 0.0.0": "NeuroDesk/neurocontainers",
             "bcbtoolkit 5.4.1": "NeuroDesk/neurocontainers"
         },
         "bidsappaa": {
@@ -214,19 +185,13 @@
             "bidsmanager 1.2.3": "NeuroDesk/neurocontainers",
             "bidsmanager 1.2.6.1": "NeuroDesk/neurocontainers",
             "bidsmanager 1.3.0": "NeuroDesk/neurocontainers",
-            "bidsmanager 1.4.0": "NeuroDesk/neurocontainers",
             "bidsmanager 1.4.1": "NeuroDesk/neurocontainers",
-            "bidsmanager 1.5.0": "NeuroDesk/neurocontainers",
-            "bidsmanager 1.5.1": "NeuroDesk/neurocontainers",
             "bidsmanager 1.5.2": "NeuroDesk/neurocontainers"
         },
         "bidsmanager_arm64": {
             "bidsmanager_arm64 1.2.6.1": "NeuroDesk/neurocontainers",
             "bidsmanager_arm64 1.3.0": "NeuroDesk/neurocontainers",
-            "bidsmanager_arm64 1.4.0": "NeuroDesk/neurocontainers",
             "bidsmanager_arm64 1.4.1": "NeuroDesk/neurocontainers",
-            "bidsmanager_arm64 1.5.0": "NeuroDesk/neurocontainers",
-            "bidsmanager_arm64 1.5.1": "NeuroDesk/neurocontainers",
             "bidsmanager_arm64 1.5.2": "NeuroDesk/neurocontainers"
         },
         "bidsme": {
@@ -265,14 +230,8 @@
         "blender": {
             "blender 5.0.1": "NeuroDesk/neurocontainers",
             "blenderGUI-blender 5.0.1": "NeuroDesk/neurocontainers",
-            "blender 5.2.1": "NeuroDesk/neurocontainers",
-            "blenderGUI-blender 5.2.1": "NeuroDesk/neurocontainers",
-            "blender 5.2.2": "NeuroDesk/neurocontainers",
-            "blenderGUI-blender 5.2.2": "NeuroDesk/neurocontainers",
             "blender 5.2.3": "NeuroDesk/neurocontainers",
             "blenderGUI-blender 5.2.3": "NeuroDesk/neurocontainers",
-            "blender 5.3.0": "NeuroDesk/neurocontainers",
-            "blenderGUI-blender 5.3.0": "NeuroDesk/neurocontainers",
             "blender 5.3.1": "NeuroDesk/neurocontainers",
             "blenderGUI-blender 5.3.1": "NeuroDesk/neurocontainers"
         },
@@ -340,15 +299,6 @@
             "brainsuite 23a": "NeuroDesk/neurocontainers"
         },
         "brainvisa": {
-            "brainvisa 6.0.36": "NeuroDesk/neurocontainers",
-            "brainvisaGUI-brainvisa 6.0.36": "NeuroDesk/neurocontainers",
-            "anatomistGUI-brainvisa 6.0.36": "NeuroDesk/neurocontainers",
-            "brainvisa 6.0.38": "NeuroDesk/neurocontainers",
-            "brainvisaGUI-brainvisa 6.0.38": "NeuroDesk/neurocontainers",
-            "anatomistGUI-brainvisa 6.0.38": "NeuroDesk/neurocontainers",
-            "brainvisa 6.0.40": "NeuroDesk/neurocontainers",
-            "brainvisaGUI-brainvisa 6.0.40": "NeuroDesk/neurocontainers",
-            "anatomistGUI-brainvisa 6.0.40": "NeuroDesk/neurocontainers",
             "brainvisa 6.0.41": "NeuroDesk/neurocontainers",
             "brainvisaGUI-brainvisa 6.0.41": "NeuroDesk/neurocontainers",
             "anatomistGUI-brainvisa 6.0.41": "NeuroDesk/neurocontainers"
@@ -391,16 +341,8 @@
         "cat12": {
             "cat12GUI-cat12 12.9": "NeuroDesk/neurocontainers",
             "cat12 12.9": "NeuroDesk/neurocontainers",
-            "cat12 26.0.0": "NeuroDesk/neurocontainers",
-            "cat12GUI-cat12 26.0.0": "NeuroDesk/neurocontainers",
-            "cat12 26.0.1": "NeuroDesk/neurocontainers",
-            "cat12GUI-cat12 26.0.1": "NeuroDesk/neurocontainers",
-            "cat12 26.0.2": "NeuroDesk/neurocontainers",
-            "cat12GUI-cat12 26.0.2": "NeuroDesk/neurocontainers",
             "cat12 26.0.3": "NeuroDesk/neurocontainers",
             "cat12GUI-cat12 26.0.3": "NeuroDesk/neurocontainers",
-            "cat12 26.0.rc3": "NeuroDesk/neurocontainers",
-            "cat12GUI-cat12 26.0.rc3": "NeuroDesk/neurocontainers",
             "cat12GUI-cat12 r1933": "NeuroDesk/neurocontainers",
             "cat12 r1933": "NeuroDesk/neurocontainers",
             "cat12GUI-cat12 r2166": "NeuroDesk/neurocontainers",
@@ -427,15 +369,11 @@
         "clearswi": {
             "clearswi 1.0.0": "NeuroDesk/neurocontainers",
             "clearswi 1.6.1": "NeuroDesk/neurocontainers",
-            "clearswi 1.7.0": "NeuroDesk/neurocontainers",
             "clearswi 1.7.1": "NeuroDesk/neurocontainers",
-            "clearswi 1.8.0": "NeuroDesk/neurocontainers",
             "clearswi 1.8.1": "NeuroDesk/neurocontainers"
         },
         "clearswi_arm64": {
-            "clearswi_arm64 1.7.0": "NeuroDesk/neurocontainers",
             "clearswi_arm64 1.7.1": "NeuroDesk/neurocontainers",
-            "clearswi_arm64 1.8.0": "NeuroDesk/neurocontainers",
             "clearswi_arm64 1.8.1": "NeuroDesk/neurocontainers"
         },
         "clinica": {
@@ -508,25 +446,13 @@
             "datalad 1.1.5": "NeuroDesk/neurocontainers",
             "datalad 1.3.1 arm64": "NeuroDesk/neurocontainers",
             "datalad 1.3.1": "NeuroDesk/neurocontainers",
-            "datalad 1.6.2": "NeuroDesk/neurocontainers",
-            "datalad 1.6.3": "NeuroDesk/neurocontainers",
-            "datalad 1.6.4": "NeuroDesk/neurocontainers",
             "datalad 1.6.5": "NeuroDesk/neurocontainers",
-            "datalad 1.7.0": "NeuroDesk/neurocontainers",
-            "datalad 1.7.1": "NeuroDesk/neurocontainers",
-            "datalad 1.7.2": "NeuroDesk/neurocontainers",
             "datalad 1.7.3": "NeuroDesk/neurocontainers",
             "datalad 1.8.0": "NeuroDesk/neurocontainers"
         },
         "datalad_arm64": {
             "datalad_arm64 1.1.5": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.6.2": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.6.3": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.6.4": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.6.5": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.7.0": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.7.1": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.7.2": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.7.3": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers"
         },
@@ -599,7 +525,8 @@
             "deepwmh 1.0.1": "NeuroDesk/neurocontainers"
         },
         "deface": {
-            "deface 1.7.20261224": "NeuroDesk/neurocontainers"
+            "deface 1.7.20261224": "NeuroDesk/neurocontainers",
+            "deface 1.8.20261227": "NeuroDesk/neurocontainers"
         },
         "degibbs": {
             "degibbs 0.5.20261219": "NeuroDesk/neurocontainers"
@@ -612,20 +539,10 @@
         },
         "dicompare": {
             "dicompare 0.1.3": "NeuroDesk/neurocontainers",
-            "dicompare 0.15.2": "NeuroDesk/neurocontainers",
-            "dicompare 0.15.3": "NeuroDesk/neurocontainers",
-            "dicompare 0.15.4": "NeuroDesk/neurocontainers",
-            "dicompare 0.15.6": "NeuroDesk/neurocontainers",
-            "dicompare 0.15.7": "NeuroDesk/neurocontainers",
             "dicompare 0.15.8": "NeuroDesk/neurocontainers",
             "dicompare 0.5.4": "NeuroDesk/neurocontainers"
         },
         "dicompare_arm64": {
-            "dicompare_arm64 0.15.2": "NeuroDesk/neurocontainers",
-            "dicompare_arm64 0.15.3": "NeuroDesk/neurocontainers",
-            "dicompare_arm64 0.15.4": "NeuroDesk/neurocontainers",
-            "dicompare_arm64 0.15.6": "NeuroDesk/neurocontainers",
-            "dicompare_arm64 0.15.7": "NeuroDesk/neurocontainers",
             "dicompare_arm64 0.15.8": "NeuroDesk/neurocontainers"
         },
         "dicomtools": {
@@ -763,13 +680,8 @@
             "fmriprep 22.1.1": "NeuroDesk/neurocontainers",
             "fmriprep 23.0.0": "NeuroDesk/neurocontainers",
             "fmriprep 23.2.1": "NeuroDesk/neurocontainers",
-            "fmriprep 24.1.0": "NeuroDesk/neurocontainers",
             "fmriprep 24.1.1": "NeuroDesk/neurocontainers",
             "fmriprep 25.1.3": "NeuroDesk/neurocontainers",
-            "fmriprep 25.2.3": "NeuroDesk/neurocontainers",
-            "fmriprep 25.2.5": "NeuroDesk/neurocontainers",
-            "fmriprep 25.2.6": "NeuroDesk/neurocontainers",
-            "fmriprep 25.2.7": "NeuroDesk/neurocontainers",
             "fmriprep 25.2.8": "NeuroDesk/neurocontainers",
             "fmriprep 26.0.0": "NeuroDesk/neurocontainers"
         },
@@ -807,24 +719,8 @@
             "fsleyesGUI-fsl 6.0.5.1": "NeuroDesk/neurocontainers",
             "fsl 6.0.6.4": "NeuroDesk/neurocontainers",
             "fsleyesGUI-fsl 6.0.6.4": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.1": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.1": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.14": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.14": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.16": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.16": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.18": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.18": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.19": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.19": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.22": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.22": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.23": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.23": "NeuroDesk/neurocontainers",
             "fsl 6.0.7.24": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.24": "NeuroDesk/neurocontainers",
-            "fsl 6.0.7.8": "NeuroDesk/neurocontainers",
-            "fsleyesGUI-fsl 6.0.7.8": "NeuroDesk/neurocontainers"
+            "fsleyesGUI-fsl 6.0.7.24": "NeuroDesk/neurocontainers"
         },
         "fsl_arm64": {
             "fsl_arm64 6.0.7.23": "NeuroDesk/neurocontainers",
@@ -901,7 +797,6 @@
             "globusGUI-globus_arm64 3.3.2": "NeuroDesk/neurocontainers"
         },
         "gouhfi": {
-            "gouhfi 0.0.1": "NeuroDesk/neurocontainers",
             "gouhfi 2.0.1": "NeuroDesk/neurocontainers"
         },
         "gouhfi_arm64": {
@@ -998,18 +893,6 @@
             "julia 1.10.1": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia 1.10.1": "NeuroDesk/neurocontainers",
             "REPLGUI-julia 1.10.1": "NeuroDesk/neurocontainers",
-            "julia 1.13.1": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia 1.13.1": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia 1.13.1": "NeuroDesk/neurocontainers",
-            "julia 1.13.2": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia 1.13.2": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia 1.13.2": "NeuroDesk/neurocontainers",
-            "julia 1.13.3": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia 1.13.3": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia 1.13.3": "NeuroDesk/neurocontainers",
-            "julia 1.13.4": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia 1.13.4": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia 1.13.4": "NeuroDesk/neurocontainers",
             "julia 1.13.5": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia 1.13.5": "NeuroDesk/neurocontainers",
             "REPLGUI-julia 1.13.5": "NeuroDesk/neurocontainers",
@@ -1019,18 +902,6 @@
             "REPLGUI-julia 1.9.4": "NeuroDesk/neurocontainers"
         },
         "julia_arm64": {
-            "julia_arm64 1.13.1": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia_arm64 1.13.1": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia_arm64 1.13.1": "NeuroDesk/neurocontainers",
-            "julia_arm64 1.13.2": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia_arm64 1.13.2": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia_arm64 1.13.2": "NeuroDesk/neurocontainers",
-            "julia_arm64 1.13.3": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia_arm64 1.13.3": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia_arm64 1.13.3": "NeuroDesk/neurocontainers",
-            "julia_arm64 1.13.4": "NeuroDesk/neurocontainers",
-            "vscodeGUI-julia_arm64 1.13.4": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia_arm64 1.13.4": "NeuroDesk/neurocontainers",
             "julia_arm64 1.13.5": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia_arm64 1.13.5": "NeuroDesk/neurocontainers",
             "REPLGUI-julia_arm64 1.13.5": "NeuroDesk/neurocontainers"
@@ -1048,9 +919,7 @@
             "kul-vbg 0.61.0_23112021_beta": "NeuroDesk/neurocontainers"
         },
         "lashis": {
-            "lashis 1.0": "NeuroDesk/neurocontainers",
-            "lashis 2.0.0": "NeuroDesk/neurocontainers",
-            "lashis 2.0": "NeuroDesk/neurocontainers"
+            "lashis 2.0.0": "NeuroDesk/neurocontainers"
         },
         "laynii": {
             "laynii 2.10.0": "NeuroDesk/neurocontainers",
@@ -1340,15 +1209,11 @@
             "mritools 3.3.0": "NeuroDesk/neurocontainers",
             "mritools 4.10.0": "NeuroDesk/neurocontainers",
             "mritools 4.11.0": "NeuroDesk/neurocontainers",
-            "mritools 4.9.0": "NeuroDesk/neurocontainers",
-            "mritools 4.9.1": "NeuroDesk/neurocontainers",
             "mritools 4.9.2": "NeuroDesk/neurocontainers"
         },
         "mritools_arm64": {
             "mritools_arm64 4.10.0": "NeuroDesk/neurocontainers",
             "mritools_arm64 4.11.0": "NeuroDesk/neurocontainers",
-            "mritools_arm64 4.9.0": "NeuroDesk/neurocontainers",
-            "mritools_arm64 4.9.1": "NeuroDesk/neurocontainers",
             "mritools_arm64 4.9.2": "NeuroDesk/neurocontainers"
         },
         "mrsimetabolicconnectome": {
@@ -1459,10 +1324,6 @@
             "neurodock 1.0.0": "NeuroDesk/neurocontainers"
         },
         "neurovue": {
-            "neurovue 0.2.14": "NeuroDesk/neurocontainers",
-            "neurovue 0.2.15": "NeuroDesk/neurocontainers",
-            "neurovue 0.2.16": "NeuroDesk/neurocontainers",
-            "neurovue 0.2.17": "NeuroDesk/neurocontainers",
             "neurovue 0.2.19": "NeuroDesk/neurocontainers"
         },
         "nextflow": {
@@ -1638,9 +1499,6 @@
             "prequal 1.1.0": "NeuroDesk/neurocontainers"
         },
         "prostatefiducialseg": {
-            "prostatefiducialseg 8.0.1": "NeuroDesk/neurocontainers",
-            "prostatefiducialseg 8.0.2": "NeuroDesk/neurocontainers",
-            "prostatefiducialseg 8.0.3": "NeuroDesk/neurocontainers",
             "prostatefiducialseg 8.0.4": "NeuroDesk/neurocontainers"
         },
         "protoqc": {
@@ -1681,7 +1539,6 @@
             "qsiprep 0.20.0": "NeuroDesk/neurocontainers",
             "qsiprep 1.0.1": "NeuroDesk/neurocontainers",
             "qsiprep 26.0.0": "NeuroDesk/neurocontainers",
-            "qsiprep 26.1.0": "NeuroDesk/neurocontainers",
             "qsiprep 26.1.1": "NeuroDesk/neurocontainers",
             "qsiprep 26.2.0": "NeuroDesk/neurocontainers",
             "qsiprep 26.3.0": "NeuroDesk/neurocontainers"
@@ -1710,39 +1567,15 @@
         "qsmxt": {
             "qsmxt 10.0.0": "NeuroDesk/neurocontainers",
             "qsmxt 11.0.0": "NeuroDesk/neurocontainers",
-            "qsmxt 12.0.0": "NeuroDesk/neurocontainers",
-            "qsmxt 12.1.0": "NeuroDesk/neurocontainers",
-            "qsmxt 12.2.0": "NeuroDesk/neurocontainers",
             "qsmxt 12.3.1": "NeuroDesk/neurocontainers",
-            "qsmxt 13.1.0": "NeuroDesk/neurocontainers",
             "qsmxt 13.2.0": "NeuroDesk/neurocontainers",
-            "qsmxt 6.3.2": "NeuroDesk/neurocontainers",
             "qsmxt 6.4.4": "NeuroDesk/neurocontainers",
             "qsmxt 7.3.3": "NeuroDesk/neurocontainers",
-            "qsmxt 8.0.7": "NeuroDesk/neurocontainers",
-            "qsmxt 8.1.0": "NeuroDesk/neurocontainers",
-            "qsmxt 8.1.1": "NeuroDesk/neurocontainers",
-            "qsmxt 8.1.3": "NeuroDesk/neurocontainers",
-            "qsmxt 8.2.0": "NeuroDesk/neurocontainers",
-            "qsmxt 8.2.1": "NeuroDesk/neurocontainers",
-            "qsmxt 8.2.2": "NeuroDesk/neurocontainers",
             "qsmxt 8.3.2": "NeuroDesk/neurocontainers",
-            "qsmxt 9.0.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.11.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.14.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.15.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.16.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.17.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.19.1": "NeuroDesk/neurocontainers",
-            "qsmxt 9.21.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.21.1": "NeuroDesk/neurocontainers",
-            "qsmxt 9.22.0": "NeuroDesk/neurocontainers",
-            "qsmxt 9.8.0": "NeuroDesk/neurocontainers"
+            "qsmxt 9.22.0": "NeuroDesk/neurocontainers"
         },
         "qsmxt_arm64": {
-            "qsmxt_arm64 12.2.0": "NeuroDesk/neurocontainers",
             "qsmxt_arm64 12.3.1": "NeuroDesk/neurocontainers",
-            "qsmxt_arm64 13.1.0": "NeuroDesk/neurocontainers",
             "qsmxt_arm64 13.2.0": "NeuroDesk/neurocontainers"
         },
         "quantiphyse": {
@@ -1792,14 +1625,10 @@
             "romeo 3.2.4": "NeuroDesk/neurocontainers",
             "romeo 3.2.8": "NeuroDesk/neurocontainers",
             "romeo 4.11.0": "NeuroDesk/neurocontainers",
-            "romeo 4.9.0": "NeuroDesk/neurocontainers",
-            "romeo 4.9.1": "NeuroDesk/neurocontainers",
             "romeo 4.9.2": "NeuroDesk/neurocontainers"
         },
         "romeo_arm64": {
             "romeo_arm64 4.11.0": "NeuroDesk/neurocontainers",
-            "romeo_arm64 4.9.0": "NeuroDesk/neurocontainers",
-            "romeo_arm64 4.9.1": "NeuroDesk/neurocontainers",
             "romeo_arm64 4.9.2": "NeuroDesk/neurocontainers"
         },
         "root": {
@@ -1826,16 +1655,6 @@
             "rstudioGUI-rstudio 2023.09.1": "NeuroDesk/neurocontainers",
             "rstudio 2023.12.1": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2023.12.1": "NeuroDesk/neurocontainers",
-            "rstudio 2026.09.0": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.09.0": "NeuroDesk/neurocontainers",
-            "rstudio 2026.10.0": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.10.0": "NeuroDesk/neurocontainers",
-            "rstudio 2026.10.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.10.1": "NeuroDesk/neurocontainers",
-            "rstudio 2026.11.0": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.0": "NeuroDesk/neurocontainers",
-            "rstudio 2026.11.1": "NeuroDesk/neurocontainers",
-            "rstudioGUI-rstudio 2026.11.1": "NeuroDesk/neurocontainers",
             "rstudio 2026.12.1": "NeuroDesk/neurocontainers",
             "rstudioGUI-rstudio 2026.12.1": "NeuroDesk/neurocontainers"
         },
@@ -1925,10 +1744,6 @@
             "spant_arm64 4.5.0": "NeuroDesk/neurocontainers"
         },
         "spinalcordtoolbox": {
-            "spinalcordtoolbox 5.4": "NeuroDesk/neurocontainers",
-            "spinalcordtoolbox 5.5": "NeuroDesk/neurocontainers",
-            "spinalcordtoolbox 5.6": "NeuroDesk/neurocontainers",
-            "spinalcordtoolbox 5.7": "NeuroDesk/neurocontainers",
             "spinalcordtoolbox 5.8": "NeuroDesk/neurocontainers",
             "spinalcordtoolbox 6.4": "NeuroDesk/neurocontainers",
             "spinalcordtoolbox 7.2": "NeuroDesk/neurocontainers",
@@ -2076,13 +1891,7 @@
         },
         "vesselboost": {
             "vesselboost 1.0.0": "NeuroDesk/neurocontainers",
-            "vesselboost 2.0.1": "NeuroDesk/neurocontainers",
-            "vesselboost 2.0.2": "NeuroDesk/neurocontainers",
-            "vesselboost 2.0.20": "NeuroDesk/neurocontainers",
-            "vesselboost 2.0.23": "NeuroDesk/neurocontainers",
-            "vesselboost 2.0.5": "NeuroDesk/neurocontainers",
-            "vesselboost 2.0.64": "NeuroDesk/neurocontainers",
-            "vesselboost 2.0.9": "NeuroDesk/neurocontainers"
+            "vesselboost 2.0.64": "NeuroDesk/neurocontainers"
         },
         "vesselvio": {
             "vesselvio 1.1.2": "NeuroDesk/neurocontainers",
@@ -2115,10 +1924,6 @@
         "whitematterlesions": {
             "whitematterlesions 0.2.20261009": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.3.20261015": "NeuroDesk/neurocontainers",
-            "whitematterlesions 0.5.20261022": "NeuroDesk/neurocontainers",
-            "whitematterlesions 0.5.20261103": "NeuroDesk/neurocontainers",
-            "whitematterlesions 0.5.20261108": "NeuroDesk/neurocontainers",
-            "whitematterlesions 0.5.20261111": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.5.20261119": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.6.20261218": "NeuroDesk/neurocontainers",
             "whitematterlesions 0.7.20261219": "NeuroDesk/neurocontainers"

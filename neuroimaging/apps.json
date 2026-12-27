@@ -185,396 +185,6 @@
                     "GPL-3.0"
                 ]
             },
-            "afni 26.3.02": {
-                "version": "20261010",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.02",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630086",
-                "license": [
-                    "GPL-3.0"
-                ]
-            },
-            "sumaGUI-afni 26.3.02": {
-                "version": "20261010",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.02",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630086",
-                "license": [
-                    "GPL-3.0"
-                ]
-            },
-            "afni 26.3.04": {
-                "version": "20261015",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.04",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629735",
-                "license": [
-                    "GPL-3.0"
-                ]
-            },
-            "sumaGUI-afni 26.3.04": {
-                "version": "20261015",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.04",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629735",
-                "license": [
-                    "GPL-3.0"
-                ]
-            },
-            "afni 26.3.05": {
-                "version": "20261024",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.05",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629715",
-                "license": [
-                    "GPL-3.0"
-                ]
-            },
-            "sumaGUI-afni 26.3.05": {
-                "version": "20261024",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.05",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629715",
-                "license": [
-                    "GPL-3.0"
-                ]
-            },
-            "afni 26.3.07": {
-                "version": "20261101",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.07",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995574",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.07": {
-                "version": "20261101",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.07",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995574",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.09": {
-                "version": "20261106",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.09",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24047832",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.09": {
-                "version": "20261106",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.09",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24047832",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.10": {
-                "version": "20261108",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.10",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24071691",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.10": {
-                "version": "20261108",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.10",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24071691",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.11": {
-                "version": "20261113",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.11",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24211378",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.11": {
-                "version": "20261113",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.11",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24211378",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.12": {
-                "version": "20261119",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.12",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24384869",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.12": {
-                "version": "20261119",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.12",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24384869",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.13": {
-                "version": "20261125",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.13",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24547665",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.13": {
-                "version": "20261125",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.13",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24547665",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.14": {
-                "version": "20261202",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.14",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24767641",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.14": {
-                "version": "20261202",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.14",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24767641",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.16": {
-                "version": "20261204",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.16",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24911950",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.16": {
-                "version": "20261204",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.16",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24911950",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "afni 26.3.17": {
-                "version": "20261215",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "afni_26.3.17",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25402401",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
-            "sumaGUI-afni 26.3.17": {
-                "version": "20261215",
-                "exec": "suma",
-                "apptainer_args": [],
-                "image": "afni_26.3.17",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25402401",
-                "license": [
-                    "AFNI public domain core and restricted third-party components"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "AFNI public domain core and restricted third-party components",
-                        "url": "https://github.com/afni/afni/blob/master/LICENSE.txt"
-                    }
-                ]
-            },
             "afni 26.3.18": {
                 "version": "20261222",
                 "exec": "",
@@ -1342,26 +952,6 @@
                     "BSD-3-Clause"
                 ]
             },
-            "aslprep 0.7.0": {
-                "version": "20240530",
-                "exec": "",
-                "image": "aslprep_0.7.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931307",
-                "license": [
-                    "BSD-3-Clause"
-                ]
-            },
-            "aslprep 0.7.2": {
-                "version": "20240917",
-                "exec": "",
-                "image": "aslprep_0.7.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931677",
-                "license": [
-                    "BSD-3-Clause"
-                ]
-            },
             "aslprep 0.7.5": {
                 "version": "20260413",
                 "exec": "",
@@ -1369,28 +959,6 @@
                 "image": "aslprep_0.7.5",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.19647309",
-                "license": [
-                    "BSD-3-Clause"
-                ]
-            },
-            "aslprep 26.0.2": {
-                "version": "20260414",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "aslprep_26.0.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.19647220",
-                "license": [
-                    "BSD-3-Clause"
-                ]
-            },
-            "aslprep 26.0.3": {
-                "version": "20260911",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "aslprep_26.0.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22730995",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -1667,17 +1235,6 @@
     },
     "bcbtoolkit": {
         "apps": {
-            "bcbtoolkit 0.0.0": {
-                "version": "20260610",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "bcbtoolkit_0.0.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21753902",
-                "license": [
-                    "BSD-3-Clause"
-                ]
-            },
             "bcbtoolkit 5.4.1": {
                 "version": "20261012",
                 "exec": "",
@@ -2045,17 +1602,6 @@
                     "MIT"
                 ]
             },
-            "bidsmanager 1.4.0": {
-                "version": "20260921",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "bidsmanager_1.4.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22984911",
-                "license": [
-                    "MIT"
-                ]
-            },
             "bidsmanager 1.4.1": {
                 "version": "20260927",
                 "exec": "",
@@ -2063,28 +1609,6 @@
                 "image": "bidsmanager_1.4.1",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23129770",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "bidsmanager 1.5.0": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "bidsmanager_1.5.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629731",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "bidsmanager 1.5.1": {
-                "version": "20261021",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "bidsmanager_1.5.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23850446",
                 "license": [
                     "MIT"
                 ]
@@ -2132,17 +1656,6 @@
                     "MIT"
                 ]
             },
-            "bidsmanager_arm64 1.4.0": {
-                "version": "20260921",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "bidsmanager_arm64_1.4.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.22984809",
-                "license": [
-                    "MIT"
-                ]
-            },
             "bidsmanager_arm64 1.4.1": {
                 "version": "20260927",
                 "exec": "",
@@ -2150,28 +1663,6 @@
                 "image": "bidsmanager_arm64_1.4.1",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23444252",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "bidsmanager_arm64 1.5.0": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "bidsmanager_arm64_1.5.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23850335",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "bidsmanager_arm64 1.5.1": {
-                "version": "20261021",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "bidsmanager_arm64_1.5.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630241",
                 "license": [
                     "MIT"
                 ]
@@ -2671,50 +2162,6 @@
                     "GPL-3.0-or-later"
                 ]
             },
-            "blender 5.2.1": {
-                "version": "20260912",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "blender_5.2.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851286",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
-            },
-            "blenderGUI-blender 5.2.1": {
-                "version": "20260912",
-                "exec": "blender",
-                "apptainer_args": [],
-                "image": "blender_5.2.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851286",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
-            },
-            "blender 5.2.2": {
-                "version": "20260916",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "blender_5.2.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851343",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
-            },
-            "blenderGUI-blender 5.2.2": {
-                "version": "20260916",
-                "exec": "blender",
-                "apptainer_args": [],
-                "image": "blender_5.2.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851343",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
-            },
             "blender 5.2.3": {
                 "version": "20261023",
                 "exec": "",
@@ -2733,28 +2180,6 @@
                 "image": "blender_5.2.3",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23630162",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
-            },
-            "blender 5.3.0": {
-                "version": "20261111",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "blender_5.3.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24150139",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
-            },
-            "blenderGUI-blender 5.3.0": {
-                "version": "20261111",
-                "exec": "blender",
-                "apptainer_args": [],
-                "image": "blender_5.3.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24150139",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -3291,114 +2716,6 @@
     },
     "brainvisa": {
         "apps": {
-            "brainvisa 6.0.36": {
-                "version": "20260613",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.36",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.20780365",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "brainvisaGUI-brainvisa 6.0.36": {
-                "version": "20260613",
-                "exec": "brainvisa",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.36",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.20780365",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "anatomistGUI-brainvisa 6.0.36": {
-                "version": "20260613",
-                "exec": "anatomist",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.36",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.20780365",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "brainvisa 6.0.38": {
-                "version": "20260701",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.38",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21200477",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "brainvisaGUI-brainvisa 6.0.38": {
-                "version": "20260701",
-                "exec": "brainvisa",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.38",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21200477",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "anatomistGUI-brainvisa 6.0.38": {
-                "version": "20260701",
-                "exec": "anatomist",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.38",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21200477",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "brainvisa 6.0.40": {
-                "version": "20260913",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.40",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851298",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "brainvisaGUI-brainvisa 6.0.40": {
-                "version": "20260913",
-                "exec": "brainvisa",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.40",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851298",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
-            "anatomistGUI-brainvisa 6.0.40": {
-                "version": "20260913",
-                "exec": "anatomist",
-                "apptainer_args": [],
-                "image": "brainvisa_6.0.40",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851298",
-                "license": [
-                    "CECILL-2.0",
-                    "CECILL-B"
-                ]
-            },
             "brainvisa 6.0.41": {
                 "version": "20261224",
                 "exec": "",
@@ -3768,72 +3085,6 @@
                     "GPL-2.0"
                 ]
             },
-            "cat12 26.0.0": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "cat12_26.0.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995804",
-                "license": [
-                    "GPL-2.0"
-                ]
-            },
-            "cat12GUI-cat12 26.0.0": {
-                "version": "20261016",
-                "exec": "bash run_spm.sh {{ context.matlab_mcr_root }}/",
-                "apptainer_args": [],
-                "image": "cat12_26.0.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995804",
-                "license": [
-                    "GPL-2.0"
-                ]
-            },
-            "cat12 26.0.1": {
-                "version": "20261022",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "cat12_26.0.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630558",
-                "license": [
-                    "GPL-2.0"
-                ]
-            },
-            "cat12GUI-cat12 26.0.1": {
-                "version": "20261022",
-                "exec": "bash run_spm.sh {{ context.matlab_mcr_root }}/",
-                "apptainer_args": [],
-                "image": "cat12_26.0.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630558",
-                "license": [
-                    "GPL-2.0"
-                ]
-            },
-            "cat12 26.0.2": {
-                "version": "20261031",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "cat12_26.0.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23933846",
-                "license": [
-                    "GPL-2.0-or-later"
-                ]
-            },
-            "cat12GUI-cat12 26.0.2": {
-                "version": "20261031",
-                "exec": "bash run_spm.sh {{ context.matlab_mcr_root }}/",
-                "apptainer_args": [],
-                "image": "cat12_26.0.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23933846",
-                "license": [
-                    "GPL-2.0-or-later"
-                ]
-            },
             "cat12 26.0.3": {
                 "version": "20261105",
                 "exec": "",
@@ -3854,28 +3105,6 @@
                 "doi": "https://doi.org/10.5281/zenodo.24047792",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
-            },
-            "cat12 26.0.rc3": {
-                "version": "20260521",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "cat12_26.0.rc3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.20361619",
-                "license": [
-                    "GPL-2.0"
-                ]
-            },
-            "cat12GUI-cat12 26.0.rc3": {
-                "version": "20260521",
-                "exec": "bash run_spm25.sh /opt/mcr/R2023b/",
-                "apptainer_args": [],
-                "image": "cat12_26.0.rc3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.20361619",
-                "license": [
-                    "GPL-2.0"
                 ]
             },
             "cat12GUI-cat12 r1933": {
@@ -4111,17 +3340,6 @@
                     "MIT"
                 ]
             },
-            "clearswi 1.7.0": {
-                "version": "20261012",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "clearswi_1.7.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629729",
-                "license": [
-                    "MIT"
-                ]
-            },
             "clearswi 1.7.1": {
                 "version": "20261121",
                 "exec": "",
@@ -4129,17 +3347,6 @@
                 "image": "clearswi_1.7.1",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24432204",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "clearswi 1.8.0": {
-                "version": "20261204",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "clearswi_1.8.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24851045",
                 "license": [
                     "MIT"
                 ]
@@ -4165,17 +3372,6 @@
     },
     "clearswi_arm64": {
         "apps": {
-            "clearswi_arm64 1.7.0": {
-                "version": "20261012",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "clearswi_arm64_1.7.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630534",
-                "license": [
-                    "MIT"
-                ]
-            },
             "clearswi_arm64 1.7.1": {
                 "version": "20261121",
                 "exec": "",
@@ -4183,17 +3379,6 @@
                 "image": "clearswi_arm64_1.7.1",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24432200",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "clearswi_arm64 1.8.0": {
-                "version": "20261204",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "clearswi_arm64_1.8.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24851037",
                 "license": [
                     "MIT"
                 ]
@@ -4812,39 +3997,6 @@
                     "MIT"
                 ]
             },
-            "datalad 1.6.2": {
-                "version": "20260911",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.6.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22730991",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.6.3": {
-                "version": "20260920",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.6.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22984898",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.6.4": {
-                "version": "20260924",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.6.4",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444198",
-                "license": [
-                    "MIT"
-                ]
-            },
             "datalad 1.6.5": {
                 "version": "20261001",
                 "exec": "",
@@ -4852,39 +4004,6 @@
                 "image": "datalad_1.6.5",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23129772",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.7.0": {
-                "version": "20261006",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.7.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629927",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.7.1": {
-                "version": "20261007",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.7.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444363",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.7.2": {
-                "version": "20261029",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.7.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23937084",
                 "license": [
                     "MIT"
                 ]
@@ -4932,39 +4051,6 @@
                     "MIT"
                 ]
             },
-            "datalad_arm64 1.6.2": {
-                "version": "20260911",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.6.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.22851331",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.6.3": {
-                "version": "20260920",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.6.3",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.22984900",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.6.4": {
-                "version": "20260924",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.6.4",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.22984825",
-                "license": [
-                    "MIT"
-                ]
-            },
             "datalad_arm64 1.6.5": {
                 "version": "20261001",
                 "exec": "",
@@ -4972,39 +4058,6 @@
                 "image": "datalad_arm64_1.6.5",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23130005",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.7.0": {
-                "version": "20261006",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.7.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630651",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.7.1": {
-                "version": "20261007",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.7.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23290008",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.7.2": {
-                "version": "20261029",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.7.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23937092",
                 "license": [
                     "MIT"
                 ]
@@ -5649,6 +4702,25 @@
                         "url": "https://github.com/neurodesk/webapps/blob/deface-v1.7.20261224/packages/deface/NOTICE"
                     }
                 ]
+            },
+            "deface 1.8.20261227": {
+                "version": "20261227",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "deface_1.8.20261227",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-2-Clause",
+                    "MIT",
+                    "MNI152NLin2009cAsym template permission notice"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "MNI152NLin2009cAsym template permission notice",
+                        "url": "https://github.com/neurodesk/webapps/blob/deface-v1.8.20261227/packages/deface/NOTICE"
+                    }
+                ]
             }
         },
         "categories": [
@@ -5747,61 +4819,6 @@
                     "MIT"
                 ]
             },
-            "dicompare 0.15.2": {
-                "version": "20260921",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_0.15.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22984878",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare 0.15.3": {
-                "version": "20261006",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_0.15.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630527",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare 0.15.4": {
-                "version": "20261017",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_0.15.4",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444164",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare 0.15.6": {
-                "version": "20261107",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_0.15.6",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24047778",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare 0.15.7": {
-                "version": "20261126",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_0.15.7",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24639288",
-                "license": [
-                    "MIT"
-                ]
-            },
             "dicompare 0.15.8": {
                 "version": "20261205",
                 "exec": "",
@@ -5834,61 +4851,6 @@
     },
     "dicompare_arm64": {
         "apps": {
-            "dicompare_arm64 0.15.2": {
-                "version": "20260921",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_arm64_0.15.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23444144",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare_arm64 0.15.3": {
-                "version": "20261006",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_arm64_0.15.3",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23444318",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare_arm64 0.15.4": {
-                "version": "20261017",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_arm64_0.15.4",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630079",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare_arm64 0.15.6": {
-                "version": "20261107",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_arm64_0.15.6",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24047782",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "dicompare_arm64 0.15.7": {
-                "version": "20261126",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "dicompare_arm64_0.15.7",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24639406",
-                "license": [
-                    "MIT"
-                ]
-            },
             "dicompare_arm64 0.15.8": {
                 "version": "20261205",
                 "exec": "",
@@ -7054,16 +6016,6 @@
                     "Apache-2.0"
                 ]
             },
-            "fmriprep 24.1.0": {
-                "version": "20241003",
-                "exec": "",
-                "image": "fmriprep_24.1.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931284",
-                "license": [
-                    "Apache-2.0"
-                ]
-            },
             "fmriprep 24.1.1": {
                 "version": "20250214",
                 "exec": "",
@@ -7080,50 +6032,6 @@
                 "image": "fmriprep_25.1.3",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.18931994",
-                "license": [
-                    "Apache-2.0"
-                ]
-            },
-            "fmriprep 25.2.3": {
-                "version": "20260107",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fmriprep_25.2.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18932132",
-                "license": [
-                    "Apache-2.0"
-                ]
-            },
-            "fmriprep 25.2.5": {
-                "version": "20260413",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fmriprep_25.2.5",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.19647234",
-                "license": [
-                    "Apache-2.0"
-                ]
-            },
-            "fmriprep 25.2.6": {
-                "version": "20260930",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fmriprep_25.2.6",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23129738",
-                "license": [
-                    "Apache-2.0"
-                ]
-            },
-            "fmriprep 25.2.7": {
-                "version": "20261202",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fmriprep_25.2.7",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24767649",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -7640,244 +6548,6 @@
                     }
                 ]
             },
-            "fsl 6.0.7.1": {
-                "version": "20230809",
-                "exec": "",
-                "image": "fsl_6.0.7.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931769",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.1": {
-                "version": "20230809",
-                "exec": "fsleyes",
-                "image": "fsl_6.0.7.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931769",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsl 6.0.7.14": {
-                "version": "20241018",
-                "exec": "",
-                "image": "fsl_6.0.7.14",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931545",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.14": {
-                "version": "20241018",
-                "exec": "fsleyes",
-                "image": "fsl_6.0.7.14",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931545",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsl 6.0.7.16": {
-                "version": "20250131",
-                "exec": "",
-                "image": "fsl_6.0.7.16",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18932192",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.16": {
-                "version": "20250131",
-                "exec": "fsleyes",
-                "image": "fsl_6.0.7.16",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18932192",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsl 6.0.7.18": {
-                "version": "20250928",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.18",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931559",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.18": {
-                "version": "20250928",
-                "exec": "fsleyes",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.18",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931559",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsl 6.0.7.19": {
-                "version": "20260217",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.19",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931868",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.19": {
-                "version": "20260217",
-                "exec": "fsleyes",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.19",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931868",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsl 6.0.7.22": {
-                "version": "20260416",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.22",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.19647218",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.22": {
-                "version": "20260416",
-                "exec": "fsleyes",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.22",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.19647218",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsl 6.0.7.23": {
-                "version": "20261013",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.23",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629913",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.23": {
-                "version": "20261013",
-                "exec": "fsleyes",
-                "apptainer_args": [],
-                "image": "fsl_6.0.7.23",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629913",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
             "fsl 6.0.7.24": {
                 "version": "20261202",
                 "exec": "",
@@ -7903,40 +6573,6 @@
                 "image": "fsl_6.0.7.24",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24767633",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsl 6.0.7.8": {
-                "version": "20240913",
-                "exec": "",
-                "image": "fsl_6.0.7.8",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931939",
-                "license": [
-                    "fsl license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "fsl license",
-                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
-                    }
-                ]
-            },
-            "fsleyesGUI-fsl 6.0.7.8": {
-                "version": "20240913",
-                "exec": "fsleyes",
-                "image": "fsl_6.0.7.8",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931939",
                 "license": [
                     "fsl license"
                 ],
@@ -8688,17 +7324,6 @@
     },
     "gouhfi": {
         "apps": {
-            "gouhfi 0.0.1": {
-                "version": "20260527",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "gouhfi_0.0.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21436217",
-                "license": [
-                    "Apache-2.0"
-                ]
-            },
             "gouhfi 2.0.1": {
                 "version": "20261201",
                 "exec": "",
@@ -9498,162 +8123,6 @@
                     "MIT"
                 ]
             },
-            "julia 1.13.1": {
-                "version": "20261012",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_1.13.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444153",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vscodeGUI-julia 1.13.1": {
-                "version": "20261012",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_1.13.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444153",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "REPLGUI-julia 1.13.1": {
-                "version": "20261012",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_1.13.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444153",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "julia 1.13.2": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_1.13.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630061",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vscodeGUI-julia 1.13.2": {
-                "version": "20261016",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_1.13.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630061",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "REPLGUI-julia 1.13.2": {
-                "version": "20261016",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_1.13.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630061",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "julia 1.13.3": {
-                "version": "20261030",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_1.13.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23828733",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vscodeGUI-julia 1.13.3": {
-                "version": "20261030",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_1.13.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23828733",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "REPLGUI-julia 1.13.3": {
-                "version": "20261030",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_1.13.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23828733",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "julia 1.13.4": {
-                "version": "20261114",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_1.13.4",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24236691",
-                "license": [
-                    "MIT",
-                    "Microsoft Visual Studio Code product license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "Microsoft Visual Studio Code product license",
-                        "url": "https://code.visualstudio.com/license"
-                    }
-                ]
-            },
-            "vscodeGUI-julia 1.13.4": {
-                "version": "20261114",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_1.13.4",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24236691",
-                "license": [
-                    "MIT",
-                    "Microsoft Visual Studio Code product license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "Microsoft Visual Studio Code product license",
-                        "url": "https://code.visualstudio.com/license"
-                    }
-                ]
-            },
-            "REPLGUI-julia 1.13.4": {
-                "version": "20261114",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_1.13.4",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24236691",
-                "license": [
-                    "MIT",
-                    "Microsoft Visual Studio Code product license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "Microsoft Visual Studio Code product license",
-                        "url": "https://code.visualstudio.com/license"
-                    }
-                ]
-            },
             "julia 1.13.5": {
                 "version": "20261211",
                 "exec": "",
@@ -9759,162 +8228,6 @@
     },
     "julia_arm64": {
         "apps": {
-            "julia_arm64 1.13.1": {
-                "version": "20261012",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23629723",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vscodeGUI-julia_arm64 1.13.1": {
-                "version": "20261012",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23629723",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "REPLGUI-julia_arm64 1.13.1": {
-                "version": "20261012",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23629723",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "julia_arm64 1.13.2": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630139",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vscodeGUI-julia_arm64 1.13.2": {
-                "version": "20261016",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630139",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "REPLGUI-julia_arm64 1.13.2": {
-                "version": "20261016",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630139",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "julia_arm64 1.13.3": {
-                "version": "20261030",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.3",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23828742",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vscodeGUI-julia_arm64 1.13.3": {
-                "version": "20261030",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.3",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23828742",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "REPLGUI-julia_arm64 1.13.3": {
-                "version": "20261030",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.3",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23828742",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "julia_arm64 1.13.4": {
-                "version": "20261114",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.4",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24236638",
-                "license": [
-                    "MIT",
-                    "Microsoft Visual Studio Code product license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "Microsoft Visual Studio Code product license",
-                        "url": "https://code.visualstudio.com/license"
-                    }
-                ]
-            },
-            "vscodeGUI-julia_arm64 1.13.4": {
-                "version": "20261114",
-                "exec": "code",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.4",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24236638",
-                "license": [
-                    "MIT",
-                    "Microsoft Visual Studio Code product license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "Microsoft Visual Studio Code product license",
-                        "url": "https://code.visualstudio.com/license"
-                    }
-                ]
-            },
-            "REPLGUI-julia_arm64 1.13.4": {
-                "version": "20261114",
-                "exec": "julia",
-                "apptainer_args": [],
-                "image": "julia_arm64_1.13.4",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24236638",
-                "license": [
-                    "MIT",
-                    "Microsoft Visual Studio Code product license"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "Microsoft Visual Studio Code product license",
-                        "url": "https://code.visualstudio.com/license"
-                    }
-                ]
-            },
             "julia_arm64 1.13.5": {
                 "version": "20261211",
                 "exec": "",
@@ -10081,16 +8394,6 @@
     },
     "lashis": {
         "apps": {
-            "lashis 1.0": {
-                "version": "20210105",
-                "exec": "",
-                "image": "lashis_1.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931619",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
-            },
             "lashis 2.0.0": {
                 "version": "20261024",
                 "exec": "",
@@ -10101,22 +8404,12 @@
                 "license": [
                     "GPL-3.0-or-later"
                 ]
-            },
-            "lashis 2.0": {
-                "version": "20210211",
-                "exec": "",
-                "image": "lashis_2.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18932071",
-                "license": [
-                    "GPL-3.0-or-later"
-                ]
             }
         },
         "categories": [
-            "hippocampus",
             "image segmentation",
-            "structural imaging"
+            "structural imaging",
+            "hippocampus"
         ],
         "description": "Longitudinal Automatic Segmentation of Hippocampal Subfields (LASHiS) v2. A Nipype workflow that combines cross-sectional ASHS segmentation per timepoint with a multimodal single-subject template (SST), per-side TSE chunk SSTs, and weighted joint label fusion or majority voting, with optional Jacobian-penalised relabelling. Validated on the TOMCAT 7T test–retest dataset (https://osf.io/bt4ez/) — cross-session coefficient of variation is 4-7x lower than running cross-sectional ASHS independently per timepoint. See https://github.com/thomshaw92/LASHiS for the reproduction recipe. An ASHS atlas (e.g. UMC Utrecht 7T from https://www.nitrc.org/projects/ashs/) is required at runtime via `-a /path/to/ashs_atlas_*` or `$ASHS_ATLAS`. The atlas is not bundled here (license-restricted, registration required).",
         "citation": "Shaw T, Bollmann S, Atcheson NT, Strike L, Guo C, McMahon KL, Ngo GC,\net al. LASHiS: Longitudinal Automated Segmentation of Hippocampal\nSubfields by multi-atlas belief propagation. NeuroImage. 2020;\n218:116923. https://doi.org/10.1016/j.neuroimage.2020.116923"
@@ -12898,28 +11191,6 @@
                     "MIT"
                 ]
             },
-            "mritools 4.9.0": {
-                "version": "20261013",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "mritools_4.9.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629925",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "mritools 4.9.1": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "mritools_4.9.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23850172",
-                "license": [
-                    "MIT"
-                ]
-            },
             "mritools 4.9.2": {
                 "version": "20261122",
                 "exec": "",
@@ -12958,28 +11229,6 @@
                 "image": "mritools_arm64_4.11.0",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24911570",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "mritools_arm64 4.9.0": {
-                "version": "20261013",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "mritools_arm64_4.9.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630392",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "mritools_arm64 4.9.1": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "mritools_arm64_4.9.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23629765",
                 "license": [
                     "MIT"
                 ]
@@ -14012,58 +12261,6 @@
     },
     "neurovue": {
         "apps": {
-            "neurovue 0.2.14": {
-                "version": "20261217",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "neurovue_0.2.14",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25402362",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "BSD-3-Clause"
-                ]
-            },
-            "neurovue 0.2.15": {
-                "version": "20261216",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "neurovue_0.2.15",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25402398",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "BSD-3-Clause"
-                ]
-            },
-            "neurovue 0.2.16": {
-                "version": "20261220",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "neurovue_0.2.16",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25468113",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "BSD-3-Clause"
-                ]
-            },
-            "neurovue 0.2.17": {
-                "version": "20261221",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "neurovue_0.2.17",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25549299",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "BSD-3-Clause"
-                ]
-            },
             "neurovue 0.2.19": {
                 "version": "20261225",
                 "exec": "",
@@ -15521,60 +13718,6 @@
     },
     "prostatefiducialseg": {
         "apps": {
-            "prostatefiducialseg 8.0.1": {
-                "version": "20261020",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "prostatefiducialseg_8.0.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630000",
-                "license": [
-                    "seedseg"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "seedseg",
-                        "url": "https://github.com/astewartau/seedseg"
-                    }
-                ]
-            },
-            "prostatefiducialseg 8.0.2": {
-                "version": "20261021",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "prostatefiducialseg_8.0.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629727",
-                "license": [
-                    "seedseg"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "seedseg",
-                        "url": "https://github.com/astewartau/seedseg"
-                    }
-                ]
-            },
-            "prostatefiducialseg 8.0.3": {
-                "version": "20261102",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "prostatefiducialseg_8.0.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995576",
-                "license": [
-                    "seedseg"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "seedseg",
-                        "url": "https://github.com/astewartau/seedseg"
-                    }
-                ]
-            },
             "prostatefiducialseg 8.0.4": {
                 "version": "20261216",
                 "exec": "",
@@ -15909,17 +14052,6 @@
                     "BSD-3-Clause"
                 ]
             },
-            "qsiprep 26.1.0": {
-                "version": "20261015",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsiprep_26.1.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995598",
-                "license": [
-                    "BSD-3-Clause"
-                ]
-            },
             "qsiprep 26.1.1": {
                 "version": "20261018",
                 "exec": "",
@@ -16195,69 +14327,6 @@
                     }
                 ]
             },
-            "qsmxt 12.0.0": {
-                "version": "20261115",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_12.0.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24268538",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "GPL-3.0-only",
-                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
-                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
-                    }
-                ]
-            },
-            "qsmxt 12.1.0": {
-                "version": "20261118",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_12.1.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24385088",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "GPL-3.0-only",
-                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
-                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
-                    }
-                ]
-            },
-            "qsmxt 12.2.0": {
-                "version": "20261201",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_12.2.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24807587",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "GPL-3.0-only",
-                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
-                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
-                    }
-                ]
-            },
             "qsmxt 12.3.1": {
                 "version": "20261203",
                 "exec": "",
@@ -16265,27 +14334,6 @@
                 "image": "qsmxt_12.3.1",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.24767647",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "GPL-3.0-only",
-                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
-                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
-                    }
-                ]
-            },
-            "qsmxt 13.1.0": {
-                "version": "20261209",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_13.1.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25029028",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -16321,17 +14369,6 @@
                     }
                 ]
             },
-            "qsmxt 6.3.2": {
-                "version": "20231101",
-                "exec": "",
-                "image": "qsmxt_6.3.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931997",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
             "qsmxt 6.4.4": {
                 "version": "20240802",
                 "exec": "",
@@ -16354,80 +14391,6 @@
                     "GPL-3.0-only"
                 ]
             },
-            "qsmxt 8.0.7": {
-                "version": "20250529",
-                "exec": "",
-                "image": "qsmxt_8.0.7",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18932065",
-                "license": [
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 8.1.0": {
-                "version": "20250812",
-                "exec": "",
-                "image": "qsmxt_8.1.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931296",
-                "license": [
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 8.1.1": {
-                "version": "20250822",
-                "exec": "",
-                "image": "qsmxt_8.1.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18932027",
-                "license": [
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 8.1.3": {
-                "version": "20251127",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_8.1.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931386",
-                "license": [
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 8.2.0": {
-                "version": "20251205",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_8.2.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931787",
-                "license": [
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 8.2.1": {
-                "version": "20251215",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_8.2.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931410",
-                "license": [
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 8.2.2": {
-                "version": "20260105",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_8.2.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931731",
-                "license": [
-                    "GPL-3.0-only"
-                ]
-            },
             "qsmxt 8.3.2": {
                 "version": "20260421",
                 "exec": "",
@@ -16436,114 +14399,6 @@
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.20102827",
                 "license": [
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.0.0": {
-                "version": "20260626",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.0.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21200440",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.11.0": {
-                "version": "20260807",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.11.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21960205",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.14.0": {
-                "version": "20260827",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.14.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851324",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.15.0": {
-                "version": "20260902",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.15.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22731033",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.16.0": {
-                "version": "20260907",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.16.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22731019",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.17.0": {
-                "version": "20260910",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.17.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22730983",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.19.1": {
-                "version": "20260914",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.19.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851341",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.21.0": {
-                "version": "20260916",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.21.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22851312",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
-            },
-            "qsmxt 9.21.1": {
-                "version": "20260920",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.21.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22984850",
-                "license": [
-                    "BSD-2-Clause",
                     "GPL-3.0-only"
                 ]
             },
@@ -16571,18 +14426,6 @@
                         "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/#/license"
                     }
                 ]
-            },
-            "qsmxt 9.8.0": {
-                "version": "20260721",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_9.8.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21583656",
-                "license": [
-                    "BSD-2-Clause",
-                    "GPL-3.0-only"
-                ]
             }
         },
         "categories": [
@@ -16598,27 +14441,6 @@
     },
     "qsmxt_arm64": {
         "apps": {
-            "qsmxt_arm64 12.2.0": {
-                "version": "20261201",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_arm64_12.2.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24739209",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "GPL-3.0-only",
-                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
-                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
-                    }
-                ]
-            },
             "qsmxt_arm64 12.3.1": {
                 "version": "20261203",
                 "exec": "",
@@ -16626,27 +14448,6 @@
                 "image": "qsmxt_arm64_12.3.1",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24767653",
-                "license": [
-                    "Apache-2.0",
-                    "BSD-2-Clause",
-                    "GPL-3.0-only",
-                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-closed",
-                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
-                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
-                    }
-                ]
-            },
-            "qsmxt_arm64 13.1.0": {
-                "version": "20261209",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "qsmxt_arm64_13.1.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.25028928",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -17110,28 +14911,6 @@
                     "MIT"
                 ]
             },
-            "romeo 4.9.0": {
-                "version": "20261013",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "romeo_4.9.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630287",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "romeo 4.9.1": {
-                "version": "20261019",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "romeo_4.9.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630295",
-                "license": [
-                    "MIT"
-                ]
-            },
             "romeo 4.9.2": {
                 "version": "20261122",
                 "exec": "",
@@ -17159,28 +14938,6 @@
                 "image": "romeo_arm64_4.11.0",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25028988",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "romeo_arm64 4.9.0": {
-                "version": "20261013",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "romeo_arm64_4.9.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630041",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "romeo_arm64 4.9.1": {
-                "version": "20261019",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "romeo_arm64_4.9.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23629809",
                 "license": [
                     "MIT"
                 ]
@@ -17399,116 +15156,6 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
-                ]
-            },
-            "rstudio 2026.09.0": {
-                "version": "20261009",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.09.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629873",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.09.0": {
-                "version": "20261009",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.09.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629873",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudio 2026.10.0": {
-                "version": "20261015",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23850221",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.10.0": {
-                "version": "20261015",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23850221",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudio 2026.10.1": {
-                "version": "20261101",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23933850",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.10.1": {
-                "version": "20261101",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23933850",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudio 2026.11.0": {
-                "version": "20261116",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24296641",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.11.0": {
-                "version": "20261116",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24296641",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudio 2026.11.1": {
-                "version": "20261125",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24530734",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.11.1": {
-                "version": "20261125",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24530734",
-                "license": [
-                    "AGPL-3.0-only"
                 ]
             },
             "rstudio 2026.12.1": {
@@ -18331,46 +15978,6 @@
     },
     "spinalcordtoolbox": {
         "apps": {
-            "spinalcordtoolbox 5.4": {
-                "version": "20211208",
-                "exec": "",
-                "image": "spinalcordtoolbox_5.4",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18932022",
-                "license": [
-                    "LGPL-3.0"
-                ]
-            },
-            "spinalcordtoolbox 5.5": {
-                "version": "20220419",
-                "exec": "",
-                "image": "spinalcordtoolbox_5.5",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931659",
-                "license": [
-                    "LGPL-3.0"
-                ]
-            },
-            "spinalcordtoolbox 5.6": {
-                "version": "20220503",
-                "exec": "",
-                "image": "spinalcordtoolbox_5.6",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931848",
-                "license": [
-                    "LGPL-3.0"
-                ]
-            },
-            "spinalcordtoolbox 5.7": {
-                "version": "20220803",
-                "exec": "",
-                "image": "spinalcordtoolbox_5.7",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931348",
-                "license": [
-                    "LGPL-3.0"
-                ]
-            },
             "spinalcordtoolbox 5.8": {
                 "version": "20230117",
                 "exec": "",
@@ -19744,61 +17351,6 @@
                     "MIT"
                 ]
             },
-            "vesselboost 2.0.1": {
-                "version": "20260309",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "vesselboost_2.0.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.18931264",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vesselboost 2.0.2": {
-                "version": "20261016",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "vesselboost_2.0.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629739",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vesselboost 2.0.20": {
-                "version": "20260413",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "vesselboost_2.0.20",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.19647301",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vesselboost 2.0.23": {
-                "version": "20260415",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "vesselboost_2.0.23",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.19647250",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vesselboost 2.0.5": {
-                "version": "20261024",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "vesselboost_2.0.5",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995788",
-                "license": [
-                    "MIT"
-                ]
-            },
             "vesselboost 2.0.64": {
                 "version": "20260909",
                 "exec": "",
@@ -19806,17 +17358,6 @@
                 "image": "vesselboost_2.0.64",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.22851360",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "vesselboost 2.0.9": {
-                "version": "20260402",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "vesselboost_2.0.9",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.19425080",
                 "license": [
                     "MIT"
                 ]
@@ -20092,85 +17633,6 @@
                 ],
                 "license_details": [
                     {
-                        "name": "FreeSurfer Software License Agreement",
-                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
-                    }
-                ]
-            },
-            "whitematterlesions 0.5.20261022": {
-                "version": "20261023",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "whitematterlesions_0.5.20261022",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629972",
-                "license": [
-                    "Apache-2.0",
-                    "CC-BY-4.0",
-                    "FreeSurfer Software License Agreement"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-open",
-                        "name": "FreeSurfer Software License Agreement",
-                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
-                    }
-                ]
-            },
-            "whitematterlesions 0.5.20261103": {
-                "version": "20261104",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "whitematterlesions_0.5.20261103",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23970243",
-                "license": [
-                    "Apache-2.0",
-                    "CC-BY-4.0",
-                    "FreeSurfer Software License Agreement"
-                ],
-                "license_details": [
-                    {
-                        "name": "FreeSurfer Software License Agreement",
-                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
-                    }
-                ]
-            },
-            "whitematterlesions 0.5.20261108": {
-                "version": "20261109",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "whitematterlesions_0.5.20261108",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24150281",
-                "license": [
-                    "Apache-2.0",
-                    "CC-BY-4.0",
-                    "FreeSurfer Software License Agreement"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-open",
-                        "name": "FreeSurfer Software License Agreement",
-                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
-                    }
-                ]
-            },
-            "whitematterlesions 0.5.20261111": {
-                "version": "20261117",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "whitematterlesions_0.5.20261111",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24385114",
-                "license": [
-                    "Apache-2.0",
-                    "CC-BY-4.0",
-                    "FreeSurfer Software License Agreement"
-                ],
-                "license_details": [
-                    {
-                        "license": "other-open",
                         "name": "FreeSurfer Software License Agreement",
                         "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
                     }

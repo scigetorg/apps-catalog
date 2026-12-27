@@ -924,39 +924,6 @@
                     "MIT"
                 ]
             },
-            "datalad 1.6.2": {
-                "version": "20260911",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.6.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22730991",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.6.3": {
-                "version": "20260920",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.6.3",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.22984898",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.6.4": {
-                "version": "20260924",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.6.4",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444198",
-                "license": [
-                    "MIT"
-                ]
-            },
             "datalad 1.6.5": {
                 "version": "20261001",
                 "exec": "",
@@ -964,39 +931,6 @@
                 "image": "datalad_1.6.5",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.23129772",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.7.0": {
-                "version": "20261006",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.7.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629927",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.7.1": {
-                "version": "20261007",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.7.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444363",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad 1.7.2": {
-                "version": "20261029",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_1.7.2",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23937084",
                 "license": [
                     "MIT"
                 ]
@@ -1044,39 +978,6 @@
                     "MIT"
                 ]
             },
-            "datalad_arm64 1.6.2": {
-                "version": "20260911",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.6.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.22851331",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.6.3": {
-                "version": "20260920",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.6.3",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.22984900",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.6.4": {
-                "version": "20260924",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.6.4",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.22984825",
-                "license": [
-                    "MIT"
-                ]
-            },
             "datalad_arm64 1.6.5": {
                 "version": "20261001",
                 "exec": "",
@@ -1084,39 +985,6 @@
                 "image": "datalad_arm64_1.6.5",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23130005",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.7.0": {
-                "version": "20261006",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.7.0",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630651",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.7.1": {
-                "version": "20261007",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.7.1",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23290008",
-                "license": [
-                    "MIT"
-                ]
-            },
-            "datalad_arm64 1.7.2": {
-                "version": "20261029",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "datalad_arm64_1.7.2",
-                "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23937092",
                 "license": [
                     "MIT"
                 ]
@@ -4147,116 +4015,6 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
-                ]
-            },
-            "rstudio 2026.09.0": {
-                "version": "20261009",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.09.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629873",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.09.0": {
-                "version": "20261009",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.09.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23629873",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudio 2026.10.0": {
-                "version": "20261015",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23850221",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.10.0": {
-                "version": "20261015",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23850221",
-                "license": [
-                    "AGPL-3.0"
-                ]
-            },
-            "rstudio 2026.10.1": {
-                "version": "20261101",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23933850",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.10.1": {
-                "version": "20261101",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.10.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23933850",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudio 2026.11.0": {
-                "version": "20261116",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24296641",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.11.0": {
-                "version": "20261116",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.0",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24296641",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudio 2026.11.1": {
-                "version": "20261125",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24530734",
-                "license": [
-                    "AGPL-3.0-only"
-                ]
-            },
-            "rstudioGUI-rstudio 2026.11.1": {
-                "version": "20261125",
-                "exec": "rstudio",
-                "apptainer_args": [],
-                "image": "rstudio_2026.11.1",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24530734",
-                "license": [
-                    "AGPL-3.0-only"
                 ]
             },
             "rstudio 2026.12.1": {
