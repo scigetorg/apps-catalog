@@ -1,7 +1,7 @@
 {
-    "entries": 979,
+    "entries": 982,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "9da2ddecf1eb98fcdf0a95f7e982852bf4f274ae"
+        "NeuroDesk/neurocontainers": "5ddbf39f72c465c91f2ddd2b7debbd0cd23fed3e"
     },
     "app_sources": {
         "afni": {
@@ -138,6 +138,9 @@
             "aslprep 26.0.2": "NeuroDesk/neurocontainers",
             "aslprep 26.0.3": "NeuroDesk/neurocontainers",
             "aslprep 26.1.0": "NeuroDesk/neurocontainers"
+        },
+        "aurora": {
+            "aurora 0.2.20261226": "NeuroDesk/neurocontainers"
         },
         "b0mapromeo": {
             "b0mapromeo 1.0.0": "NeuroDesk/neurocontainers",
@@ -319,7 +322,9 @@
         },
         "brainnetviewer": {
             "brainnetviewer 1.7.20191031": "NeuroDesk/neurocontainers",
-            "brainnetviewerGUI-brainnetviewer 1.7.20191031": "NeuroDesk/neurocontainers"
+            "brainnetviewerGUI-brainnetviewer 1.7.20191031": "NeuroDesk/neurocontainers",
+            "brainnetviewer 2.0.0": "NeuroDesk/neurocontainers",
+            "BrainNetViewer-brainnetviewer 2.0.0": "NeuroDesk/neurocontainers"
         },
         "brainqcnet": {
             "brainqcnet 1.0.1": "NeuroDesk/neurocontainers"
@@ -864,6 +869,9 @@
         },
         "gliomoda": {
             "gliomoda 0.0.4": "NeuroDesk/neurocontainers"
+        },
+        "gliomoda-webapp": {
+            "gliomoda-webapp 0.3.20261226": "NeuroDesk/neurocontainers"
         },
         "gliomoda_arm64": {
             "gliomoda_arm64 0.0.4": "NeuroDesk/neurocontainers"

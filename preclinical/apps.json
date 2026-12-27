@@ -50,12 +50,11 @@
                 ]
             },
             "aidamri 3.1.0": {
-                "version": "20261118",
+                "version": "20261226",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "aidamri_3.1.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24385017",
                 "license": [
                     "BSD-3-Clause",
                     "CC-BY-NC-SA-4.0",
@@ -67,7 +66,8 @@
             "rodent imaging",
             "structural imaging",
             "diffusion imaging",
-            "functional imaging"
+            "functional imaging",
+            "preclinical imaging"
         ],
         "description": "The Atlas-based Processing Pipeline for functional and structural MRI data (AIDAmri) was developed for automated processing of mouse brain MRI. AIDAmri works with T2-weighted MRI (T2w), diffusion weighted MRI or diffusion tensor imaging (DTI) and resting-state functional MRI (fMRI). The Allen Mouse Brain Reference Atlas (ARA, CCF v3) is registered on each of these MRI data sets and is used to analyse regions of interest. Furthermore, the regions of the ARA are used as seed-points for the connectivity and activity matrices. The lib User-defined ROIs and masks can be generated separately and used for analysis, e.g. stroke lesion masks and peri-infarct regions.",
         "citation": "Pallast N, Diedenhofen M, Blaschke S, et al. Processing Pipeline for Atlas-Based Imaging Data Analysis of Structural and Functional Mouse Brain MRI (AIDAmri). Front Neuroinform. 2019;13:42. doi:10.3389/fninf.2019.00042"
@@ -88,12 +88,11 @@
                 ]
             },
             "aidamri_arm64 3.1.0": {
-                "version": "20261118",
+                "version": "20261226",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "aidamri_arm64_3.1.0",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24386823",
                 "license": [
                     "BSD-3-Clause",
                     "CC-BY-NC-SA-4.0",
@@ -105,7 +104,8 @@
             "rodent imaging",
             "structural imaging",
             "diffusion imaging",
-            "functional imaging"
+            "functional imaging",
+            "preclinical imaging"
         ],
         "description": "The Atlas-based Processing Pipeline for functional and structural MRI data (AIDAmri) was developed for automated processing of mouse brain MRI. AIDAmri works with T2-weighted MRI (T2w), diffusion weighted MRI or diffusion tensor imaging (DTI) and resting-state functional MRI (fMRI). The Allen Mouse Brain Reference Atlas (ARA, CCF v3) is registered on each of these MRI data sets and is used to analyse regions of interest. Furthermore, the regions of the ARA are used as seed-points for the connectivity and activity matrices. The lib User-defined ROIs and masks can be generated separately and used for analysis, e.g. stroke lesion masks and peri-infarct regions.",
         "citation": "Pallast N, Diedenhofen M, Blaschke S, et al. Processing Pipeline for Atlas-Based Imaging Data Analysis of Structural and Functional Mouse Brain MRI (AIDAmri). Front Neuroinform. 2019;13:42. doi:10.3389/fninf.2019.00042"
@@ -844,12 +844,11 @@
     "cmtk": {
         "apps": {
             "cmtk 3.4.0": {
-                "version": "20261003",
+                "version": "20261227",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "cmtk_3.4.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23630410",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
@@ -1381,24 +1380,22 @@
                 ]
             },
             "dsistudio 2026.7.25": {
-                "version": "20260928",
+                "version": "20261226",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dsistudio_2026.7.25",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23129714",
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
                 ]
             },
             "dsistudioGUI-dsistudio 2026.7.25": {
-                "version": "20260928",
+                "version": "20261226",
                 "exec": "dsi_studio",
                 "apptainer_args": [],
                 "image": "dsistudio_2026.7.25",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23129714",
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
@@ -1428,7 +1425,8 @@
             }
         },
         "categories": [
-            "diffusion imaging"
+            "diffusion imaging",
+            "preclinical imaging"
         ],
         "description": "DSI Studio is a tractography software tool that maps brain connections and correlates findings with neuropsychological disorders. It is a collective implementation of several diffusion MRI methods, including diffusion tensor imaging (DTI), generalized q-sampling imaging (GQI), q-space diffeomorphic reconstruction (QSDR), diffusion MRI connectometry, and generalized deterministic fiber tracking. This container uses the CPU build, so registration and tractography run without a CUDA driver.",
         "citation": "Yeh FC. DSI Studio: an integrated tractography platform and fiber data hub for accelerating brain research. Nat Methods. 2025;22(8):1617-1619. doi:10.1038/s41592-025-02762-8"
@@ -1486,18 +1484,18 @@
     "ezbids": {
         "apps": {
             "ezbids 1.1.0": {
-                "version": "20260717",
+                "version": "20261226",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "ezbids_1.1.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21436410",
                 "license": [
                     "MIT"
                 ]
             }
         },
         "categories": [
+            "molecular imaging",
             "data organisation",
             "bids apps"
         ],
@@ -2212,23 +2210,21 @@
                 ]
             },
             "itksnap 4.6.0": {
-                "version": "20261202",
+                "version": "20261227",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
             },
             "itksnapGUI-itksnap 4.6.0": {
-                "version": "20261202",
+                "version": "20261227",
                 "exec": "itksnap",
                 "apptainer_args": [],
                 "image": "itksnap_4.6.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24768525",
                 "license": [
                     "GPL-3.0-or-later"
                 ]
