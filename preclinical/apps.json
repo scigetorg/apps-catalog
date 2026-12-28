@@ -55,6 +55,7 @@
                 "apptainer_args": [],
                 "image": "aidamri_3.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25702075",
                 "license": [
                     "BSD-3-Clause",
                     "CC-BY-NC-SA-4.0",
@@ -93,6 +94,7 @@
                 "apptainer_args": [],
                 "image": "aidamri_arm64_3.1.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25702092",
                 "license": [
                     "BSD-3-Clause",
                     "CC-BY-NC-SA-4.0",
@@ -1360,6 +1362,7 @@
                 "apptainer_args": [],
                 "image": "ezbids_1.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25702123",
                 "license": [
                     "MIT"
                 ]

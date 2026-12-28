@@ -1041,6 +1041,7 @@
                 "apptainer_args": [],
                 "image": "ezbids_1.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25702123",
                 "license": [
                     "MIT"
                 ]
