@@ -1508,7 +1508,7 @@
                 "molecular biology",
                 "statistics"
             ],
-            "description": "Bioconductor provides tools for the analysis and coprehension of high-throughput genomic data.",
+            "description": "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.",
             "homepage": "https://bioconductor.org",
             "apps": {
                 "R + Bioconductor 3.22 (EESSI/2025.06)": {

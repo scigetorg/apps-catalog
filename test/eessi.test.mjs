@@ -123,11 +123,23 @@ test("validateCuration rejects malformed manifests and unsafe exec arguments", (
     ["unknown top-level key", (c) => { c.extraField = true; }, /Unknown key "extraField"/],
     ["unknown package key typo", (c) => { c.packages.ParaView.versionPattern = "^6\\."; }, /Unknown key "versionPattern"/],
     ["unknown launcher key typo", (c) => { c.packages.ParaView.launchers[0].execArgs = []; }, /Unknown key "execArgs"/],
+    ["non-string description", (c) => { c.packages.ParaView.description = 42; }, /Invalid description for ParaView/],
+    ["blank description", (c) => { c.packages.ParaView.description = "   \n\t  "; }, /Invalid description for ParaView/],
+    ["control char in description", (c) => { c.packages.ParaView.description = "Para\x07View"; }, /Invalid description for ParaView/],
+    ["vertical tab in description", (c) => { c.packages.ParaView.description = "Para\vView"; }, /Invalid description for ParaView/],
+    ["format char in description", (c) => { c.packages.ParaView.description = "Para\u00adView"; }, /Invalid description for ParaView/],
+    ["too-long description", (c) => { c.packages.ParaView.description = "a".repeat(4001); }, /Invalid description for ParaView/],
   ]) {
     const doc = structuredClone(sampleCuration());
     mutator(doc);
     assert.throws(() => validateCuration(doc, sampleDomains), pattern, label);
   }
+
+  const withDesc = sampleCuration();
+  withDesc.packages.ParaView.description = "  Curated\n  description.\t";
+  const validated = validateCuration(withDesc, sampleDomains);
+  assert.equal(validated.packages.ParaView.description, "Curated description.");
+  assert.equal(validated.packages.GROMACS.description, undefined);
 });
 
 test("version comparison handles numeric versions, toolchains, suffixes, prereleases, and date versions", () => {
@@ -261,6 +273,24 @@ test("buildEessiCatalog emits deterministic catalogs with explicitSelectionRequi
     "nvidia/cc80",
     "nvidia/cc90",
   ]);
+
+  // Curated description overrides upstream feed description while unoverridden packages keep feed text.
+  const curatedWithDesc = sampleCuration();
+  curatedWithDesc.packages.ParaView.description = "Curated ParaView description.";
+  const overridden = buildEessiCatalog({
+    curation: validateCuration(curatedWithDesc, sampleDomains),
+    feed,
+    stacks: ["2025.06"],
+    domain: "neuroimaging",
+  });
+  assert.equal(overridden.tools.paraview.description, "Curated ParaView description.");
+  const unoverridden = buildEessiCatalog({
+    curation: validateCuration(curatedWithDesc, sampleDomains),
+    feed,
+    stacks: ["2025.06"],
+    domain: "molecular-imaging",
+  });
+  assert.equal(unoverridden.tools.gromacs.description, "A scientific tool.");
 
   const maliciousFeed = {
     software: {
@@ -979,6 +1009,15 @@ test("the repository's eessi/catalog.json gives a module catalog for every stack
   const global = JSON.parse(await readFile(join(repoRoot, GLOBAL_EESSI_CATALOG_PATH), "utf8"));
   for (const stack of global.stacks) {
     assert.ok(moduleCatalog(global, stack)?.apps.length, stack);
+  }
+  const bioc = global.tools["r-bundle-bioconductor"];
+  assert.equal(
+    bioc?.description,
+    "Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.",
+  );
+  for (const stack of global.stacks) {
+    const stackBioc = moduleCatalog(global, stack).apps.find((a) => a.name === "r-bundle-bioconductor");
+    assert.equal(stackBioc?.description, bioc.description, stack);
   }
   const gromacs = moduleCatalog(global, "2025.06").apps.find((a) => a.version === "2026.2-cuda");
   assert.equal(gromacs?.gpu, "cuda");

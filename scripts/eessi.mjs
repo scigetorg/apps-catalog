@@ -24,6 +24,11 @@ const SAFE_LICENSE = /^[^\r\n\x00-\x1f]{1,128}$/;
 const SAFE_URL = /^https?:\/\/[^\s"'<>`\\\x00-\x1f\x7f]+$/;
 const MAX_FEED_BYTES = 64 * 1024 * 1024;
 const MAX_DESCRIPTION_LENGTH = 4000;
+// What sciget refuses in a module catalog: control and format characters in
+// any text. In curation.yaml descriptions, standard whitespace (\t, \n, \r) is
+// normalized to spaces by cleanText before publishing.
+const SCIGET_BAD_TEXT = /[\x00-\x1f\x7f-\x9f\p{Cf}]/u;
+const UNSAFE_DESCRIPTION_CHARS = /[\x00-\x08\x0b\x0c\x0e-\x1f\x7f-\x9f\p{Cf}]/u;
 
 function isSafeUrl(value, { httpsOnly = false } = {}) {
   if (typeof value !== "string" || !SAFE_URL.test(value)) return false;
@@ -39,7 +44,7 @@ function isSafeUrl(value, { httpsOnly = false } = {}) {
 }
 const GPU_POLICIES = new Set(["exclude", "optional", "only"]);
 const TOP_LEVEL_KEYS = new Set(["schemaVersion", "sourceUrl", "cvmfsRepo", "packages"]);
-const PACKAGE_KEYS = new Set(["id", "domains", "categories", "gpu", "version_pattern", "pin", "launchers"]);
+const PACKAGE_KEYS = new Set(["id", "domains", "categories", "description", "gpu", "version_pattern", "pin", "launchers"]);
 const LAUNCHER_KEYS = new Set(["name", "exec", "gui", "terminal", "show_in_menu", "show_in_applist"]);
 const FEED_FETCH_TIMEOUT_MS = 30000;
 const MONTHS = {
@@ -119,6 +124,17 @@ export function validateCuration(document, domains) {
     }
     assertNonEmptyStringArray(raw.categories, `categories for ${pkgName}`);
 
+    let description;
+    if (raw.description !== undefined) {
+      if (typeof raw.description !== "string" || UNSAFE_DESCRIPTION_CHARS.test(raw.description)) {
+        throw new Error(`Invalid description for ${pkgName}`);
+      }
+      description = cleanText(raw.description);
+      if (!description || description.length > MAX_DESCRIPTION_LENGTH || SCIGET_BAD_TEXT.test(description)) {
+        throw new Error(`Invalid description for ${pkgName}`);
+      }
+    }
+
     const gpu = raw.gpu ?? "exclude";
     if (!GPU_POLICIES.has(gpu))
       throw new Error(`Invalid gpu policy for ${pkgName}: ${gpu}`);
@@ -192,6 +208,7 @@ export function validateCuration(document, domains) {
       id: raw.id,
       domains: [...raw.domains],
       categories: [...raw.categories],
+      ...(description ? { description } : {}),
       gpu,
       ...(versionPattern ? { version_pattern: versionPattern } : {}),
       ...(pin ? { pin } : {}),
@@ -573,7 +590,7 @@ export function buildEessiCatalog({
     }
 
     const apps = {};
-    let description;
+    let description = cleanText(pkgConfig.description);
     let homepage;
 
     for (const stack of stacks) {
@@ -1007,9 +1024,7 @@ function assertNoLostPublishedStacks({ domain, stacks, curation, feed, previousC
   }
 }
 
-// What sciget refuses in a module catalog: control and format characters in
-// any text, and module names outside this pattern.
-const SCIGET_BAD_TEXT = /[\x00-\x1f\x7f-\x9f\p{Cf}]/u;
+// Module names allowed by sciget in a module catalog.
 const SCIGET_MODULE = /^[A-Za-z0-9][A-Za-z0-9._+-]*(?:\/[A-Za-z0-9][A-Za-z0-9._+-]*)*$/;
 // The first word of a launcher's command: a program name, no path, not an
 // option, and no `=` (which would be an env assignment in a shell).
