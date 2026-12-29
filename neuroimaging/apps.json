@@ -7663,6 +7663,7 @@
                 "apptainer_args": [],
                 "image": "histo2mri_0.2.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25735228",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -7696,6 +7697,7 @@
                 "apptainer_args": [],
                 "image": "histo2mri_arm64_0.2.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25735225",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -16199,6 +16201,7 @@
                 "apptainer_args": [],
                 "image": "spmbiasfield_26.10.01",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25735236",
                 "license": [
                     "GPL-2.0-or-later"
                 ]

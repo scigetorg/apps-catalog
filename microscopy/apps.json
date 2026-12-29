@@ -2119,6 +2119,7 @@
                 "apptainer_args": [],
                 "image": "histo2mri_0.2.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25735228",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -2152,6 +2153,7 @@
                 "apptainer_args": [],
                 "image": "histo2mri_arm64_0.2.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25735225",
                 "license": [
                     "Apache-2.0",
                     "MIT"
