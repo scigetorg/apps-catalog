@@ -7,8 +7,9 @@
 # By default, consolidation selects the newest CPU build of each package in a
 # domain's configured eessi_stacks. Set `gpu: optional` to emit both the newest
 # CPU and newest GPU build, `gpu: only` for GPU-only builds, `version_pattern`
-# to constrain versions by regex, or `pin` (string or per-stack map) to lock an
-# exact module name.
+# to constrain versions by regex, `pin` (string or per-stack map) to lock an
+# exact module name, or `description` to override the upstream EESSI metadata
+# feed description (e.g. to correct upstream typos).
 
 schemaVersion: 1
 sourceUrl: https://www.eessi.io/api_data/data/eessi_api_metadata_software.json
@@ -145,6 +146,7 @@ packages:
 
   R-bundle-Bioconductor:
     id: r-bundle-bioconductor
+    description: Bioconductor provides tools for the analysis and comprehension of high-throughput genomic data.
     domains:
       - neuroimaging
       - microscopy
@@ -2657,6 +2659,7 @@ packages:
 
   gmsh:
     id: gmsh
+    description: Gmsh is a 3D finite element grid generator with a built-in CAD engine and post-processor.
     domains:
       - engineering
     categories:
@@ -2712,6 +2715,7 @@ packages:
 
   waLBerla:
     id: walberla
+    description: Widely applicable Lattice-Boltzmann from Erlangen is a block-structured high-performance framework for multiphysics simulations
     domains:
       - engineering
     categories:
@@ -2925,6 +2929,15 @@ packages:
 
   IDG:
     id: idg
+    description: >-
+      Image Domain Gridding (IDG) is a fast method for convolutional resampling
+      (gridding/degridding) of radio astronomical data (visibilities). Direction
+      dependent effects (DDEs) or A-terms can be applied in the gridding process.
+      The algorithm is described in "Image Domain Gridding: a fast method for
+      convolutional resampling of visibilities", Van der Tol (2018). The
+      implementation is described in "Radio-astronomical imaging on graphics
+      processors", Veenboer (2020). Please cite these papers in publications
+      using IDG.
     domains:
       - astronomy
     categories:
@@ -3021,6 +3034,11 @@ packages:
 
   SAGECal:
     id: sagecal
+    description: >-
+      SAGECal is a fast, distributed and GPU accelerated radio astronomical
+      calibration package. The many optimization algorithms in SAGECal are
+      implemented in a computationally efficient way and can be used in many
+      other applications.
     domains:
       - astronomy
     categories:

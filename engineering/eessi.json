@@ -178,7 +178,7 @@
                 "finite elements",
                 "visualization"
             ],
-            "description": "Gmsh is a 3D finite element grid generator with a build-in CAD engine and post-processor.",
+            "description": "Gmsh is a 3D finite element grid generator with a built-in CAD engine and post-processor.",
             "homepage": "https://gmsh.info/",
             "apps": {
                 "Gmsh 4.15.0 (EESSI/2025.06)": {
@@ -1112,7 +1112,7 @@
                 "fluid dynamics",
                 "simulation"
             ],
-            "description": "Widely applicable Lattics-Boltzmann from Erlangen is a block-structured high-performance framework for multiphysics simulations",
+            "description": "Widely applicable Lattice-Boltzmann from Erlangen is a block-structured high-performance framework for multiphysics simulations",
             "homepage": "https://walberla.net/index.html",
             "apps": {
                 "waLBerla 7.2 (EESSI/2025.06)": {
