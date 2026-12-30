@@ -1039,6 +1039,7 @@
                 "apptainer_args": [],
                 "image": "datalad_1.9.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774830",
                 "license": [
                     "MIT"
                 ]
@@ -1103,6 +1104,7 @@
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.9.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25774859",
                 "license": [
                     "MIT"
                 ]
@@ -6184,6 +6186,7 @@
                 "apptainer_args": [],
                 "image": "wsidicomizer_0.34.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774943",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -6315,6 +6318,7 @@
                 "apptainer_args": [],
                 "image": "wsidicomizer_arm64_0.34.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25778445",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",

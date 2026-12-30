@@ -2490,6 +2490,7 @@
                 "apptainer_args": [],
                 "image": "brainlesion_1.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25775347",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -3240,6 +3241,28 @@
                         "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/license.html"
                     }
                 ]
+            },
+            "chimera-brainparcellation 0.5.0": {
+                "version": "20261227",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "chimera-brainparcellation_0.5.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "FSL license",
+                    "FreeSurfer software license"
+                ],
+                "license_details": [
+                    {
+                        "name": "FreeSurfer software license",
+                        "url": "https://surfer.nmr.mgh.harvard.edu/fswiki/FreeSurferSoftwareLicense"
+                    },
+                    {
+                        "name": "FSL license",
+                        "url": "https://fsl.fmrib.ox.ac.uk/fsl/docs/license.html"
+                    }
+                ]
             }
         },
         "categories": [
@@ -3555,6 +3578,7 @@
                 "apptainer_args": [],
                 "image": "code_240320",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774585",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3580,6 +3604,7 @@
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25774589",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -4042,6 +4067,7 @@
                 "apptainer_args": [],
                 "image": "datalad_1.9.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774830",
                 "license": [
                     "MIT"
                 ]
@@ -4106,6 +4132,7 @@
                 "apptainer_args": [],
                 "image": "datalad_arm64_1.9.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25774859",
                 "license": [
                     "MIT"
                 ]
@@ -8220,6 +8247,7 @@
                 "apptainer_args": [],
                 "image": "julia_1.13.6",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774591",
                 "license": [
                     "MIT",
                     "Microsoft Visual Studio Code product license"
@@ -8238,6 +8266,7 @@
                 "apptainer_args": [],
                 "image": "julia_1.13.6",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774591",
                 "license": [
                     "MIT",
                     "Microsoft Visual Studio Code product license"
@@ -8256,6 +8285,7 @@
                 "apptainer_args": [],
                 "image": "julia_1.13.6",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774591",
                 "license": [
                     "MIT",
                     "Microsoft Visual Studio Code product license"
@@ -8379,6 +8409,7 @@
                 "apptainer_args": [],
                 "image": "julia_arm64_1.13.6",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25774583",
                 "license": [
                     "MIT",
                     "Microsoft Visual Studio Code product license"
@@ -8397,6 +8428,7 @@
                 "apptainer_args": [],
                 "image": "julia_arm64_1.13.6",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25774583",
                 "license": [
                     "MIT",
                     "Microsoft Visual Studio Code product license"
@@ -8415,6 +8447,7 @@
                 "apptainer_args": [],
                 "image": "julia_arm64_1.13.6",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25774583",
                 "license": [
                     "MIT",
                     "Microsoft Visual Studio Code product license"
@@ -9430,6 +9463,7 @@
                 "apptainer_args": [],
                 "image": "limbstack_0.2.20261225",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774881",
                 "license": [
                     "MIT"
                 ]
@@ -10781,6 +10815,7 @@
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25774581",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10808,6 +10843,7 @@
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25774587",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10846,6 +10882,7 @@
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25775578",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10874,6 +10911,7 @@
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25775044",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
