@@ -2485,12 +2485,11 @@
                 ]
             },
             "brainlesion 1.1.0": {
-                "version": "20261225",
+                "version": "20261226",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brainlesion_1.1.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25644458",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -3551,12 +3550,11 @@
                 ]
             },
             "code 240320": {
-                "version": "20261219",
+                "version": "20261229",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_240320",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25468123",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -3577,12 +3575,11 @@
     "code_arm64": {
         "apps": {
             "code_arm64 240320": {
-                "version": "20261219",
+                "version": "20261229",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "code_arm64_240320",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.25471009",
                 "license": [
                     "Microsoft Visual Studio Code product license"
                 ],
@@ -4038,6 +4035,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "datalad 1.9.0": {
+                "version": "20261228",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "datalad_1.9.0",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -4089,6 +4096,16 @@
                 "image": "datalad_arm64_1.8.0",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23969612",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "datalad_arm64 1.9.0": {
+                "version": "20261228",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "datalad_arm64_1.9.0",
+                "architecture": "aarch64",
                 "license": [
                     "MIT"
                 ]
@@ -8197,6 +8214,60 @@
                     }
                 ]
             },
+            "julia 1.13.6": {
+                "version": "20261229",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "julia_1.13.6",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
+                ]
+            },
+            "vscodeGUI-julia 1.13.6": {
+                "version": "20261229",
+                "exec": "code",
+                "apptainer_args": [],
+                "image": "julia_1.13.6",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
+                ]
+            },
+            "REPLGUI-julia 1.13.6": {
+                "version": "20261229",
+                "exec": "julia",
+                "apptainer_args": [],
+                "image": "julia_1.13.6",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
+                ]
+            },
             "julia 1.4.1": {
                 "version": "20210105",
                 "exec": "",
@@ -8290,6 +8361,60 @@
                 "image": "julia_arm64_1.13.5",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25109708",
+                "license": [
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
+                ]
+            },
+            "julia_arm64 1.13.6": {
+                "version": "20261229",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "julia_arm64_1.13.6",
+                "architecture": "aarch64",
+                "license": [
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
+                ]
+            },
+            "vscodeGUI-julia_arm64 1.13.6": {
+                "version": "20261229",
+                "exec": "code",
+                "apptainer_args": [],
+                "image": "julia_arm64_1.13.6",
+                "architecture": "aarch64",
+                "license": [
+                    "MIT",
+                    "Microsoft Visual Studio Code product license"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "Microsoft Visual Studio Code product license",
+                        "url": "https://code.visualstudio.com/license"
+                    }
+                ]
+            },
+            "REPLGUI-julia_arm64 1.13.6": {
+                "version": "20261229",
+                "exec": "julia",
+                "apptainer_args": [],
+                "image": "julia_arm64_1.13.6",
+                "architecture": "aarch64",
                 "license": [
                     "MIT",
                     "Microsoft Visual Studio Code product license"
@@ -9295,6 +9420,16 @@
                 "image": "limbstack_0.2.20261223",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25644505",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "limbstack 0.2.20261225": {
+                "version": "20261226",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "limbstack_0.2.20261225",
+                "architecture": "x86_64",
                 "license": [
                     "MIT"
                 ]
@@ -10641,12 +10776,11 @@
                 ]
             },
             "mne 1.13.2": {
-                "version": "20261219",
+                "version": "20261229",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_1.13.2",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25468435",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10669,12 +10803,11 @@
     "mne_arm64": {
         "apps": {
             "mne_arm64 1.13.2": {
-                "version": "20261219",
+                "version": "20261229",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mne_arm64_1.13.2",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.25509471",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10708,12 +10841,11 @@
                 ]
             },
             "mneextended 1.2.0": {
-                "version": "20261218",
+                "version": "20261229",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_1.2.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25402213",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"
@@ -10737,12 +10869,11 @@
     "mneextended_arm64": {
         "apps": {
             "mneextended_arm64 1.2.0": {
-                "version": "20261218",
+                "version": "20261229",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mneextended_arm64_1.2.0",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.25402328",
                 "license": [
                     "BSD-3-Clause",
                     "Microsoft Visual Studio Code product license"

@@ -1098,6 +1098,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "datalad 1.9.0": {
+                "version": "20261228",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "datalad_1.9.0",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -1149,6 +1159,16 @@
                 "image": "datalad_arm64_1.8.0",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23969612",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "datalad_arm64 1.9.0": {
+                "version": "20261228",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "datalad_arm64_1.9.0",
+                "architecture": "aarch64",
                 "license": [
                     "MIT"
                 ]
@@ -7196,6 +7216,16 @@
                 "license": [
                     "AGPL-3.0-only"
                 ]
+            },
+            "webknossos 5.4.0": {
+                "version": "20261227",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "webknossos_5.4.0",
+                "architecture": "x86_64",
+                "license": [
+                    "AGPL-3.0-only"
+                ]
             }
         },
         "categories": [
@@ -7288,6 +7318,46 @@
                         "url": "https://github.com/team-charls/charls/blob/36dd3307e070d8fbc765c3ba890b7e681046fa39/LICENSE.md"
                     }
                 ]
+            },
+            "wsidicomizer 0.34.0": {
+                "version": "20261227",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "wsidicomizer_0.34.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-2.1-only",
+                    "MIT"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "wsidicomizer license",
+                        "url": "https://github.com/imi-bigpicture/wsidicomizer/blob/v0.34.0/LICENCE"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide binary distribution license",
+                        "url": "https://github.com/openslide/openslide-bin/blob/v4.0.1.2/COPYING.LESSER"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide Python license",
+                        "url": "https://github.com/openslide/openslide-python/blob/v1.4.7/COPYING.LESSER"
+                    },
+                    {
+                        "license": "MIT",
+                        "name": "pyjpegls license",
+                        "url": "https://github.com/pydicom/pyjpegls/blob/v1.5.1/license.txt"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "CharLS license",
+                        "url": "https://github.com/team-charls/charls/blob/36dd3307e070d8fbc765c3ba890b7e681046fa39/LICENSE.md"
+                    }
+                ]
             }
         },
         "categories": [
@@ -7357,6 +7427,46 @@
                         "license": "Apache-2.0",
                         "name": "wsidicomizer license",
                         "url": "https://github.com/imi-bigpicture/wsidicomizer/blob/v0.33.0/LICENCE"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide binary distribution license",
+                        "url": "https://github.com/openslide/openslide-bin/blob/v4.0.1.2/COPYING.LESSER"
+                    },
+                    {
+                        "license": "LGPL-2.1-only",
+                        "name": "OpenSlide Python license",
+                        "url": "https://github.com/openslide/openslide-python/blob/v1.4.7/COPYING.LESSER"
+                    },
+                    {
+                        "license": "MIT",
+                        "name": "pyjpegls license",
+                        "url": "https://github.com/pydicom/pyjpegls/blob/v1.5.1/license.txt"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "CharLS license",
+                        "url": "https://github.com/team-charls/charls/blob/36dd3307e070d8fbc765c3ba890b7e681046fa39/LICENSE.md"
+                    }
+                ]
+            },
+            "wsidicomizer_arm64 0.34.0": {
+                "version": "20261227",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "wsidicomizer_arm64_0.34.0",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-3-Clause",
+                    "LGPL-2.1-only",
+                    "MIT"
+                ],
+                "license_details": [
+                    {
+                        "license": "Apache-2.0",
+                        "name": "wsidicomizer license",
+                        "url": "https://github.com/imi-bigpicture/wsidicomizer/blob/v0.34.0/LICENCE"
                     },
                     {
                         "license": "LGPL-2.1-only",

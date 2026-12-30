@@ -66,6 +66,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "datalad 1.9.0": {
+                "version": "20261228",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "datalad_1.9.0",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -117,6 +127,16 @@
                 "image": "datalad_arm64_1.8.0",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.23969612",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "datalad_arm64 1.9.0": {
+                "version": "20261228",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "datalad_arm64_1.9.0",
+                "architecture": "aarch64",
                 "license": [
                     "MIT"
                 ]

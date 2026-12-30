@@ -1,7 +1,7 @@
 {
-    "entries": 196,
+    "entries": 200,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "4f36202f49929d960416ed71d6763dc9aed65f78"
+        "NeuroDesk/neurocontainers": "b9df406cc8dddb481174721ae6f36b4bdd39db7e"
     },
     "app_sources": {
         "ants": {
@@ -96,13 +96,15 @@
             "datalad 1.3.1": "NeuroDesk/neurocontainers",
             "datalad 1.6.5": "NeuroDesk/neurocontainers",
             "datalad 1.7.3": "NeuroDesk/neurocontainers",
-            "datalad 1.8.0": "NeuroDesk/neurocontainers"
+            "datalad 1.8.0": "NeuroDesk/neurocontainers",
+            "datalad 1.9.0": "NeuroDesk/neurocontainers"
         },
         "datalad_arm64": {
             "datalad_arm64 1.1.5": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.6.5": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.7.3": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers"
+            "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers",
+            "datalad_arm64 1.9.0": "NeuroDesk/neurocontainers"
         },
         "dicom-validator": {
             "dicom-validator 0.9.0": "NeuroDesk/neurocontainers",
@@ -528,11 +530,13 @@
         },
         "wsidicomizer": {
             "wsidicomizer 0.32.0": "NeuroDesk/neurocontainers",
-            "wsidicomizer 0.33.0": "NeuroDesk/neurocontainers"
+            "wsidicomizer 0.33.0": "NeuroDesk/neurocontainers",
+            "wsidicomizer 0.34.0": "NeuroDesk/neurocontainers"
         },
         "wsidicomizer_arm64": {
             "wsidicomizer_arm64 0.32.0": "NeuroDesk/neurocontainers",
-            "wsidicomizer_arm64 0.33.0": "NeuroDesk/neurocontainers"
+            "wsidicomizer_arm64 0.33.0": "NeuroDesk/neurocontainers",
+            "wsidicomizer_arm64 0.34.0": "NeuroDesk/neurocontainers"
         },
         "xnat": {
             "xnat 1.10.0": "NeuroDesk/neurocontainers",

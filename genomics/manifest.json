@@ -1,7 +1,7 @@
 {
-    "entries": 43,
+    "entries": 45,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "4f36202f49929d960416ed71d6763dc9aed65f78"
+        "NeuroDesk/neurocontainers": "b9df406cc8dddb481174721ae6f36b4bdd39db7e"
     },
     "app_sources": {
         "datalad": {
@@ -10,13 +10,15 @@
             "datalad 1.3.1": "NeuroDesk/neurocontainers",
             "datalad 1.6.5": "NeuroDesk/neurocontainers",
             "datalad 1.7.3": "NeuroDesk/neurocontainers",
-            "datalad 1.8.0": "NeuroDesk/neurocontainers"
+            "datalad 1.8.0": "NeuroDesk/neurocontainers",
+            "datalad 1.9.0": "NeuroDesk/neurocontainers"
         },
         "datalad_arm64": {
             "datalad_arm64 1.1.5": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.6.5": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.7.3": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers"
+            "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers",
+            "datalad_arm64 1.9.0": "NeuroDesk/neurocontainers"
         },
         "globus": {
             "globusGUI-globus 3.2.2": "NeuroDesk/neurocontainers",

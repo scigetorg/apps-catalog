@@ -1,7 +1,7 @@
 {
-    "entries": 842,
+    "entries": 847,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "4f36202f49929d960416ed71d6763dc9aed65f78"
+        "NeuroDesk/neurocontainers": "b9df406cc8dddb481174721ae6f36b4bdd39db7e"
     },
     "app_sources": {
         "afni": {
@@ -448,13 +448,15 @@
             "datalad 1.3.1": "NeuroDesk/neurocontainers",
             "datalad 1.6.5": "NeuroDesk/neurocontainers",
             "datalad 1.7.3": "NeuroDesk/neurocontainers",
-            "datalad 1.8.0": "NeuroDesk/neurocontainers"
+            "datalad 1.8.0": "NeuroDesk/neurocontainers",
+            "datalad 1.9.0": "NeuroDesk/neurocontainers"
         },
         "datalad_arm64": {
             "datalad_arm64 1.1.5": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.6.5": "NeuroDesk/neurocontainers",
             "datalad_arm64 1.7.3": "NeuroDesk/neurocontainers",
-            "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers"
+            "datalad_arm64 1.8.0": "NeuroDesk/neurocontainers",
+            "datalad_arm64 1.9.0": "NeuroDesk/neurocontainers"
         },
         "dce-mri": {
             "dce-mri 0.2.20261225": "NeuroDesk/neurocontainers"
@@ -896,6 +898,9 @@
             "julia 1.13.5": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia 1.13.5": "NeuroDesk/neurocontainers",
             "REPLGUI-julia 1.13.5": "NeuroDesk/neurocontainers",
+            "julia 1.13.6": "NeuroDesk/neurocontainers",
+            "vscodeGUI-julia 1.13.6": "NeuroDesk/neurocontainers",
+            "REPLGUI-julia 1.13.6": "NeuroDesk/neurocontainers",
             "julia 1.4.1": "NeuroDesk/neurocontainers",
             "julia 1.9.4": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia 1.9.4": "NeuroDesk/neurocontainers",
@@ -904,7 +909,10 @@
         "julia_arm64": {
             "julia_arm64 1.13.5": "NeuroDesk/neurocontainers",
             "vscodeGUI-julia_arm64 1.13.5": "NeuroDesk/neurocontainers",
-            "REPLGUI-julia_arm64 1.13.5": "NeuroDesk/neurocontainers"
+            "REPLGUI-julia_arm64 1.13.5": "NeuroDesk/neurocontainers",
+            "julia_arm64 1.13.6": "NeuroDesk/neurocontainers",
+            "vscodeGUI-julia_arm64 1.13.6": "NeuroDesk/neurocontainers",
+            "REPLGUI-julia_arm64 1.13.6": "NeuroDesk/neurocontainers"
         },
         "kinfitr": {
             "kinfitr 0.9.3": "NeuroDesk/neurocontainers"
@@ -1003,7 +1011,8 @@
             "libreofficeMathGUI-libreoffice_arm64 26.8.4.1": "NeuroDesk/neurocontainers"
         },
         "limbstack": {
-            "limbstack 0.2.20261223": "NeuroDesk/neurocontainers"
+            "limbstack 0.2.20261223": "NeuroDesk/neurocontainers",
+            "limbstack 0.2.20261225": "NeuroDesk/neurocontainers"
         },
         "linda": {
             "linda 0.5.1": "NeuroDesk/neurocontainers"
