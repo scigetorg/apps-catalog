@@ -881,6 +881,40 @@
         ],
         "description": "OHDSI HADES (1.23.0) and DARWIN EU R analytics, data quality, and OMOP CDM toolkit container. Includes: - **CDM & test data**: `CommonDataModel` (with CDM v5.5 DDL support), `Eunomia` (with pre-extracted `GiBleed_5.5.sqlite` and `CDMConnector` `GiBleed_5.3` DuckDB cached at `/opt/ohdsi/eunomia`; pass `overwrite = FALSE` to `Eunomia::getDatabaseFile()`, or point `EUNOMIA_DATA_FOLDER` to a writable directory to download additional datasets), `ETLSyntheaBuilder` (`OHDSI/ETL-Synthea`), `DatabaseConnector` (with bundled PostgreSQL, SQL Server, Oracle, and Redshift JDBC drivers at `/opt/ohdsi/jdbc_drivers`), `SqlRender`, `Andromeda`, `duckdb`, `RPostgres`, `RSQLite`. - **Data quality & Ares indexing**: `Achilles`, `DataQualityDashboard`, `AresIndexer`. - **HADES analytics & study execution**: `CohortGenerator`, `FeatureExtraction`, `Cyclops`, `CohortMethod`, `SelfControlledCaseSeries`, `PatientLevelPrediction`, `Characterization`, `CohortIncidence`, `CohortDiagnostics`, `EmpiricalCalibration`, `EvidenceSynthesis`, `Strategus`, `Capr`, `CirceR`, `ROhdsiWebApi`, `ResultModelManager`, `OhdsiReportGenerator`, `OhdsiShinyAppBuilder`, `OhdsiShinyModules`. - **DARWIN EU packages**: `omopgenerics`, `CDMConnector`, `PatientProfiles`, `CohortCharacteristics`, `IncidencePrevalence`, `DrugUtilisation`, `DrugExposureDiagnostics`, `CodelistGenerator`, `CohortSurvival`. CRAN packages are installed from the pinned Posit Package Manager snapshot `2026-12-19`, alongside pinned OHDSI GitHub releases tracked in `auto_update`."
     },
+    "ohdsihades-rstudio": {
+        "apps": {
+            "ohdsihades-rstudio 1.23.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "ohdsihades-rstudio_1.23.0",
+                "architecture": "x86_64",
+                "license": [
+                    "AGPL-3.0-only",
+                    "Apache-2.0",
+                    "GPL-2.0-or-later"
+                ]
+            },
+            "RStudio (OHDSI HADES)-ohdsihades-rstudio 1.23.0": {
+                "version": "20261230",
+                "exec": "rstudio",
+                "apptainer_args": [],
+                "image": "ohdsihades-rstudio_1.23.0",
+                "architecture": "x86_64",
+                "license": [
+                    "AGPL-3.0-only",
+                    "Apache-2.0",
+                    "GPL-2.0-or-later"
+                ]
+            }
+        },
+        "categories": [
+            "statistics",
+            "quality control",
+            "workflows"
+        ],
+        "description": "RStudio Desktop (v2026.12.1+304) layered directly onto `ohdsihades/1.23.0` on Ubuntu 24.04 (Noble), providing an interactive IDE against the exact same R (`4.6.2-3.2404.0`), compiled OHDSI HADES, DARWIN EU, Strategus, OhdsiShinyModules, JDBC drivers, and offline Eunomia library as `ohdsihades/1.23.0`. Includes: - **RStudio Desktop** (`v2026.12.1+304`) only — RStudio Server is intentionally excluded. - **OHDSI HADES & DARWIN EU R library** inherited unchanged from `ohdsihades/1.23.0` (`CommonDataModel`, `Eunomia`, `DatabaseConnector`, `SqlRender`, `Achilles`, `DataQualityDashboard`, `CohortGenerator`, `FeatureExtraction`, `Strategus`, `CohortDiagnostics`, `OhdsiShinyModules`, `PatientProfiles`, `CDMConnector`, `omopgenerics`, and more). - **RStudio session environment**: `JAVA_HOME`, `DATABASECONNECTOR_JAR_FOLDER`, and `EUNOMIA_DATA_FOLDER` are configured in `/etc/R/Renviron.site` with override-friendly defaults so RStudio child R sessions retain full Java/JDBC and offline Eunomia access. - **Containerized Electron launch**: `/usr/local/bin/rstudio` wraps `/usr/bin/rstudio` with `--no-sandbox` by default because unprivileged containers (Apptainer/Singularity, Docker/Kubernetes with `no-new-privileges`) cannot initialize Chromium's SUID/user-namespace sandbox. Container/OS isolation provides the outer boundary; set `RSTUDIO_ENABLE_SANDBOX=1` to opt out in environments that allow Chromium sandboxing."
+    },
     "ohdsihades_arm64": {
         "apps": {
             "ohdsihades_arm64 1.23.0": {

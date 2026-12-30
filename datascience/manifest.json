@@ -1,7 +1,7 @@
 {
-    "entries": 73,
+    "entries": 74,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "7a671d7ea156e0aa81754ff8d03b20d49f7b2b52"
+        "NeuroDesk/neurocontainers": "a391eeb063177fdf61d67dc1f70546681cb61a28"
     },
     "app_sources": {
         "carrottransform": {
@@ -153,6 +153,10 @@
         },
         "ohdsihades": {
             "ohdsihades 1.23.0": "NeuroDesk/neurocontainers"
+        },
+        "ohdsihades-rstudio": {
+            "ohdsihades-rstudio 1.23.0": "NeuroDesk/neurocontainers",
+            "RStudio (OHDSI HADES)-ohdsihades-rstudio 1.23.0": "NeuroDesk/neurocontainers"
         },
         "ohdsihades_arm64": {
             "ohdsihades_arm64 1.23.0": "NeuroDesk/neurocontainers"
