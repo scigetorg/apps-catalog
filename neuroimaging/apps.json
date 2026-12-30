@@ -3391,6 +3391,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "clearswi 1.9.1": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clearswi_1.9.1",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -3420,6 +3430,16 @@
                 "image": "clearswi_arm64_1.8.1",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24911562",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "clearswi_arm64 1.9.1": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "clearswi_arm64_1.9.1",
+                "architecture": "aarch64",
                 "license": [
                     "MIT"
                 ]
@@ -11387,6 +11407,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "mritools 5.0.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mritools_5.0.0",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -11426,6 +11456,16 @@
                 "image": "mritools_arm64_4.9.2",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.24452967",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "mritools_arm64 5.0.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "mritools_arm64_5.0.0",
+                "architecture": "aarch64",
                 "license": [
                     "MIT"
                 ]
@@ -14621,7 +14661,7 @@
             "structural imaging",
             "workflows"
         ],
-        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 13.2.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
+        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 14.0.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
         "openrecon": true,
         "citation": "Stewart AW, Robinson SD, O’Brien K, Jin J, Widhalm G, Hangel G, Walls A, Goodwin J, Eckstein K, Tourell M, Morgan C, Narayanan A, Barth M, Bollmann S. “QSMxT: Robust masking and artifact reduction for quantitative susceptibility mapping”. Magnetic resonance in medicine 87.3 (2022): 1289-1300. https://doi.org/10.1002/mrm.29048"
     },
@@ -14677,7 +14717,7 @@
             "structural imaging",
             "workflows"
         ],
-        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 13.2.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
+        "description": "QSMxT is an end-to-end software toolbox for Quantitative Susceptibility Mapping (QSM), rebuilt in Rust as a single self-contained binary. This container packages upstream QSMxT 14.0.0. It reconstructs QSM from BIDS datasets, converts DICOMs to BIDS, and provides an interactive TUI.",
         "openrecon": true,
         "citation": "Stewart AW, Robinson SD, O’Brien K, Jin J, Widhalm G, Hangel G, Walls A, Goodwin J, Eckstein K, Tourell M, Morgan C, Narayanan A, Barth M, Bollmann S. “QSMxT: Robust masking and artifact reduction for quantitative susceptibility mapping”. Magnetic resonance in medicine 87.3 (2022): 1289-1300. https://doi.org/10.1002/mrm.29048"
     },
@@ -16227,6 +16267,16 @@
                 "license": [
                     "LGPL-3.0"
                 ]
+            },
+            "spinalcordtoolbox 7.4.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "spinalcordtoolbox_7.4.0",
+                "architecture": "x86_64",
+                "license": [
+                    "LGPL-3.0"
+                ]
             }
         },
         "categories": [
@@ -16248,6 +16298,16 @@
                 "license": [
                     "LGPL-3.0"
                 ]
+            },
+            "spinalcordtoolbox_arm64 7.4.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "spinalcordtoolbox_arm64_7.4.0",
+                "architecture": "aarch64",
+                "license": [
+                    "LGPL-3.0"
+                ]
             }
         },
         "categories": [
@@ -16266,6 +16326,16 @@
                 "image": "spinalcordtoolbox_lite_7.3.0",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25577906",
+                "license": [
+                    "LGPL-3.0"
+                ]
+            },
+            "spinalcordtoolbox_lite 7.4.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "spinalcordtoolbox_lite_7.4.0",
+                "architecture": "x86_64",
                 "license": [
                     "LGPL-3.0"
                 ]

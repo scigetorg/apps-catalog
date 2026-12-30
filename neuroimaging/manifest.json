@@ -1,7 +1,7 @@
 {
-    "entries": 848,
+    "entries": 855,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "31b5ab0da07408a524962ed6a26d5ead06bfe1c5"
+        "NeuroDesk/neurocontainers": "7a671d7ea156e0aa81754ff8d03b20d49f7b2b52"
     },
     "app_sources": {
         "afni": {
@@ -371,11 +371,13 @@
             "clearswi 1.0.0": "NeuroDesk/neurocontainers",
             "clearswi 1.6.1": "NeuroDesk/neurocontainers",
             "clearswi 1.7.1": "NeuroDesk/neurocontainers",
-            "clearswi 1.8.1": "NeuroDesk/neurocontainers"
+            "clearswi 1.8.1": "NeuroDesk/neurocontainers",
+            "clearswi 1.9.1": "NeuroDesk/neurocontainers"
         },
         "clearswi_arm64": {
             "clearswi_arm64 1.7.1": "NeuroDesk/neurocontainers",
-            "clearswi_arm64 1.8.1": "NeuroDesk/neurocontainers"
+            "clearswi_arm64 1.8.1": "NeuroDesk/neurocontainers",
+            "clearswi_arm64 1.9.1": "NeuroDesk/neurocontainers"
         },
         "clinica": {
             "clinica 0.10.0": "NeuroDesk/neurocontainers",
@@ -1219,12 +1221,14 @@
             "mritools 3.3.0": "NeuroDesk/neurocontainers",
             "mritools 4.10.0": "NeuroDesk/neurocontainers",
             "mritools 4.11.0": "NeuroDesk/neurocontainers",
-            "mritools 4.9.2": "NeuroDesk/neurocontainers"
+            "mritools 4.9.2": "NeuroDesk/neurocontainers",
+            "mritools 5.0.0": "NeuroDesk/neurocontainers"
         },
         "mritools_arm64": {
             "mritools_arm64 4.10.0": "NeuroDesk/neurocontainers",
             "mritools_arm64 4.11.0": "NeuroDesk/neurocontainers",
-            "mritools_arm64 4.9.2": "NeuroDesk/neurocontainers"
+            "mritools_arm64 4.9.2": "NeuroDesk/neurocontainers",
+            "mritools_arm64 5.0.0": "NeuroDesk/neurocontainers"
         },
         "mrsimetabolicconnectome": {
             "mrsimetabolicconnectome 1.0.0": "NeuroDesk/neurocontainers"
@@ -1759,13 +1763,16 @@
             "spinalcordtoolbox 7.2": "NeuroDesk/neurocontainers",
             "spinalcordtoolbox 7.3.0": "NeuroDesk/neurocontainers",
             "spinalcordtoolbox 7.3.3": "NeuroDesk/neurocontainers",
-            "spinalcordtoolbox 7.3.4": "NeuroDesk/neurocontainers"
+            "spinalcordtoolbox 7.3.4": "NeuroDesk/neurocontainers",
+            "spinalcordtoolbox 7.4.0": "NeuroDesk/neurocontainers"
         },
         "spinalcordtoolbox_arm64": {
-            "spinalcordtoolbox_arm64 7.3.0": "NeuroDesk/neurocontainers"
+            "spinalcordtoolbox_arm64 7.3.0": "NeuroDesk/neurocontainers",
+            "spinalcordtoolbox_arm64 7.4.0": "NeuroDesk/neurocontainers"
         },
         "spinalcordtoolbox_lite": {
-            "spinalcordtoolbox_lite 7.3.0": "NeuroDesk/neurocontainers"
+            "spinalcordtoolbox_lite 7.3.0": "NeuroDesk/neurocontainers",
+            "spinalcordtoolbox_lite 7.4.0": "NeuroDesk/neurocontainers"
         },
         "spm12": {
             "spm12 r7771": "NeuroDesk/neurocontainers",
