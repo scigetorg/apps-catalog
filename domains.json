@@ -202,7 +202,9 @@
       "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/molecular-modelling/eessi.json"
     },
     "engineering": {
-      "source_repositories": [],
+      "source_repositories": [
+        "NeuroDesk/neurocontainers"
+      ],
       "eessi_stacks": [
         "2025.06",
         "2026.06"
@@ -214,7 +216,12 @@
       "containerName": "engineeringdesktop",
       "volumeMount": "engineeringdesktop-home",
       "defaultStorageMount": "engineeringdesktop-storage",
-      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/engineering/eessi.json"
+      "appJsonUrl": "https://apps-catalog.scigetorg.workers.dev/engineering/apps.json",
+      "eessiCatalogUrl": "https://apps-catalog.scigetorg.workers.dev/engineering/eessi.json",
+      "downloadUrls": [
+        "https://object-store.rc.nectar.org.au/v1/AUTH_dead991e1fa847e3afcca2d3a7041f5d/neurodesk/{file}",
+        "https://neurocontainers.s3.us-east-2.amazonaws.com/{file}"
+      ]
     },
     "astronomy": {
       "source_repositories": [],
