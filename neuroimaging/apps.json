@@ -1174,6 +1174,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "b1-b0-mapping 0.2.20261230": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "b1-b0-mapping_0.2.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -2169,6 +2179,24 @@
                         "url": "https://github.com/VANDAlab/BISON"
                     }
                 ]
+            },
+            "bison 0.3.20261230": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "bison_0.3.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "BISON License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "BISON License",
+                        "url": "https://github.com/VANDAlab/BISON"
+                    }
+                ]
             }
         },
         "categories": [
@@ -2327,6 +2355,17 @@
                     "Apache-2.0",
                     "MIT"
                 ]
+            },
+            "brain-extraction 0.7.20261230": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brain-extraction_0.7.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -2382,6 +2421,17 @@
                     "Apache-2.0",
                     "MIT"
                 ]
+            },
+            "brainchomp 0.3.20261230": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brainchomp_0.3.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -2403,6 +2453,16 @@
                 "image": "brainchop_0.2.20261219",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25618007",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "brainchop 0.2.20261230": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "brainchop_0.2.20261230",
+                "architecture": "x86_64",
                 "license": [
                     "MIT"
                 ]

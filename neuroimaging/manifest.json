@@ -1,7 +1,7 @@
 {
-    "entries": 862,
+    "entries": 867,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "e77373d65bc02917243e267b675937bf5e72c5c1"
+        "NeuroDesk/neurocontainers": "45e029aaf4bc7c59b715edf542cf46e1a46b7573"
     },
     "app_sources": {
         "afni": {
@@ -129,7 +129,8 @@
             "b0mapromeo 1.4.3": "NeuroDesk/neurocontainers"
         },
         "b1-b0-mapping": {
-            "b1-b0-mapping 0.2.20261225": "NeuroDesk/neurocontainers"
+            "b1-b0-mapping 0.2.20261225": "NeuroDesk/neurocontainers",
+            "b1-b0-mapping 0.2.20261230": "NeuroDesk/neurocontainers"
         },
         "bart": {
             "bart 0.7.00": "NeuroDesk/neurocontainers",
@@ -227,7 +228,8 @@
             "BIDSvue-bidsvue_arm64 0.1.20260704": "NeuroDesk/neurocontainers"
         },
         "bison": {
-            "bison 0.3.20261219": "NeuroDesk/neurocontainers"
+            "bison 0.3.20261219": "NeuroDesk/neurocontainers",
+            "bison 0.3.20261230": "NeuroDesk/neurocontainers"
         },
         "blastct": {
             "blastct 2.0.0": "NeuroDesk/neurocontainers"
@@ -247,17 +249,20 @@
             "braid 1.0.0": "NeuroDesk/neurocontainers"
         },
         "brain-extraction": {
-            "brain-extraction 0.7.20261219": "NeuroDesk/neurocontainers"
+            "brain-extraction 0.7.20261219": "NeuroDesk/neurocontainers",
+            "brain-extraction 0.7.20261230": "NeuroDesk/neurocontainers"
         },
         "brainager": {
             "brainager 2.1.0": "NeuroDesk/neurocontainers",
             "brainager 2.3.0": "NeuroDesk/neurocontainers"
         },
         "brainchomp": {
-            "brainchomp 0.3.20261219": "NeuroDesk/neurocontainers"
+            "brainchomp 0.3.20261219": "NeuroDesk/neurocontainers",
+            "brainchomp 0.3.20261230": "NeuroDesk/neurocontainers"
         },
         "brainchop": {
-            "brainchop 0.2.20261219": "NeuroDesk/neurocontainers"
+            "brainchop 0.2.20261219": "NeuroDesk/neurocontainers",
+            "brainchop 0.2.20261230": "NeuroDesk/neurocontainers"
         },
         "brainles-aurora": {
             "brainles-aurora 0.2.7": "NeuroDesk/neurocontainers"

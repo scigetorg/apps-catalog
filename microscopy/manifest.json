@@ -1,7 +1,7 @@
 {
-    "entries": 266,
+    "entries": 269,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "e77373d65bc02917243e267b675937bf5e72c5c1"
+        "NeuroDesk/neurocontainers": "45e029aaf4bc7c59b715edf542cf46e1a46b7573"
     },
     "app_sources": {
         "ants": {
@@ -525,6 +525,14 @@
         "pyem": {
             "pyem 0.69.0": "NeuroDesk/neurocontainers"
         },
+        "pymca": {
+            "pymca 5.9.7": "NeuroDesk/neurocontainers",
+            "PyMca-pymca 5.9.7": "NeuroDesk/neurocontainers"
+        },
+        "pymca_arm64": {
+            "pymca_arm64 5.9.7": "NeuroDesk/neurocontainers",
+            "PyMca-pymca_arm64 5.9.7": "NeuroDesk/neurocontainers"
+        },
         "pymol": {
             "pymol 3.1.0": "NeuroDesk/neurocontainers",
             "PyMOL-pymol 3.1.0": "NeuroDesk/neurocontainers"
@@ -532,6 +540,11 @@
         "pymol_arm64": {
             "pymol_arm64 3.1.0": "NeuroDesk/neurocontainers",
             "PyMOL-pymol_arm64 3.1.0": "NeuroDesk/neurocontainers"
+        },
+        "qgis": {
+            "qgis 3.44.17": "NeuroDesk/neurocontainers",
+            "qgisGUI-qgis 3.44.17": "NeuroDesk/neurocontainers",
+            "grassGUI-qgis 3.44.17": "NeuroDesk/neurocontainers"
         },
         "qupath": {
             "qupath 0.6.0": "NeuroDesk/neurocontainers",

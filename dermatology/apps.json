@@ -5114,7 +5114,19 @@
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
-                    "GPL-3.0-only"
+                    "GPL-3.0-only",
+                    "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)"
+                ],
+                "license_details": [
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "StarDist pretrained models (dsb2018_heavy_augment.pb, dsb2018_paper.pb, he_heavy_augment.pb)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/LICENSE.txt"
+                    },
+                    {
+                        "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
+                    }
                 ]
             },
             "qupathGUI-qupath 0.7.1": {
@@ -5127,7 +5139,19 @@
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
-                    "GPL-3.0-only"
+                    "GPL-3.0-only",
+                    "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)"
+                ],
+                "license_details": [
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "StarDist pretrained models (dsb2018_heavy_augment.pb, dsb2018_paper.pb, he_heavy_augment.pb)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/LICENSE.txt"
+                    },
+                    {
+                        "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
+                    }
                 ]
             }
         },
@@ -5136,8 +5160,8 @@
             "data organisation",
             "structural imaging"
         ],
-        "description": "QuPath is an open-source software for bioimage analysis, especially digital pathology. This container includes the BIOP Cellpose extension and a preconfigured Cellpose 3 environment.",
-        "citation": "Bankhead P, Loughrey MB, Fernández JA, et al. QuPath: Open source software for digital pathology image analysis. Sci Rep. 2017;7(1):16878. doi:10.1038/s41598-017-17204-5"
+        "description": "QuPath is an open-source software for bioimage analysis, especially digital pathology. This container includes the BIOP Cellpose extension with a preconfigured Cellpose 3 environment and the official QuPath StarDist extension with bundled OpenCV DNN models.",
+        "citation": "Bankhead P, Loughrey MB, Fernández JA, et al. QuPath: Open source software for digital pathology image analysis. Sci Rep. 2017;7(1):16878. doi:10.1038/s41598-017-17204-5\nSchmidt U, Weigert M, Broaddus C, Myers G. Cell Detection with Star-convex Polygons. MICCAI 2018. doi:10.1007/978-3-030-00934-2_30"
     },
     "qupath_arm64": {
         "apps": {
@@ -5177,7 +5201,19 @@
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
-                    "GPL-3.0-only"
+                    "GPL-3.0-only",
+                    "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)"
+                ],
+                "license_details": [
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "StarDist pretrained models (dsb2018_heavy_augment.pb, dsb2018_paper.pb, he_heavy_augment.pb)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/LICENSE.txt"
+                    },
+                    {
+                        "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
+                    }
                 ]
             },
             "qupathGUI-qupath_arm64 0.7.1": {
@@ -5190,7 +5226,19 @@
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
-                    "GPL-3.0-only"
+                    "GPL-3.0-only",
+                    "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)"
+                ],
+                "license_details": [
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "StarDist pretrained models (dsb2018_heavy_augment.pb, dsb2018_paper.pb, he_heavy_augment.pb)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/LICENSE.txt"
+                    },
+                    {
+                        "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
+                        "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
+                    }
                 ]
             }
         },
@@ -5199,8 +5247,8 @@
             "structural imaging",
             "data organisation"
         ],
-        "description": "QuPath is an open-source software for bioimage analysis, especially digital pathology. This container includes the BIOP Cellpose extension and a preconfigured Cellpose 3 environment.",
-        "citation": "Bankhead P, Loughrey MB, Fernández JA, et al. QuPath: Open source software for digital pathology image analysis. Sci Rep. 2017;7(1):16878. doi:10.1038/s41598-017-17204-5"
+        "description": "QuPath is an open-source software for bioimage analysis, especially digital pathology. This container includes the BIOP Cellpose extension with a preconfigured Cellpose 3 environment and the official QuPath StarDist extension with bundled OpenCV DNN models.",
+        "citation": "Bankhead P, Loughrey MB, Fernández JA, et al. QuPath: Open source software for digital pathology image analysis. Sci Rep. 2017;7(1):16878. doi:10.1038/s41598-017-17204-5\nSchmidt U, Weigert M, Broaddus C, Myers G. Cell Detection with Star-convex Polygons. MICCAI 2018. doi:10.1007/978-3-030-00934-2_30"
     },
     "rclone": {
         "apps": {
