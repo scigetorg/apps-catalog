@@ -889,6 +889,7 @@
                 "apptainer_args": [],
                 "image": "ohdsihades-rstudio_1.23.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818311",
                 "license": [
                     "AGPL-3.0-only",
                     "Apache-2.0",
@@ -901,6 +902,7 @@
                 "apptainer_args": [],
                 "image": "ohdsihades-rstudio_1.23.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818311",
                 "license": [
                     "AGPL-3.0-only",
                     "Apache-2.0",

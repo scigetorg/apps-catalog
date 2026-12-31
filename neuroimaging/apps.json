@@ -687,6 +687,16 @@
                 "license": [
                     "Apache-2.0"
                 ]
+            },
+            "ants-denoise 0.5.20261230": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "ants-denoise_0.5.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0"
+                ]
             }
         },
         "categories": [
@@ -706,6 +716,16 @@
                 "image": "ants-webapp_0.7.20261219",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25644443",
+                "license": [
+                    "Apache-2.0"
+                ]
+            },
+            "ants-webapp 0.7.20261230": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "ants-webapp_0.7.20261230",
+                "architecture": "x86_64",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -861,6 +881,18 @@
                     "CC-BY-4.0",
                     "CC-BY-NC-SA-4.0"
                 ]
+            },
+            "aria-report 0.2.20261230": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "aria-report_0.2.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "CC-BY-4.0",
+                    "CC-BY-NC-SA-4.0"
+                ]
             }
         },
         "categories": [
@@ -900,6 +932,16 @@
                 "image": "asl-perfusion_0.1.20261213",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25644462",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "asl-perfusion 0.1.20261230": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "asl-perfusion_0.1.20261230",
+                "architecture": "x86_64",
                 "license": [
                     "MIT"
                 ]
@@ -995,6 +1037,19 @@
                 "image": "aurora_0.2.20261226",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25702080",
+                "license": [
+                    "Apache-2.0",
+                    "CC-BY-4.0",
+                    "CC-BY-SA-3.0",
+                    "MIT"
+                ]
+            },
+            "aurora 0.2.20261230": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "aurora_0.2.20261230",
+                "architecture": "x86_64",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
@@ -3248,6 +3303,7 @@
                 "apptainer_args": [],
                 "image": "chimera-brainparcellation_0.5.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818373",
                 "license": [
                     "Apache-2.0",
                     "FSL license",
@@ -3398,6 +3454,7 @@
                 "apptainer_args": [],
                 "image": "clearswi_1.9.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818321",
                 "license": [
                     "MIT"
                 ]
@@ -3440,6 +3497,7 @@
                 "apptainer_args": [],
                 "image": "clearswi_arm64_1.9.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25818323",
                 "license": [
                     "MIT"
                 ]
@@ -11414,6 +11472,7 @@
                 "apptainer_args": [],
                 "image": "mritools_5.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818313",
                 "license": [
                     "MIT"
                 ]
@@ -11466,6 +11525,7 @@
                 "apptainer_args": [],
                 "image": "mritools_arm64_5.0.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25818319",
                 "license": [
                     "MIT"
                 ]
@@ -12387,14 +12447,13 @@
                 ]
             },
             "neurodesktop-lite 20260428.1.0": {
-                "version": "20261223",
+                "version": "20261231",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "neurodesktop-lite_20260428.1.0",
                 "architecture": "x86_64",
                 "show_in_menu": false,
                 "show_in_applist": false,
-                "doi": "https://doi.org/10.5281/zenodo.25575418",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -12425,14 +12484,13 @@
     "neurodesktop-lite_arm64": {
         "apps": {
             "neurodesktop-lite_arm64 20260428.1.0": {
-                "version": "20261223",
+                "version": "20261231",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "neurodesktop-lite_arm64_20260428.1.0",
                 "architecture": "aarch64",
                 "show_in_menu": false,
                 "show_in_applist": false,
-                "doi": "https://doi.org/10.5281/zenodo.25566008",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -14601,6 +14659,7 @@
                 "apptainer_args": [],
                 "image": "qsmxt_14.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818315",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -14735,6 +14794,7 @@
                 "apptainer_args": [],
                 "image": "qsmxt_arm64_14.0.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25818378",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",
@@ -16314,6 +16374,7 @@
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_7.4.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818366",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -16345,6 +16406,7 @@
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_arm64_7.4.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25818325",
                 "license": [
                     "LGPL-3.0"
                 ]
@@ -16376,6 +16438,7 @@
                 "apptainer_args": [],
                 "image": "spinalcordtoolbox_lite_7.4.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25818331",
                 "license": [
                     "LGPL-3.0"
                 ]

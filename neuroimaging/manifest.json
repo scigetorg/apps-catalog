@@ -1,7 +1,7 @@
 {
-    "entries": 857,
+    "entries": 862,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "d6efa747bbb138202a3e1ada5c09c791f965e979"
+        "NeuroDesk/neurocontainers": "e77373d65bc02917243e267b675937bf5e72c5c1"
     },
     "app_sources": {
         "afni": {
@@ -72,10 +72,12 @@
             "ants 2.6.5": "NeuroDesk/neurocontainers"
         },
         "ants-denoise": {
-            "ants-denoise 0.5.20261225": "NeuroDesk/neurocontainers"
+            "ants-denoise 0.5.20261225": "NeuroDesk/neurocontainers",
+            "ants-denoise 0.5.20261230": "NeuroDesk/neurocontainers"
         },
         "ants-webapp": {
-            "ants-webapp 0.7.20261219": "NeuroDesk/neurocontainers"
+            "ants-webapp 0.7.20261219": "NeuroDesk/neurocontainers",
+            "ants-webapp 0.7.20261230": "NeuroDesk/neurocontainers"
         },
         "ants_arm64": {
             "ants_arm64 2.6.5": "NeuroDesk/neurocontainers"
@@ -95,13 +97,15 @@
             "arfirecon 1.0.1": "NeuroDesk/neurocontainers"
         },
         "aria-report": {
-            "aria-report 0.2.20261219": "NeuroDesk/neurocontainers"
+            "aria-report 0.2.20261219": "NeuroDesk/neurocontainers",
+            "aria-report 0.2.20261230": "NeuroDesk/neurocontainers"
         },
         "ashs": {
             "ashs 2.0.0": "NeuroDesk/neurocontainers"
         },
         "asl-perfusion": {
-            "asl-perfusion 0.1.20261213": "NeuroDesk/neurocontainers"
+            "asl-perfusion 0.1.20261213": "NeuroDesk/neurocontainers",
+            "asl-perfusion 0.1.20261230": "NeuroDesk/neurocontainers"
         },
         "aslprep": {
             "aslprep 0.2.7": "NeuroDesk/neurocontainers",
@@ -112,7 +116,8 @@
             "aslprep 26.1.0": "NeuroDesk/neurocontainers"
         },
         "aurora": {
-            "aurora 0.2.20261226": "NeuroDesk/neurocontainers"
+            "aurora 0.2.20261226": "NeuroDesk/neurocontainers",
+            "aurora 0.2.20261230": "NeuroDesk/neurocontainers"
         },
         "b0mapromeo": {
             "b0mapromeo 1.0.0": "NeuroDesk/neurocontainers",
