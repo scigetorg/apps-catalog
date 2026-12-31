@@ -1,7 +1,22 @@
 {
-    "entries": 0,
+    "entries": 2,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "6d9926ac7739e185b5887aaa389f61e0580c7fa9"
+        "NeuroDesk/neurocontainers": "4fde8e3ad49d48b5d1c6f34788e98e5899b3e12b"
     },
-    "app_sources": {}
+    "app_sources": {
+        "frugaleda": {
+            "frugaleda 1.0.0": "NeuroDesk/neurocontainers",
+            "LibrePCB (FrugalEDA)-frugaleda 1.0.0": "NeuroDesk/neurocontainers",
+            "JOINUS-D-frugaleda 1.0.0": "NeuroDesk/neurocontainers",
+            "L2SPICE-frugaleda 1.0.0": "NeuroDesk/neurocontainers",
+            "FrugalPlot-frugaleda 1.0.0": "NeuroDesk/neurocontainers"
+        },
+        "frugaleda_arm64": {
+            "frugaleda_arm64 1.0.0": "NeuroDesk/neurocontainers",
+            "LibrePCB (FrugalEDA)-frugaleda_arm64 1.0.0": "NeuroDesk/neurocontainers",
+            "JOINUS-D-frugaleda_arm64 1.0.0": "NeuroDesk/neurocontainers",
+            "L2SPICE-frugaleda_arm64 1.0.0": "NeuroDesk/neurocontainers",
+            "FrugalPlot-frugaleda_arm64 1.0.0": "NeuroDesk/neurocontainers"
+        }
+    }
 }

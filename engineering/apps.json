@@ -1,1 +1,282 @@
-{}
+{
+    "frugaleda": {
+        "apps": {
+            "frugaleda 1.0.0": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "frugaleda_1.0.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "LibrePCB (FrugalEDA)-frugaleda 1.0.0": {
+                "version": "20261231",
+                "exec": "librepcb",
+                "apptainer_args": [],
+                "image": "frugaleda_1.0.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "JOINUS-D-frugaleda 1.0.0": {
+                "version": "20261231",
+                "exec": "JOINUS-D",
+                "apptainer_args": [],
+                "image": "frugaleda_1.0.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "L2SPICE-frugaleda 1.0.0": {
+                "version": "20261231",
+                "exec": "L2SPICE",
+                "apptainer_args": [],
+                "image": "frugaleda_1.0.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "FrugalPlot-frugaleda 1.0.0": {
+                "version": "20261231",
+                "exec": "FrugalPlot",
+                "apptainer_args": [],
+                "image": "frugaleda_1.0.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "visualization",
+            "programming"
+        ],
+        "citation": "Pascal Febvre, Arsenii Serebriakov, Eric K. Herman.\nFrugalEDA-installer: one tag, seven platforms for traceable scientific software suites.\narXiv:2612.46542 (2026). https://doi.org/10.48550/arXiv.2612.46542",
+        "description": "FrugalEDA is an integrated open-source desktop suite for superconducting\nelectronic circuit design. It combines LibrePCB with the SuperLibre\nsuperconducting component library, L2SPICE (schematic-to-SPICE netlist\nconverter), JOINUS-D (simulation and optimization cockpit), FrugalPlot\n(waveform visualization), and the JSIM and JoSIM superconducting SPICE\nsimulators, along with tutorial examples in /opt/frugaleda/Examples."
+    },
+    "frugaleda_arm64": {
+        "apps": {
+            "frugaleda_arm64 1.0.0": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "frugaleda_arm64_1.0.0",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "LibrePCB (FrugalEDA)-frugaleda_arm64 1.0.0": {
+                "version": "20261231",
+                "exec": "librepcb",
+                "apptainer_args": [],
+                "image": "frugaleda_arm64_1.0.0",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "JOINUS-D-frugaleda_arm64 1.0.0": {
+                "version": "20261231",
+                "exec": "JOINUS-D",
+                "apptainer_args": [],
+                "image": "frugaleda_arm64_1.0.0",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "L2SPICE-frugaleda_arm64 1.0.0": {
+                "version": "20261231",
+                "exec": "L2SPICE",
+                "apptainer_args": [],
+                "image": "frugaleda_arm64_1.0.0",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            },
+            "FrugalPlot-frugaleda_arm64 1.0.0": {
+                "version": "20261231",
+                "exec": "FrugalPlot",
+                "apptainer_args": [],
+                "image": "frugaleda_arm64_1.0.0",
+                "architecture": "aarch64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-3.0-only",
+                    "JSIM Copyright Notice",
+                    "MIT",
+                    "SuperLibre Library License"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "JSIM Copyright Notice",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/simulators/meta/license-jsim-copyright.txt"
+                    },
+                    {
+                        "license": "other-open",
+                        "name": "SuperLibre Library License",
+                        "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "visualization",
+            "programming"
+        ],
+        "citation": "Pascal Febvre, Arsenii Serebriakov, Eric K. Herman.\nFrugalEDA-installer: one tag, seven platforms for traceable scientific software suites.\narXiv:2612.46542 (2026). https://doi.org/10.48550/arXiv.2612.46542",
+        "description": "FrugalEDA is an integrated open-source desktop suite for superconducting\nelectronic circuit design. It combines LibrePCB with the SuperLibre\nsuperconducting component library, L2SPICE (schematic-to-SPICE netlist\nconverter), JOINUS-D (simulation and optimization cockpit), FrugalPlot\n(waveform visualization), and the JSIM and JoSIM superconducting SPICE\nsimulators, along with tutorial examples in /opt/frugaleda/Examples."
+    }
+}

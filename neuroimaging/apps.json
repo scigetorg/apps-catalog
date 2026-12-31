@@ -726,6 +726,7 @@
                 "apptainer_args": [],
                 "image": "ants-webapp_0.7.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835194",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -942,6 +943,7 @@
                 "apptainer_args": [],
                 "image": "asl-perfusion_0.1.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835334",
                 "license": [
                     "MIT"
                 ]
@@ -2465,6 +2467,7 @@
                 "apptainer_args": [],
                 "image": "brainchop_0.2.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835023",
                 "license": [
                     "MIT"
                 ]
