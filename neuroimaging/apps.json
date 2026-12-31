@@ -14595,6 +14595,26 @@
                     }
                 ]
             },
+            "qsmxt 14.0.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmxt_14.0.0",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "GPL-3.0-only",
+                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
+                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
+                    }
+                ]
+            },
             "qsmxt 6.4.4": {
                 "version": "20240802",
                 "exec": "",
@@ -14695,6 +14715,26 @@
                 "image": "qsmxt_arm64_13.2.0",
                 "architecture": "aarch64",
                 "doi": "https://doi.org/10.5281/zenodo.25402340",
+                "license": [
+                    "Apache-2.0",
+                    "BSD-2-Clause",
+                    "GPL-3.0-only",
+                    "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-closed",
+                        "name": "ep3d-highres-preprocessing (no license file upstream; packaged with the author's permission)",
+                        "url": "https://github.com/mrphysics-bonn/ep3d-highres-preprocessing"
+                    }
+                ]
+            },
+            "qsmxt_arm64 14.0.0": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "qsmxt_arm64_14.0.0",
+                "architecture": "aarch64",
                 "license": [
                     "Apache-2.0",
                     "BSD-2-Clause",

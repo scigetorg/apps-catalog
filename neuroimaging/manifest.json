@@ -1,7 +1,7 @@
 {
-    "entries": 855,
+    "entries": 857,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "a391eeb063177fdf61d67dc1f70546681cb61a28"
+        "NeuroDesk/neurocontainers": "d6efa747bbb138202a3e1ada5c09c791f965e979"
     },
     "app_sources": {
         "afni": {
@@ -1583,6 +1583,7 @@
             "qsmxt 11.0.0": "NeuroDesk/neurocontainers",
             "qsmxt 12.3.1": "NeuroDesk/neurocontainers",
             "qsmxt 13.2.0": "NeuroDesk/neurocontainers",
+            "qsmxt 14.0.0": "NeuroDesk/neurocontainers",
             "qsmxt 6.4.4": "NeuroDesk/neurocontainers",
             "qsmxt 7.3.3": "NeuroDesk/neurocontainers",
             "qsmxt 8.3.2": "NeuroDesk/neurocontainers",
@@ -1590,7 +1591,8 @@
         },
         "qsmxt_arm64": {
             "qsmxt_arm64 12.3.1": "NeuroDesk/neurocontainers",
-            "qsmxt_arm64 13.2.0": "NeuroDesk/neurocontainers"
+            "qsmxt_arm64 13.2.0": "NeuroDesk/neurocontainers",
+            "qsmxt_arm64 14.0.0": "NeuroDesk/neurocontainers"
         },
         "quantiphyse": {
             "quantiphyse 0.9.10": "NeuroDesk/neurocontainers",
