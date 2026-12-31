@@ -1181,6 +1181,7 @@
                 "apptainer_args": [],
                 "image": "b1-b0-mapping_0.2.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835018",
                 "license": [
                     "MIT"
                 ]
@@ -2362,6 +2363,7 @@
                 "apptainer_args": [],
                 "image": "brain-extraction_0.7.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835021",
                 "license": [
                     "Apache-2.0",
                     "MIT"

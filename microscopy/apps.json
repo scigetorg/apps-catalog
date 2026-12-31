@@ -7188,6 +7188,37 @@
         "citation": "Pielawski, N., Andersson, A., Avenel, C., Behanova, A., Chelebian, E.,\nKlemm, A., Nysjö, F., Solorzano, L., & Wählby, C. (2023). TissUUmaps 3:\nImprovements in interactive visualization, exploration, and quality\nassessment of large-scale spatial omics data. Heliyon, 9(5), e15306.\nhttps://doi.org/10.1016/j.heliyon.2023.e15306",
         "description": "TissUUmaps is an open-source, browser- and QtWebEngine-based viewer for large whole-slide microscopy images and spatial omics / point-cloud annotations, supporting pyvips and OpenSlide image backends."
     },
+    "tomviz": {
+        "apps": {
+            "tomviz 3.1.1": {
+                "version": "20261230",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "tomviz_3.1.1",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            },
+            "Tomviz-tomviz 3.1.1": {
+                "version": "20261230",
+                "exec": "tomviz",
+                "apptainer_args": [],
+                "image": "tomviz_3.1.1",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-3-Clause"
+                ]
+            }
+        },
+        "categories": [
+            "visualization",
+            "image reconstruction",
+            "cryo EM"
+        ],
+        "citation": "Schwartz, J., Harris, C., Pietryga, J., Zheng, H., Kumar, P., Visheratin, A.,\nKasdorf, N., Chen, Y., Hanwell, M., Hovden, R., & Jiang, Y. (2022). Real-time\n3D analysis during electron tomography using tomviz. Nature Communications, 13,\n4458. https://doi.org/10.1038/s41467-022-32046-0",
+        "description": "Tomviz is an open-source application built on ParaView and VTK for the processing, 3D reconstruction, segmentation, and interactive volumetric visualization of electron microscopy and tomography datasets."
+    },
     "topaz": {
         "apps": {
             "topaz 0.2.5": {
