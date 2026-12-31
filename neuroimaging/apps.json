@@ -694,6 +694,7 @@
                 "apptainer_args": [],
                 "image": "ants-denoise_0.5.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835572",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -889,6 +890,7 @@
                 "apptainer_args": [],
                 "image": "aria-report_0.2.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835747",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
@@ -1052,6 +1054,7 @@
                 "apptainer_args": [],
                 "image": "aurora_0.2.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25836670",
                 "license": [
                     "Apache-2.0",
                     "CC-BY-4.0",
@@ -2189,6 +2192,7 @@
                 "apptainer_args": [],
                 "image": "bison_0.3.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835028",
                 "license": [
                     "Apache-2.0",
                     "BISON License"
@@ -2432,6 +2436,7 @@
                 "apptainer_args": [],
                 "image": "brainchomp_0.3.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25835034",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -12519,6 +12524,7 @@
                 "architecture": "x86_64",
                 "show_in_menu": false,
                 "show_in_applist": false,
+                "doi": "https://doi.org/10.5281/zenodo.25835031",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -12556,6 +12562,7 @@
                 "architecture": "aarch64",
                 "show_in_menu": false,
                 "show_in_applist": false,
+                "doi": "https://doi.org/10.5281/zenodo.25835167",
                 "license": [
                     "Apache-2.0",
                     "MIT"

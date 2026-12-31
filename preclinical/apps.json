@@ -4394,6 +4394,84 @@
         "description": "Software for Tomographic Image Reconstruction provides CPU PET and SPECT reconstruction, including `OSMAPOSL`, `FBP2D`, `FBP3DRP`, and `generate_image`. This build uses the stable STIR 6.5.0 source release. Python bindings, ITK, ROOT, CUDA, NiftyPET, and parallelproj support are disabled. Interfile support and STIR's CPU ray-tracing projectors are included. The release's Python bindings are incompatible with Debian's SWIG 4.1; this container provides the reconstruction command-line utilities.",
         "citation": "Thielemans K, Tsoumpas C, Mustafovic S, et al. STIR: software for tomographic image reconstruction release 2. Phys Med Biol. 2012;57(4):867-883. doi:10.1088/0031-9155/57/4/867"
     },
+    "tomopy": {
+        "apps": {
+            "tomopy 1.15.3": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "tomopy_1.15.3",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-3-Clause",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "TomoPy license",
+                        "url": "https://github.com/tomopy/tomopy/blob/1.15.3/LICENSE.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "ASTRA Toolbox license",
+                        "url": "https://github.com/astra-toolbox/astra-toolbox/blob/v2.5.0/COPYING"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "DXchange license",
+                        "url": "https://github.com/data-exchange/dxchange/blob/v0.2.1/LICENSE.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "image reconstruction",
+            "optical imaging",
+            "quantitative imaging"
+        ],
+        "description": "TomoPy 1.15.3 paired with the ASTRA Toolbox 2.5.0 (CPU/FFTW build) and DXchange 0.2.1 provides an open-source Python environment for synchrotron and laboratory Micro-CT / X-ray tomography data I/O, preprocessing, phase retrieval, ring-artifact removal, and analytical or iterative tomographic image reconstruction (Gridrec, FBP, SIRT, SART, CGLS, and ASTRA 2D projectors).",
+        "citation": "Gursoy D, De Carlo F, Xiao X, Jacobsen C. TomoPy: a framework for\nthe analysis of synchrotron tomographic data. Journal of Synchrotron Radiation.\n2014;21(5):1188-1193. doi:10.1107/S1600577514013939"
+    },
+    "tomopy_arm64": {
+        "apps": {
+            "tomopy_arm64 1.15.3": {
+                "version": "20261231",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "tomopy_arm64_1.15.3",
+                "architecture": "aarch64",
+                "license": [
+                    "BSD-3-Clause",
+                    "GPL-3.0-or-later"
+                ],
+                "license_details": [
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "TomoPy license",
+                        "url": "https://github.com/tomopy/tomopy/blob/1.15.3/LICENSE.txt"
+                    },
+                    {
+                        "license": "GPL-3.0-or-later",
+                        "name": "ASTRA Toolbox license",
+                        "url": "https://github.com/astra-toolbox/astra-toolbox/blob/v2.5.0/COPYING"
+                    },
+                    {
+                        "license": "BSD-3-Clause",
+                        "name": "DXchange license",
+                        "url": "https://github.com/data-exchange/dxchange/blob/v0.2.1/LICENSE.txt"
+                    }
+                ]
+            }
+        },
+        "categories": [
+            "image reconstruction",
+            "optical imaging",
+            "quantitative imaging"
+        ],
+        "description": "TomoPy 1.15.3 paired with the ASTRA Toolbox 2.5.0 (CPU/FFTW build) and DXchange 0.2.1 provides an open-source Python environment for synchrotron and laboratory Micro-CT / X-ray tomography data I/O, preprocessing, phase retrieval, ring-artifact removal, and analytical or iterative tomographic image reconstruction (Gridrec, FBP, SIRT, SART, CGLS, and ASTRA 2D projectors).",
+        "citation": "Gursoy D, De Carlo F, Xiao X, Jacobsen C. TomoPy: a framework for\nthe analysis of synchrotron tomographic data. Journal of Synchrotron Radiation.\n2014;21(5):1188-1193. doi:10.1107/S1600577514013939"
+    },
     "totalsegmentator": {
         "apps": {
             "totalsegmentator 2.18.0": {

@@ -1,7 +1,7 @@
 {
-    "entries": 270,
+    "entries": 279,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "4fde8e3ad49d48b5d1c6f34788e98e5899b3e12b"
+        "NeuroDesk/neurocontainers": "8230c15ca18a4a1cdfa2a9f414cdd1b48f7afea3"
     },
     "app_sources": {
         "ants": {
@@ -37,6 +37,16 @@
             "cellpose 4.3.0": "NeuroDesk/neurocontainers",
             "Cellpose-cellpose 4.3.0": "NeuroDesk/neurocontainers",
             "Cellpose 3D-cellpose 4.3.0": "NeuroDesk/neurocontainers"
+        },
+        "cellpose3": {
+            "cellpose3 3.1.1.3": "NeuroDesk/neurocontainers",
+            "Cellpose 3-cellpose3 3.1.1.3": "NeuroDesk/neurocontainers",
+            "Cellpose 3 3D-cellpose3 3.1.1.3": "NeuroDesk/neurocontainers"
+        },
+        "cellpose3_arm64": {
+            "cellpose3_arm64 3.1.1.3": "NeuroDesk/neurocontainers",
+            "Cellpose 3-cellpose3_arm64 3.1.1.3": "NeuroDesk/neurocontainers",
+            "Cellpose 3 3D-cellpose3_arm64 3.1.1.3": "NeuroDesk/neurocontainers"
         },
         "cellpose_arm64": {
             "cellpose_arm64 4.2.1.1": "NeuroDesk/neurocontainers",
@@ -97,6 +107,9 @@
             "convert3d 1.0.0": "NeuroDesk/neurocontainers",
             "convert3d 1.1.0": "NeuroDesk/neurocontainers"
         },
+        "cryocare": {
+            "cryocare 0.3.0": "NeuroDesk/neurocontainers"
+        },
         "cryosparc": {
             "cryosparc 1.0.0": "NeuroDesk/neurocontainers"
         },
@@ -151,6 +164,12 @@
         },
         "dicomtools_arm64": {
             "dicomtools_arm64 1.1.0": "NeuroDesk/neurocontainers"
+        },
+        "drishti": {
+            "drishti 3.2.0": "NeuroDesk/neurocontainers",
+            "Drishti-drishti 3.2.0": "NeuroDesk/neurocontainers",
+            "Drishti Import-drishti 3.2.0": "NeuroDesk/neurocontainers",
+            "Drishti Paint-drishti 3.2.0": "NeuroDesk/neurocontainers"
         },
         "elastix": {
             "elastix 5.1.0": "NeuroDesk/neurocontainers",
@@ -243,6 +262,12 @@
         },
         "irkernel": {
             "irkernel 4.4.3 arm64": "NeuroDesk/neurocontainers"
+        },
+        "isonet": {
+            "isonet 2.1.0": "NeuroDesk/neurocontainers"
+        },
+        "isonet_arm64": {
+            "isonet_arm64 2.1.0": "NeuroDesk/neurocontainers"
         },
         "itksnap": {
             "itksnapGUI-itksnap 3.8.0": "NeuroDesk/neurocontainers",
@@ -643,6 +668,12 @@
             "tissuumaps 3.2.1.14": "NeuroDesk/neurocontainers",
             "TissUUmaps-tissuumaps 3.2.1.14": "NeuroDesk/neurocontainers"
         },
+        "tomopy": {
+            "tomopy 1.15.3": "NeuroDesk/neurocontainers"
+        },
+        "tomopy_arm64": {
+            "tomopy_arm64 1.15.3": "NeuroDesk/neurocontainers"
+        },
         "tomviz": {
             "tomviz 3.1.1": "NeuroDesk/neurocontainers",
             "Tomviz-tomviz 3.1.1": "NeuroDesk/neurocontainers"
@@ -673,6 +704,9 @@
         "voreen": {
             "voreen 5.3.0": "NeuroDesk/neurocontainers",
             "voreenGUI-voreen 5.3.0": "NeuroDesk/neurocontainers"
+        },
+        "warptools": {
+            "warptools 2.0.0dev41": "NeuroDesk/neurocontainers"
         },
         "webknossos": {
             "webknossos 4.4.0": "NeuroDesk/neurocontainers",
