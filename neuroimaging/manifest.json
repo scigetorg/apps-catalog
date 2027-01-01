@@ -1,7 +1,7 @@
 {
-    "entries": 869,
+    "entries": 873,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "74db75de173d1da58ce897b562238af5b9f5a47c"
+        "NeuroDesk/neurocontainers": "652ba3eafe69334464b84b452f6b1c4cedcaaa5a"
     },
     "app_sources": {
         "afni": {
@@ -333,16 +333,20 @@
             "brkraw_arm64 0.6.2": "NeuroDesk/neurocontainers"
         },
         "browserqc": {
-            "browserqc 1.8.20261225": "NeuroDesk/neurocontainers"
+            "browserqc 1.8.20261225": "NeuroDesk/neurocontainers",
+            "browserqc 1.8.20261230": "NeuroDesk/neurocontainers"
         },
         "calmar": {
-            "calmar 0.13.20261219": "NeuroDesk/neurocontainers"
+            "calmar 0.13.20261219": "NeuroDesk/neurocontainers",
+            "calmar 0.13.20261230": "NeuroDesk/neurocontainers"
         },
         "carotid-flow": {
-            "carotid-flow 0.5.20261225": "NeuroDesk/neurocontainers"
+            "carotid-flow 0.5.20261225": "NeuroDesk/neurocontainers",
+            "carotid-flow 0.5.20261230": "NeuroDesk/neurocontainers"
         },
         "cartilage-t1rho": {
-            "cartilage-t1rho 0.2.20261225": "NeuroDesk/neurocontainers"
+            "cartilage-t1rho 0.2.20261225": "NeuroDesk/neurocontainers",
+            "cartilage-t1rho 0.2.20261230": "NeuroDesk/neurocontainers"
         },
         "cartool": {
             "cartool 5.06.04": "NeuroDesk/neurocontainers",

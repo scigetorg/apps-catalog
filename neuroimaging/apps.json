@@ -2610,12 +2610,11 @@
                 ]
             },
             "brainlesion 1.1.0": {
-                "version": "20261226",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "brainlesion_1.1.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25775347",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -3082,6 +3081,16 @@
                 "license": [
                     "BSD-2-Clause"
                 ]
+            },
+            "browserqc 1.8.20261230": {
+                "version": "20270101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "browserqc_1.8.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-2-Clause"
+                ]
             }
         },
         "categories": [
@@ -3101,6 +3110,17 @@
                 "image": "calmar_0.13.20261219",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25644483",
+                "license": [
+                    "Apache-2.0",
+                    "MIT"
+                ]
+            },
+            "calmar 0.13.20261230": {
+                "version": "20270101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "calmar_0.13.20261230",
+                "architecture": "x86_64",
                 "license": [
                     "Apache-2.0",
                     "MIT"
@@ -3128,6 +3148,16 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "carotid-flow 0.5.20261230": {
+                "version": "20270101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "carotid-flow_0.5.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
@@ -3147,6 +3177,16 @@
                 "image": "cartilage-t1rho_0.2.20261225",
                 "architecture": "x86_64",
                 "doi": "https://doi.org/10.5281/zenodo.25644566",
+                "license": [
+                    "MIT"
+                ]
+            },
+            "cartilage-t1rho 0.2.20261230": {
+                "version": "20270101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cartilage-t1rho_0.2.20261230",
+                "architecture": "x86_64",
                 "license": [
                     "MIT"
                 ]
@@ -5881,12 +5921,11 @@
     "ezbids": {
         "apps": {
             "ezbids 1.1.0": {
-                "version": "20261226",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "ezbids_1.1.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25702123",
                 "license": [
                     "MIT"
                 ]
