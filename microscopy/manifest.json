@@ -1,7 +1,7 @@
 {
-    "entries": 284,
+    "entries": 285,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "3bb86f70391d0f000cc5874751654ec83cdb3666"
+        "NeuroDesk/neurocontainers": "74db75de173d1da58ce897b562238af5b9f5a47c"
     },
     "app_sources": {
         "ants": {
@@ -614,6 +614,9 @@
             "relion 4.0.1.sm61": "NeuroDesk/neurocontainers",
             "relion 4.0.1.sm75": "NeuroDesk/neurocontainers",
             "relion 5.1.1": "NeuroDesk/neurocontainers"
+        },
+        "relion-rocm": {
+            "relion-rocm 5.1.1": "NeuroDesk/neurocontainers"
         },
         "rstudio": {
             "rstudio 1.4.1106": "NeuroDesk/neurocontainers",

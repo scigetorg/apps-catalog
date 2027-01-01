@@ -4402,6 +4402,7 @@
                 "apptainer_args": [],
                 "image": "tomopy_1.15.3",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855648",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-or-later"
@@ -4441,6 +4442,7 @@
                 "apptainer_args": [],
                 "image": "tomopy_arm64_1.15.3",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855752",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-or-later"

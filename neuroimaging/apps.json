@@ -14123,12 +14123,22 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "protoqc 0.3.0": {
+                "version": "20270101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "protoqc_0.3.0",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
             "quality control"
         ],
-        "description": "`protoqc` is a deterministic, protocol-customisable MRI quality control (QC) CLI supporting both NIfTI (+ BIDS JSON/`.bval`) and DICOM (classic single-frame and Enhanced MR multi-frame) inputs across `x86_64` and `aarch64`. Reports, TSV tables, HTML, and `.nii.gz` maps are byte-identical across repeated runs within the same container image and CPU architecture (cross-architecture `x86_64` vs `aarch64` floating-point rounding may differ at machine epsilon)."
+        "description": "ProtoQC checks one MRI scan at intake. It tells you whether the scan matches your study protocol, and whether slices are missing or corrupted or a localised artefact is present. It reads NIfTI (with BIDS sidecars) or DICOM and returns a verdict with an exit code. Source, full documentation and changelog: https://github.com/neurodesk/protoqc"
     },
     "protoqc_arm64": {
         "apps": {
@@ -14153,12 +14163,22 @@
                 "license": [
                     "MIT"
                 ]
+            },
+            "protoqc_arm64 0.3.0": {
+                "version": "20270101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "protoqc_arm64_0.3.0",
+                "architecture": "aarch64",
+                "license": [
+                    "MIT"
+                ]
             }
         },
         "categories": [
             "quality control"
         ],
-        "description": "`protoqc` is a deterministic, protocol-customisable MRI quality control (QC) CLI supporting both NIfTI (+ BIDS JSON/`.bval`) and DICOM (classic single-frame and Enhanced MR multi-frame) inputs across `x86_64` and `aarch64`. Reports, TSV tables, HTML, and `.nii.gz` maps are byte-identical across repeated runs within the same container image and CPU architecture (cross-architecture `x86_64` vs `aarch64` floating-point rounding may differ at machine epsilon)."
+        "description": "ProtoQC checks one MRI scan at intake. It tells you whether the scan matches your study protocol, and whether slices are missing or corrupted or a localised artefact is present. It reads NIfTI (with BIDS sidecars) or DICOM and returns a verdict with an exit code. Source, full documentation and changelog: https://github.com/neurodesk/protoqc"
     },
     "pycortex": {
         "apps": {

@@ -350,6 +350,7 @@
                 "apptainer_args": [],
                 "image": "cellpose3_3.1.1.3",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855711",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -395,6 +396,7 @@
                 "apptainer_args": [],
                 "image": "cellpose3_3.1.1.3",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855711",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -440,6 +442,7 @@
                 "apptainer_args": [],
                 "image": "cellpose3_3.1.1.3",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855711",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -496,6 +499,7 @@
                 "apptainer_args": [],
                 "image": "cellpose3_arm64_3.1.1.3",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855740",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -541,6 +545,7 @@
                 "apptainer_args": [],
                 "image": "cellpose3_arm64_3.1.1.3",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855740",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -586,6 +591,7 @@
                 "apptainer_args": [],
                 "image": "cellpose3_arm64_3.1.1.3",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855740",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -1277,6 +1283,7 @@
                 "apptainer_args": [],
                 "image": "cryocare_0.3.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855635",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -1320,6 +1327,7 @@
                 "apptainer_args": [],
                 "image": "cryodrgn_4.3.2",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855642",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-2.0-or-later",
@@ -1366,6 +1374,7 @@
                 "apptainer_args": [],
                 "image": "cryodrgn_arm64_4.3.2",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855639",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-2.0-or-later",
@@ -2018,6 +2027,7 @@
                 "apptainer_args": [],
                 "image": "drishti_3.2.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25856611",
                 "license": [
                     "0BSD",
                     "Apache-2.0",
@@ -2137,6 +2147,7 @@
                 "apptainer_args": [],
                 "image": "drishti_3.2.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25856611",
                 "license": [
                     "0BSD",
                     "Apache-2.0",
@@ -2256,6 +2267,7 @@
                 "apptainer_args": [],
                 "image": "drishti_3.2.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25856611",
                 "license": [
                     "0BSD",
                     "Apache-2.0",
@@ -2375,6 +2387,7 @@
                 "apptainer_args": [],
                 "image": "drishti_3.2.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25856611",
                 "license": [
                     "0BSD",
                     "Apache-2.0",
@@ -3412,6 +3425,7 @@
                 "apptainer_args": [],
                 "image": "imod_5.1.13",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855631",
                 "license": [
                     "GPL-2.0-only",
                     "GPL-3.0-only",
@@ -3465,6 +3479,7 @@
                 "apptainer_args": [],
                 "image": "imod_5.1.13",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855631",
                 "license": [
                     "GPL-2.0-only",
                     "GPL-3.0-only",
@@ -3518,6 +3533,7 @@
                 "apptainer_args": [],
                 "image": "imod_5.1.13",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855631",
                 "license": [
                     "GPL-2.0-only",
                     "GPL-3.0-only",
@@ -3681,6 +3697,7 @@
                 "apptainer_args": [],
                 "image": "isonet_2.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855633",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -3719,6 +3736,7 @@
                 "apptainer_args": [],
                 "image": "isonet_arm64_2.1.0",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855629",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-only",
@@ -5345,6 +5363,7 @@
                 "apptainer_args": [],
                 "image": "membrain-seg_0.0.10",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855672",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -5398,6 +5417,7 @@
                 "apptainer_args": [],
                 "image": "membrain-seg_arm64_0.0.10",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855724",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -7418,6 +7438,7 @@
                 "apptainer_args": [],
                 "image": "qupath_0.7.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855651",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -7442,6 +7463,7 @@
                 "apptainer_args": [],
                 "image": "qupath_0.7.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855651",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -7503,6 +7525,7 @@
                 "apptainer_args": [],
                 "image": "qupath_arm64_0.7.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855760",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -7527,6 +7550,7 @@
                 "apptainer_args": [],
                 "image": "qupath_arm64_0.7.1",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855760",
                 "license": [
                     "Apache-2.0",
                     "BSD-3-Clause",
@@ -7640,7 +7664,7 @@
                 ]
             },
             "relion 5.1.1": {
-                "version": "20261231",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "relion_5.1.1",
@@ -7654,6 +7678,27 @@
             "cryo EM"
         ],
         "description": "RELION (REgularised LIkelihood OptimisatioN) is a stand-alone program for Maximum A Posteriori refinement of 3D reconstructions and 2D class averages in cryo-electron microscopy. This container builds RELION 5.1.1 from source for CUDA compute capabilities 7.0, 7.5, 8.0, 8.6, 8.9 and 9.0, with PTX for newer GPUs, and includes CTFFIND for CTF estimation. RELION 5 includes its own fast, open-source (GPL-2.0) CPU motion correction implementation built in, invoked via `relion_run_motioncorr --use_own`. Proprietary UCSF MotionCor2 is not bundled in this container; users who hold an individual UCSF MotionCor2 license can bind-mount their own MotionCor2 binary at runtime and set `RELION_MOTIONCOR2_EXECUTABLE` to its path if needed. A bundled Python environment with CUDA PyTorch 2.7.1+cu128 provides the RELION Python programs: Blush regularisation, the 2D class ranker, DynaMight, Topaz, ModelAngelo, the tomography tools and the amyloid tracer. The Blush and class ranker model weights are installed in `TORCH_HOME=/opt/relion-5.1.1/torch`. ModelAngelo and the amyloid tracer download their model weights on first use, which needs a writable `TORCH_HOME`, for example `export TORCH_HOME=~/.cache/torch`. Blush and the class ranker then download their weights there too.",
+        "citation": "Sjors H W Scheres. RELION: Implementation of a Bayesian approach to cryo-EM structure determination. Journal of Structural Biology, 180(3):519-530, December 2012. doi:10.1016/j.jsb.2012.09.006."
+    },
+    "relion-rocm": {
+        "apps": {
+            "relion-rocm 5.1.1": {
+                "version": "20270101",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "relion-rocm_5.1.1",
+                "architecture": "x86_64",
+                "license": [
+                    "Apache-2.0",
+                    "GPL-2.0-only",
+                    "MIT"
+                ]
+            }
+        },
+        "categories": [
+            "cryo EM"
+        ],
+        "description": "RELION (REgularised LIkelihood OptimisatioN) is a stand-alone program for Maximum A Posteriori refinement of 3D reconstructions and 2D class averages in cryo-electron microscopy. This container builds RELION 5.1.1 from source with AMD ROCm 6.3.4 / HIP GPU acceleration targeting `gfx908` (Instinct MI100), `gfx90a` (Instinct MI210/MI250/MI250X, e.g. Pawsey Setonix), and `gfx1100` (Radeon RX 7900 / W7900). Note: CDNA3 (`gfx942` / MI300) is not included because upstream RELION 5.1.1's HIP projector requires hardware texture units (`tex2D`/`tex3D`). It includes CTFFIND 4.1.14 and RELION's built-in GPL-2.0 motion correction (`relion_run_motioncorr --use_own`). A bundled Python 3.11.18 environment with ROCm PyTorch 2.7.1+rocm6.3 provides the RELION 5 Python programs: Blush regularisation, the 2D class ranker, DynaMight, Topaz, ModelAngelo, the tomography tools and the amyloid tracer. Note: `tsnecuda` is pinned solely to satisfy upstream `3dem/DynaMight` package metadata (`pip check`); DynaMight's optional CUDA-only t-SNE visualisation path is not supported on AMD ROCm. The Blush and class ranker model weights are installed in `TORCH_HOME=/opt/relion-5.1.1/torch`. ModelAngelo and the amyloid tracer download their model weights on first use, which needs a writable `TORCH_HOME`, for example `export TORCH_HOME=~/.cache/torch`. Blush and the class ranker then download their weights there too.",
         "citation": "Sjors H W Scheres. RELION: Implementation of a Bayesian approach to cryo-EM structure determination. Journal of Structural Biology, 180(3):519-530, December 2012. doi:10.1016/j.jsb.2012.09.006."
     },
     "rstudio": {
@@ -8460,6 +8505,7 @@
                 "apptainer_args": [],
                 "image": "tomopy_1.15.3",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855648",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-or-later"
@@ -8499,6 +8545,7 @@
                 "apptainer_args": [],
                 "image": "tomopy_arm64_1.15.3",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25855752",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-3.0-or-later"
@@ -8813,6 +8860,7 @@
                 "apptainer_args": [],
                 "image": "warptools_2.0.0dev41",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25855663",
                 "license": [
                     "BSD-3-Clause",
                     "GPL-2.0-or-later",
