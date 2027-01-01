@@ -1,7 +1,7 @@
 {
-    "entries": 279,
+    "entries": 284,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "8230c15ca18a4a1cdfa2a9f414cdd1b48f7afea3"
+        "NeuroDesk/neurocontainers": "3bb86f70391d0f000cc5874751654ec83cdb3666"
     },
     "app_sources": {
         "ants": {
@@ -109,6 +109,12 @@
         },
         "cryocare": {
             "cryocare 0.3.0": "NeuroDesk/neurocontainers"
+        },
+        "cryodrgn": {
+            "cryodrgn 4.3.2": "NeuroDesk/neurocontainers"
+        },
+        "cryodrgn_arm64": {
+            "cryodrgn_arm64 4.3.2": "NeuroDesk/neurocontainers"
         },
         "cryosparc": {
             "cryosparc 1.0.0": "NeuroDesk/neurocontainers"
@@ -254,6 +260,11 @@
             "ilastik 1.4.2": "NeuroDesk/neurocontainers",
             "ilastikGUI-ilastik 1.4.2": "NeuroDesk/neurocontainers"
         },
+        "imod": {
+            "imod 5.1.13": "NeuroDesk/neurocontainers",
+            "3dmod-imod 5.1.13": "NeuroDesk/neurocontainers",
+            "eTomo-imod 5.1.13": "NeuroDesk/neurocontainers"
+        },
         "instanseg": {
             "instanseg 0.1.2": "NeuroDesk/neurocontainers"
         },
@@ -392,6 +403,12 @@
         },
         "mede_arm64": {
             "mede_arm64 0.0.12": "NeuroDesk/neurocontainers"
+        },
+        "membrain-seg": {
+            "membrain-seg 0.0.10": "NeuroDesk/neurocontainers"
+        },
+        "membrain-seg_arm64": {
+            "membrain-seg_arm64 0.0.10": "NeuroDesk/neurocontainers"
         },
         "meshlab": {
             "meshlab 2025.07.0": "NeuroDesk/neurocontainers",
