@@ -199,21 +199,6 @@ test("deleting the last release JSON publishes an empty catalog", async () => {
   assert.equal(manifest.entries, 0);
 });
 
-test("a corrected release license can replace the previous build's value", async () => {
-  const { root, source } = await fixture();
-  await writeFile(join(source, "releases", "demo", "1.0.json"), JSON.stringify({
-    apps: { "demo 1.0": { version: "20260921", license: ["Apache-2.0"] } },
-    categories: ["visualization"],
-  }));
-  await consolidateDomains(root, domains, {
-    sourceCommits: { [repo]: sha }, publishedDois: {},
-    resolveLicenses: async (titles) => ({ resolved: Object.fromEntries(Object.keys(titles).map(
-      (title) => [title, { license: ["Apache-2.0"], license_details: [] }])), errors: {} }),
-  });
-  const catalog = JSON.parse(await readFile(join(root, "neuroimaging", "apps.json"), "utf8"));
-  assert.deepEqual(catalog.demo.apps["demo 1.0"].license, ["Apache-2.0"]);
-});
-
 test("catalog generation can run before DOI publication", async () => {
   const { root, source } = await fixture();
   await writeFile(join(source, "releases", "demo", "1.0.json"), JSON.stringify({

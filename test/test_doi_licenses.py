@@ -65,6 +65,22 @@ class DoiLicenseTests(unittest.TestCase):
             info = doi_license.resolve_recipe_license({"copyright": [entry]}, catalogue())
             self.assertEqual(info["rights"], [terms], entry)
 
+    def test_url_matching_different_license_is_rejected_and_suggestions_keep_modifiers(self):
+        with self.assertRaises(doi_license.LicenseValidationError) as ctx:
+            doi_license.resolve_recipe_license(
+                {"copyright": [{"license": "MIT", "url": "https://www.apache.org/licenses/LICENSE-2.0"}]},
+                catalogue(),
+            )
+        self.assertIn("URL matches a different Zenodo license", str(ctx.exception))
+        self.assertEqual([s["id"] for s in ctx.exception.suggestions], ["apache-2.0"])
+        # A legal modifier suffix (e.g. MIT-Modified) must not suggest the unmodified base license.
+        with self.assertRaises(doi_license.LicenseValidationError) as mod_ctx:
+            doi_license.resolve_recipe_license(
+                {"copyright": [{"license": "MIT-Modified", "url": "https://example.org/terms"}]},
+                catalogue(),
+            )
+        self.assertNotIn("mit", [s["id"] for s in mod_ctx.exception.suggestions])
+
     def test_deprecated_spdx_gpl_id_maps_to_zenodo_id(self):
         for stated, expected in (("GPL-3.0", "gpl-3.0-only"), ("GPL-3.0+", "gpl-3.0-or-later")):
             info = doi_license.resolve_recipe_license(
