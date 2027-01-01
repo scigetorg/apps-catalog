@@ -1013,12 +1013,11 @@
                 ]
             },
             "aslprep 26.1.0": {
-                "version": "20261216",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "aslprep_26.1.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25402332",
                 "license": [
                     "BSD-3-Clause"
                 ]
@@ -11487,12 +11486,11 @@
                 ]
             },
             "mriqc 26.1.1": {
-                "version": "20261222",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mriqc_26.1.1",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.25550632",
                 "license": [
                     "Apache-2.0"
                 ]
@@ -11510,12 +11508,11 @@
     "mriqc_arm64": {
         "apps": {
             "mriqc_arm64 26.1.1": {
-                "version": "20261222",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "mriqc_arm64_26.1.1",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.25548785",
                 "license": [
                     "Apache-2.0"
                 ]
