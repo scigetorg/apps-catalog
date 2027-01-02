@@ -3424,6 +3424,17 @@
                     "MIT"
                 ],
                 "sha256": "4d11bbc5cf3a54d8ae3d23c52b75b846fe57d9eaa6df651e8821cc730a992995"
+            },
+            "cest-mri 0.2.20261230": {
+                "version": "20270102",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "cest-mri_0.2.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ],
+                "sha256": "ad28b51db81f4b6f6325bd76163ef7f687814604ae9a81c24bc8890ee6993984"
             }
         },
         "categories": [
@@ -4407,6 +4418,17 @@
                     "MIT"
                 ],
                 "sha256": "cee8a775b9d8466f4c050cead7b6a7185693d2e87a8673146b641f19de0809aa"
+            },
+            "dce-mri 0.2.20261230": {
+                "version": "20270102",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "dce-mri_0.2.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "MIT"
+                ],
+                "sha256": "2f0cef4efaf488e7729860e2d2757d323d265973a2a22762304708ad989025d2"
             }
         },
         "categories": [
@@ -5030,6 +5052,26 @@
                     }
                 ],
                 "sha256": "0e01e4d106e159ed4384a76325136f4bcc5e8e3f75c31b34d55b0e19e0912d8e"
+            },
+            "deface 1.8.20261230": {
+                "version": "20270102",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "deface_1.8.20261230",
+                "architecture": "x86_64",
+                "license": [
+                    "BSD-2-Clause",
+                    "MIT",
+                    "MNI152NLin2009cAsym template permission notice"
+                ],
+                "license_details": [
+                    {
+                        "license": "other-open",
+                        "name": "MNI152NLin2009cAsym template permission notice",
+                        "url": "https://github.com/neurodesk/webapps/blob/deface-v1.8.20261230/packages/deface/NOTICE"
+                    }
+                ],
+                "sha256": "084f2ba7db0d8af7e0a491d8fedd9e1279d07a619074068e14af1547dcc21007"
             }
         },
         "categories": [

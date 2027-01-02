@@ -1,7 +1,7 @@
 {
-    "entries": 873,
+    "entries": 876,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "985ea82a8b84238dce8d205dd89772c09580097c"
+        "NeuroDesk/neurocontainers": "9a40b124c7c4b2a3e9b73c2247309379c9153fe1"
     },
     "app_sources": {
         "afni": {
@@ -366,7 +366,8 @@
             "cbsb0stats 1.4.0": "NeuroDesk/neurocontainers"
         },
         "cest-mri": {
-            "cest-mri 0.2.20261225": "NeuroDesk/neurocontainers"
+            "cest-mri 0.2.20261225": "NeuroDesk/neurocontainers",
+            "cest-mri 0.2.20261230": "NeuroDesk/neurocontainers"
         },
         "chimera-brainparcellation": {
             "chimera-brainparcellation 0.4.1": "NeuroDesk/neurocontainers",
@@ -476,7 +477,8 @@
             "datalad_arm64 1.9.0": "NeuroDesk/neurocontainers"
         },
         "dce-mri": {
-            "dce-mri 0.2.20261225": "NeuroDesk/neurocontainers"
+            "dce-mri 0.2.20261225": "NeuroDesk/neurocontainers",
+            "dce-mri 0.2.20261230": "NeuroDesk/neurocontainers"
         },
         "dcm2bids": {
             "dcm2bids 3.2.0": "NeuroDesk/neurocontainers",
@@ -545,7 +547,8 @@
         },
         "deface": {
             "deface 1.7.20261224": "NeuroDesk/neurocontainers",
-            "deface 1.8.20261227": "NeuroDesk/neurocontainers"
+            "deface 1.8.20261227": "NeuroDesk/neurocontainers",
+            "deface 1.8.20261230": "NeuroDesk/neurocontainers"
         },
         "degibbs": {
             "degibbs 0.5.20261219": "NeuroDesk/neurocontainers"
