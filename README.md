@@ -394,9 +394,12 @@ catalog.
    `https://<worker-name>.<your-workers-subdomain>.workers.dev/neuroimaging/apps.json`.
 
 The direct upload uses Cloudflare's [asset upload session API](https://developers.cloudflare.com/workers/static-assets/direct-upload/)
-and uploads changed files only. Assets are served as `application/json` with
-`Access-Control-Allow-Origin: *` for website clients. The publishing command
-checks each public URL against the generated catalog after deployment. For local publishing,
+and uploads changed files only. Assets are served as compact `application/json`
+(the committed files stay indented; `domains.json` is published as written) with
+`Access-Control-Allow-Origin: *` for website clients and
+`Cache-Control: public, max-age=300, stale-while-revalidate=3600`, so a browser
+may show a catalog up to that old. The publishing command checks each public URL
+against the generated catalog after deployment. For local publishing,
 set `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`, then run
 `npm run publish:cloudflare`. Publishing requires network access and changes the
 public Worker.

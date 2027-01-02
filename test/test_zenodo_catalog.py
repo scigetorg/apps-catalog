@@ -10,7 +10,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from email.utils import format_datetime
 from pathlib import Path
-from unittest.mock import MagicMock, patch
+from unittest.mock import MagicMock, Mock, patch
 
 import requests
 from urllib3.exceptions import ConnectTimeoutError, MaxRetryError, ReadTimeoutError
@@ -141,17 +141,19 @@ class ZenodoCatalogTests(unittest.TestCase):
         title = "neurodesktop-lite_20260428_arm64_20260519"
         url = f"https://neurocontainers.s3.us-east-2.amazonaws.com/{title}.simg"
         for status in (403, 404):
-            with patch("scripts.zenodo_catalog.requests.head",
-                       return_value=reply({}, status=status)) as head:
-                self.assertEqual(sif_reason(title), f"no SIF at {url} (HTTP {status})")
+            public_session = Mock()
+            head = public_session.head
+            head.return_value = reply({}, status=status)
+            self.assertEqual(sif_reason(title, public_session), f"no SIF at {url} (HTTP {status})")
             self.assertEqual(head.call_args.args[0], url)
             self.assertNotIn("headers", head.call_args.kwargs)  # never the Zenodo token
         # Present, or an error the publish step should retry and report: not skipped.
         for outcome in (reply({}), reply({}, status=503), requests.ConnectionError("down")):
-            with patch("scripts.zenodo_catalog.requests.head",
-                       **({"side_effect": outcome} if isinstance(outcome, Exception)
-                          else {"return_value": outcome})):
-                self.assertIsNone(sif_reason(title))
+            public_session = Mock()
+            public_session.head.configure_mock(
+                **({"side_effect": outcome} if isinstance(outcome, Exception)
+                   else {"return_value": outcome}))
+            self.assertIsNone(sif_reason(title, public_session))
         artifacts = {title: {"doi": "", "license": ["MIT"]},
                      "tool_1.0_20260101": {"doi": "", "license": ["MIT"]}}
         batches, skipped = missing_batches(

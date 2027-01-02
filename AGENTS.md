@@ -149,8 +149,10 @@ domain's `title` and `appJsonUrl`.
 - Licenses come from recipe history (`scripts/recipe_history.py`): the newest
   commit of `recipes/<recipe>/build.yaml` whose `version:` equals the release
   file name. Consolidate resolves every image on every run, and publish
-  resolves the same way; both need full-history source clones (`checkout`
-  never uses `--depth`). Versions are read with `yaml.BaseLoader`, so `1.10`
+  resolves the same way; both need full-history source clones. Only the
+  `tool-text` job, which reads just `HEAD`, runs `checkout --depth 1`.
+  Consolidate resolves all titles in one pass and shares the result across
+  domains. Versions are read with `yaml.BaseLoader`, so `1.10`
   stays a string, and commits with invalid YAML are skipped. The stored
   `apps.json` license is kept only when history has no license for the
   version. Custom terms (`license_terms.is_custom_term`) are listed in
@@ -191,6 +193,10 @@ domain's `title` and `appJsonUrl`.
   as a custom license. DOI publication still validates against Zenodo live.
   A Cloudflare deploy replaces every asset, so `catalogAssets` always ships
   this file with the catalogs; never publish it on its own.
+- The Worker serves every JSON asset compact, whatever the committed file's
+  indentation (`domains.json` alone is published byte for byte), with
+  `Cache-Control: public, max-age=300,
+  stale-while-revalidate=3600`, so a browser may show a catalog up to that old.
 - Zenodo is used through its records API (InvenioRDM). Always send
   `User-Agent: doi_license.USER_AGENT` (from some networks, GitHub's AWS
   `us-west-2` runners among them, Zenodo answers 403 to library defaults) and

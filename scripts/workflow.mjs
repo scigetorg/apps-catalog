@@ -5,7 +5,7 @@ import { pathToFileURL } from "node:url";
 import { promisify } from "node:util";
 import {
   consolidate, imageBuild, readReleases, readSourceDomains, readPreviousCatalog,
-  readToolText, validateToolTextMap,
+  readToolText, validateToolTextMap, resolveRecipeLicenses,
 } from "./catalog.mjs";
 import {
   consolidateEessi, expectedGlobalEessiConfig, GLOBAL_EESSI_CATALOG_PATH,
@@ -169,19 +169,23 @@ export async function manifestSourceCommits(root, domains) {
   return commits;
 }
 
-export async function checkoutSources(root, domains, { commits = {} } = {}) {
+// `depth` makes shallow clones, for callers that read only HEAD.
+export async function checkoutSources(root, domains, { commits = {}, depth } = {}) {
   const sourceBase = join(root, ".catalog-sources");
   await mkdir(sourceBase, { recursive: true });
   const repositories = new Set(Object.values(domains).flatMap((config) => config.source_repositories));
   await Promise.all([...repositories].map(async (repository) => {
     const destination = sourcePath(root, repository);
-    // Full history: licenses are read from recipe commits (scripts/recipe_history.py).
+    const pinned = Object.hasOwn(commits, repository) ? commits[repository] : undefined;
+    // Full history by default: licenses are read from recipe commits
+    // (scripts/recipe_history.py). A pinned commit also gets a full clone, as it
+    // may be older than a shallow one reaches.
+    const shallow = depth !== undefined && pinned === undefined;
     // Disable symlinks so an untrusted source repository cannot link local runner files.
     await exec("git", [
-      "clone", "-c", "core.symlinks=false", "--",
+      "clone", "-c", "core.symlinks=false", ...(shallow ? ["--depth", String(depth)] : []), "--",
       `https://github.com/${repository}.git`, destination,
     ]);
-    const pinned = Object.hasOwn(commits, repository) ? commits[repository] : undefined;
     if (pinned !== undefined) {
       if (typeof pinned !== "string" || !COMMIT_SHA.test(pinned)) {
         throw new Error(`Invalid pinned commit for ${repository}: ${pinned}`);
@@ -327,6 +331,19 @@ export async function lookupPublishedDois() {
   return JSON.parse(stdout);
 }
 
+// A title's license depends on its source clone, not on the domain listing it,
+// so every title is resolved in one pass over the recipe histories. Returns a
+// resolver that answers each domain from that result.
+async function resolveLicensesOnce(titles, resolve = resolveRecipeLicenses) {
+  const { resolved = {}, errors = {} } = await resolve(titles);
+  const pick = (all, wanted) => Object.fromEntries(
+    wanted.filter((title) => Object.hasOwn(all, title)).map((title) => [title, all[title]]));
+  return async (wanted) => {
+    const names = Object.keys(wanted);
+    return { resolved: pick(resolved, names), errors: pick(errors, names) };
+  };
+}
+
 export async function consolidateDomains(root, domains, {
   sourceCommits = {}, resolveLicenses, publishedDois, lookupDois = lookupPublishedDois,
   toolTextBySource = null, allowSourceGenerator = false,
@@ -371,6 +388,7 @@ export async function consolidateDomains(root, domains, {
   }
   assertUniqueSources(sources);
   const activeTitles = new Set();
+  const licenseSources = new Map();
   const currentOwnerByApp = new Map();
   const currentBuildByApp = new Map();
   for (const [repository, source] of sources) {
@@ -379,6 +397,7 @@ export async function consolidateDomains(root, domains, {
       for (const [name, app] of Object.entries(data.apps)) {
         const build = imageBuild(tool, release, app);
         activeTitles.add(build);
+        licenseSources.set(build, { repository, root: source.sourceRoot });
         currentOwnerByApp.set(`${tool}\0${name}`, repository);
         currentBuildByApp.set(`${tool}\0${name}`, build);
       }
@@ -444,6 +463,7 @@ export async function consolidateDomains(root, domains, {
       dois = {};
     }
   }
+  resolveLicenses = await resolveLicensesOnce(Object.fromEntries(licenseSources), resolveLicenses);
   // Consolidate container-backed domains first so EESSI-only domains (including
   // domains newly converted from container-backed) are only cleared after every
   // destination domain has persisted carried-over licenses and DOIs.
@@ -477,6 +497,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const command = process.argv[2];
   const args = process.argv.slice(3);
   if (command === "checkout") {
+    const depth = cliOption(args, "--depth");
+    if (depth !== undefined && !/^[1-9]\d*$/.test(depth)) throw new Error("--depth must be a positive integer");
     let commits = {};
     const toolTextFile = cliOption(args, "--tool-text-file");
     if (args.includes("--from-manifests")) {
@@ -488,7 +510,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
         console.warn(`Could not read source commits from ${toolTextFile}: ${error.message}`);
       }
     }
-    await checkoutSources(root, domains, { commits });
+    await checkoutSources(root, domains, { commits, depth });
   } else if (command === "tool-text") {
     const output = cliOption(args, "--output");
     if (!output) throw new Error("tool-text requires --output <path>");
