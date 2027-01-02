@@ -1586,6 +1586,10 @@
         "source": "backfill",
         "size": 108654592
     },
+    "dwidenoise2_1.0.0_20270103": {
+        "sha256": "e573809ee51d912dfc3980e637174d41ccfe9fa1b46e741fcba10d7e76d7abaa",
+        "source": "promotion"
+    },
     "dwidenoise2_20260603_20260604": {
         "sha256": "172ce00e5bf42b7d8b10341329da2510dade95813b209039950db14cc02d2c0b",
         "source": "backfill",
@@ -1595,6 +1599,10 @@
         "sha256": "b0ecff8e3e1a6f661cf7b0184ebfaedf39c9c235e8ad5d2c71ddf381453ec037",
         "source": "backfill",
         "size": 112979968
+    },
+    "dwidenoise2_arm64_1.0.0_20270103": {
+        "sha256": "b43cd5ccd7864d68c0c8b4d13b0e8cd14031d3735343ef07adfbbdc7e508fdf7",
+        "source": "promotion"
     },
     "dwidenoise_0.5.20261219_20261225": {
         "sha256": "ea949f1ef0b72d1263eba1dee165fe12973223ae7d108478ba8c75dbd04279dc",
@@ -3324,10 +3332,18 @@
         "source": "backfill",
         "size": 1004740608
     },
+    "nighres_1.5.3_20270102": {
+        "sha256": "f7894bf1766ca6aae6a2b2652e3db2e474316877d92dcd88a95132cc51ce0587",
+        "source": "promotion"
+    },
     "nighres_arm64_1.5.3_20261122": {
         "sha256": "a0b28e4a437cd7f1d6bcb9fb20397bb8eaf471de5910f0b52d4f839e6c900c2e",
         "source": "backfill",
         "size": 1029570560
+    },
+    "nighres_arm64_1.5.3_20270102": {
+        "sha256": "5a15401980cb432f43232b55aaeea4917b22379da29926b9e5a61a47ee28a220",
+        "source": "promotion"
     },
     "niimath_1.0.0_20250617": {
         "sha256": "8050b13afde2cb526489a182bc279255051877b6ba3893e2cf70a579eaea0c3a",
@@ -3375,6 +3391,14 @@
     },
     "niimath_arm64_1.0.20261016_20261225": {
         "sha256": "ca2adbb7fa2f304ff07ba4843d2cf5eebc97774822ad352f6ba492263a872036",
+        "source": "promotion"
+    },
+    "niistat_1.0.20191216_20270103": {
+        "sha256": "28b2c55c8e8d2a11a678e09f3948ab9e53d9b62ee46f6174df66354e43cb0955",
+        "source": "promotion"
+    },
+    "niistat_arm64_1.0.20191216_20270103": {
+        "sha256": "ad08fbbe4b826b4d579fd0691d5bb20d78e57a8fec94bcb7f67850282c0e46e7",
         "source": "promotion"
     },
     "nipype_1.11.0_20261030": {
@@ -3670,10 +3694,18 @@
         "source": "backfill",
         "size": 6218780672
     },
+    "petu_0.0.7_20270101": {
+        "sha256": "d978c30267517340aff5d72bf678676b69820f56b365008f49f375bdd78c8f4e",
+        "source": "promotion"
+    },
     "petu_arm64_0.0.7_20261024": {
         "sha256": "4ad522c3eb242a7a5c7a9f87d20a17586a35fd9291e0928484951d591d6434bb",
         "source": "backfill",
         "size": 3296542720
+    },
+    "petu_arm64_0.0.7_20270101": {
+        "sha256": "cf5ab975db2a3f3855b9d3280645f8dfad06a44084a8ba44b0a5f7e89647e926",
+        "source": "promotion"
     },
     "phasorpy_0.13.0_20261125": {
         "sha256": "0ceb8fb958bf46bf242dd16180a2429e9fa6a57c95882795c0cc59c48ee4089a",

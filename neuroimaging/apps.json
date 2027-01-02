@@ -6083,17 +6083,15 @@
     "dwidenoise2": {
         "apps": {
             "dwidenoise2 1.0.0": {
-                "version": "20261012",
+                "version": "20270103",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dwidenoise2_1.0.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23444228",
                 "license": [
                     "PolyForm-Noncommercial-1.0.0"
                 ],
-                "sha256": "cd05f2500974329bacc76a34de706cf421867dfc39aaa161fbb986e60ffde215",
-                "size": 108654592
+                "sha256": "e573809ee51d912dfc3980e637174d41ccfe9fa1b46e741fcba10d7e76d7abaa"
             },
             "dwidenoise2 20260603": {
                 "version": "20260604",
@@ -6118,17 +6116,15 @@
     "dwidenoise2_arm64": {
         "apps": {
             "dwidenoise2_arm64 1.0.0": {
-                "version": "20261012",
+                "version": "20270103",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "dwidenoise2_arm64_1.0.0",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23630160",
                 "license": [
                     "PolyForm-Noncommercial-1.0.0"
                 ],
-                "sha256": "b0ecff8e3e1a6f661cf7b0184ebfaedf39c9c235e8ad5d2c71ddf381453ec037",
-                "size": 112979968
+                "sha256": "b43cd5ccd7864d68c0c8b4d13b0e8cd14031d3735343ef07adfbbdc7e508fdf7"
             }
         },
         "categories": [
@@ -14445,17 +14441,15 @@
                 "size": 1886859264
             },
             "nighres 1.5.3": {
-                "version": "20261122",
+                "version": "20270102",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nighres_1.5.3",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24452954",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "39b6287cf167c4937ee36411710c9ea0a0dda81600bd0135b71838a57657ee2c",
-                "size": 1004740608
+                "sha256": "f7894bf1766ca6aae6a2b2652e3db2e474316877d92dcd88a95132cc51ce0587"
             }
         },
         "categories": [
@@ -14467,17 +14461,15 @@
     "nighres_arm64": {
         "apps": {
             "nighres_arm64 1.5.3": {
-                "version": "20261122",
+                "version": "20270102",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nighres_arm64_1.5.3",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24452958",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "a0b28e4a437cd7f1d6bcb9fb20397bb8eaf471de5910f0b52d4f839e6c900c2e",
-                "size": 1029570560
+                "sha256": "5a15401980cb432f43232b55aaeea4917b22379da29926b9e5a61a47ee28a220"
             }
         },
         "categories": [
@@ -14631,6 +14623,44 @@
         "description": "It is said that `imitation is the sincerest form of flattery`. This project emulates the popular [fslmaths](https://fsl.fmrib.ox.ac.uk/fslcourse/lectures/practicals/intro3/index.html) tool. fslmaths is advertised as a `general image calculator` and is not only one of the foundational tools for FSL's brain imaging pipelines (such as [FEAT](https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FEAT)), but has also been widely adopted by many tools. This popularity suggests that it fulfills an important niche. While scientists are often encouraged to discover novel solutions, it sometimes seems that replication is undervalued.",
         "openrecon": true,
         "citation": "Rorden C, Webster M, Drake C, Jenkinson M, Clayden JD, Li N, Hanayik T (2024) niimath and fslmaths: replication as a method to enhance popular neuroimaging tools. Aperture Neuro.4. doi:10.52294/001c.94384"
+    },
+    "niistat": {
+        "apps": {
+            "niistat 1.0.20191216": {
+                "version": "20270103",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niistat_1.0.20191216",
+                "architecture": "x86_64",
+                "license": [
+                    "GPL-2.0-only"
+                ],
+                "sha256": "28b2c55c8e8d2a11a678e09f3948ab9e53d9b62ee46f6174df66354e43cb0955"
+            }
+        },
+        "categories": [
+            "statistics"
+        ],
+        "description": "NiiStat is a set of Matlab/Octave scripts for analyzing neuroimaging data."
+    },
+    "niistat_arm64": {
+        "apps": {
+            "niistat_arm64 1.0.20191216": {
+                "version": "20270103",
+                "exec": "",
+                "apptainer_args": [],
+                "image": "niistat_arm64_1.0.20191216",
+                "architecture": "aarch64",
+                "license": [
+                    "GPL-2.0-only"
+                ],
+                "sha256": "ad08fbbe4b826b4d579fd0691d5bb20d78e57a8fec94bcb7f67850282c0e46e7"
+            }
+        },
+        "categories": [
+            "statistics"
+        ],
+        "description": "NiiStat is a set of Matlab/Octave scripts for analyzing neuroimaging data."
     },
     "nipype": {
         "apps": {
@@ -15581,17 +15611,15 @@
     "petu": {
         "apps": {
             "petu 0.0.7": {
-                "version": "20261024",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "petu_0.0.7",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23752957",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "3916e9b222949322c47219ec63e7376c63f0371003723aa3a71e52d303664e97",
-                "size": 6218780672
+                "sha256": "d978c30267517340aff5d72bf678676b69820f56b365008f49f375bdd78c8f4e"
             }
         },
         "categories": [
@@ -15605,17 +15633,15 @@
     "petu_arm64": {
         "apps": {
             "petu_arm64 0.0.7": {
-                "version": "20261024",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "petu_arm64_0.0.7",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23754671",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "4ad522c3eb242a7a5c7a9f87d20a17586a35fd9291e0928484951d591d6434bb",
-                "size": 3296542720
+                "sha256": "cf5ab975db2a3f3855b9d3280645f8dfad06a44084a8ba44b0a5f7e89647e926"
             }
         },
         "categories": [

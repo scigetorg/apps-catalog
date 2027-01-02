@@ -6728,17 +6728,15 @@
                 "size": 1886859264
             },
             "nighres 1.5.3": {
-                "version": "20261122",
+                "version": "20270102",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nighres_1.5.3",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.24452954",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "39b6287cf167c4937ee36411710c9ea0a0dda81600bd0135b71838a57657ee2c",
-                "size": 1004740608
+                "sha256": "f7894bf1766ca6aae6a2b2652e3db2e474316877d92dcd88a95132cc51ce0587"
             }
         },
         "categories": [
@@ -6750,17 +6748,15 @@
     "nighres_arm64": {
         "apps": {
             "nighres_arm64 1.5.3": {
-                "version": "20261122",
+                "version": "20270102",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "nighres_arm64_1.5.3",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.24452958",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "a0b28e4a437cd7f1d6bcb9fb20397bb8eaf471de5910f0b52d4f839e6c900c2e",
-                "size": 1029570560
+                "sha256": "5a15401980cb432f43232b55aaeea4917b22379da29926b9e5a61a47ee28a220"
             }
         },
         "categories": [

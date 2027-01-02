@@ -1,7 +1,7 @@
 {
-    "entries": 876,
+    "entries": 878,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "a29ef841e9b04f81c31d4abefc5cbc06a3159f30"
+        "NeuroDesk/neurocontainers": "644e8389ecac8bd9fa0fd17dcffdb02fe42f44af"
     },
     "app_sources": {
         "afni": {
@@ -1412,6 +1412,12 @@
             "niimath_arm64 1.0.20260703": "NeuroDesk/neurocontainers",
             "niimath_arm64 1.0.20260924": "NeuroDesk/neurocontainers",
             "niimath_arm64 1.0.20261016": "NeuroDesk/neurocontainers"
+        },
+        "niistat": {
+            "niistat 1.0.20191216": "NeuroDesk/neurocontainers"
+        },
+        "niistat_arm64": {
+            "niistat_arm64 1.0.20191216": "NeuroDesk/neurocontainers"
         },
         "nipype": {
             "nipype 1.11.0": "NeuroDesk/neurocontainers",
