@@ -204,6 +204,50 @@ test("recipe domains are mandatory and validated against the registry", async ()
   await assert.rejects(readSourceDomains(root, releases, registry, repository), /Missing or invalid domains/);
 });
 
+test("retired recipes and _arm64 releases resolve their domains without duplicating build.yaml", async () => {
+  const root = await mkdtemp(join(tmpdir(), "catalog-retired-"));
+  const registry = { neuroimaging: { source_repositories: [repository] } };
+  await mkdir(join(root, "releases", "demo_arm64"), { recursive: true });
+  await mkdir(join(root, "releases", "legacy"), { recursive: true });
+  await mkdir(join(root, "recipes", "demo"), { recursive: true });
+  await mkdir(join(root, "workflows"), { recursive: true });
+  await writeFile(join(root, "releases", "demo_arm64", "1.0.json"), JSON.stringify({
+    apps: { "demo_arm64 1.0": { version: "20260921", exec: "" } },
+    categories: ["visualization"],
+  }));
+  await writeFile(join(root, "releases", "legacy", "1.0.json"), JSON.stringify({
+    apps: { "legacy 1.0": { version: "20260921", exec: "" } },
+    categories: ["visualization"],
+  }));
+  await writeFile(join(root, "recipes", "demo", "build.yaml"), [
+    "name: demo", 'version: "1.0"', "domains: [neuroimaging]",
+    "readme: |", "  ## demo/1.0 ##", "  Runs on arm64 too.",
+  ].join("\n"));
+  await writeFile(join(root, "workflows", "retired_recipes.yaml"), [
+    "retired:",
+    "  - recipe: legacy",
+    "    domains: [neuroimaging]",
+  ].join("\n") + "\n");
+
+  const metadata = await readSourceDomains(root, await readReleases(root), registry, repository);
+  assert.deepEqual(metadata.get("demo_arm64"), {
+    domains: ["neuroimaging"],
+    recipe: "demo",
+    details: { description: "Runs on arm64 too." },
+  });
+  assert.deepEqual(metadata.get("legacy"), {
+    domains: ["neuroimaging"],
+    recipe: "legacy",
+    details: {},
+  });
+
+  await writeFile(join(root, "workflows", "retired_recipes.yaml"), "retired: not-a-list\n");
+  await assert.rejects(
+    readSourceDomains(root, await readReleases(root), registry, repository),
+    /Invalid retirement manifest/,
+  );
+});
+
 test("recipes supply each tool's description and OpenRecon flag", async () => {
   const root = await mkdtemp(join(tmpdir(), "catalog-details-"));
   const registry = { neuroimaging: { source_repositories: [repository] } };
