@@ -973,6 +973,10 @@
         "sha256": "690bc891e49e476e58f75ded44bb2929f25b30735e904471ab11f288ced59b46",
         "source": "promotion"
     },
+    "clearswi_1.9.2_20270102": {
+        "sha256": "cc3f4e080c76c84e21bee63db02b2b05ac54d9bd90c35000f7d772e758a26884",
+        "source": "promotion"
+    },
     "clearswi_arm64_1.7.1_20261121": {
         "sha256": "070b4c2cc851c8afdbafbc7b2ded2eddfe377812c364d40df71d2c1f9fcc1582",
         "source": "backfill",
@@ -985,6 +989,10 @@
     },
     "clearswi_arm64_1.9.1_20261230": {
         "sha256": "ce1ca702aa756fa8ab5eafce8133f4026a34b7bfff7f97e0d5406926833eaa79",
+        "source": "promotion"
+    },
+    "clearswi_arm64_1.9.2_20270102": {
+        "sha256": "0b7742435de0deef1bda5dcbb4a13365e0f4a8be5c1c670082f9d72f89aa1422",
         "source": "promotion"
     },
     "clinica_0.10.0_20260722": {
@@ -3006,6 +3014,10 @@
         "source": "backfill",
         "size": 5900271616
     },
+    "mrsimetabolicconnectome_1.0.0_20270102": {
+        "sha256": "5678eabf7221adb12b10c94c31181c0230b117f59c45a502bafc208a4fa1df26",
+        "source": "promotion"
+    },
     "mrsiproc_0.0.1_20230503": {
         "sha256": "a5c44006a18c992d0ead11746e0cc69dafe1e6dc6304b2bd170bc49e102876cd",
         "source": "backfill",
@@ -3526,6 +3538,10 @@
         "sha256": "800c32bb0d61ee393f2b7a35fa0b17f57aa84281448f500711bdddb116921c84",
         "source": "backfill",
         "size": 4815548416
+    },
+    "ospreybids_4.2.1_20270102": {
+        "sha256": "ff16d1e0c97cbf704e933d3f63a5a7a4b3a37b6f63434bef0881480f598b6c0c",
+        "source": "promotion"
     },
     "palm_alpha119_20211220": {
         "sha256": "c2ea017602b94da0818bf8a20ad724b2af0af521900d21469e0d2e67424b3ea5",

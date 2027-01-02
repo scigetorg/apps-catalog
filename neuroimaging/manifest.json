@@ -1,7 +1,7 @@
 {
-    "entries": 876,
+    "entries": 878,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "9a40b124c7c4b2a3e9b73c2247309379c9153fe1"
+        "NeuroDesk/neurocontainers": "2804312432570ef57ddda06981e84501de04f7a0"
     },
     "app_sources": {
         "afni": {
@@ -387,12 +387,14 @@
             "clearswi 1.6.1": "NeuroDesk/neurocontainers",
             "clearswi 1.7.1": "NeuroDesk/neurocontainers",
             "clearswi 1.8.1": "NeuroDesk/neurocontainers",
-            "clearswi 1.9.1": "NeuroDesk/neurocontainers"
+            "clearswi 1.9.1": "NeuroDesk/neurocontainers",
+            "clearswi 1.9.2": "NeuroDesk/neurocontainers"
         },
         "clearswi_arm64": {
             "clearswi_arm64 1.7.1": "NeuroDesk/neurocontainers",
             "clearswi_arm64 1.8.1": "NeuroDesk/neurocontainers",
-            "clearswi_arm64 1.9.1": "NeuroDesk/neurocontainers"
+            "clearswi_arm64 1.9.1": "NeuroDesk/neurocontainers",
+            "clearswi_arm64 1.9.2": "NeuroDesk/neurocontainers"
         },
         "clinica": {
             "clinica 0.10.0": "NeuroDesk/neurocontainers",

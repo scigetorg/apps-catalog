@@ -522,7 +522,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "fe6e405e33c6e9f8ab62fcd2143d8ce3f6cb0ccd830febe039292d2a06bec17b",
+                "size": 1239031839
             },
             "rstudioGUI-rstudio 1.4.1106": {
                 "version": "20211014",
@@ -532,7 +534,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "fe6e405e33c6e9f8ab62fcd2143d8ce3f6cb0ccd830febe039292d2a06bec17b",
+                "size": 1239031839
             },
             "rstudio 2022.07.2": {
                 "version": "20221129",
@@ -542,7 +546,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "341f24d6aab730f56cc6c40f86528c0837b8d32f67bf528c374a1bbecdc93186",
+                "size": 1461526559
             },
             "rstudioGUI-rstudio 2022.07.2": {
                 "version": "20221129",
@@ -552,7 +558,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "341f24d6aab730f56cc6c40f86528c0837b8d32f67bf528c374a1bbecdc93186",
+                "size": 1461526559
             },
             "rstudio 2023.09.1": {
                 "version": "20231207",
@@ -562,7 +570,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "85d32a7b2c6c2296fe1331ca984a8becd4a6229b64798982aac13dfa05a517e5",
+                "size": 1545183232
             },
             "rstudioGUI-rstudio 2023.09.1": {
                 "version": "20231207",
@@ -572,7 +582,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "85d32a7b2c6c2296fe1331ca984a8becd4a6229b64798982aac13dfa05a517e5",
+                "size": 1545183232
             },
             "rstudio 2023.12.1": {
                 "version": "20260211",
@@ -583,7 +595,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "170f948a8394cd4fd6ac9db46a37994e07069dcf063b6f8af8ba1ccdca2f7eaa",
+                "size": 1523945472
             },
             "rstudioGUI-rstudio 2023.12.1": {
                 "version": "20260211",
@@ -594,7 +608,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "170f948a8394cd4fd6ac9db46a37994e07069dcf063b6f8af8ba1ccdca2f7eaa",
+                "size": 1523945472
             },
             "rstudio 2026.12.1": {
                 "version": "20261223",

@@ -11,7 +11,9 @@
                 "license": [
                     "Apache-2.0",
                     "MIT"
-                ]
+                ],
+                "sha256": "28be518ced34f95ea3d1edef4a6f613a9e3a42f7c2f27fcd23868c4ed52f5896",
+                "size": 125149184
             }
         },
         "categories": [
@@ -32,7 +34,9 @@
                 "license": [
                     "Apache-2.0",
                     "MIT"
-                ]
+                ],
+                "sha256": "54ffd6428b5f0de3c78818ca1f579ae800ce753c54cc8052d9c346fe44e3ce9e",
+                "size": 124321792
             }
         },
         "categories": [
@@ -52,7 +56,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.22730963",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "5fb15518153d41704cc132532aceacabc487990435f5fc5b91be1a17d4be3e49",
+                "size": 158490624
             },
             "datalad 1.3.1 arm64": {
                 "version": "20260512",
@@ -63,7 +69,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23996074",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "3b1595601523d3c693546c9a3a97a1725c2e6cac9ecf5671888c700881800cfb",
+                "size": 169955328
             },
             "datalad 1.3.1": {
                 "version": "20260512",
@@ -74,7 +82,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.20685849",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "0ac4ce1fd1c61cd0815ae41d66b0585512e29e479ca4b9f376e41fcf0055334e",
+                "size": 157925376
             },
             "datalad 1.6.5": {
                 "version": "20261001",
@@ -85,7 +95,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23129772",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "fd9a36533720ab8dce6e328afb803ceb5bb34f136b12c9b04c2b1903b3cb2d7e",
+                "size": 179945472
             },
             "datalad 1.7.3": {
                 "version": "20261101",
@@ -96,7 +108,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23905825",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "aa7511f7f67951e37cbfaaa73605e2f4080c57e013ac1eede73a354439a538d4",
+                "size": 180547584
             },
             "datalad 1.8.0": {
                 "version": "20261103",
@@ -107,7 +121,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23995582",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "682766c4be8ee5a4ef1a656fbdfe56dbb06d0744ac448a787316aaca597978bd",
+                "size": 180453376
             },
             "datalad 1.9.0": {
                 "version": "20261228",
@@ -140,7 +156,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.22851276",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "db296cc0f4e46d012327cb8eb8063099a2decd1c25cb70224cc70bce766276df",
+                "size": 170500096
             },
             "datalad_arm64 1.6.5": {
                 "version": "20261001",
@@ -151,7 +169,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23130005",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "a6ef0a2f52e3a7750eeef39f06745d4b080e7eabd53622ec45b18ea156166582",
+                "size": 192036864
             },
             "datalad_arm64 1.7.3": {
                 "version": "20261101",
@@ -162,7 +182,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23875811",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "53d44493a730356f15c74acd7a6b22ed019237d96d9b74967f017f64eb4e6b47",
+                "size": 192630784
             },
             "datalad_arm64 1.8.0": {
                 "version": "20261103",
@@ -173,7 +195,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23969612",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "821ae8b3c247b5f1f42f51e5616436c2aa431e7daa05c126fe045b778a5785cf",
+                "size": 192536576
             },
             "datalad_arm64 1.9.0": {
                 "version": "20261228",
@@ -206,7 +230,9 @@
                 "license": [
                     "Apache-2.0",
                     "MIT"
-                ]
+                ],
+                "sha256": "26020d9845c86bc0c1a14bea599f322b517f25a7a3a68972a25c11f41d4f96a8",
+                "size": 210796544
             }
         },
         "categories": [
@@ -228,7 +254,9 @@
                 "license": [
                     "Apache-2.0",
                     "MIT"
-                ]
+                ],
+                "sha256": "af76f8dd45aaca1307414dbfe53a544d4b679c2b2f012bd98651bc6a7e437b22",
+                "size": 201367552
             }
         },
         "categories": [
@@ -251,7 +279,9 @@
                     "Apache-2.0",
                     "BSD-3-Clause",
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "29ae37770f2304399d2a350c387a29d9bd981af827181f1fe3cc65b6b0bdf7d8",
+                "size": 4079706112
             }
         },
         "categories": [
@@ -274,7 +304,9 @@
                     "Apache-2.0",
                     "BSD-3-Clause",
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "23179256cddf22ebcb381987d8402aaf24e8bc745c81c42e5872a9510331ef92",
+                "size": 4246753280
             }
         },
         "categories": [
@@ -301,7 +333,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "dc7475abc1c66d00c10fda0ac68a237e46faac0cb496f75b35c64ee081a5d489",
+                "size": 202776576
             },
             "globus 3.2.2": {
                 "version": "20230620",
@@ -318,7 +352,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "dc7475abc1c66d00c10fda0ac68a237e46faac0cb496f75b35c64ee081a5d489",
+                "size": 202776576
             },
             "globus 3.2.8": {
                 "version": "20260514",
@@ -335,7 +371,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "b877cefba2932ab6b6a70bf7792d805afd6699d3f8431fb4d61e896459ae68ce",
+                "size": 217841664
             },
             "globusGUI-globus 3.2.8": {
                 "version": "20260514",
@@ -352,7 +390,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "b877cefba2932ab6b6a70bf7792d805afd6699d3f8431fb4d61e896459ae68ce",
+                "size": 217841664
             },
             "globus 3.3.1": {
                 "version": "20261013",
@@ -369,7 +409,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "136eb692efae2313b38a4ef332709ac0a4b4bee1cb746fed3dbc679b7766bc71",
+                "size": 219676672
             },
             "globusGUI-globus 3.3.1": {
                 "version": "20261013",
@@ -386,7 +428,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "136eb692efae2313b38a4ef332709ac0a4b4bee1cb746fed3dbc679b7766bc71",
+                "size": 219676672
             },
             "globus 3.3.2": {
                 "version": "20261023",
@@ -404,7 +448,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "ee724977dd2774191316f20ab451b90a8742c336cd824d17a873a45075a14523",
+                "size": 225120256
             },
             "globusGUI-globus 3.3.2": {
                 "version": "20261023",
@@ -422,7 +468,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "ee724977dd2774191316f20ab451b90a8742c336cd824d17a873a45075a14523",
+                "size": 225120256
             }
         },
         "categories": [
@@ -447,7 +495,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "b1cc1c9de30946aec6ad06f7a0df6bf005dd43c22b7c6a5e080c5c50418f5fd3",
+                "size": 222363648
             },
             "globusGUI-globus_arm64 3.3.1": {
                 "version": "20261013",
@@ -464,7 +514,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "b1cc1c9de30946aec6ad06f7a0df6bf005dd43c22b7c6a5e080c5c50418f5fd3",
+                "size": 222363648
             },
             "globus_arm64 3.3.2": {
                 "version": "20261023",
@@ -482,7 +534,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "472717bd2b9a764040ff7d704f299fb0859266fdffbd584abc1af5688bdc831c",
+                "size": 222244864
             },
             "globusGUI-globus_arm64 3.3.2": {
                 "version": "20261023",
@@ -500,7 +554,9 @@
                         "name": "Globus Connect Personal",
                         "url": "https://www.globus.org/globus-connect-personal"
                     }
-                ]
+                ],
+                "sha256": "472717bd2b9a764040ff7d704f299fb0859266fdffbd584abc1af5688bdc831c",
+                "size": 222244864
             }
         },
         "categories": [
@@ -519,7 +575,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25548548",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "895957f019de833c85258bb0569875ef6ddc2435b4cc534659d1ded02f2029df",
+                "size": 360464384
             }
         },
         "categories": [
@@ -539,7 +597,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25548546",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "e03a051f3e3ea6fcfc76e80214f6c6dca84d803b99e518f4ace5ced0ab4cf9cf",
+                "size": 341872640
             }
         },
         "categories": [
@@ -559,7 +619,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23997953",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "9a67454ae640c4d057afa96d7c85261b65a7a13928c3d1968202f4dad88e3b48",
+                "size": 1319981056
             }
         },
         "categories": [
@@ -579,7 +641,9 @@
                 "license": [
                     "AGPL-3.0-or-later",
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "e790ddafb805fe53b8451b083387e9de973131518f7b535472588a95e840543c",
+                "size": 827551744
             }
         },
         "categories": [
@@ -599,7 +663,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23129885",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "66b48c23161fc1d57b689262e47a1b9684bc97674502aeab50bdd95c4b301926",
+                "size": 1218908160
             },
             "jidt 1.6": {
                 "version": "20260608",
@@ -610,7 +676,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.20780351",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "b02676e166501012277ada8b62ce357a0c8d388509a73c28885234504c0dbaad",
+                "size": 1218756608
             }
         },
         "categories": [
@@ -632,7 +700,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreofficeGUI-libreoffice 26.2.4": {
                 "version": "20260613",
@@ -644,7 +714,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreofficeWriterGUI-libreoffice 26.2.4": {
                 "version": "20260613",
@@ -656,7 +728,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreofficeCalcGUI-libreoffice 26.2.4": {
                 "version": "20260613",
@@ -668,7 +742,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreofficeImpressGUI-libreoffice 26.2.4": {
                 "version": "20260613",
@@ -680,7 +756,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreofficeDrawGUI-libreoffice 26.2.4": {
                 "version": "20260613",
@@ -692,7 +770,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreofficeBaseGUI-libreoffice 26.2.4": {
                 "version": "20260613",
@@ -704,7 +784,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreofficeMathGUI-libreoffice 26.2.4": {
                 "version": "20260613",
@@ -716,7 +798,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0db25bbd6e8472a069cf02d0dda7ba16d8b4ea38b95261feeeef9deaaac17cf1",
+                "size": 516345856
             },
             "libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -728,7 +812,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreofficeGUI-libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -740,7 +826,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreofficeWriterGUI-libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -752,7 +840,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreofficeCalcGUI-libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -764,7 +854,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreofficeImpressGUI-libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -776,7 +868,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreofficeDrawGUI-libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -788,7 +882,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreofficeBaseGUI-libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -800,7 +896,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreofficeMathGUI-libreoffice 26.8.2.2": {
                 "version": "20261031",
@@ -812,7 +910,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "0a1a5df152434e4ddd9d86fbd0948bc339b38a874e96813c0f809dff43c68366",
+                "size": 519122944
             },
             "libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -824,7 +924,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreofficeGUI-libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -836,7 +938,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreofficeWriterGUI-libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -848,7 +952,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreofficeCalcGUI-libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -860,7 +966,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreofficeImpressGUI-libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -872,7 +980,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreofficeDrawGUI-libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -884,7 +994,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreofficeBaseGUI-libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -896,7 +1008,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreofficeMathGUI-libreoffice 26.8.3.1": {
                 "version": "20261113",
@@ -908,7 +1022,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "9a95dd3142e7a2d827a7d83fa710a090f4cfdbe417b6f61cb94737781b0498b2",
+                "size": 519901184
             },
             "libreoffice 26.8.4.1": {
                 "version": "20261223",
@@ -1032,7 +1148,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreofficeGUI-libreoffice_arm64 26.8.2.2": {
                 "version": "20261031",
@@ -1044,7 +1162,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreofficeWriterGUI-libreoffice_arm64 26.8.2.2": {
                 "version": "20261031",
@@ -1056,7 +1176,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreofficeCalcGUI-libreoffice_arm64 26.8.2.2": {
                 "version": "20261031",
@@ -1068,7 +1190,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreofficeImpressGUI-libreoffice_arm64 26.8.2.2": {
                 "version": "20261031",
@@ -1080,7 +1204,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreofficeDrawGUI-libreoffice_arm64 26.8.2.2": {
                 "version": "20261031",
@@ -1092,7 +1218,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreofficeBaseGUI-libreoffice_arm64 26.8.2.2": {
                 "version": "20261031",
@@ -1104,7 +1232,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreofficeMathGUI-libreoffice_arm64 26.8.2.2": {
                 "version": "20261031",
@@ -1116,7 +1246,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "8727ea5a79a937ce54f6e1f53e1d85d98e3994e1a39e54ebc4cf464f08162986",
+                "size": 510550016
             },
             "libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1128,7 +1260,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreofficeGUI-libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1140,7 +1274,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreofficeWriterGUI-libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1152,7 +1288,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreofficeCalcGUI-libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1164,7 +1302,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreofficeImpressGUI-libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1176,7 +1316,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreofficeDrawGUI-libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1188,7 +1330,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreofficeBaseGUI-libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1200,7 +1344,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreofficeMathGUI-libreoffice_arm64 26.8.3.1": {
                 "version": "20261113",
@@ -1212,7 +1358,9 @@
                 "license": [
                     "LGPL-3.0-or-later",
                     "MPL-2.0"
-                ]
+                ],
+                "sha256": "b3bb1a33b748461a4517c6ddcc251011ffa89815a7a7a9c2a97df56df14c6811",
+                "size": 511361024
             },
             "libreoffice_arm64 26.8.4.1": {
                 "version": "20261223",
@@ -1342,7 +1490,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "411ba2a2c2c26128dae5e8c5af95e837b06a441e214612346737fb0620fec420",
+                "size": 5907632128
             },
             "matlab 2022b": {
                 "version": "20250124",
@@ -1359,7 +1509,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "4ad1edca9ad198e4297f07df40964a3041bb3d29ed2c1b7c8fa03d7ffa7a3dcc",
+                "size": 7930277888
             },
             "matlabGUI-matlab 2022b": {
                 "version": "20250124",
@@ -1376,7 +1528,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "4ad1edca9ad198e4297f07df40964a3041bb3d29ed2c1b7c8fa03d7ffa7a3dcc",
+                "size": 7930277888
             },
             "matlab 2023b": {
                 "version": "20250121",
@@ -1393,7 +1547,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "e7f8469739b72683ffb4094908c63b90e236697e2656f7a9f8ea8fc8fa217759",
+                "size": 7253098496
             },
             "matlabGUI-matlab 2023b": {
                 "version": "20250121",
@@ -1410,7 +1566,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "e7f8469739b72683ffb4094908c63b90e236697e2656f7a9f8ea8fc8fa217759",
+                "size": 7253098496
             },
             "matlab 2024b": {
                 "version": "20250117",
@@ -1427,7 +1585,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "10852c630fa26f24f5f63718d23490b6cad325c90d85d4fa32555f3552d56cd3",
+                "size": 7450484736
             },
             "matlabGUI-matlab 2024b": {
                 "version": "20250117",
@@ -1444,7 +1604,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "10852c630fa26f24f5f63718d23490b6cad325c90d85d4fa32555f3552d56cd3",
+                "size": 7450484736
             },
             "matlab 2025b": {
                 "version": "20260406",
@@ -1461,7 +1623,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "f0d95b46e14f3524eb2aa51f7cbba570073005a58606c5d0471a3797f42cd457",
+                "size": 6902284288
             },
             "matlab 2026b": {
                 "version": "20261215",
@@ -1479,7 +1643,9 @@
                         "name": "MATLAB",
                         "url": "https://www.mathworks.com/products/matlab.html"
                     }
-                ]
+                ],
+                "sha256": "190350442cad3fa7714159d2bfd957ebcd0cdfdaa46c3be55fff92408b8f7cf4",
+                "size": 7313461248
             }
         },
         "categories": [
@@ -1501,7 +1667,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.24498222",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "229709295ecd36a2719fa8482775c31aa81e9b2d67a1052f633e1c2a53cb1720",
+                "size": 187125760
             },
             "nextflow 26.10.8": {
                 "version": "20261212",
@@ -1512,7 +1680,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25402625",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "320d4ae0a723fe05497c1a70f5d6939a2e9c08f9efec541c42c214339a925e6e",
+                "size": 187133952
             },
             "nextflow 26.10.9": {
                 "version": "20261222",
@@ -1545,7 +1715,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.24493388",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "b4b56a5735697efd3910c630187f6abd70ff3fc4e254b4926696b13ff38c3815",
+                "size": 184463360
             },
             "nextflow_arm64 26.10.8": {
                 "version": "20261212",
@@ -1556,7 +1728,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25402472",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "eaaf8d19775b37418ebda9756c5b5e8e3e0d7ee8fdc97610bc9d8bcb8cd64d03",
+                "size": 184471552
             },
             "nextflow_arm64 26.10.9": {
                 "version": "20261222",
@@ -1590,7 +1764,9 @@
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "eb0d0c2fe4c18ca2adc54db6f3219f621bd39579102c3ceb0836ab69e9c1fa6a",
+                "size": 1011216384
             }
         },
         "categories": [
@@ -1650,7 +1826,9 @@
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "a1d56a3111352dfbdb36fbedc3249d77e8063038fd2afa336bb3b392abb72f4f",
+                "size": 992440320
             }
         },
         "categories": [
@@ -1785,7 +1963,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.24514954",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "7b69a94957400ff00efa0f7ad35c6b7a017121b00b4f5d1b5eb72b01db3600a1",
+                "size": 71045120
             },
             "rclone 1.76.1": {
                 "version": "20261213",
@@ -1796,7 +1976,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25402620",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "e84db700a0cb6f85e3850d2ba5ddc454594b61f7413ba2ed37413e071262f427",
+                "size": 70664192
             }
         },
         "categories": [
@@ -1816,7 +1998,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.24514952",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "f6728511b672a4731bfe271de894be1088ef8ee8f49deee4cbb92d71fe7e9efb",
+                "size": 67026944
             },
             "rclone_arm64 1.76.1": {
                 "version": "20261213",
@@ -1827,7 +2011,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25402464",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "ac97e080bdb823305d82d570be30e1122b2662eb35ef5602d7196356cf6c833d",
+                "size": 66662400
             }
         },
         "categories": [
@@ -1846,7 +2032,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931779",
                 "license": [
                     "LGPL-2.1+"
-                ]
+                ],
+                "sha256": "e0fee25d46348b5ae439836eb4c873d99064af3030a9787aab838e9d3bc2cc22",
+                "size": 745279519
             },
             "root 6.24.06": {
                 "version": "20261013",
@@ -1857,7 +2045,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23630330",
                 "license": [
                     "LGPL-2.1-or-later"
-                ]
+                ],
+                "sha256": "7bd8da24b1a4aa8dfa838d046bfcbac262ee1cef04749e24389ac623f1ea2767",
+                "size": 780230656
             }
         },
         "categories": [
@@ -1877,7 +2067,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.23444151",
                 "license": [
                     "LGPL-2.1-or-later"
-                ]
+                ],
+                "sha256": "a7d97a4b10fea2a5a0328e237050039b0b8b2b276b0887c8a29d0bb7e10db9b9",
+                "size": 1007824896
             }
         },
         "categories": [
@@ -1896,7 +2088,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "fe6e405e33c6e9f8ab62fcd2143d8ce3f6cb0ccd830febe039292d2a06bec17b",
+                "size": 1239031839
             },
             "rstudioGUI-rstudio 1.4.1106": {
                 "version": "20211014",
@@ -1906,7 +2100,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18932040",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "fe6e405e33c6e9f8ab62fcd2143d8ce3f6cb0ccd830febe039292d2a06bec17b",
+                "size": 1239031839
             },
             "rstudio 2022.07.2": {
                 "version": "20221129",
@@ -1916,7 +2112,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "341f24d6aab730f56cc6c40f86528c0837b8d32f67bf528c374a1bbecdc93186",
+                "size": 1461526559
             },
             "rstudioGUI-rstudio 2022.07.2": {
                 "version": "20221129",
@@ -1926,7 +2124,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931532",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "341f24d6aab730f56cc6c40f86528c0837b8d32f67bf528c374a1bbecdc93186",
+                "size": 1461526559
             },
             "rstudio 2023.09.1": {
                 "version": "20231207",
@@ -1936,7 +2136,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "85d32a7b2c6c2296fe1331ca984a8becd4a6229b64798982aac13dfa05a517e5",
+                "size": 1545183232
             },
             "rstudioGUI-rstudio 2023.09.1": {
                 "version": "20231207",
@@ -1946,7 +2148,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931380",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "85d32a7b2c6c2296fe1331ca984a8becd4a6229b64798982aac13dfa05a517e5",
+                "size": 1545183232
             },
             "rstudio 2023.12.1": {
                 "version": "20260211",
@@ -1957,7 +2161,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "170f948a8394cd4fd6ac9db46a37994e07069dcf063b6f8af8ba1ccdca2f7eaa",
+                "size": 1523945472
             },
             "rstudioGUI-rstudio 2023.12.1": {
                 "version": "20260211",
@@ -1968,7 +2174,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.18931290",
                 "license": [
                     "AGPL-3.0"
-                ]
+                ],
+                "sha256": "170f948a8394cd4fd6ac9db46a37994e07069dcf063b6f8af8ba1ccdca2f7eaa",
+                "size": 1523945472
             },
             "rstudio 2026.12.1": {
                 "version": "20261223",
@@ -2011,7 +2219,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468094",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "6f3de0bc408f488eec2375ffced21f076d5e87327b9f4e84f791a6b362669835",
+                "size": 298827776
             }
         },
         "categories": [
@@ -2031,7 +2241,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25470858",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "26f5ba97b96516af8646090785991648ae7ad935b5d78113d8e5e569379b05d3",
+                "size": 297123840
             }
         },
         "categories": [
@@ -2051,7 +2263,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468361",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "1278b54db9728eed879cb3afbea6902d5846e829e00a0c5f9511667f07affc46",
+                "size": 292491264
             },
             "Usagi-usagi 1.4.3": {
                 "version": "20261220",
@@ -2062,7 +2276,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468361",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "1278b54db9728eed879cb3afbea6902d5846e829e00a0c5f9511667f07affc46",
+                "size": 292491264
             }
         },
         "categories": [
@@ -2081,7 +2297,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25509461",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "b90642edce0f05a0289a802ff444cdee4902973a5afc70e6dd1cd56aa513f6d5",
+                "size": 290230272
             },
             "Usagi-usagi_arm64 1.4.3": {
                 "version": "20261220",
@@ -2092,7 +2310,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25509461",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "b90642edce0f05a0289a802ff444cdee4902973a5afc70e6dd1cd56aa513f6d5",
+                "size": 290230272
             }
         },
         "categories": [
@@ -2111,7 +2331,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "70b633123cee186973b98f1dd250005ef1d6dd0169101a8387c6eb2f02f57837",
+                "size": 311267328
             },
             "WhiteRabbit-whiterabbit 1.0.0": {
                 "version": "20261220",
@@ -2122,7 +2344,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "70b633123cee186973b98f1dd250005ef1d6dd0169101a8387c6eb2f02f57837",
+                "size": 311267328
             },
             "Rabbit-in-a-Hat-whiterabbit 1.0.0": {
                 "version": "20261220",
@@ -2133,7 +2357,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468146",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "70b633123cee186973b98f1dd250005ef1d6dd0169101a8387c6eb2f02f57837",
+                "size": 311267328
             }
         },
         "categories": [
@@ -2153,7 +2379,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "9a8644939d0eba4fd2bf365177b3566723cc523f2e4ada873989012195bee9c9",
+                "size": 309641216
             },
             "WhiteRabbit-whiterabbit_arm64 1.0.0": {
                 "version": "20261220",
@@ -2164,7 +2392,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "9a8644939d0eba4fd2bf365177b3566723cc523f2e4ada873989012195bee9c9",
+                "size": 309641216
             },
             "Rabbit-in-a-Hat-whiterabbit_arm64 1.0.0": {
                 "version": "20261220",
@@ -2175,7 +2405,9 @@
                 "doi": "https://doi.org/10.5281/zenodo.25468108",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "9a8644939d0eba4fd2bf365177b3566723cc523f2e4ada873989012195bee9c9",
+                "size": 309641216
             }
         },
         "categories": [
