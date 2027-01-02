@@ -6101,7 +6101,7 @@
                 "statistics",
                 "programming"
             ],
-            "description": "R-INLA is a package in R that do approximate Bayesian inference for Latent Gaussian Models.",
+            "description": "R-INLA is a package in R that do approximate Bayesian inference for Latent Gaussian Models. Known issue in R-INLA/25.06.22-foss-2025a (EESSI/2025.06): models fail to fit with the default settings because the inla.mkl binary is missing. Workaround (tested on x86_64 only): after library(INLA) and before fitting, run inla.setOption(inla.call = system.file(\"bin/linux/64bit/inla.run\", package = \"INLA\")). Upstream issue: https://github.com/EESSI/software-layer/issues/2021",
             "homepage": "https://www.r-inla.org",
             "apps": {
                 "R-INLA 25.06.22 (EESSI/2025.06)": {
