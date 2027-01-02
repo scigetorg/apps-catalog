@@ -241,7 +241,7 @@ test("verifies public bytes, content type, and CORS after deployment", async () 
     apiToken: "api-token",
     delayMs: 0,
     fetchImpl: async (url) => {
-      if (url.includes("api.cloudflare.com"))
+      if (new URL(url).hostname === "api.cloudflare.com")
         return ok({ subdomain: { url: "https://apps-json.example.workers.dev" } });
       const path = new URL(url).pathname;
       const seen = (transientCounts.get(path) || 0) + 1;
@@ -367,7 +367,7 @@ test("verifies precomputed assets with bounded concurrency", async () => {
     attempts: 1,
     assets,
     fetchImpl: async (url) => {
-      if (url.includes("api.cloudflare.com"))
+      if (new URL(url).hostname === "api.cloudflare.com")
         return ok({ subdomain: { url: "https://apps-json.example.workers.dev" } });
       const path = new URL(url).pathname;
       started.push(path);
