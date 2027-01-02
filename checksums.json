@@ -1,1 +1,714 @@
-{}
+{
+    "afni_26.3.18_20261222": {
+        "sha256": "4bd3f4e928145e15c087d9711fbd37beb4c78fb597d41de92184fd4e7a09240c",
+        "source": "promotion"
+    },
+    "afni_arm64_26.3.18_20261222": {
+        "sha256": "3109723525fc57246a6a6552ced49c79c55ebdf590b5ce252dae83901652fcd8",
+        "source": "promotion"
+    },
+    "aidamri_3.1.0_20261226": {
+        "sha256": "a3f96c2acf7eb2770412b637803b45a491414880ba56953a955ce7f9f943c4a0",
+        "source": "promotion"
+    },
+    "aidamri_arm64_3.1.0_20261226": {
+        "sha256": "43dc4714f2211ce13e937eed0996d8735b8d139c8cc5e562f2602916ff257da3",
+        "source": "promotion"
+    },
+    "ants-denoise_0.5.20261225_20261225": {
+        "sha256": "a0c3972009fb270a136d0a61deed23ecdbb7ffc5a46e4aa400d9402ac629cc8a",
+        "source": "promotion"
+    },
+    "ants-denoise_0.5.20261230_20261230": {
+        "sha256": "22c89bbd64d241f07646aa01d713eb9c1cd7a2a10bd51f0f9f623b53878bd8e3",
+        "source": "promotion"
+    },
+    "ants-webapp_0.7.20261219_20261225": {
+        "sha256": "6b0b48c2efc870e01838f8d13c7a4b9a0c79328dcf2223140450916cf3648d83",
+        "source": "promotion"
+    },
+    "ants-webapp_0.7.20261230_20261230": {
+        "sha256": "e1e5de21828dbc97bd3c0bc47c5b5fdc197af431667d26379878e56733fc0ff7",
+        "source": "promotion"
+    },
+    "aria-report_0.2.20261219_20261225": {
+        "sha256": "143f2b969e6561885aad97ea72e20b59c3e7954f15d571a68897a965c3237a91",
+        "source": "promotion"
+    },
+    "aria-report_0.2.20261230_20261230": {
+        "sha256": "eae014079e6efdccd7f052f89f0b4648d2d4c82d86f51d4ac7a747680e994f2f",
+        "source": "promotion"
+    },
+    "ashs_2.0.0_20261227": {
+        "sha256": "4dc62f2833bd637c82e95b7e3d93d5ddcb15ddd6c78a1af784d3bf22afd2c50a",
+        "source": "promotion"
+    },
+    "asl-perfusion_0.1.20261230_20261230": {
+        "sha256": "4298f58ed2105c974ebbb70bb2931374ae8692655391a1f1cc07260b3adc50b7",
+        "source": "promotion"
+    },
+    "aurora_0.2.20261226_20261227": {
+        "sha256": "64f5c9e7fe860691340170e5702245e14d9e3fd02653fc0de888af657eb488aa",
+        "source": "promotion"
+    },
+    "aurora_0.2.20261230_20261230": {
+        "sha256": "8fe70d3bdb7c24a638df7d8da4db7555f65e484ce753078b16000c4f9a59f7bb",
+        "source": "promotion"
+    },
+    "b1-b0-mapping_0.2.20261225_20261225": {
+        "sha256": "68ede45508f7140bacee6a631624ce49748386b1819a1853d238013d2e8bd0f1",
+        "source": "promotion"
+    },
+    "b1-b0-mapping_0.2.20261230_20261231": {
+        "sha256": "31c96f2f357d64cd2c2989c84bdf7904ddb573369c0f01f4c8bd34217dfae39b",
+        "source": "promotion"
+    },
+    "bart_1.0.00_20261226": {
+        "sha256": "e54bb4f34627955a46d3e5f46476659483b55f259e1e6fac5b42fd98576873b5",
+        "source": "promotion"
+    },
+    "bart_arm64_1.0.00_20261226": {
+        "sha256": "003c480eeb6194901e4582d32493f7b2ce72a6141eca06678f37f2b5e2db79f5",
+        "source": "promotion"
+    },
+    "biodiverse_arm64_6.0.0_20261225": {
+        "sha256": "c71b1dad095760b7639f2d445621e9460a36e0fad2c47c1e0ca9877912c1e13b",
+        "source": "promotion"
+    },
+    "bison_0.3.20261219_20261225": {
+        "sha256": "60ac7578c3b097b2032fab84f265dbcf9da9f2a2a8bab7bb43cf36dce4571667",
+        "source": "promotion"
+    },
+    "bison_0.3.20261230_20261231": {
+        "sha256": "90747b8a11b5b96311f2abb669d97b2fe34728592c1067fa6d85580a770e2533",
+        "source": "promotion"
+    },
+    "brain-extraction_0.7.20261219_20261224": {
+        "sha256": "a975890c3983441088f4baa3be2e72932f1c9ba361c5bba7ee544a968f0fd94e",
+        "source": "promotion"
+    },
+    "brain-extraction_0.7.20261230_20261231": {
+        "sha256": "c80bd05bf07416f8fdf75bdf3dcf8277acaa06d47c3abeb08ad33431b327f05e",
+        "source": "promotion"
+    },
+    "brainchomp_0.3.20261219_20261225": {
+        "sha256": "641e7a81923b5f7037f2884027294012687d070f9659c80893e91b15046f3ffd",
+        "source": "promotion"
+    },
+    "brainchomp_0.3.20261230_20261231": {
+        "sha256": "369e7acf814b713f32ef815ccc8b42cce3ad47e944358c2d0e3a0cedda15a8f7",
+        "source": "promotion"
+    },
+    "brainchop_0.2.20261219_20261224": {
+        "sha256": "e3b7fd2da74f304a11b7dd4e3db5dea4c756b6b0fa25675a265d1ad28c0df1c0",
+        "source": "promotion"
+    },
+    "brainchop_0.2.20261230_20261231": {
+        "sha256": "fa4ddd9a33edff186eec1e3505228bee740e0b253dd0b6c13f77366007bdd300",
+        "source": "promotion"
+    },
+    "brainlesion_1.1.0_20270101": {
+        "sha256": "6732483781b88dc502da69f8963b08d62eaf4f820ea3cbcc3b94961299e92a80",
+        "source": "promotion"
+    },
+    "brainnetviewer_2.0.0_20261227": {
+        "sha256": "4d52702d33c1882b70c03c13abc770f9ce71e22b7769ab2d2cd0ca64c207cb27",
+        "source": "promotion"
+    },
+    "brainvisa_6.0.41_20261224": {
+        "sha256": "2f6bec19fbce65ace346068e4409abf418358da62078fe24af33d6a3ed7f8307",
+        "source": "promotion"
+    },
+    "brkraw_0.6.2_20261225": {
+        "sha256": "a4a70edff6495c584369c5af25a73a9fa33065d0e6fa46e485775c4668f3ca35",
+        "source": "promotion"
+    },
+    "brkraw_arm64_0.6.2_20261225": {
+        "sha256": "87b3597e123a6b4f5ce14f5c8c568ac07c5b20afea54019cfe6ed8b81d1466d8",
+        "source": "promotion"
+    },
+    "browserqc_1.8.20261225_20261225": {
+        "sha256": "4235ac1db23577294b50978f8fad6ea12a93f54affff109b89a62f4409e48d46",
+        "source": "promotion"
+    },
+    "browserqc_1.8.20261230_20270101": {
+        "sha256": "79c104a4f260736eef719c56ca7c79002d1e7a67a1ee9c5a63759fde4ac32434",
+        "source": "promotion"
+    },
+    "calmar_0.13.20261219_20261225": {
+        "sha256": "a65d59597d77c55a412590136f419264b8a05a2a69823e0f04fb002bab6954ec",
+        "source": "promotion"
+    },
+    "carotid-flow_0.5.20261225_20261225": {
+        "sha256": "687d0f29bc1aad67990262c721655ab86d7d084050a9abede5635744dc38e70d",
+        "source": "promotion"
+    },
+    "carotid-flow_0.5.20261230_20270101": {
+        "sha256": "62c4d3dff40ddd6e733a2462a4b4ee1ec8b7fd93bcd62be129c04dc1f52a9cbb",
+        "source": "promotion"
+    },
+    "cartilage-t1rho_0.2.20261225_20261225": {
+        "sha256": "8c8a9bbd451980b6e17f490ece7f833c6132f15d5930b7d4cf170673b0b8a4a2",
+        "source": "promotion"
+    },
+    "cartilage-t1rho_0.2.20261230_20270101": {
+        "sha256": "57f9f53c475200b087013d66c0d265acabf3cd66150e18e3836f81685698060b",
+        "source": "promotion"
+    },
+    "cellpose3_3.1.1.3_20261230": {
+        "sha256": "154de24f333e6707ff8678631c2e07929ebd385fb1c36f23d772085a70930bec",
+        "source": "promotion"
+    },
+    "cellpose3_arm64_3.1.1.3_20261230": {
+        "sha256": "5e6eee0a837e8d6a187ba8d2696beea75e6d476131bb25228bc6c7ea3ad0dc9f",
+        "source": "promotion"
+    },
+    "cellpose_4.3.0_20261223": {
+        "sha256": "27cdd3d5edae3e177603c4b6d894bb7bbee48ba00d8125575b4168344e2d8208",
+        "source": "promotion"
+    },
+    "cest-mri_0.2.20261225_20261225": {
+        "sha256": "4d11bbc5cf3a54d8ae3d23c52b75b846fe57d9eaa6df651e8821cc730a992995",
+        "source": "promotion"
+    },
+    "chimera-brainparcellation_0.5.0_20261227": {
+        "sha256": "ac46978c39b1f47aba1ba44e7823f3af32f341e3306b59cb7383a5555570c1fb",
+        "source": "promotion"
+    },
+    "clearswi_1.9.1_20261230": {
+        "sha256": "690bc891e49e476e58f75ded44bb2929f25b30735e904471ab11f288ced59b46",
+        "source": "promotion"
+    },
+    "clearswi_arm64_1.9.1_20261230": {
+        "sha256": "ce1ca702aa756fa8ab5eafce8133f4026a34b7bfff7f97e0d5406926833eaa79",
+        "source": "promotion"
+    },
+    "cloudcompare_2.13.2_20261223": {
+        "sha256": "04fdb7370208bf917c801d18a93e267948fd31db0d66c4a5e389442b5848ff50",
+        "source": "promotion"
+    },
+    "cloudcompare_2.14.0_20261225": {
+        "sha256": "d092bd683ffefd1c55825507e74f329621a40409c7a05e95b3a064fb1f3bdd15",
+        "source": "promotion"
+    },
+    "cloudcompare_arm64_2.13.2_20261223": {
+        "sha256": "2f7f2fd3e8da75a4fd08580aa08e5b7d23311471300f9d6f4970978024d0f87e",
+        "source": "promotion"
+    },
+    "cloudcompare_arm64_2.14.0_20261225": {
+        "sha256": "bc957c751b00076df5b1d0cdf341655772f4535fb2b1570254651af63a65c221",
+        "source": "promotion"
+    },
+    "clowder_0.1.0_20261224": {
+        "sha256": "10881bd92e26c4612f47c3ceacfa06fe4398d7637df903c4367a7d9d50114014",
+        "source": "promotion"
+    },
+    "clowder_arm64_0.1.0_20261224": {
+        "sha256": "53f3ef57f9aac8813799e8259c5a5ecc763531d7bffe5e03e0d565494a5e86ee",
+        "source": "promotion"
+    },
+    "cmtk_3.4.0_20261227": {
+        "sha256": "38fbd49900e844b7666da2858ed5184ebdfffbee4099f12eda3f299fc965a6ec",
+        "source": "promotion"
+    },
+    "code_240320_20261229": {
+        "sha256": "4615992b44132e80636c4d90ee1a69549539f963cca3c62f2ddd01adbfa5c198",
+        "source": "promotion"
+    },
+    "code_arm64_240320_20261229": {
+        "sha256": "a088f6f407c7be8de6b8da66e3d85fe7965252f2c455036562933c748e870384",
+        "source": "promotion"
+    },
+    "connectomeworkbench_2.1.0_20261222": {
+        "sha256": "83dcf99fe6b3fb50f52cd81bbcd10f532014d4fe53d2c2f53ad793fdb24b68d4",
+        "source": "promotion"
+    },
+    "connectomeworkbench_arm64_2.1.0_20261222": {
+        "sha256": "5e72ddae116c3bdefab6bfce61b9f7e34a9e434f16dcd08479832976b3d051e1",
+        "source": "promotion"
+    },
+    "cryocare_0.3.0_20261231": {
+        "sha256": "c35a5422fcf6193fd847e2eb83ed372ab175411832aa12761a6f4ce6d27e6785",
+        "source": "promotion"
+    },
+    "cryodrgn_4.3.2_20261231": {
+        "sha256": "d2f743845aa836af9e73dafce5f749ac78ec71eadddcd63f907e61eb6e0f590c",
+        "source": "promotion"
+    },
+    "cryodrgn_arm64_4.3.2_20261231": {
+        "sha256": "34594d65904ff103d6c8b40b5553592428cab4abc9703e67bf57b3d910bb345f",
+        "source": "promotion"
+    },
+    "cryosparc_1.0.0_20261221": {
+        "sha256": "5d2ac5d7d328c2b4aad1a61af3b648a280794707625006a7dedf0bffbfe5e5c1",
+        "source": "promotion"
+    },
+    "datalad_1.9.0_20261228": {
+        "sha256": "60c2cfc05d2b3f68fe7ce0ea11b368874f419251296e23702fb051ef1f21365f",
+        "source": "promotion"
+    },
+    "datalad_arm64_1.9.0_20261228": {
+        "sha256": "118f5ecf31c51296962df89810a7030b0415870861b5ec77d589363de5039e14",
+        "source": "promotion"
+    },
+    "dce-mri_0.2.20261225_20261225": {
+        "sha256": "cee8a775b9d8466f4c050cead7b6a7185693d2e87a8673146b641f19de0809aa",
+        "source": "promotion"
+    },
+    "deepwmh_1.0.1_20261226": {
+        "sha256": "43404f8dea2b25997b70b4a4164d038b117e21119842c7442523d6ca3c42db44",
+        "source": "promotion"
+    },
+    "deface_1.7.20261224_20261227": {
+        "sha256": "a3d78412be19413a1acaa340ef35af09ae83fb972c3eb8ef21073388b7c903ab",
+        "source": "promotion"
+    },
+    "deface_1.8.20261227_20261227": {
+        "sha256": "0e01e4d106e159ed4384a76325136f4bcc5e8e3f75c31b34d55b0e19e0912d8e",
+        "source": "promotion"
+    },
+    "degibbs_0.5.20261219_20261224": {
+        "sha256": "c431e64a1efd97fad31869cd9ceef5a6acde5a36814c627c9dc77b23fef6bdb5",
+        "source": "promotion"
+    },
+    "dixon-fat_0.2.20261225_20261225": {
+        "sha256": "c0773d848df249416c083e5f84e276047c776ae200d36a6e925692a8d9d4385d",
+        "source": "promotion"
+    },
+    "drishti_3.2.0_20261230": {
+        "sha256": "4f8decbcf129c5d2519e6660085726ad572e58b4836eeccb92969246ec20ee5a",
+        "source": "promotion"
+    },
+    "dsc-mri_0.2.20261225_20261225": {
+        "sha256": "c669ce6533d3e7835f70b12888b25876f124ec5d09bca7a7080f039707f94c50",
+        "source": "promotion"
+    },
+    "dsistudio_2026.7.25_20261226": {
+        "sha256": "9af0821bf3372312f8dc793ce6c38f1fb4cce7d1dac760af9a084fdd9c21e39a",
+        "source": "promotion"
+    },
+    "dwi2trx_0.11.20261220_20261225": {
+        "sha256": "0de3760539acada3b7e129817bb971883712843b0b85862f54b87c35bd7c2e75",
+        "source": "promotion"
+    },
+    "dwicorrect_0.3.20261222_20261225": {
+        "sha256": "589b2e6d92ac24b6b35816219de9a6246d33ecb714e8ec6e56686033c14d8489",
+        "source": "promotion"
+    },
+    "dwidenoise_0.5.20261219_20261225": {
+        "sha256": "ea949f1ef0b72d1263eba1dee165fe12973223ae7d108478ba8c75dbd04279dc",
+        "source": "promotion"
+    },
+    "edgereg_0.6.20261219_20261225": {
+        "sha256": "5e1f30eb46ebfa6d6417e2078dd77c6617961e42b75abbec6138e103319f6123",
+        "source": "promotion"
+    },
+    "elastix-webapp_0.6.20261219_20261225": {
+        "sha256": "a2086d20ef29cc1d1d96fdd6a7dd7509b5fea57280da89fa7a71430849b50343",
+        "source": "promotion"
+    },
+    "ezbids_1.1.0_20270101": {
+        "sha256": "a4d646338cf759fc2df8c05bad947d5786f55a5fdf381ad56aca241424c5bc8b",
+        "source": "promotion"
+    },
+    "frugaleda_1.0.0_20261231": {
+        "sha256": "49536e67aa0c47b8fb0c2b8d9cb7cc5e639ee1c164e9eba043933d591186e329",
+        "source": "promotion"
+    },
+    "frugaleda_arm64_1.0.0_20261231": {
+        "sha256": "bd0472c85db07648d7eb3293a9015d1d80a9e116399058f757608e4650130375",
+        "source": "promotion"
+    },
+    "gliomoda-webapp_0.3.20261226_20261227": {
+        "sha256": "3b943ce6b142466e52476613e85c641485d8e95d374eaf287c2386eb7a4a5111",
+        "source": "promotion"
+    },
+    "greedy_0.10.20261124_20261225": {
+        "sha256": "edf7892f19263ef9ecc3a4b9b36a8dc6c57c5f7f15fe6bcddee8d5acd221c191",
+        "source": "promotion"
+    },
+    "hippunfold_0.2.20261219_20261225": {
+        "sha256": "5df8ff234aaf8fe7dfbb564a0faa49041bcc9f8e469bb0d80008faf7c296d2be",
+        "source": "promotion"
+    },
+    "histo2mri_0.2.0_20261228": {
+        "sha256": "7a4dcdf437de6ebca7ed37f667c4a235060a1503060d387cce73532d63c3a9eb",
+        "source": "promotion"
+    },
+    "histo2mri_arm64_0.2.0_20261228": {
+        "sha256": "e541f60ca9a3b2f520b549a6fe0a2f934fcfb6bbaf1733189043427c540ccb32",
+        "source": "promotion"
+    },
+    "hmc_0.7.20261219_20261225": {
+        "sha256": "ea0fcfe983586f67c3bd95888b6d1a14feb9d613c119eb2d4e1da7156ccf0776",
+        "source": "promotion"
+    },
+    "imod_5.1.13_20261231": {
+        "sha256": "81a24a5d8a59452bb078ded33a813ae814a2df76841ab10c28fc90897cfd0a32",
+        "source": "promotion"
+    },
+    "isonet_2.1.0_20261231": {
+        "sha256": "44b954cad7d38d1d89a9498e175750b0b4ec9bd2571fec3b8916eab5fa993fbb",
+        "source": "promotion"
+    },
+    "isonet_arm64_2.1.0_20261231": {
+        "sha256": "8208fd342034747fcbed04868bfdc5a90d127b5b9b451ae503074dec3d761e14",
+        "source": "promotion"
+    },
+    "itksnap_4.6.0_20261227": {
+        "sha256": "171dda133d8af47e1f709f75025990d3f63a61785a4e3779cb5647943bdbd559",
+        "source": "promotion"
+    },
+    "ivim-dki_0.2.20261225_20261225": {
+        "sha256": "b9deabe5bef590f02f86e354573097c67737e01f49d6a59622821348de30416d",
+        "source": "promotion"
+    },
+    "julia_arm64_1.13.6_20261229": {
+        "sha256": "96de553687ee2e9c301e649fce1a9f12113b5441b6e3fdd163b3c05c04700d68",
+        "source": "promotion"
+    },
+    "lazyslide_0.14.1_20261225": {
+        "sha256": "680e97fcc354569cd0c0c00116f63ad6ef578907660129dd2af4b49e46358542",
+        "source": "promotion"
+    },
+    "limbstack_0.2.20261223_20261225": {
+        "sha256": "20737c1571501e0d561980545cddc0595bda87ebc0cec2c7d24eb2e5320bafda",
+        "source": "promotion"
+    },
+    "limbstack_0.2.20261225_20261226": {
+        "sha256": "5750f0930bfcb6f8e410e16d1a924c8349cbf760b570067ca54cefea2d8d8101",
+        "source": "promotion"
+    },
+    "lst-ai_0.3.20261219_20261225": {
+        "sha256": "dcd94a105da3c77174daae7ced3fd7d6693d5e2b5588cdb7439fb61e98891591",
+        "source": "promotion"
+    },
+    "meica-rs_0.1.20261021_20261223": {
+        "sha256": "fa50d44cb3365c9d200eb5b159f3c7013c831f30eac224a1849a5c3c1075ffae",
+        "source": "promotion"
+    },
+    "meica-rs_arm64_0.1.20261021_20261223": {
+        "sha256": "201fc5e5d0f6dbdfaca39b6fd650548a93daeccb4e98affe14e4d1b2257fb5e9",
+        "source": "promotion"
+    },
+    "membrain-seg_0.0.10_20261231": {
+        "sha256": "de69476c731f704aa2db7893477e424edd4271dbd362fe2895ce4da916ee6d52",
+        "source": "promotion"
+    },
+    "membrain-seg_arm64_0.0.10_20261231": {
+        "sha256": "1fa678c5be11db126e6d89d8b126d34d16ea3784f14584e51a7ffbbd345b5053",
+        "source": "promotion"
+    },
+    "meshlab_2025.07.0_20261223": {
+        "sha256": "c75629f3ed197e6e3d526091625b313d7cd475d119467ef1c3b3698e2ae43b65",
+        "source": "promotion"
+    },
+    "meshlab_arm64_2025.07.0_20261223": {
+        "sha256": "9c36caad870323ff3f6fdcc6e3b4420230c0c6bb62c2c452b6eafa51ca2664a7",
+        "source": "promotion"
+    },
+    "mne_1.13.2_20261229": {
+        "sha256": "28aaee20fe6ba8c04ec5ad05c354dfa8afb6e126f3b686a2d2f7bed41f7f0739",
+        "source": "promotion"
+    },
+    "mne_arm64_1.13.2_20261229": {
+        "sha256": "ede852363b1ab4aec422955ebfbb8a49f6c3b8601f2ae47c1f574230b2d1796b",
+        "source": "promotion"
+    },
+    "mneextended_1.2.0_20261229": {
+        "sha256": "22e2ec32fdbd56d05bcb94b5fb2dfe473f3539210c3afc51a0f3d202575d1d8f",
+        "source": "promotion"
+    },
+    "mneextended_arm64_1.2.0_20261229": {
+        "sha256": "fc8643f1d3f9f2f085038723fb6ae6633788dada81402e1c3f504461ea8405c3",
+        "source": "promotion"
+    },
+    "mriqc_26.1.1_20270101": {
+        "sha256": "8003f864fe86232325130dc38563de35c23d1557345d087f03012d8edf2d792f",
+        "source": "promotion"
+    },
+    "mriqc_arm64_26.1.1_20270101": {
+        "sha256": "b09c582aae49a23eed91da3bc114a9e348a250690862a2396d861308a8f5abad",
+        "source": "promotion"
+    },
+    "mritools_5.0.0_20261230": {
+        "sha256": "2abf7fcc5b7290a9f07c85b4dd8e21945e67dc6ea6f3c4024695088ba520d211",
+        "source": "promotion"
+    },
+    "mrtrix3_3.0.8_20261222": {
+        "sha256": "a9f9479ede49408debf8ad4edf0ac28e87e8ab2b485bcc9acad832e85619e371",
+        "source": "promotion"
+    },
+    "mrtrix3_arm64_3.0.8_20261222": {
+        "sha256": "7d99e58b0ac08134c23a69776151582f768ca1d506da70bc71c94d995e6c65b1",
+        "source": "promotion"
+    },
+    "mrtrix3src_latest_20261225": {
+        "sha256": "a54d95591669af87d4eaacce7fdde0209fb3397d4c0f0755b3e06cdfbff4263f",
+        "source": "promotion"
+    },
+    "mrtrix3tissue_5.2.9_20261223": {
+        "sha256": "058552c1f75856fb90f054d1a89a82a2c477ed66b550aa9a9313b4c511cce07a",
+        "source": "promotion"
+    },
+    "mrtrix3tissue_arm64_5.2.9_20261223": {
+        "sha256": "1b3087cdeeb4b1ac5a5b9aae876ed36f2b676db152561df850cb2ae0ba436703",
+        "source": "promotion"
+    },
+    "mt-mri_0.2.20261225_20261225": {
+        "sha256": "4fb8a926d7fc82be4385d5aca952ae46c90c2d357aeba1cf75e46766def055e3",
+        "source": "promotion"
+    },
+    "musclemap_1.4.0_20261222": {
+        "sha256": "6c1bdd9f66b47eb1c4bf414f6b7534a1abc244ad2acf61a121957a97c1e1a72c",
+        "source": "promotion"
+    },
+    "myelin-water_0.2.20261225_20261225": {
+        "sha256": "1dc9e78ef8ae3dbc0701d390ad431482d858c2ace06f8330c86ba2bcacd04bb0",
+        "source": "promotion"
+    },
+    "n4_0.8.20261219_20261224": {
+        "sha256": "ddd832fb5139453d063d2c83b87305baf9580dac1c6237e23af9eeba1f82f05c",
+        "source": "promotion"
+    },
+    "neurodesktop-lite_20260428.1.0_20261231": {
+        "sha256": "473959f0507fde7aad75b1a2c2f017a5e36c448457e8dd072117cee522fe6280",
+        "source": "promotion"
+    },
+    "neurovue_0.2.19_20261225": {
+        "sha256": "0a82918c6811ea126accf7464884730ba3970bad84da574d60c664e7b0f3ae57",
+        "source": "promotion"
+    },
+    "nextflow_26.10.9_20261222": {
+        "sha256": "7f568295aba0bdcea2030ff8ec82c6c2094aa9cd438c82cc1dd2ef762294d843",
+        "source": "promotion"
+    },
+    "nextflow_arm64_26.10.9_20261222": {
+        "sha256": "3fe6a5b38f2a73ea2d2161fb2fabf4629df4bcea4de88376e95b6016eea6dcd7",
+        "source": "promotion"
+    },
+    "niimath_arm64_1.0.20261016_20261225": {
+        "sha256": "ca2adbb7fa2f304ff07ba4843d2cf5eebc97774822ad352f6ba492263a872036",
+        "source": "promotion"
+    },
+    "nnunetv2_2.9.2_20261224": {
+        "sha256": "6962cbfefacdeaa4517e6d518d8db6cabaac19d052a3e53639270f85d446e410",
+        "source": "promotion"
+    },
+    "nnunetv2_arm64_2.9.2_20261224": {
+        "sha256": "f684e6ea685a1abdc767c08d43a8308295b065aaefff0f99692eb1f70a9b12a5",
+        "source": "promotion"
+    },
+    "noddi-webapp_0.10.20261220_20261225": {
+        "sha256": "e212ebbf3527ff7eefcefd49db6f8996063304db8c57cafbe0b132bfe7d6b688",
+        "source": "promotion"
+    },
+    "nodeodm_3.6.2_20261225": {
+        "sha256": "1d603f0b236d5245620ff07ed69d2fbcdef666b75b589a15ca07356d2dbcdc74",
+        "source": "promotion"
+    },
+    "nodeodm_arm64_3.6.2_20261225": {
+        "sha256": "62565d528b50f50195bebdbff7a17e7d510a5031956b893e0a13081aaa2978ba",
+        "source": "promotion"
+    },
+    "ohdsihades-rstudio_1.23.0_20261230": {
+        "sha256": "4e88e7a0f5c5f8961c16a71d959479ac92c04f39f2c16caaadde196bc2517b22",
+        "source": "promotion"
+    },
+    "openrefine_3.10.1_20261224": {
+        "sha256": "3c1c0833a91054a5b310a0d0a10e24ac5d50e2e6d8bd5f723dea0b981f58e952",
+        "source": "promotion"
+    },
+    "openrefine_arm64_3.10.1_20261224": {
+        "sha256": "fd5bf953e01121a8fa6533b0ee9dfeb86a3166304222f8223ada39fd6ba42e42",
+        "source": "promotion"
+    },
+    "pc-flow_0.2.20261225_20261225": {
+        "sha256": "b14a257845c44e8207700f2ea81cc58a96cb8e1e039a0de925ce1c62c0b40ade",
+        "source": "promotion"
+    },
+    "pcntoolkit_1.4.1_20261225": {
+        "sha256": "8d1a66035d9109c6e910a93b318e67cd3b6a7f3d8e4e1e4884c362520871344a",
+        "source": "promotion"
+    },
+    "pcntoolkit_arm64_1.4.1_20261225": {
+        "sha256": "79330221450efb017d8ce3d40f47547801b97d94a30e8f80115d9a218a7f8299",
+        "source": "promotion"
+    },
+    "plantseg_2.4.0_20261221": {
+        "sha256": "3052226f19c209f9c786cc07ae87cd0669bfe6d1f3ce2c8cda7633f1c6388dc9",
+        "source": "promotion"
+    },
+    "postgresanalytics_18.7.0_20261225": {
+        "sha256": "594dba0821dfc135ed91aa6a352a6f05cb8c493e1aff454cf8f458b77461d753",
+        "source": "promotion"
+    },
+    "postgresanalytics_arm64_18.7.0_20261225": {
+        "sha256": "23a065745c8ef4c290ed081e4178836b33a7814cbb87f00e29386b9e578be830",
+        "source": "promotion"
+    },
+    "protoqc_0.2.0_20261224": {
+        "sha256": "6b583c06ceb4b1a88b7ec19ed8f881f33bc1dd7dbcee11fe3938b0129be85535",
+        "source": "promotion"
+    },
+    "protoqc_0.3.0_20270101": {
+        "sha256": "32821eb93b1f60bbc35587a422f4a8961343b623a53686f752f2a82856604588",
+        "source": "promotion"
+    },
+    "protoqc_arm64_0.2.0_20261224": {
+        "sha256": "71664b173818e76315773a701e695bb5ffa8bd3130f7fb093663daa80ff75d2c",
+        "source": "promotion"
+    },
+    "protoqc_arm64_0.3.0_20270101": {
+        "sha256": "afe3a752ea25aa3c75755a2f248060cb2209c5ea27b49400190e80f56d1f4daf",
+        "source": "promotion"
+    },
+    "pyem_0.69.0_20261226": {
+        "sha256": "e3d209359c9717925ddc5ec4eb5c7e4177c775ee31dc6b8e5127b2366cde487b",
+        "source": "promotion"
+    },
+    "pyfluxpro_3.4.24_20261226": {
+        "sha256": "24f0b8e0fa59fe9291706844785a3f5095448e875f80c6ce039e479028b9ac28",
+        "source": "promotion"
+    },
+    "pymca_5.9.7_20261230": {
+        "sha256": "aa14fb6649436b65cab7d2ff8aa1a7d0864595ebf56156484fcb49006d4b63e0",
+        "source": "promotion"
+    },
+    "pymca_arm64_5.9.7_20261230": {
+        "sha256": "41d307ab853e15725547124e095fa995402d5d0a30f46a0e4d72761b4ed858e1",
+        "source": "promotion"
+    },
+    "qgis_3.44.17_20261224": {
+        "sha256": "2eea231380ea94ac2176f26b25576d67c7cdf2f04166ec38283c446e05af2990",
+        "source": "promotion"
+    },
+    "qsiprep_26.3.0_20261225": {
+        "sha256": "2ac57666edd45c9ebc1e3178dd0b53590de68546ae6784ac6f7a48f5bf88e885",
+        "source": "promotion"
+    },
+    "qsirecon_26.1.0_20261223": {
+        "sha256": "714385458b997fc9d5fc62d3698a78aa338bb82b9ea8df2c76140c5492a07776",
+        "source": "promotion"
+    },
+    "qsmxt_14.0.0_20261230": {
+        "sha256": "e6c8f913d2ed9b3d31541de120ba9ca9356e813923d62f447ffe63f52e6b904a",
+        "source": "promotion"
+    },
+    "qsmxt_arm64_14.0.0_20261230": {
+        "sha256": "2c8cbe343f8bc58d5cc7b79d8c63c886ffe6c8ae122957acf2cac69a2ff33928",
+        "source": "promotion"
+    },
+    "qupath_0.7.1_20261230": {
+        "sha256": "8e7746e0c8f0430b82a062561b7e5ce8d3f02993674e43a62ee7ac892c394f60",
+        "source": "promotion"
+    },
+    "qupath_arm64_0.7.1_20261230": {
+        "sha256": "9e839d5b0c42b97cfbb5136fbac2e1ff95fce66ebbac78f91c43597810022c84",
+        "source": "promotion"
+    },
+    "r2star-iron_0.2.20261225_20261225": {
+        "sha256": "9289de8f0e22c44cd267f274abe8f2b05b882cf48ddfaca4e00f7d99e187b1a2",
+        "source": "promotion"
+    },
+    "relion_5.1.1_20270101": {
+        "sha256": "4dedeb81a2d1266561cd275242cb7e1300b98f78299b4ee24e251b5b02da22ad",
+        "source": "promotion"
+    },
+    "rstudio_2026.12.1_20261223": {
+        "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60",
+        "source": "promotion"
+    },
+    "sdc_0.9.20261225_20261227": {
+        "sha256": "fc274748d2a65a2aeb665f5d0db2634f56d236287bf2885de46fb13a199652ba",
+        "source": "promotion"
+    },
+    "spinalcordtoolbox_7.3.0_20261223": {
+        "sha256": "2149ce1138c39eed1c9420d03d61e6afaa6ddd54f02b414f8a8df952a933acdf",
+        "source": "promotion"
+    },
+    "spinalcordtoolbox_7.4.0_20261230": {
+        "sha256": "0a42f76ac4e75c4ef9a7b817730279f862467fe0b9d07f1ef0985b0e888173ec",
+        "source": "promotion"
+    },
+    "spinalcordtoolbox_arm64_7.3.0_20261223": {
+        "sha256": "23b38fad4e11d1e53030765f1e593969ec6811eb7ef8380260b70e8715c1ef55",
+        "source": "promotion"
+    },
+    "spinalcordtoolbox_arm64_7.4.0_20261230": {
+        "sha256": "1aa1cecdb12925193aaae974cccde26c9ab106267f5459f0392f087a7c4c6c88",
+        "source": "promotion"
+    },
+    "spinalcordtoolbox_lite_7.3.0_20261223": {
+        "sha256": "3e38bf8ba081370b782a582b44fe289e30127d1d3c0105224096d99f8caa2cd2",
+        "source": "promotion"
+    },
+    "spinalcordtoolbox_lite_7.4.0_20261230": {
+        "sha256": "b59d316c1b73fe1cc3688fad2f5dc7cfaa316caa905fede9ffc989d7c4bbadfe",
+        "source": "promotion"
+    },
+    "spmbiasfield_26.10.01_20261228": {
+        "sha256": "5a6453d79d4d78a52555d0c207d60f19083adea2ab3f32339db75127e51cd80e",
+        "source": "promotion"
+    },
+    "syncro-webapp_1.0.20261222_20261225": {
+        "sha256": "5c61e34f5eab7ea518452328ad0ad8a4eb02928cbb40adf456810265eff4bbb0",
+        "source": "promotion"
+    },
+    "synthseg_8.3.0_20261222": {
+        "sha256": "69adfb4d322b1f5287375b310ebdfd08613adc7e6182a209c9e55277702c8867",
+        "source": "promotion"
+    },
+    "synthsr_0.7.20261219_20261225": {
+        "sha256": "07db34802fd6c2ff2e01f74fa2aaa6d19c04e4d8297f46e5555e64f779792a5e",
+        "source": "promotion"
+    },
+    "t1-mapping_0.2.20261225_20261225": {
+        "sha256": "8a138ef295feef46490c76160c5206aec47a4ec5c2f6323a1b5bdd0e62944a99",
+        "source": "promotion"
+    },
+    "t2-mapping_0.1.20261213_20261225": {
+        "sha256": "b91c2071a4a7e19cdd4c936d3f9237a254caec9d5a5f0f3f04019f6864736f4e",
+        "source": "promotion"
+    },
+    "tomopy_1.15.3_20261231": {
+        "sha256": "1f768962942ca6341ada3fb0f1f0b15d52bcc62ed5ded2aac861b76277185edc",
+        "source": "promotion"
+    },
+    "tomopy_arm64_1.15.3_20261231": {
+        "sha256": "bfd23f07917784c47b011521f08d4ec21edeb4ec397d952186c91490a18b3e8e",
+        "source": "promotion"
+    },
+    "tomviz_3.1.1_20261230": {
+        "sha256": "ca4428ee5caa919f46ffc28ebee6f7fd5f9ffe5b6a34354895f9e95c6182f74d",
+        "source": "promotion"
+    },
+    "totalsegmentator-mr_0.2.20261219_20261225": {
+        "sha256": "4196084309983aae7a0e83c768c32e06e297ae1bbae41d1799d71279c81c6939",
+        "source": "promotion"
+    },
+    "tumour-report_0.2.20261220_20261225": {
+        "sha256": "bf4b213c7eb1f20a95f5a17bac4ced53a43433cc9c9bd2ef8291c89114cf086f",
+        "source": "promotion"
+    },
+    "warptools_2.0.0dev41_20261231": {
+        "sha256": "c8a3d42ec893d5565cf0e6473d795bde6e5b47cd6138f9be614995fccd9e10a5",
+        "source": "promotion"
+    },
+    "webknossos_5.4.0_20261227": {
+        "sha256": "05067b0ae4fabdad7b81401553381b63549bce6c9d663bb122af4b954b417c8d",
+        "source": "promotion"
+    },
+    "whitematterlesions_0.7.20261219_20261222": {
+        "sha256": "f4d6a5c9c80383e8a654f5f56c5bdeeb69615483d55fc8378cd3a592b13842e5",
+        "source": "promotion"
+    },
+    "wsidicomizer_0.34.0_20261227": {
+        "sha256": "ae802232335b9c3622fe660b34562ee1548e8ed2b5d39cf300de10469338192c",
+        "source": "promotion"
+    },
+    "wsidicomizer_arm64_0.34.0_20261227": {
+        "sha256": "06cc84b257ee9e92ea0bcdcb7ff42cb769474afb0a7af384fab5517702cd75ca",
+        "source": "promotion"
+    }
+}

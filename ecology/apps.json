@@ -42,7 +42,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617941",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "c71b1dad095760b7639f2d445621e9460a36e0fad2c47c1e0ca9877912c1e13b"
             },
             "Biodiverse-biodiverse_arm64 6.0.0": {
                 "version": "20261225",
@@ -53,7 +54,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617941",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "c71b1dad095760b7639f2d445621e9460a36e0fad2c47c1e0ca9877912c1e13b"
             }
         },
         "categories": [
@@ -81,7 +83,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "04fdb7370208bf917c801d18a93e267948fd31db0d66c4a5e389442b5848ff50"
             },
             "CloudCompare-cloudcompare 2.13.2": {
                 "version": "20261223",
@@ -99,7 +102,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "04fdb7370208bf917c801d18a93e267948fd31db0d66c4a5e389442b5848ff50"
             },
             "cloudcompare 2.14.0": {
                 "version": "20261225",
@@ -123,7 +127,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "d092bd683ffefd1c55825507e74f329621a40409c7a05e95b3a064fb1f3bdd15"
             },
             "CloudCompare-cloudcompare 2.14.0": {
                 "version": "20261225",
@@ -147,7 +152,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "d092bd683ffefd1c55825507e74f329621a40409c7a05e95b3a064fb1f3bdd15"
             }
         },
         "categories": [
@@ -176,7 +182,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "2f7f2fd3e8da75a4fd08580aa08e5b7d23311471300f9d6f4970978024d0f87e"
             },
             "CloudCompare-cloudcompare_arm64 2.13.2": {
                 "version": "20261223",
@@ -194,7 +201,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "2f7f2fd3e8da75a4fd08580aa08e5b7d23311471300f9d6f4970978024d0f87e"
             },
             "cloudcompare_arm64 2.14.0": {
                 "version": "20261225",
@@ -218,7 +226,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "bc957c751b00076df5b1d0cdf341655772f4535fb2b1570254651af63a65c221"
             },
             "CloudCompare-cloudcompare_arm64 2.14.0": {
                 "version": "20261225",
@@ -242,7 +251,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "bc957c751b00076df5b1d0cdf341655772f4535fb2b1570254651af63a65c221"
             }
         },
         "categories": [
@@ -264,7 +274,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617946",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "1d603f0b236d5245620ff07ed69d2fbcdef666b75b589a15ca07356d2dbcdc74"
             },
             "NodeODM-nodeodm 3.6.2": {
                 "version": "20261225",
@@ -275,7 +286,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617946",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "1d603f0b236d5245620ff07ed69d2fbcdef666b75b589a15ca07356d2dbcdc74"
             }
         },
         "categories": [
@@ -296,7 +308,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617952",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "62565d528b50f50195bebdbff7a17e7d510a5031956b893e0a13081aaa2978ba"
             },
             "NodeODM-nodeodm_arm64 3.6.2": {
                 "version": "20261225",
@@ -307,7 +320,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617952",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "62565d528b50f50195bebdbff7a17e7d510a5031956b893e0a13081aaa2978ba"
             }
         },
         "categories": [
@@ -328,7 +342,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "3c1c0833a91054a5b310a0d0a10e24ac5d50e2e6d8bd5f723dea0b981f58e952"
             },
             "OpenRefine-openrefine 3.10.1": {
                 "version": "20261224",
@@ -339,7 +354,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "3c1c0833a91054a5b310a0d0a10e24ac5d50e2e6d8bd5f723dea0b981f58e952"
             }
         },
         "categories": [
@@ -358,7 +374,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "fd5bf953e01121a8fa6533b0ee9dfeb86a3166304222f8223ada39fd6ba42e42"
             },
             "OpenRefine-openrefine_arm64 3.10.1": {
                 "version": "20261224",
@@ -369,7 +386,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "fd5bf953e01121a8fa6533b0ee9dfeb86a3166304222f8223ada39fd6ba42e42"
             }
         },
         "categories": [
@@ -388,7 +406,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644447",
                 "license": [
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "24f0b8e0fa59fe9291706844785a3f5095448e875f80c6ce039e479028b9ac28"
             },
             "PyFluxPro-pyfluxpro 3.4.24": {
                 "version": "20261226",
@@ -399,7 +418,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644447",
                 "license": [
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "24f0b8e0fa59fe9291706844785a3f5095448e875f80c6ce039e479028b9ac28"
             }
         },
         "categories": [
@@ -454,7 +474,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "2eea231380ea94ac2176f26b25576d67c7cdf2f04166ec38283c446e05af2990"
             },
             "qgisGUI-qgis 3.44.17": {
                 "version": "20261224",
@@ -465,7 +486,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "2eea231380ea94ac2176f26b25576d67c7cdf2f04166ec38283c446e05af2990"
             },
             "grassGUI-qgis 3.44.17": {
                 "version": "20261224",
@@ -476,7 +498,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "2eea231380ea94ac2176f26b25576d67c7cdf2f04166ec38283c446e05af2990"
             }
         },
         "categories": [
@@ -578,7 +601,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             },
             "rstudioGUI-rstudio 2026.12.1": {
                 "version": "20261223",
@@ -589,7 +613,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             }
         },
         "categories": [

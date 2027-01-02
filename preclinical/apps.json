@@ -60,7 +60,8 @@
                     "BSD-3-Clause",
                     "CC-BY-NC-SA-4.0",
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "a3f96c2acf7eb2770412b637803b45a491414880ba56953a955ce7f9f943c4a0"
             }
         },
         "categories": [
@@ -99,7 +100,8 @@
                     "BSD-3-Clause",
                     "CC-BY-NC-SA-4.0",
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "43dc4714f2211ce13e937eed0996d8735b8d139c8cc5e562f2602916ff257da3"
             }
         },
         "categories": [
@@ -748,7 +750,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644466",
                 "license": [
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "a4a70edff6495c584369c5af25a73a9fa33065d0e6fa46e485775c4668f3ca35"
             }
         },
         "categories": [
@@ -791,7 +794,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644474",
                 "license": [
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "87b3597e123a6b4f5ce14f5c8c568ac07c5b20afea54019cfe6ed8b81d1466d8"
             }
         },
         "categories": [
@@ -854,7 +858,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685482",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "38fbd49900e844b7666da2858ed5184ebdfffbee4099f12eda3f299fc965a6ec"
             }
         },
         "categories": [
@@ -969,7 +974,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774830",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "60c2cfc05d2b3f68fe7ce0ea11b368874f419251296e23702fb051ef1f21365f"
             }
         },
         "categories": [
@@ -1034,7 +1040,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774859",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "118f5ecf31c51296962df89810a7030b0415870861b5ec77d589363de5039e14"
             }
         },
         "categories": [
@@ -1282,7 +1289,8 @@
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
-                ]
+                ],
+                "sha256": "9af0821bf3372312f8dc793ce6c38f1fb4cce7d1dac760af9a084fdd9c21e39a"
             },
             "dsistudioGUI-dsistudio 2026.7.25": {
                 "version": "20261226",
@@ -1294,7 +1302,8 @@
                 "license": [
                     "CC-BY-NC-SA-4.0",
                     "LGPL-3.0"
-                ]
+                ],
+                "sha256": "9af0821bf3372312f8dc793ce6c38f1fb4cce7d1dac760af9a084fdd9c21e39a"
             },
             "dsistudio chen.2024.04.19": {
                 "version": "20240426",
@@ -1384,9 +1393,11 @@
                 "apptainer_args": [],
                 "image": "ezbids_1.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25886624",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "a4d646338cf759fc2df8c05bad947d5786f55a5fdf381ad56aca241424c5bc8b"
             }
         },
         "categories": [
@@ -2113,7 +2124,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "171dda133d8af47e1f709f75025990d3f63a61785a4e3779cb5647943bdbd559"
             },
             "itksnapGUI-itksnap 4.6.0": {
                 "version": "20261227",
@@ -2124,7 +2136,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "171dda133d8af47e1f709f75025990d3f63a61785a4e3779cb5647943bdbd559"
             }
         },
         "categories": [
@@ -3550,7 +3563,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644546",
                 "license": [
                     "BSD-2-Clause"
-                ]
+                ],
+                "sha256": "ca2adbb7fa2f304ff07ba4843d2cf5eebc97774822ad352f6ba492263a872036"
             }
         },
         "categories": [
@@ -4055,7 +4069,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             },
             "rstudioGUI-rstudio 2026.12.1": {
                 "version": "20261223",
@@ -4066,7 +4081,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             }
         },
         "categories": [
@@ -4422,7 +4438,8 @@
                         "name": "DXchange license",
                         "url": "https://github.com/data-exchange/dxchange/blob/v0.2.1/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "1f768962942ca6341ada3fb0f1f0b15d52bcc62ed5ded2aac861b76277185edc"
             }
         },
         "categories": [
@@ -4462,7 +4479,8 @@
                         "name": "DXchange license",
                         "url": "https://github.com/data-exchange/dxchange/blob/v0.2.1/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "bfd23f07917784c47b011521f08d4ec21edeb4ec397d952186c91490a18b3e8e"
             }
         },
         "categories": [

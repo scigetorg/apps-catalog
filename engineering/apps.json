@@ -26,7 +26,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "49536e67aa0c47b8fb0c2b8d9cb7cc5e639ee1c164e9eba043933d591186e329"
             },
             "LibrePCB (FrugalEDA)-frugaleda 1.0.0": {
                 "version": "20261231",
@@ -53,7 +54,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "49536e67aa0c47b8fb0c2b8d9cb7cc5e639ee1c164e9eba043933d591186e329"
             },
             "JOINUS-D-frugaleda 1.0.0": {
                 "version": "20261231",
@@ -80,7 +82,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "49536e67aa0c47b8fb0c2b8d9cb7cc5e639ee1c164e9eba043933d591186e329"
             },
             "L2SPICE-frugaleda 1.0.0": {
                 "version": "20261231",
@@ -107,7 +110,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "49536e67aa0c47b8fb0c2b8d9cb7cc5e639ee1c164e9eba043933d591186e329"
             },
             "FrugalPlot-frugaleda 1.0.0": {
                 "version": "20261231",
@@ -134,7 +138,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "49536e67aa0c47b8fb0c2b8d9cb7cc5e639ee1c164e9eba043933d591186e329"
             }
         },
         "categories": [
@@ -171,7 +176,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "bd0472c85db07648d7eb3293a9015d1d80a9e116399058f757608e4650130375"
             },
             "LibrePCB (FrugalEDA)-frugaleda_arm64 1.0.0": {
                 "version": "20261231",
@@ -198,7 +204,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "bd0472c85db07648d7eb3293a9015d1d80a9e116399058f757608e4650130375"
             },
             "JOINUS-D-frugaleda_arm64 1.0.0": {
                 "version": "20261231",
@@ -225,7 +232,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "bd0472c85db07648d7eb3293a9015d1d80a9e116399058f757608e4650130375"
             },
             "L2SPICE-frugaleda_arm64 1.0.0": {
                 "version": "20261231",
@@ -252,7 +260,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "bd0472c85db07648d7eb3293a9015d1d80a9e116399058f757608e4650130375"
             },
             "FrugalPlot-frugaleda_arm64 1.0.0": {
                 "version": "20261231",
@@ -279,7 +288,8 @@
                         "name": "SuperLibre Library License",
                         "url": "https://gitlab.com/frugaleda/frugaleda-installer/-/blob/v1.0.0-release/packages/superlibre/meta/license-superlibre.txt"
                     }
-                ]
+                ],
+                "sha256": "bd0472c85db07648d7eb3293a9015d1d80a9e116399058f757608e4650130375"
             }
         },
         "categories": [

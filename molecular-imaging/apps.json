@@ -633,7 +633,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685482",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "38fbd49900e844b7666da2858ed5184ebdfffbee4099f12eda3f299fc965a6ec"
             }
         },
         "categories": [
@@ -748,7 +749,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774830",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "60c2cfc05d2b3f68fe7ce0ea11b368874f419251296e23702fb051ef1f21365f"
             }
         },
         "categories": [
@@ -813,7 +815,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774859",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "118f5ecf31c51296962df89810a7030b0415870861b5ec77d589363de5039e14"
             }
         },
         "categories": [
@@ -1063,9 +1066,11 @@
                 "apptainer_args": [],
                 "image": "ezbids_1.1.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25886624",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "a4d646338cf759fc2df8c05bad947d5786f55a5fdf381ad56aca241424c5bc8b"
             }
         },
         "categories": [
@@ -1792,7 +1797,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "171dda133d8af47e1f709f75025990d3f63a61785a4e3779cb5647943bdbd559"
             },
             "itksnapGUI-itksnap 4.6.0": {
                 "version": "20261227",
@@ -1803,7 +1809,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "171dda133d8af47e1f709f75025990d3f63a61785a4e3779cb5647943bdbd559"
             }
         },
         "categories": [
@@ -3229,7 +3236,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644546",
                 "license": [
                     "BSD-2-Clause"
-                ]
+                ],
+                "sha256": "ca2adbb7fa2f304ff07ba4843d2cf5eebc97774822ad352f6ba492263a872036"
             }
         },
         "categories": [
@@ -3592,7 +3600,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             },
             "rstudioGUI-rstudio 2026.12.1": {
                 "version": "20261223",
@@ -3603,7 +3612,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             }
         },
         "categories": [

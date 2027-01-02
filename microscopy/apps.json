@@ -309,7 +309,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25565082",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "27cdd3d5edae3e177603c4b6d894bb7bbee48ba00d8125575b4168344e2d8208"
             },
             "Cellpose-cellpose 4.3.0": {
                 "version": "20261223",
@@ -320,7 +321,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25565082",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "27cdd3d5edae3e177603c4b6d894bb7bbee48ba00d8125575b4168344e2d8208"
             },
             "Cellpose 3D-cellpose 4.3.0": {
                 "version": "20261223",
@@ -331,7 +333,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25565082",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "27cdd3d5edae3e177603c4b6d894bb7bbee48ba00d8125575b4168344e2d8208"
             }
         },
         "categories": [
@@ -388,7 +391,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "154de24f333e6707ff8678631c2e07929ebd385fb1c36f23d772085a70930bec"
             },
             "Cellpose 3-cellpose3 3.1.1.3": {
                 "version": "20261230",
@@ -434,7 +438,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "154de24f333e6707ff8678631c2e07929ebd385fb1c36f23d772085a70930bec"
             },
             "Cellpose 3 3D-cellpose3 3.1.1.3": {
                 "version": "20261230",
@@ -480,7 +485,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "154de24f333e6707ff8678631c2e07929ebd385fb1c36f23d772085a70930bec"
             }
         },
         "categories": [
@@ -537,7 +543,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "5e6eee0a837e8d6a187ba8d2696beea75e6d476131bb25228bc6c7ea3ad0dc9f"
             },
             "Cellpose 3-cellpose3_arm64 3.1.1.3": {
                 "version": "20261230",
@@ -583,7 +590,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "5e6eee0a837e8d6a187ba8d2696beea75e6d476131bb25228bc6c7ea3ad0dc9f"
             },
             "Cellpose 3 3D-cellpose3_arm64 3.1.1.3": {
                 "version": "20261230",
@@ -629,7 +637,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "5e6eee0a837e8d6a187ba8d2696beea75e6d476131bb25228bc6c7ea3ad0dc9f"
             }
         },
         "categories": [
@@ -834,7 +843,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "04fdb7370208bf917c801d18a93e267948fd31db0d66c4a5e389442b5848ff50"
             },
             "CloudCompare-cloudcompare 2.13.2": {
                 "version": "20261223",
@@ -852,7 +862,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "04fdb7370208bf917c801d18a93e267948fd31db0d66c4a5e389442b5848ff50"
             },
             "cloudcompare 2.14.0": {
                 "version": "20261225",
@@ -876,7 +887,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "d092bd683ffefd1c55825507e74f329621a40409c7a05e95b3a064fb1f3bdd15"
             },
             "CloudCompare-cloudcompare 2.14.0": {
                 "version": "20261225",
@@ -900,7 +912,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "d092bd683ffefd1c55825507e74f329621a40409c7a05e95b3a064fb1f3bdd15"
             }
         },
         "categories": [
@@ -929,7 +942,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "2f7f2fd3e8da75a4fd08580aa08e5b7d23311471300f9d6f4970978024d0f87e"
             },
             "CloudCompare-cloudcompare_arm64 2.13.2": {
                 "version": "20261223",
@@ -947,7 +961,8 @@
                         "name": "CloudCompare license",
                         "url": "https://github.com/CloudCompare/CloudCompare/blob/v2.13.2/license.txt"
                     }
-                ]
+                ],
+                "sha256": "2f7f2fd3e8da75a4fd08580aa08e5b7d23311471300f9d6f4970978024d0f87e"
             },
             "cloudcompare_arm64 2.14.0": {
                 "version": "20261225",
@@ -971,7 +986,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "bc957c751b00076df5b1d0cdf341655772f4535fb2b1570254651af63a65c221"
             },
             "CloudCompare-cloudcompare_arm64 2.14.0": {
                 "version": "20261225",
@@ -995,7 +1011,8 @@
                         "name": "CGAL license (headers compiled into CloudCompare)",
                         "url": "https://www.cgal.org/license.html"
                     }
-                ]
+                ],
+                "sha256": "bc957c751b00076df5b1d0cdf341655772f4535fb2b1570254651af63a65c221"
             }
         },
         "categories": [
@@ -1017,7 +1034,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617989",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "10881bd92e26c4612f47c3ceacfa06fe4398d7637df903c4367a7d9d50114014"
             }
         },
         "categories": [
@@ -1036,7 +1054,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617963",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "53f3ef57f9aac8813799e8259c5a5ecc763531d7bffe5e03e0d565494a5e86ee"
             }
         },
         "categories": [
@@ -1055,7 +1074,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685482",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "38fbd49900e844b7666da2858ed5184ebdfffbee4099f12eda3f299fc965a6ec"
             }
         },
         "categories": [
@@ -1310,7 +1330,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.2 and cuDNN 8.9 runtime libraries bundled via tensorflow[and-cuda] wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "c35a5422fcf6193fd847e2eb83ed372ab175411832aa12761a6f4ce6d27e6785"
             }
         },
         "categories": [
@@ -1355,7 +1376,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "d2f743845aa836af9e73dafce5f749ac78ec71eadddcd63f907e61eb6e0f590c"
             }
         },
         "categories": [
@@ -1402,7 +1424,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "34594d65904ff103d6c8b40b5553592428cab4abc9703e67bf57b3d910bb345f"
             }
         },
         "categories": [
@@ -1431,7 +1454,8 @@
                         "name": "CryoSPARC licence (not included; installed with each user's own licence ID)",
                         "url": "https://guide.cryosparc.com/licensing"
                     }
-                ]
+                ],
+                "sha256": "5d2ac5d7d328c2b4aad1a61af3b648a280794707625006a7dedf0bffbfe5e5c1"
             }
         },
         "categories": [
@@ -1544,7 +1568,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774830",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "60c2cfc05d2b3f68fe7ce0ea11b368874f419251296e23702fb051ef1f21365f"
             }
         },
         "categories": [
@@ -1609,7 +1634,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774859",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "118f5ecf31c51296962df89810a7030b0415870861b5ec77d589363de5039e14"
             }
         },
         "categories": [
@@ -2139,7 +2165,8 @@
                         "name": "XZ Utils / liblzma (bundled liblzma.so.5)",
                         "url": "https://tukaani.org/xz/"
                     }
-                ]
+                ],
+                "sha256": "4f8decbcf129c5d2519e6660085726ad572e58b4836eeccb92969246ec20ee5a"
             },
             "Drishti-drishti 3.2.0": {
                 "version": "20261230",
@@ -2259,7 +2286,8 @@
                         "name": "XZ Utils / liblzma (bundled liblzma.so.5)",
                         "url": "https://tukaani.org/xz/"
                     }
-                ]
+                ],
+                "sha256": "4f8decbcf129c5d2519e6660085726ad572e58b4836eeccb92969246ec20ee5a"
             },
             "Drishti Import-drishti 3.2.0": {
                 "version": "20261230",
@@ -2379,7 +2407,8 @@
                         "name": "XZ Utils / liblzma (bundled liblzma.so.5)",
                         "url": "https://tukaani.org/xz/"
                     }
-                ]
+                ],
+                "sha256": "4f8decbcf129c5d2519e6660085726ad572e58b4836eeccb92969246ec20ee5a"
             },
             "Drishti Paint-drishti 3.2.0": {
                 "version": "20261230",
@@ -2499,7 +2528,8 @@
                         "name": "XZ Utils / liblzma (bundled liblzma.so.5)",
                         "url": "https://tukaani.org/xz/"
                     }
-                ]
+                ],
+                "sha256": "4f8decbcf129c5d2519e6660085726ad572e58b4836eeccb92969246ec20ee5a"
             }
         },
         "categories": [
@@ -3071,7 +3101,8 @@
                 "license": [
                     "Apache-2.0",
                     "MIT"
-                ]
+                ],
+                "sha256": "7a4dcdf437de6ebca7ed37f667c4a235060a1503060d387cce73532d63c3a9eb"
             }
         },
         "categories": [
@@ -3105,7 +3136,8 @@
                 "license": [
                     "Apache-2.0",
                     "MIT"
-                ]
+                ],
+                "sha256": "e541f60ca9a3b2f520b549a6fe0a2f934fcfb6bbaf1733189043427c540ccb32"
             }
         },
         "categories": [
@@ -3471,7 +3503,8 @@
                         "name": "Intel End User License Agreement / Simplified Software License (bundled Intel Fortran, OpenMP, and oneMKL runtime libraries)",
                         "url": "https://www.intel.com/content/www/us/en/developer/articles/license/end-user-license-agreement.html"
                     }
-                ]
+                ],
+                "sha256": "81a24a5d8a59452bb078ded33a813ae814a2df76841ab10c28fc90897cfd0a32"
             },
             "3dmod-imod 5.1.13": {
                 "version": "20261231",
@@ -3525,7 +3558,8 @@
                         "name": "Intel End User License Agreement / Simplified Software License (bundled Intel Fortran, OpenMP, and oneMKL runtime libraries)",
                         "url": "https://www.intel.com/content/www/us/en/developer/articles/license/end-user-license-agreement.html"
                     }
-                ]
+                ],
+                "sha256": "81a24a5d8a59452bb078ded33a813ae814a2df76841ab10c28fc90897cfd0a32"
             },
             "eTomo-imod 5.1.13": {
                 "version": "20261231",
@@ -3579,7 +3613,8 @@
                         "name": "Intel End User License Agreement / Simplified Software License (bundled Intel Fortran, OpenMP, and oneMKL runtime libraries)",
                         "url": "https://www.intel.com/content/www/us/en/developer/articles/license/end-user-license-agreement.html"
                     }
-                ]
+                ],
+                "sha256": "81a24a5d8a59452bb078ded33a813ae814a2df76841ab10c28fc90897cfd0a32"
             }
         },
         "categories": [
@@ -3719,7 +3754,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "44b954cad7d38d1d89a9498e175750b0b4ec9bd2571fec3b8916eab5fa993fbb"
             }
         },
         "categories": [
@@ -3758,7 +3794,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "8208fd342034747fcbed04868bfdc5a90d127b5b9b451ae503074dec3d761e14"
             }
         },
         "categories": [
@@ -3880,7 +3917,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "171dda133d8af47e1f709f75025990d3f63a61785a4e3779cb5647943bdbd559"
             },
             "itksnapGUI-itksnap 4.6.0": {
                 "version": "20261227",
@@ -3891,7 +3929,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25685558",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "171dda133d8af47e1f709f75025990d3f63a61785a4e3779cb5647943bdbd559"
             }
         },
         "categories": [
@@ -4302,7 +4341,8 @@
                         "name": "OpenSlide Python license",
                         "url": "https://github.com/openslide/openslide-python/blob/v1.4.7/COPYING.LESSER"
                     }
-                ]
+                ],
+                "sha256": "680e97fcc354569cd0c0c00116f63ad6ef578907660129dd2af4b49e46358542"
             }
         },
         "categories": [
@@ -5400,7 +5440,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels only; aarch64 uses CPU-only PyTorch wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "de69476c731f704aa2db7893477e424edd4271dbd362fe2895ce4da916ee6d52"
             }
         },
         "categories": [
@@ -5454,7 +5495,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.6 runtime libraries bundled in x86_64 PyTorch cu126 wheels only; aarch64 uses CPU-only PyTorch wheels)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "1fa678c5be11db126e6d89d8b126d34d16ea3784f14584e51a7ffbbd345b5053"
             }
         },
         "categories": [
@@ -5481,7 +5523,8 @@
                         "name": "MeshLab license",
                         "url": "https://github.com/cnr-isti-vclab/meshlab/blob/main/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "c75629f3ed197e6e3d526091625b313d7cd475d119467ef1c3b3698e2ae43b65"
             },
             "MeshLab-meshlab 2025.07.0": {
                 "version": "20261223",
@@ -5499,7 +5542,8 @@
                         "name": "MeshLab license",
                         "url": "https://github.com/cnr-isti-vclab/meshlab/blob/main/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "c75629f3ed197e6e3d526091625b313d7cd475d119467ef1c3b3698e2ae43b65"
             }
         },
         "categories": [
@@ -5527,7 +5571,8 @@
                         "name": "MeshLab license",
                         "url": "https://github.com/cnr-isti-vclab/meshlab/blob/main/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "9c36caad870323ff3f6fdcc6e3b4420230c0c6bb62c2c452b6eafa51ca2664a7"
             },
             "MeshLab-meshlab_arm64 2025.07.0": {
                 "version": "20261223",
@@ -5545,7 +5590,8 @@
                         "name": "MeshLab license",
                         "url": "https://github.com/cnr-isti-vclab/meshlab/blob/main/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "9c36caad870323ff3f6fdcc6e3b4420230c0c6bb62c2c452b6eafa51ca2664a7"
             }
         },
         "categories": [
@@ -5991,7 +6037,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25575435",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "7f568295aba0bdcea2030ff8ec82c6c2094aa9cd438c82cc1dd2ef762294d843"
             }
         },
         "categories": [
@@ -6034,7 +6081,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25565319",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "3fe6a5b38f2a73ea2d2161fb2fabf4629df4bcea4de88376e95b6016eea6dcd7"
             }
         },
         "categories": [
@@ -6346,7 +6394,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644546",
                 "license": [
                     "BSD-2-Clause"
-                ]
+                ],
+                "sha256": "ca2adbb7fa2f304ff07ba4843d2cf5eebc97774822ad352f6ba492263a872036"
             }
         },
         "categories": [
@@ -6446,7 +6495,8 @@
                         "name": "connected-components-3d license",
                         "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
                     }
-                ]
+                ],
+                "sha256": "6962cbfefacdeaa4517e6d518d8db6cabaac19d052a3e53639270f85d446e410"
             }
         },
         "categories": [
@@ -6547,7 +6597,8 @@
                         "name": "connected-components-3d license",
                         "url": "https://github.com/seung-lab/connected-components-3d/blob/4.1.1/COPYING.LESSER"
                     }
-                ]
+                ],
+                "sha256": "f684e6ea685a1abdc767c08d43a8308295b065aaefff0f99692eb1f70a9b12a5"
             }
         },
         "categories": [
@@ -6761,7 +6812,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "3c1c0833a91054a5b310a0d0a10e24ac5d50e2e6d8bd5f723dea0b981f58e952"
             },
             "OpenRefine-openrefine 3.10.1": {
                 "version": "20261224",
@@ -6772,7 +6824,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "3c1c0833a91054a5b310a0d0a10e24ac5d50e2e6d8bd5f723dea0b981f58e952"
             }
         },
         "categories": [
@@ -6791,7 +6844,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "fd5bf953e01121a8fa6533b0ee9dfeb86a3166304222f8223ada39fd6ba42e42"
             },
             "OpenRefine-openrefine_arm64 3.10.1": {
                 "version": "20261224",
@@ -6802,7 +6856,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "fd5bf953e01121a8fa6533b0ee9dfeb86a3166304222f8223ada39fd6ba42e42"
             }
         },
         "categories": [
@@ -7024,7 +7079,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25575645",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "3052226f19c209f9c786cc07ae87cd0669bfe6d1f3ce2c8cda7633f1c6388dc9"
             },
             "PlantSeg (PanSeg)-plantseg 2.4.0": {
                 "version": "20261221",
@@ -7035,7 +7091,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25575645",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "3052226f19c209f9c786cc07ae87cd0669bfe6d1f3ce2c8cda7633f1c6388dc9"
             }
         },
         "categories": [
@@ -7057,7 +7114,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25689565",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "e3d209359c9717925ddc5ec4eb5c7e4177c775ee31dc6b8e5127b2366cde487b"
             }
         },
         "categories": [
@@ -7106,7 +7164,8 @@
                         "name": "fisx license",
                         "url": "https://github.com/vasole/fisx/blob/master/LICENSE"
                     }
-                ]
+                ],
+                "sha256": "aa14fb6649436b65cab7d2ff8aa1a7d0864595ebf56156484fcb49006d4b63e0"
             },
             "PyMca-pymca 5.9.7": {
                 "version": "20261230",
@@ -7146,7 +7205,8 @@
                         "name": "fisx license",
                         "url": "https://github.com/vasole/fisx/blob/master/LICENSE"
                     }
-                ]
+                ],
+                "sha256": "aa14fb6649436b65cab7d2ff8aa1a7d0864595ebf56156484fcb49006d4b63e0"
             }
         },
         "categories": [
@@ -7197,7 +7257,8 @@
                         "name": "fisx license",
                         "url": "https://github.com/vasole/fisx/blob/master/LICENSE"
                     }
-                ]
+                ],
+                "sha256": "41d307ab853e15725547124e095fa995402d5d0a30f46a0e4d72761b4ed858e1"
             },
             "PyMca-pymca_arm64 5.9.7": {
                 "version": "20261230",
@@ -7237,7 +7298,8 @@
                         "name": "fisx license",
                         "url": "https://github.com/vasole/fisx/blob/master/LICENSE"
                     }
-                ]
+                ],
+                "sha256": "41d307ab853e15725547124e095fa995402d5d0a30f46a0e4d72761b4ed858e1"
             }
         },
         "categories": [
@@ -7353,7 +7415,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "2eea231380ea94ac2176f26b25576d67c7cdf2f04166ec38283c446e05af2990"
             },
             "qgisGUI-qgis 3.44.17": {
                 "version": "20261224",
@@ -7364,7 +7427,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "2eea231380ea94ac2176f26b25576d67c7cdf2f04166ec38283c446e05af2990"
             },
             "grassGUI-qgis 3.44.17": {
                 "version": "20261224",
@@ -7375,7 +7439,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25580487",
                 "license": [
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "2eea231380ea94ac2176f26b25576d67c7cdf2f04166ec38283c446e05af2990"
             }
         },
         "categories": [
@@ -7455,7 +7520,8 @@
                         "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
                         "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
                     }
-                ]
+                ],
+                "sha256": "8e7746e0c8f0430b82a062561b7e5ce8d3f02993674e43a62ee7ac892c394f60"
             },
             "qupathGUI-qupath 0.7.1": {
                 "version": "20261230",
@@ -7480,7 +7546,8 @@
                         "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
                         "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
                     }
-                ]
+                ],
+                "sha256": "8e7746e0c8f0430b82a062561b7e5ce8d3f02993674e43a62ee7ac892c394f60"
             }
         },
         "categories": [
@@ -7542,7 +7609,8 @@
                         "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
                         "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
                     }
-                ]
+                ],
+                "sha256": "9e839d5b0c42b97cfbb5136fbac2e1ff95fce66ebbac78f91c43597810022c84"
             },
             "qupathGUI-qupath_arm64 0.7.1": {
                 "version": "20261230",
@@ -7567,7 +7635,8 @@
                         "name": "StarDist he_heavy_augment.pb training dataset terms (MoNuSeg 2018 CC-BY-NC-SA-4.0 non-commercial; TNBC CC-BY-4.0 attribution)",
                         "url": "https://github.com/qupath/models/blob/727c9590cb607ef05f201f24e389aec1f492ed7c/stardist/README.md"
                     }
-                ]
+                ],
+                "sha256": "9e839d5b0c42b97cfbb5136fbac2e1ff95fce66ebbac78f91c43597810022c84"
             }
         },
         "categories": [
@@ -7669,9 +7738,11 @@
                 "apptainer_args": [],
                 "image": "relion_5.1.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25886643",
                 "license": [
                     "GPL-2.0-only"
-                ]
+                ],
+                "sha256": "4dedeb81a2d1266561cd275242cb7e1300b98f78299b4ee24e251b5b02da22ad"
             }
         },
         "categories": [
@@ -7688,6 +7759,7 @@
                 "apptainer_args": [],
                 "image": "relion-rocm_5.1.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25886562",
                 "license": [
                     "Apache-2.0",
                     "GPL-2.0-only",
@@ -7794,7 +7866,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             },
             "rstudioGUI-rstudio 2026.12.1": {
                 "version": "20261223",
@@ -7805,7 +7878,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             }
         },
         "categories": [
@@ -8526,7 +8600,8 @@
                         "name": "DXchange license",
                         "url": "https://github.com/data-exchange/dxchange/blob/v0.2.1/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "1f768962942ca6341ada3fb0f1f0b15d52bcc62ed5ded2aac861b76277185edc"
             }
         },
         "categories": [
@@ -8566,7 +8641,8 @@
                         "name": "DXchange license",
                         "url": "https://github.com/data-exchange/dxchange/blob/v0.2.1/LICENSE.txt"
                     }
-                ]
+                ],
+                "sha256": "bfd23f07917784c47b011521f08d4ec21edeb4ec397d952186c91490a18b3e8e"
             }
         },
         "categories": [
@@ -8588,7 +8664,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25836999",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "ca4428ee5caa919f46ffc28ebee6f7fd5f9ffe5b6a34354895f9e95c6182f74d"
             },
             "Tomviz-tomviz 3.1.1": {
                 "version": "20261230",
@@ -8599,7 +8676,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25836999",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "ca4428ee5caa919f46ffc28ebee6f7fd5f9ffe5b6a34354895f9e95c6182f74d"
             }
         },
         "categories": [
@@ -8894,7 +8972,8 @@
                         "name": "NVIDIA CUDA Toolkit EULA (redistributable CUDA 12.9 runtime libraries from nvidia/label/cuda-12.9.0)",
                         "url": "https://docs.nvidia.com/cuda/eula/index.html"
                     }
-                ]
+                ],
+                "sha256": "c8a3d42ec893d5565cf0e6473d795bde6e5b47cd6138f9be614995fccd9e10a5"
             }
         },
         "categories": [
@@ -8969,7 +9048,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25775246",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "05067b0ae4fabdad7b81401553381b63549bce6c9d663bb122af4b954b417c8d"
             }
         },
         "categories": [
@@ -9102,7 +9182,8 @@
                         "name": "CharLS license",
                         "url": "https://github.com/team-charls/charls/blob/36dd3307e070d8fbc765c3ba890b7e681046fa39/LICENSE.md"
                     }
-                ]
+                ],
+                "sha256": "ae802232335b9c3622fe660b34562ee1548e8ed2b5d39cf300de10469338192c"
             }
         },
         "categories": [
@@ -9234,7 +9315,8 @@
                         "name": "CharLS license",
                         "url": "https://github.com/team-charls/charls/blob/36dd3307e070d8fbc765c3ba890b7e681046fa39/LICENSE.md"
                     }
-                ]
+                ],
+                "sha256": "06cc84b257ee9e92ea0bcdcb7ff42cb769474afb0a7af384fab5517702cd75ca"
             }
         },
         "categories": [

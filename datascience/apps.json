@@ -118,7 +118,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774830",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "60c2cfc05d2b3f68fe7ce0ea11b368874f419251296e23702fb051ef1f21365f"
             }
         },
         "categories": [
@@ -183,7 +184,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25774859",
                 "license": [
                     "MIT"
-                ]
+                ],
+                "sha256": "118f5ecf31c51296962df89810a7030b0415870861b5ec77d589363de5039e14"
             }
         },
         "categories": [
@@ -1505,7 +1507,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25575435",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "7f568295aba0bdcea2030ff8ec82c6c2094aa9cd438c82cc1dd2ef762294d843"
             }
         },
         "categories": [
@@ -1548,7 +1551,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25565319",
                 "license": [
                     "Apache-2.0"
-                ]
+                ],
+                "sha256": "3fe6a5b38f2a73ea2d2161fb2fabf4629df4bcea4de88376e95b6016eea6dcd7"
             }
         },
         "categories": [
@@ -1593,7 +1597,8 @@
                     "AGPL-3.0-only",
                     "Apache-2.0",
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "4e88e7a0f5c5f8961c16a71d959479ac92c04f39f2c16caaadde196bc2517b22"
             },
             "RStudio (OHDSI HADES)-ohdsihades-rstudio 1.23.0": {
                 "version": "20261230",
@@ -1606,7 +1611,8 @@
                     "AGPL-3.0-only",
                     "Apache-2.0",
                     "GPL-2.0-or-later"
-                ]
+                ],
+                "sha256": "4e88e7a0f5c5f8961c16a71d959479ac92c04f39f2c16caaadde196bc2517b22"
             }
         },
         "categories": [
@@ -1649,7 +1655,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "3c1c0833a91054a5b310a0d0a10e24ac5d50e2e6d8bd5f723dea0b981f58e952"
             },
             "OpenRefine-openrefine 3.10.1": {
                 "version": "20261224",
@@ -1660,7 +1667,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617993",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "3c1c0833a91054a5b310a0d0a10e24ac5d50e2e6d8bd5f723dea0b981f58e952"
             }
         },
         "categories": [
@@ -1679,7 +1687,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "fd5bf953e01121a8fa6533b0ee9dfeb86a3166304222f8223ada39fd6ba42e42"
             },
             "OpenRefine-openrefine_arm64 3.10.1": {
                 "version": "20261224",
@@ -1690,7 +1699,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617965",
                 "license": [
                     "BSD-3-Clause"
-                ]
+                ],
+                "sha256": "fd5bf953e01121a8fa6533b0ee9dfeb86a3166304222f8223ada39fd6ba42e42"
             }
         },
         "categories": [
@@ -1712,7 +1722,8 @@
                     "GPL-2.0-or-later",
                     "ISC",
                     "PostgreSQL"
-                ]
+                ],
+                "sha256": "594dba0821dfc135ed91aa6a352a6f05cb8c493e1aff454cf8f458b77461d753"
             }
         },
         "categories": [
@@ -1736,7 +1747,8 @@
                     "GPL-2.0-or-later",
                     "ISC",
                     "PostgreSQL"
-                ]
+                ],
+                "sha256": "23a065745c8ef4c290ed081e4178836b33a7814cbb87f00e29386b9e578be830"
             }
         },
         "categories": [
@@ -1951,7 +1963,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             },
             "rstudioGUI-rstudio 2026.12.1": {
                 "version": "20261223",
@@ -1962,7 +1975,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25577897",
                 "license": [
                     "AGPL-3.0-only"
-                ]
+                ],
+                "sha256": "700b6e9afa4a74a87d838e20c863d1690e0be7bbe5292019f7f49321ed643b60"
             }
         },
         "categories": [
