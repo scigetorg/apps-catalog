@@ -10,7 +10,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617939",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "81e11787e99e4242950285864134e66c8fe30fb55e3095f252fb644b4721d8bb"
             },
             "Biodiverse-biodiverse 6.0.0": {
                 "version": "20261225",
@@ -21,7 +22,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25617939",
                 "license": [
                     "GPL-3.0-or-later"
-                ]
+                ],
+                "sha256": "81e11787e99e4242950285864134e66c8fe30fb55e3095f252fb644b4721d8bb"
             }
         },
         "categories": [
@@ -441,7 +443,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644454",
                 "license": [
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "50f5c48b5edfcaaf7a8a819aa554a4943005d4a3dccdaace51389af595ec4258"
             },
             "PyFluxPro-pyfluxpro_arm64 3.4.24": {
                 "version": "20261226",
@@ -452,7 +455,8 @@
                 "doi": "https://doi.org/10.5281/zenodo.25644454",
                 "license": [
                     "GPL-3.0-only"
-                ]
+                ],
+                "sha256": "50f5c48b5edfcaaf7a8a819aa554a4943005d4a3dccdaace51389af595ec4258"
             }
         },
         "categories": [

@@ -43,8 +43,16 @@
         "sha256": "4dc62f2833bd637c82e95b7e3d93d5ddcb15ddd6c78a1af784d3bf22afd2c50a",
         "source": "promotion"
     },
+    "asl-perfusion_0.1.20261213_20261225": {
+        "sha256": "9f30c6299164cb52c594ca77d0315c658f8ec7e7b4eb1c4f9b221fc7bc36826a",
+        "source": "promotion"
+    },
     "asl-perfusion_0.1.20261230_20261230": {
         "sha256": "4298f58ed2105c974ebbb70bb2931374ae8692655391a1f1cc07260b3adc50b7",
+        "source": "promotion"
+    },
+    "aslprep_26.1.0_20270101": {
+        "sha256": "066c3fd4f3a592b39497324df27e0eb4b21a103ba07cf4a82573b6ff80f90b01",
         "source": "promotion"
     },
     "aurora_0.2.20261226_20261227": {
@@ -69,6 +77,10 @@
     },
     "bart_arm64_1.0.00_20261226": {
         "sha256": "003c480eeb6194901e4582d32493f7b2ce72a6141eca06678f37f2b5e2db79f5",
+        "source": "promotion"
+    },
+    "biodiverse_6.0.0_20261225": {
+        "sha256": "81e11787e99e4242950285864134e66c8fe30fb55e3095f252fb644b4721d8bb",
         "source": "promotion"
     },
     "biodiverse_arm64_6.0.0_20261225": {
@@ -139,6 +151,10 @@
         "sha256": "a65d59597d77c55a412590136f419264b8a05a2a69823e0f04fb002bab6954ec",
         "source": "promotion"
     },
+    "calmar_0.13.20261230_20270101": {
+        "sha256": "391688c1639344f375bf2528c4b26b7ccfccd4ae849da7c9835aab4f9f51a73c",
+        "source": "promotion"
+    },
     "carotid-flow_0.5.20261225_20261225": {
         "sha256": "687d0f29bc1aad67990262c721655ab86d7d084050a9abede5635744dc38e70d",
         "source": "promotion"
@@ -165,6 +181,10 @@
     },
     "cellpose_4.3.0_20261223": {
         "sha256": "27cdd3d5edae3e177603c4b6d894bb7bbee48ba00d8125575b4168344e2d8208",
+        "source": "promotion"
+    },
+    "cellpose_arm64_4.3.0_20261223": {
+        "sha256": "236266ed137ccd3e232ad54304555918593c6262143976cb4f1bdda6f3185512",
         "source": "promotion"
     },
     "cest-mri_0.2.20261225_20261225": {
@@ -241,6 +261,10 @@
     },
     "cryosparc_1.0.0_20261221": {
         "sha256": "5d2ac5d7d328c2b4aad1a61af3b648a280794707625006a7dedf0bffbfe5e5c1",
+        "source": "promotion"
+    },
+    "ctffind_4.1.14_20261226": {
+        "sha256": "99bb909ac657e9f25032075a9d836e9bef9f2744903579af57022dcc24f88c12",
         "source": "promotion"
     },
     "datalad_1.9.0_20261228": {
@@ -363,12 +387,28 @@
         "sha256": "b9deabe5bef590f02f86e354573097c67737e01f49d6a59622821348de30416d",
         "source": "promotion"
     },
+    "julia_1.13.6_20261229": {
+        "sha256": "50f63a061ef1950f390eafb4355f44433ffe99ea20eb1bcecbb348cf943f75ef",
+        "source": "promotion"
+    },
     "julia_arm64_1.13.6_20261229": {
         "sha256": "96de553687ee2e9c301e649fce1a9f12113b5441b6e3fdd163b3c05c04700d68",
         "source": "promotion"
     },
     "lazyslide_0.14.1_20261225": {
         "sha256": "680e97fcc354569cd0c0c00116f63ad6ef578907660129dd2af4b49e46358542",
+        "source": "promotion"
+    },
+    "lazyslide_arm64_0.14.1_20261225": {
+        "sha256": "c5e02f1608cafc7dc3cfbabc431e19e1d49efb6919c5acb1321c7ebe872226ce",
+        "source": "promotion"
+    },
+    "libreoffice_26.8.4.1_20261223": {
+        "sha256": "2e85416f451eb0b3c69163460849047f94755340f083f6cd6a258f4f6ecb8277",
+        "source": "promotion"
+    },
+    "libreoffice_arm64_26.8.4.1_20261223": {
+        "sha256": "f826571f51c88216c62a230ebf23a1074e6f4cc69d70d76a3f9fd21cc100a8a8",
         "source": "promotion"
     },
     "limbstack_0.2.20261223_20261225": {
@@ -435,6 +475,10 @@
         "sha256": "2abf7fcc5b7290a9f07c85b4dd8e21945e67dc6ea6f3c4024695088ba520d211",
         "source": "promotion"
     },
+    "mritools_arm64_5.0.0_20261230": {
+        "sha256": "93d4c25e59615f354e1d9ff2d3ff85dfb4cf73e50bab8b6e0b9d7844f7f91dca",
+        "source": "promotion"
+    },
     "mrtrix3_3.0.8_20261222": {
         "sha256": "a9f9479ede49408debf8ad4edf0ac28e87e8ab2b485bcc9acad832e85619e371",
         "source": "promotion"
@@ -475,6 +519,10 @@
         "sha256": "473959f0507fde7aad75b1a2c2f017a5e36c448457e8dd072117cee522fe6280",
         "source": "promotion"
     },
+    "neurodesktop-lite_arm64_20260428.1.0_20261231": {
+        "sha256": "8ced3f374e2500542ad1dd30a8313bc53a6988eccddfd914e99678c42ce057b8",
+        "source": "promotion"
+    },
     "neurovue_0.2.19_20261225": {
         "sha256": "0a82918c6811ea126accf7464884730ba3970bad84da574d60c664e7b0f3ae57",
         "source": "promotion"
@@ -485,6 +533,10 @@
     },
     "nextflow_arm64_26.10.9_20261222": {
         "sha256": "3fe6a5b38f2a73ea2d2161fb2fabf4629df4bcea4de88376e95b6016eea6dcd7",
+        "source": "promotion"
+    },
+    "niimath_1.0.20261016_20261225": {
+        "sha256": "3933c35bce50462af10b7b2e3e33b0f8d0ff80c8d1cc721b490c43287a8a4206",
         "source": "promotion"
     },
     "niimath_arm64_1.0.20261016_20261225": {
@@ -571,6 +623,10 @@
         "sha256": "24f0b8e0fa59fe9291706844785a3f5095448e875f80c6ce039e479028b9ac28",
         "source": "promotion"
     },
+    "pyfluxpro_arm64_3.4.24_20261226": {
+        "sha256": "50f5c48b5edfcaaf7a8a819aa554a4943005d4a3dccdaace51389af595ec4258",
+        "source": "promotion"
+    },
     "pymca_5.9.7_20261230": {
         "sha256": "aa14fb6649436b65cab7d2ff8aa1a7d0864595ebf56156484fcb49006d4b63e0",
         "source": "promotion"
@@ -609,6 +665,10 @@
     },
     "r2star-iron_0.2.20261225_20261225": {
         "sha256": "9289de8f0e22c44cd267f274abe8f2b05b882cf48ddfaca4e00f7d99e187b1a2",
+        "source": "promotion"
+    },
+    "relion-rocm_5.1.1_20270101": {
+        "sha256": "f7179e6ce7f91c2d3278689e5d6eb318adfbe1b3c92fb6b02f84b3b8d5c28fa9",
         "source": "promotion"
     },
     "relion_5.1.1_20270101": {
