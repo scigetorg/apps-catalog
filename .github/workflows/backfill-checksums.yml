@@ -1,0 +1,180 @@
+name: Backfill SIF checksums (cross-mirror consensus)
+
+# Manual only. Streams every unsigned SIF from both configured mirrors
+# (Nectar Swift + AWS S3) across parallel shards without writing multi-GB
+# images to disk. Only images where both mirrors return HTTP 200 and agree
+# byte-for-byte on size and SHA-256 are recorded as source: "backfill".
+# Dry run by default; set apply=true to open a PR updating checksums.json.
+
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Open a pull request updating checksums.json (unchecked = dry run)'
+        type: boolean
+        default: false
+      shards:
+        description: 'Number of parallel shards (1-20)'
+        type: string
+        default: '20'
+      limit:
+        description: 'At most this many unsigned images (0 = all)'
+        type: string
+        default: '0'
+      title:
+        description: 'Only this single image title (optional)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sif-checksums-backfill
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+      shards_count: ${{ steps.plan.outputs.shards_count }}
+      total: ${{ steps.plan.outputs.total }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26.15.1'
+          cache: 'npm'
+      - run: npm ci --ignore-scripts
+      - name: Plan unsigned image shards
+        id: plan
+        env:
+          SHARDS: ${{ inputs.shards }}
+          LIMIT: ${{ inputs.limit }}
+          TITLE: ${{ inputs.title }}
+        run: |
+          plan_json="$(node scripts/backfill_checksums.mjs plan --shards "$SHARDS" --limit "$LIMIT" --title "$TITLE")"
+          echo "Plan: $plan_json"
+          echo "shards=$(jq -c '.shards' <<< "$plan_json")" >> "$GITHUB_OUTPUT"
+          echo "shards_count=$(jq -r '.shardsCount' <<< "$plan_json")" >> "$GITHUB_OUTPUT"
+          echo "total=$(jq -r '.total' <<< "$plan_json")" >> "$GITHUB_OUTPUT"
+
+  scan:
+    needs: plan
+    if: needs.plan.outputs.total != '0'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26.15.1'
+          cache: 'npm'
+      - run: npm ci --ignore-scripts
+      - name: Stream and hash assigned shard across mirrors
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: ${{ needs.plan.outputs.shards_count }}
+          LIMIT: ${{ inputs.limit }}
+          TITLE: ${{ inputs.title }}
+        run: |
+          node scripts/backfill_checksums.mjs scan \
+            --shard "$SHARD" \
+            --shards "$SHARDS" \
+            --limit "$LIMIT" \
+            --title "$TITLE" \
+            --output "$RUNNER_TEMP/shard-$SHARD.json"
+      - name: Upload shard report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: checksum-backfill-shard-${{ matrix.shard }}
+          path: ${{ runner.temp }}/shard-${{ matrix.shard }}.json
+          retention-days: 7
+
+  merge:
+    needs: [plan, scan]
+    if: ${{ !cancelled() && needs.plan.outputs.total != '0' }}
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26.15.1'
+          cache: 'npm'
+      - run: npm ci --ignore-scripts
+      - name: Download all shard reports
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: checksum-backfill-shard-*
+          path: ${{ runner.temp }}/shards
+          merge-multiple: true
+      - name: Merge shard reports and validate checksums.json
+        id: merge
+        env:
+          APPLY: ${{ inputs.apply }}
+        run: |
+          args=(merge --reports-dir "$RUNNER_TEMP/shards" --summary "$RUNNER_TEMP/summary.md" --report-out "$RUNNER_TEMP/backfill-report.json")
+          if [ "$APPLY" = "true" ]; then args+=(--apply); fi
+          node scripts/backfill_checksums.mjs "${args[@]}"
+          cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet -- checksums.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Upload merged backfill audit report
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: checksum-backfill-report
+          path: |
+            ${{ runner.temp }}/backfill-report.json
+            ${{ runner.temp }}/summary.md
+          retention-days: 30
+      - name: Test updated checksums.json
+        if: steps.merge.outputs.changed == 'true'
+        run: npm test
+      - name: Open pull request with backfilled checksums
+        if: steps.merge.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RUN_ID: ${{ github.run_id }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch="backfill/sif-checksums-${RUN_ID}"
+          git_auth=(-c "credential.helper=!f() { echo \"username=x-access-token\"; echo \"password=\$GH_TOKEN\"; }; f")
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git commit -m "chore: backfill cross-mirror verified SIF checksums" -- checksums.json
+          git "${git_auth[@]}" push origin "$branch"
+          {
+            cat "$RUNNER_TEMP/summary.md"
+            echo ""
+            echo "Generated by workflow run ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${RUN_ID}. Refs #28."
+          } > "$RUNNER_TEMP/pr-body.md"
+          gh pr create \
+            --base main \
+            --head "$branch" \
+            --title "chore: backfill cross-mirror verified SIF checksums" \
+            --body-file "$RUNNER_TEMP/pr-body.md"
