@@ -1,0 +1,57 @@
+name: Audit signed SIF checksums
+
+# Weekly read-only audit. Re-verifies every "promotion" digest recorded in
+# checksums.json against live S3 cosign signatures (promote-container-candidate.yml
+# on main) and fails if any recorded digest differs or fails verification.
+
+on:
+  schedule:
+    - cron: '0 6 * * 0'
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audit-checksums
+  cancel-in-progress: false
+
+jobs:
+  recheck:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '26.15.1'
+          cache: 'npm'
+      - run: npm ci --ignore-scripts
+      - name: Check out configured containers repositories
+        run: node scripts/workflow.mjs checkout
+      - name: Install Cosign
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
+          cosign-release: v3.1.7
+      - name: Recheck recorded promotion SIF checksums
+        timeout-minutes: 30
+        run: |
+          set -euo pipefail
+          node scripts/workflow.mjs checksums --recheck | tee "$RUNNER_TEMP/checksums-recheck.log"
+      - name: Publish audit summary
+        if: always()
+        run: |
+          {
+            echo "## Weekly Signed SIF Checksums Audit"
+            echo ""
+            if [ -f "$RUNNER_TEMP/checksums-recheck.log" ]; then
+              echo '```text'
+              cat "$RUNNER_TEMP/checksums-recheck.log"
+              echo '```'
+            else
+              echo "No recheck log produced."
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
