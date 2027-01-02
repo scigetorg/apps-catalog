@@ -58,7 +58,7 @@ jobs:
         run: python -m pip install requests 'pyyaml>=6.0.2' packaging jinja2 attrs
       - name: Check out configured containers repositories
         if: steps.mode.outputs.regenerate == 'true'
-        run: node scripts/workflow.mjs checkout
+        run: node scripts/workflow.mjs checkout --depth 1
       - name: Extract tool citations and descriptions
         if: steps.mode.outputs.regenerate == 'true'
         continue-on-error: true

@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { mkdir, mkdtemp, readFile, unlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
+import { pathToFileURL } from "node:url";
 import {
-  collectToolText, consolidateDomains, eessiOutputPaths, manifestSourceCommits,
+  checkoutSources, collectToolText, consolidateDomains, eessiOutputPaths, manifestSourceCommits,
   needsConsolidation, needsEessiConsolidation, outputPaths, readDomains,
   readToolTextArtifact, sourcePath,
 } from "../scripts/workflow.mjs";
@@ -669,6 +671,86 @@ test("consolidateDomains never executes external generators by default and check
   });
   const afterStale = JSON.parse(await readFile(join(root, "neuroimaging", "apps.json"), "utf8"));
   assert.equal(afterStale.demo.citation, "Published citation");
+});
+
+test("consolidateDomains resolves every active license in one pass and shares it across domains", async () => {
+  const root = await mkdtemp(join(tmpdir(), "catalog-licenses-"));
+  const sources = {
+    "Example/containers": { shared: ["neuroimaging", "microscopy"], brain: ["neuroimaging"] },
+    "Other/containers": { cells: ["microscopy"] },
+  };
+  for (const [repository, tools] of Object.entries(sources)) {
+    const source = sourcePath(root, repository);
+    for (const [tool, labels] of Object.entries(tools)) {
+      await mkdir(join(source, "releases", tool), { recursive: true });
+      await mkdir(join(source, "recipes", tool), { recursive: true });
+      await writeFile(join(source, "releases", tool, "1.0.json"), JSON.stringify({
+        apps: { [`${tool} 1.0`]: { version: "20260921" } }, categories: ["visualization"],
+      }));
+      await writeFile(join(source, "recipes", tool, "build.yaml"), `domains: [${labels}]\n`);
+    }
+  }
+  const both = { source_repositories: Object.keys(sources) };
+  const calls = [];
+  await consolidateDomains(root, { microscopy: both, neuroimaging: both }, {
+    sourceCommits: Object.fromEntries(Object.keys(sources).map((repository) => [repository, sha])),
+    publishedDois: {},
+    resolveLicenses: async (titles) => {
+      calls.push(titles);
+      return {
+        resolved: Object.fromEntries(["shared", "brain"].map((tool) =>
+          [`${tool}_1.0_20260921`, { license: [`${tool}-license`], license_details: [] }])),
+        errors: { "cells_1.0_20260921": "no history for cells" },
+      };
+    },
+  });
+  const source = (repository) => ({ repository, root: sourcePath(root, repository) });
+  assert.deepEqual(calls, [{
+    "brain_1.0_20260921": source("Example/containers"),
+    "shared_1.0_20260921": source("Example/containers"),
+    "cells_1.0_20260921": source("Other/containers"),
+  }]);
+  const licenses = async (domain) => Object.fromEntries(Object.entries(
+    JSON.parse(await readFile(join(root, domain, "apps.json"), "utf8")),
+  ).map(([tool, entry]) => [tool, entry.apps[`${tool} 1.0`].license]));
+  assert.deepEqual(await licenses("neuroimaging"),
+    { brain: ["brain-license"], shared: ["shared-license"] });
+  assert.deepEqual(await licenses("microscopy"), { cells: undefined, shared: ["shared-license"] });
+});
+
+test("checkoutSources makes a shallow clone only when asked and no commit is pinned", async (t) => {
+  const remotes = await mkdtemp(join(tmpdir(), "catalog-remotes-"));
+  const remote = join(remotes, `${repo}.git`);
+  const git = (cwd, ...args) => execFileSync("git", ["-C", cwd, ...args], { encoding: "utf8" }).trim();
+  await mkdir(remote, { recursive: true });
+  git(remote, "init", "--quiet");
+  for (const message of ["first", "second"]) {
+    git(remote, "-c", "user.name=test", "-c", "user.email=test@example.org",
+      "-c", "commit.gpgsign=false", "commit", "--quiet", "--allow-empty", "-m", message);
+  }
+  const first = git(remote, "rev-parse", "HEAD~1");
+  // Point the GitHub clone URL at the local repository.
+  const redirect = {
+    GIT_CONFIG_COUNT: "1",
+    GIT_CONFIG_KEY_0: `url.${pathToFileURL(remotes).href}/.insteadOf`,
+    GIT_CONFIG_VALUE_0: "https://github.com/",
+  };
+  const saved = Object.fromEntries(Object.keys(redirect).map((key) => [key, process.env[key]]));
+  Object.assign(process.env, redirect);
+  t.after(() => {
+    for (const [key, value] of Object.entries(saved)) {
+      if (value === undefined) delete process.env[key];
+      else process.env[key] = value;
+    }
+  });
+  const commits = async (options) => {
+    const root = await mkdtemp(join(tmpdir(), "catalog-checkout-"));
+    await checkoutSources(root, { neuroimaging: domains.neuroimaging }, options);
+    return git(sourcePath(root, repo), "rev-list", "--count", "HEAD");
+  };
+  assert.equal(await commits(), "2");
+  assert.equal(await commits({ depth: "1" }), "1");
+  assert.equal(await commits({ depth: "1", commits: { [repo]: first } }), "1");
 });
 
 test("manifestSourceCommits enforces consistent source commits across domains", async () => {

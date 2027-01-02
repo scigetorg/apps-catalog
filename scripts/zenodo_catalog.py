@@ -274,17 +274,18 @@ def sif_url(title: str) -> str:
     return f"{SIF_BASE}/{quote(title, safe='')}.simg"
 
 
-def sif_reason(title: str) -> str | None:
+def sif_reason(title: str, public_session: requests.Session) -> str | None:
     """Why the image's SIF cannot be uploaded (absent from the bucket), or None.
 
     The public bucket answers 403 (not 404) for a missing key. Release JSON that
     names an image never uploaded (e.g. left over from a recipe rename) would
     otherwise fail publication every night. Other errors are not a skip: the
-    publish step retries and reports them.
+    publish step retries and reports them. `public_session` is reused across
+    images and must carry no credentials.
     """
     try:
         # Public request: the Zenodo bearer token must never reach S3.
-        response = requests.head(sif_url(title), allow_redirects=True, timeout=(15, 60))
+        response = public_session.head(sif_url(title), allow_redirects=True, timeout=(15, 60))
     except requests.RequestException:
         return None
     if response.status_code in (403, 404):
@@ -1007,11 +1008,12 @@ def main() -> int:
     if args.command == "plan":
         if args.limit < 0:
             parser.error("--limit must be 0 or more")
-        batches, skipped = missing_batches(
-            artifacts, user_records(session), limit=args.limit,
-            # The SIF check runs last: one HEAD request per otherwise publishable image.
-            recipe_reason=lambda title: (recipe_reason(recipes, title, artifacts[title])
-                                         or sif_reason(title)))
+        with requests.Session() as public_session:
+            batches, skipped = missing_batches(
+                artifacts, user_records(session), limit=args.limit,
+                # The SIF check runs last: one HEAD request per otherwise publishable image.
+                recipe_reason=lambda title: (recipe_reason(recipes, title, artifacts[title])
+                                             or sif_reason(title, public_session)))
         if skipped:
             print(f"Skipping {len(skipped)} image(s) that cannot be published:", file=sys.stderr)
             for title, reason in sorted(skipped.items()):

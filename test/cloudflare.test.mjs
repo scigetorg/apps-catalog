@@ -204,7 +204,7 @@ test("verifies public bytes, content type, and CORS after deployment", async () 
   const requests = [];
   const fetchImpl = async (url) => {
     requests.push(url);
-    if (url.includes("api.cloudflare.com"))
+    if (new URL(url).hostname === "api.cloudflare.com")
       return ok({
         subdomain: { url: "https://apps-json.example.workers.dev" },
       });
@@ -241,7 +241,7 @@ test("verifies public bytes, content type, and CORS after deployment", async () 
     apiToken: "api-token",
     delayMs: 0,
     fetchImpl: async (url) => {
-      if (url.includes("api.cloudflare.com"))
+      if (new URL(url).hostname === "api.cloudflare.com")
         return ok({ subdomain: { url: "https://apps-json.example.workers.dev" } });
       const path = new URL(url).pathname;
       const seen = (transientCounts.get(path) || 0) + 1;
@@ -286,6 +286,107 @@ test("verifies public bytes, content type, and CORS after deployment", async () 
     }),
     /Could not verify .*access-control-allow-origin mismatch \(missing\)/,
   );
+});
+
+test("serves compact JSON equal to the committed documents, with a short cache lifetime", async () => {
+  const root = await fixture();
+  const documents = {
+    "microscopy/apps.json": { tool: { apps: { "tool 1.0": { version: "20260101", exec: "a  b" } } } },
+    "neuroimaging/apps.json": { "t\u00e9": { apps: {}, categories: ["a b", "\n"] } },
+    "licenses/zenodo.json": { licenses: [{ id: "MIT" }] },
+  };
+  await mkdir(join(root, "licenses"));
+  for (const [path, document] of Object.entries(documents))
+    await writeFile(join(root, path), `${JSON.stringify(document, null, 4)}\n`);
+  const domains = JSON.parse(await readFile(join(root, "domains.json"), "utf8"));
+  const domainsText = JSON.stringify(domains, null, 2);
+  documents["domains.json"] = domains;
+  await writeFile(join(root, "domains.json"), domainsText);
+
+  const calls = [];
+  const assets = await catalogAssets(root);
+  await publishCatalogs(root, {
+    accountId: "account",
+    apiToken: "api-token",
+    fetchImpl: async (url, options) => {
+      calls.push({ url, options });
+      if (options.method === "GET") return ok({ id: "apps-json" });
+      if (url.endsWith("assets-upload-session"))
+        return ok({ jwt: "upload-token", buckets: [[...assets.values()].map(({ hash }) => hash)] });
+      return ok(url.includes("assets/upload?") ? { jwt: "completion-token" } : {});
+    },
+  });
+  const { manifest } = JSON.parse(calls[1].options.body);
+  const upload = calls[2].options.body;
+  assert.equal(assets.size, Object.keys(documents).length);
+  for (const [path, document] of Object.entries(documents)) {
+    const { hash, size } = manifest[`/${path}`];
+    const served = Buffer.from(await upload.get(hash).text(), "base64");
+    assert.equal(served.length, size);
+    // domains.json alone is published as written.
+    assert.equal(served.toString(), path === "domains.json" ? domainsText : JSON.stringify(document));
+    assert.deepStrictEqual(JSON.parse(served), document);
+  }
+  const metadata = JSON.parse(await calls[3].options.body.get("metadata").text());
+  assert.match(
+    metadata.assets.config._headers,
+    /^  Cache-Control: public, max-age=300, stale-while-revalidate=3600$/m,
+  );
+});
+
+test("every asset of this repository parses to its committed document", async () => {
+  const root = new URL("..", import.meta.url).pathname;
+  const assets = await catalogAssets(root, { schema: { type: "object" } });
+  let compared = 0;
+  for (const [path, { bytes }] of assets) {
+    let committed;
+    try {
+      committed = await readFile(join(root, path), "utf8");
+    } catch (error) {
+      // sciget's module catalogs are derived at publish and not committed.
+      if (error.code === "ENOENT" && /^\/eessi\/[^/]+\//.test(path)) continue;
+      throw error;
+    }
+    assert.deepStrictEqual(JSON.parse(bytes), JSON.parse(committed), path);
+    assert.ok(bytes.length <= Buffer.byteLength(committed), path);
+    compared++;
+  }
+  assert.ok(compared > 10);
+});
+
+test("verifies precomputed assets with bounded concurrency", async () => {
+  const root = await fixture();
+  const assets = new Map(Array.from({ length: 30 }, (_, index) =>
+    [`/domain-${index}/apps.json`, { bytes: Buffer.from(`{"index":${index}}`) }]));
+  let active = 0;
+  let peak = 0;
+  const started = [];
+  const verify = (broken) => verifyPublishedCatalogs(root, {
+    accountId: "account",
+    apiToken: "api-token",
+    attempts: 1,
+    assets,
+    fetchImpl: async (url) => {
+      if (new URL(url).hostname === "api.cloudflare.com")
+        return ok({ subdomain: { url: "https://apps-json.example.workers.dev" } });
+      const path = new URL(url).pathname;
+      started.push(path);
+      peak = Math.max(peak, ++active);
+      await new Promise((resolve) => setTimeout(resolve, 5));
+      active--;
+      return new Response(path === broken ? "{}" : assets.get(path).bytes, {
+        headers: { "content-type": "application/json", "access-control-allow-origin": "*" },
+      });
+    },
+  });
+  await verify();
+  assert.equal(peak, 8);
+  assert.deepEqual(started, [...assets.keys()]);
+  // A failure is reported after the requests in flight, and nothing further starts.
+  started.length = 0;
+  await assert.rejects(verify("/domain-0/apps.json"), /domain-0\/apps\.json: content mismatch/);
+  assert.equal(active, 0);
+  assert.equal(started.length, 8);
 });
 
 test("ships the Zenodo license list with the catalogs when present", async () => {
