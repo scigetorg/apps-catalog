@@ -163,6 +163,9 @@ export async function fetchSidecar(url, { fetchImpl = fetch, retryDelayMs = 2000
 export function cosignVerifier({ cosign = "cosign", execute = promisify(execFile) } = {}) {
   return async (blob, bundle, cwd) => {
     const { ZENODO_TOKEN, GITHUB_TOKEN, GH_TOKEN, CLOUDFLARE_API_TOKEN, ...env } = process.env;
+    // Isolate each image's TUF cache inside its private temp directory so
+    // concurrent cosign workers do not race writing $HOME/.sigstore/root.
+    env.TUF_ROOT = join(cwd, "tuf");
     try {
       await execute(cosign, [
         "verify-blob",
