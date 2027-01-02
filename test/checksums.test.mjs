@@ -95,6 +95,7 @@ test("cosign is given the promotion workflow's identity and issuer, without toke
       "--certificate-oidc-issuer", PROMOTION_ISSUER,
       "--bundle", "b.json", "statement.json"]);
     assert.equal(options.cwd, "/work");
+    assert.equal(options.env.TUF_ROOT, join("/work", "tuf"));
     assert.equal(Object.hasOwn(options.env, "ZENODO_TOKEN"), false);
     assert.equal(PROMOTION_IDENTITY, "https://github.com/neurodesk/neurocontainers/" +
       ".github/workflows/promote-container-candidate.yml@refs/heads/main");
