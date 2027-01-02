@@ -25,6 +25,7 @@ licenses/zenodo.json         # GENERATED Zenodo∩SPDX license IDs, served for n
 scripts/workflow.mjs         # CLI: checkout | run | eessi | output-paths | eessi-output-paths | needs-consolidation | needs-eessi
 scripts/catalog.mjs          # reads releases, builds catalog/manifest, license + DOI carry-over
 scripts/checksums.mjs        # cosign-verifies SIF digests into checksums.json, stamps them into apps.json
+scripts/backfill_checksums.mjs # manual: sharded cross-mirror (Nectar + S3) SHA-256 consensus backfill into checksums.json
 scripts/eessi.mjs            # validates eessi/curation.yaml, joins EESSI metadata feed -> <domain>/eessi.json + eessi/catalog.json
 scripts/cloudflare.mjs       # Worker static-asset upload + post-deploy URL verification
 scripts/domains.mjs          # validates domains.json for publishing (ajv); CLI: npm run validate:domains
@@ -245,6 +246,7 @@ in `apps-catalog-prepare`, `apps-catalog`, and `zenodo-doi-publication`.
 | `publish-dois.yml` | called after full preparation (`01:15` UTC daily schedule, manual, or non-EESSI-only push), manual | Python tests → plan every missing licensed image (others skipped and listed; `limit` input for a smoke test) into ≤6 batches (`PUBLISH_JOBS`) → matrix publish, 6 in parallel, no new upload after 5 h (skipped when nothing is missing) |
 | `audit-doi-licenses.yml` | Sundays 05:00 UTC, manual | read-only audit, uploads JSON artifact |
 | `backfill-zenodo-rights.yml` | manual only | dry run by default; `apply` edits `verified_legacy` records' license list (same DOI) |
+| `backfill-checksums.yml` | manual only | sharded cross-mirror (Nectar + S3) SHA-256 verification of unsigned SIFs; dry run by default, `apply` opens a PR updating `checksums.json` |
 | `sync-default-version.yml` | daily 03:40 UTC, manual | bump `defaultVersion` to the `releaseHistoryUrl` Latest once on Docker Hub → `npm test` → open PR (merge triggers consolidate) |
 | `test.yml` | PRs and code pushes to `main` (incl. `domains.json`) | `npm test` + Python unittest, no secrets |
 
