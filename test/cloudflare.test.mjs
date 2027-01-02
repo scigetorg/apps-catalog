@@ -204,7 +204,7 @@ test("verifies public bytes, content type, and CORS after deployment", async () 
   const requests = [];
   const fetchImpl = async (url) => {
     requests.push(url);
-    if (url.includes("api.cloudflare.com"))
+    if (new URL(url).hostname === "api.cloudflare.com")
       return ok({
         subdomain: { url: "https://apps-json.example.workers.dev" },
       });
