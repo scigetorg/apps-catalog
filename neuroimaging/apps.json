@@ -2593,17 +2593,15 @@
     "braid": {
         "apps": {
             "braid 1.0.0": {
-                "version": "20261024",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "braid_1.0.0",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23750846",
                 "license": [
                     "CC-BY-NC-4.0"
                 ],
-                "sha256": "f83e83b057544863fcac2456153814d8fabf92543210c94d8734f0c310ed739a",
-                "size": 15875330048
+                "sha256": "2ad2e65fce5ec6418d00d43334adf22e015a94b4e1707abc7d2b8f328cb7002d"
             }
         },
         "categories": [
@@ -3753,6 +3751,7 @@
                 "apptainer_args": [],
                 "image": "cest-mri_0.2.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25894702",
                 "license": [
                     "MIT"
                 ],
@@ -3978,6 +3977,7 @@
                 "apptainer_args": [],
                 "image": "clearswi_1.9.2",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25894700",
                 "license": [
                     "MIT"
                 ],
@@ -4037,6 +4037,7 @@
                 "apptainer_args": [],
                 "image": "clearswi_arm64_1.9.2",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25894708",
                 "license": [
                     "MIT"
                 ],
@@ -4867,6 +4868,7 @@
                 "apptainer_args": [],
                 "image": "dce-mri_0.2.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25894706",
                 "license": [
                     "MIT"
                 ],
@@ -5058,17 +5060,15 @@
     "deep-quality-estimation": {
         "apps": {
             "deep-quality-estimation 0.0.3": {
-                "version": "20261024",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deep-quality-estimation_0.0.3",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23995891",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "237d2abc9d3788d918dd67217f0e1e4e3782f607d6ee69f4436c07054a41fcf1",
-                "size": 3286048768
+                "sha256": "f837f80e4483f6d159322725f5e8490f0e44d9f844dcfc45a0c2b294eb3e4498"
             }
         },
         "categories": [
@@ -5082,17 +5082,15 @@
     "deep-quality-estimation_arm64": {
         "apps": {
             "deep-quality-estimation_arm64 0.0.3": {
-                "version": "20261024",
+                "version": "20270101",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "deep-quality-estimation_arm64_0.0.3",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23719616",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "0b174cf43a98466a98b0ae6e4dd5eb58b553c2ed3b87f7989c5bd7d3b506ade2",
-                "size": 3420848128
+                "sha256": "324575f2a471abb22ed59ab0cc9385db9b29fcdeebfe283ac5ce5c586b5326d3"
             }
         },
         "categories": [
@@ -5561,6 +5559,7 @@
                 "apptainer_args": [],
                 "image": "deface_1.8.20261230",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25894710",
                 "license": [
                     "BSD-2-Clause",
                     "MIT",
@@ -8058,17 +8057,15 @@
     "gliomoda": {
         "apps": {
             "gliomoda 0.0.4": {
-                "version": "20261024",
+                "version": "20270102",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "gliomoda_0.0.4",
                 "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.23719612",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "a52b871e9af1161ea44eb42804e74ed4e7712b203a5a200d1e7a57abcaff65ec",
-                "size": 6760046592
+                "sha256": "82809de62733b94f2997105867ee48d3cb43d3eafb1d247e68bd0512645668bc"
             }
         },
         "categories": [
@@ -8109,17 +8106,15 @@
     "gliomoda_arm64": {
         "apps": {
             "gliomoda_arm64 0.0.4": {
-                "version": "20261024",
+                "version": "20270102",
                 "exec": "",
                 "apptainer_args": [],
                 "image": "gliomoda_arm64_0.0.4",
                 "architecture": "aarch64",
-                "doi": "https://doi.org/10.5281/zenodo.23722018",
                 "license": [
                     "Apache-2.0"
                 ],
-                "sha256": "2a3674ae4ba1f146b1296e3542d7d17d2fd631de1c1bebac7fb74e3b7475373b",
-                "size": 3837808640
+                "sha256": "0a24ea5cb46ef6e9d235a4e27125feae9c217f7317bd1702703a30ba6b1185e4"
             }
         },
         "categories": [
@@ -12996,6 +12991,7 @@
                 "apptainer_args": [],
                 "image": "mrsimetabolicconnectome_1.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25894704",
                 "license": [
                     "SOFTWARE LICENSE AGREEMENT FOR ACADEMIC NON-COMMERCIAL RESEARCH PURPOSES ONLY"
                 ],
@@ -13993,19 +13989,6 @@
     },
     "neurodesktop-lite": {
         "apps": {
-            "neurodesktop-lite 20260428 arm64": {
-                "version": "20260519",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "neurodesktop-lite_20260428_arm64",
-                "architecture": "aarch64",
-                "show_in_menu": false,
-                "show_in_applist": false,
-                "license": [
-                    "Apache-2.0",
-                    "MIT"
-                ]
-            },
             "neurodesktop-lite 20260428.1.0": {
                 "version": "20261231",
                 "exec": "",
@@ -14644,25 +14627,6 @@
         "openrecon": true,
         "citation": "Rorden C, Webster M, Drake C, Jenkinson M, Clayden JD, Li N, Hanayik T (2024) niimath and fslmaths: replication as a method to enhance popular neuroimaging tools. Aperture Neuro.4. doi:10.52294/001c.94384"
     },
-    "niistat": {
-        "apps": {
-            "niistat 1.0.20191216": {
-                "version": "20260629",
-                "exec": "",
-                "apptainer_args": [],
-                "image": "niistat_1.0.20191216",
-                "architecture": "x86_64",
-                "doi": "https://doi.org/10.5281/zenodo.21200436",
-                "license": [
-                    "GPL-2.0-only"
-                ]
-            }
-        },
-        "categories": [
-            "statistics"
-        ],
-        "description": "NiiStat is a set of Matlab/Octave scripts for analyzing neuroimaging data."
-    },
     "nipype": {
         "apps": {
             "nipype 1.11.0": {
@@ -15230,6 +15194,7 @@
                 "apptainer_args": [],
                 "image": "ospreybids_4.2.1",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25894720",
                 "license": [
                     "MIT"
                 ],

@@ -625,6 +625,10 @@
         "source": "backfill",
         "size": 15875330048
     },
+    "braid_1.0.0_20270101": {
+        "sha256": "2ad2e65fce5ec6418d00d43334adf22e015a94b4e1707abc7d2b8f328cb7002d",
+        "source": "promotion"
+    },
     "brain-extraction_0.7.20261219_20261224": {
         "sha256": "a975890c3983441088f4baa3be2e72932f1c9ba361c5bba7ee544a968f0fd94e",
         "source": "promotion"
@@ -1345,10 +1349,18 @@
         "source": "backfill",
         "size": 3286048768
     },
+    "deep-quality-estimation_0.0.3_20270101": {
+        "sha256": "f837f80e4483f6d159322725f5e8490f0e44d9f844dcfc45a0c2b294eb3e4498",
+        "source": "promotion"
+    },
     "deep-quality-estimation_arm64_0.0.3_20261024": {
         "sha256": "0b174cf43a98466a98b0ae6e4dd5eb58b553c2ed3b87f7989c5bd7d3b506ade2",
         "source": "backfill",
         "size": 3420848128
+    },
+    "deep-quality-estimation_arm64_0.0.3_20270101": {
+        "sha256": "324575f2a471abb22ed59ab0cc9385db9b29fcdeebfe283ac5ce5c586b5326d3",
+        "source": "promotion"
     },
     "deepcombat_0.0.0.9000_20260929": {
         "sha256": "974ca7bba5d34de762d59be1e58d0c003e6c5c6c68b3de123e9ede4b0bb82c8c",
@@ -1997,10 +2009,18 @@
         "source": "backfill",
         "size": 6760046592
     },
+    "gliomoda_0.0.4_20270102": {
+        "sha256": "82809de62733b94f2997105867ee48d3cb43d3eafb1d247e68bd0512645668bc",
+        "source": "promotion"
+    },
     "gliomoda_arm64_0.0.4_20261024": {
         "sha256": "2a3674ae4ba1f146b1296e3542d7d17d2fd631de1c1bebac7fb74e3b7475373b",
         "source": "backfill",
         "size": 3837808640
+    },
+    "gliomoda_arm64_0.0.4_20270102": {
+        "sha256": "0a24ea5cb46ef6e9d235a4e27125feae9c217f7317bd1702703a30ba6b1185e4",
+        "source": "promotion"
     },
     "glmsingle_1.2.0_20261112": {
         "sha256": "1e74cb3a89619677b12e7fb762a6fe7b9ab6ea71418c3a50bca4ed4a9c767d20",
