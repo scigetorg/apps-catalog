@@ -2598,6 +2598,7 @@
                 "apptainer_args": [],
                 "image": "braid_1.0.0",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25897265",
                 "license": [
                     "CC-BY-NC-4.0"
                 ],
@@ -5065,6 +5066,7 @@
                 "apptainer_args": [],
                 "image": "deep-quality-estimation_0.0.3",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25897274",
                 "license": [
                     "Apache-2.0"
                 ],
@@ -5087,6 +5089,7 @@
                 "apptainer_args": [],
                 "image": "deep-quality-estimation_arm64_0.0.3",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25897267",
                 "license": [
                     "Apache-2.0"
                 ],
@@ -8062,6 +8065,7 @@
                 "apptainer_args": [],
                 "image": "gliomoda_0.0.4",
                 "architecture": "x86_64",
+                "doi": "https://doi.org/10.5281/zenodo.25897263",
                 "license": [
                     "Apache-2.0"
                 ],
@@ -8111,6 +8115,7 @@
                 "apptainer_args": [],
                 "image": "gliomoda_arm64_0.0.4",
                 "architecture": "aarch64",
+                "doi": "https://doi.org/10.5281/zenodo.25897269",
                 "license": [
                     "Apache-2.0"
                 ],

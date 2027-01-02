@@ -1,7 +1,7 @@
 {
     "entries": 18,
     "source_commits": {
-        "NeuroDesk/neurocontainers": "5b649ad7b5c314c3f25254484081a5f2eb971a12"
+        "NeuroDesk/neurocontainers": "a29ef841e9b04f81c31d4abefc5cbc06a3159f30"
     },
     "app_sources": {
         "biodiverse": {
