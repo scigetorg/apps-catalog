@@ -96,6 +96,7 @@ jobs:
             --shards "$SHARDS" \
             --limit "$LIMIT" \
             --title "$TITLE" \
+            --time-budget-minutes 180 \
             --output "$RUNNER_TEMP/shard-$SHARD.json"
       - name: Upload shard report
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
