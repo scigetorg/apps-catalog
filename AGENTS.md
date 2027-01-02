@@ -15,6 +15,7 @@ container images, and commit the results back to `main`.
 
 ```text
 domains.json                 # HAND-EDITED: domains -> source_repositories + optional EESSI & launch fields (see below)
+checksums.json               # SIF SHA-256s; CI adds verified ones, never changes one (see README "SIF checksums")
 eessi/curation.yaml          # HAND-EDITED: curated EESSI packages -> domains, categories, safe argv launchers
 <domain>/apps.json           # GENERATED Neurocontainers SIF catalog for each configured domain
 <domain>/manifest.json       # GENERATED image count and source commits
@@ -23,6 +24,7 @@ eessi/catalog.json           # GENERATED combined curated EESSI catalog across e
 licenses/zenodo.json         # GENERATED Zenodo∩SPDX license IDs, served for neurocontainers-ui
 scripts/workflow.mjs         # CLI: checkout | run | eessi | output-paths | eessi-output-paths | needs-consolidation | needs-eessi
 scripts/catalog.mjs          # reads releases, builds catalog/manifest, license + DOI carry-over
+scripts/checksums.mjs        # cosign-verifies SIF digests into checksums.json, stamps them into apps.json
 scripts/eessi.mjs            # validates eessi/curation.yaml, joins EESSI metadata feed -> <domain>/eessi.json + eessi/catalog.json
 scripts/cloudflare.mjs       # Worker static-asset upload + post-deploy URL verification
 scripts/domains.mjs          # validates domains.json for publishing (ajv); CLI: npm run validate:domains
@@ -34,7 +36,7 @@ scripts/recipe_history.py    # license = newest recipe commit declaring the imag
 scripts/doi_metadata.py      # records-API draft metadata
 scripts/audit_doi_licenses.py# weekly read-only audit: Zenodo license vs apps.json -> JSON report
 scripts/backfill_zenodo_rights.py # manual: rewrite verified_legacy records' rights from apps.json
-test/*.test.mjs              # node:test suites (catalog, workflow, cloudflare, domains, default-version, eessi)
+test/*.test.mjs              # node:test suites (catalog, checksums, workflow, cloudflare, domains, default-version, eessi)
 test/test_*.py               # unittest suites (zenodo_catalog, doi_licenses, recipe_history, backfill)
 ```
 
@@ -113,6 +115,10 @@ domain's `title` and `appJsonUrl`.
 - Each app carries the exact SIF `image` name (GUI launchers included).
   `show_in_menu` / `show_in_applist` appear only if the release JSON sets them.
   The catalog omits a `domains` field (the path implies it).
+- `sha256` (and `size`) come only from `checksums.json`. Never add them to
+  `ALLOWED_APP_KEYS`: a release file could then vouch for its own image.
+  Consolidation looks records up by `<image>_<build date>`, so every entry of
+  an image gets the same value; `sciget` rejects a catalog where they differ.
 - Each app carries `architecture`. The release's value wins. Without one, a name
   with `arm64` or `aarch64` gives `aarch64`, and any other name gives `x86_64`.
 - Tool-level `citation` and `description` come from the source repository's
@@ -229,7 +235,7 @@ in `apps-catalog-prepare`, `apps-catalog`, and `zenodo-doi-publication`.
 
 | Workflow | Trigger | Does |
 | --- | --- | --- |
-| `consolidate.yml` | every 6h (`01:15`, `07:15`, `13:15`, `19:15` UTC), manual, push to `main` touching `domains.json` or `eessi/curation.yaml` | Prepare every domain (`apps.json` + fail-soft `eessi.json` / `eessi/catalog.json`), refresh the license list (failure keeps the old file), commit outputs, then deploy the prepared revision. EESSI-only pushes skip container checkout and `publish-dois.yml`; scheduled runs only invoke `publish-dois.yml` on the daily `01:15` UTC tick. |
+| `consolidate.yml` | every 6h (`01:15`, `07:15`, `13:15`, `19:15` UTC), manual, push to `main` touching `domains.json` or `eessi/curation.yaml` | Record signed SIF checksums (a verification failure fails `checksum-status`, not publication), prepare every domain (`apps.json` + fail-soft `eessi.json` / `eessi/catalog.json`), refresh the license list (failure keeps the old file), commit outputs, then deploy the prepared revision. EESSI-only pushes skip container checkout and `publish-dois.yml`; scheduled runs only invoke `publish-dois.yml` on the daily `01:15` UTC tick. |
 | `publish-dois.yml` | called after full preparation (`01:15` UTC daily schedule, manual, or non-EESSI-only push), manual | Python tests → plan every missing licensed image (others skipped and listed; `limit` input for a smoke test) into ≤6 batches (`PUBLISH_JOBS`) → matrix publish, 6 in parallel, no new upload after 5 h (skipped when nothing is missing) |
 | `audit-doi-licenses.yml` | Sundays 05:00 UTC, manual | read-only audit, uploads JSON artifact |
 | `backfill-zenodo-rights.yml` | manual only | dry run by default; `apply` edits `verified_legacy` records' license list (same DOI) |

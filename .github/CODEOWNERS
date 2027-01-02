@@ -3,6 +3,7 @@
 /.github/CODEOWNERS @scigetorg/catalog-maintainers
 /scripts/ @scigetorg/catalog-maintainers
 /domains.json @scigetorg/catalog-maintainers
+/checksums.json @scigetorg/catalog-maintainers
 /eessi/curation.yaml @scigetorg/catalog-maintainers
 /package.json @scigetorg/catalog-maintainers
 /package-lock.json @scigetorg/catalog-maintainers

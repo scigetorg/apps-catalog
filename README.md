@@ -202,6 +202,41 @@ commit has no `copyright`. That mostly happens for images built before
 license in `apps.json`; no license is borrowed from another version, because
 licenses can change between versions. The catalog run logs these images.
 
+### SIF checksums
+
+`checksums.json` records the SHA-256 of published SIF images:
+
+```json
+{
+    "demo_1.0_20270101": { "sha256": "<64 lowercase hex digits>", "source": "promotion" }
+}
+```
+
+Consolidation copies a record into `sha256` on every `apps.json` entry of that
+image, in every domain. `sciget` checks a download against it. This file is the
+only source: release JSON with a `sha256` field is rejected.
+
+Before consolidating, `consolidate.yml` runs
+`node scripts/workflow.mjs checksums`. For each released image without a record
+it reads the signature files that NeuroContainers' promotion workflow uploads
+next to the SIF, and records a digest only when `cosign` confirms that
+`promote-container-candidate.yml` on `main` signed both the statement naming the
+digest and the digest itself. The SIF is not downloaded. An image without these
+files gets no record and no `sha256`. If a signature or statement does not
+verify, that image gets no record, the catalog is still published, and the
+`checksum-status` job fails the run.
+
+A record is never changed automatically. When an image is rebuilt under the same
+file name, its download stops matching: check why, then remove or replace the
+record in a pull request and run `consolidate.yml`.
+`node scripts/workflow.mjs checksums --recheck` verifies the recorded
+`promotion` digests against the current signatures and fails on a difference.
+
+`source: "backfill"` is for an image published without signatures, whose digest
+a maintainer computed from the stored file. Nothing writes such records
+automatically, because they can only vouch for what the storage held at that
+moment. A record may also carry `size` in bytes, which is published alongside.
+
 ### DOIs and the audit
 
 A separate DOI workflow publishes missing SIF records to production Zenodo. The

@@ -8,6 +8,9 @@ import {
   readToolText, validateToolTextMap,
 } from "./catalog.mjs";
 import {
+  cosignVerifier, ingestChecksums, readChecksums, verifyImage, writeChecksums,
+} from "./checksums.mjs";
+import {
   consolidateEessi, expectedGlobalEessiConfig, GLOBAL_EESSI_CATALOG_PATH,
   hasContainerCatalogData, readPreviousCatalogLoose, RESERVED_DOMAIN_IDS,
   STACK_ID, validateEessiCatalog,
@@ -243,6 +246,27 @@ export async function readToolTextArtifact(filePath, domains) {
   return { commits, toolTextBySource };
 }
 
+// Adds checksums.json records for the checked-out releases' images that have
+// valid signatures. Needs cosign on PATH.
+export async function recordChecksums(root, domains, {
+  recheck = false, fetchImpl, verify = cosignVerifier(),
+} = {}) {
+  const repositories = [...new Set(Object.values(domains).flatMap((config) => config.source_repositories))];
+  const titles = [];
+  for (const repository of repositories) {
+    for (const { path, data } of await readReleases(sourcePath(root, repository))) {
+      const [, tool, release] = /^releases\/([^/]+)\/([^/]+)\.json$/.exec(path);
+      for (const app of Object.values(data.apps)) titles.push(imageBuild(tool, release, app));
+    }
+  }
+  const records = await readChecksums(root);
+  const result = await ingestChecksums(titles, records, {
+    recheck, verifyTitle: (title) => verifyImage(title, { fetchImpl, verify }),
+  });
+  await writeChecksums(root, records);
+  return result;
+}
+
 export function assertUniqueSources(sources) {
   const apps = new Map();
   const images = new Map();
@@ -435,6 +459,8 @@ export async function consolidateDomains(root, domains, {
       }
     }
   }
+  // Read before anything is written, so a malformed file stops the run.
+  const checksums = await readChecksums(root);
   let dois = publishedDois;
   if (dois === undefined) {
     try {
@@ -456,7 +482,7 @@ export async function consolidateDomains(root, domains, {
     const files = await consolidate({
       root: join(root, id), domain: id, sources: selected,
       previous: previousByDomain[id], previousByIdentity, publishedDois: dois,
-      previousByImage, resolveLicenses,
+      previousByImage, resolveLicenses, checksums,
     });
     rememberBuildLicenses(previousByImage, JSON.parse(files["apps.json"]), { replace: true });
     console.log(`Generated ${id}: ${Object.keys(files).join(", ")} from ${config.source_repositories.join(", ")}`);
@@ -510,6 +536,15 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       }
     }
     await consolidateDomains(root, domains, { toolTextBySource, allowSourceGenerator });
+  } else if (command === "checksums") {
+    const result = await recordChecksums(root, domains, { recheck: args.includes("--recheck") });
+    const failures = Object.entries(result.failures);
+    console.log(`Checksums: ${result.added.length} added, ${result.confirmed.length} confirmed, ` +
+      `${result.unsigned.length} unsigned, ${result.incomplete.length} incomplete, ` +
+      `${failures.length} failed`);
+    for (const title of result.incomplete) console.warn(`  incomplete signature set: ${title}`);
+    for (const [title, reason] of failures) console.error(`  failed: ${title}: ${reason}`);
+    if (failures.length) process.exitCode = 1;
   } else if (command === "eessi") {
     await consolidateEessi(root, domains, { failSoft: args.includes("--fail-soft") });
   } else if (command === "output-paths") {

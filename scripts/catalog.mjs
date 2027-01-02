@@ -4,6 +4,7 @@ import { access, lstat, mkdir, mkdtemp, readFile, readdir, rename, rm, writeFile
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { promisify } from "node:util";
+import { stampChecksums } from "./checksums.mjs";
 
 const IMAGE = /^[A-Za-z0-9][A-Za-z0-9._+-]*$/;
 const SAFE_NAME = IMAGE;
@@ -560,6 +561,7 @@ export async function consolidate({
   previousByImage = new Map(),
   resolveLicenses = resolveRecipeLicenses,
   publishedDois = {},
+  checksums = {},
 }) {
   previous ??= await readPreviousCatalog(root);
   const releases = [];
@@ -594,8 +596,9 @@ export async function consolidate({
       previousByImage, resolve: resolveLicenses,
     }),
   ]);
+  // sha256 comes only from checksums.json, never from release JSON.
   const files = await makeFiles(
-    applyMetadata(base, dois, licenses, details),
+    stampChecksums(applyMetadata(base, dois, licenses, details), checksums),
     sourceCommits,
     releases,
   );
